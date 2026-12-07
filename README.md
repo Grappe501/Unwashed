@@ -1,2 +1,31 @@
-# Unwashed
-Unwashed bill potential legislation
+# Arkansas Unwashed Eggs — research edition
+
+Independent research and a discussion draft for a possible Arkansas own-flock direct-household shell egg sales pathway. Not a filed or enacted bill, not legal advice, and not independently approved. Current law remains in effect.
+
+## Development and verification
+
+Node 22, Python 3.12 recommended. From repository root:
+```sh
+python3 -m pip install -r website/requirements-pdf.txt
+node website/build.mjs
+node website/audit/release-inventory.mjs
+node --test research/models/egg-economics.test.mjs research/models/advanced-economics.test.mjs website/support-governance.test.mjs
+python3 website/audit/pdf-audit.py
+npm install --no-save --no-package-lock playwright@1.51.1 axe-core@4.10.3
+npx playwright install chromium
+node website/audit/browser-audit.mjs
+```
+PDF audit needs Poppler pdfinfo/pdftotext/pdftoppm. Serve generated dist locally with `python3 -m http.server 8000 --directory dist` (development only; does not reproduce Netlify headers). Netlify build and security headers in netlify.toml.
+
+## Architecture
+
+- research/data: dated canonical law, science, state and agricultural inputs.
+- research/legislation: versioned draft and memorandum.
+- research/models: deterministic economics, graph and independent review register.
+- website/build.mjs: static generator; modular domain renderers, stylesheet and same-origin client scripts.
+- website/publish-pdfs.py: seven PDF editions and hash manifest.
+- website/audit: static inventory, browser, publication and source-transport checks; audit-output is generated QA evidence.
+
+## Release boundaries
+
+Development branch dev/citizen-website / draft PR #1. No automatic merge or production promotion. Preview is publicly addressable; noindex is not access control. Registration is disabled at code level, and external sharing is disabled. No personal data or private reviewer findings in the repository. Independent legal, food-safety, editorial and human accessibility review remain outstanding. Explicit owner acceptance and tested rollback procedure required before production promotion. See website/audit/UE-032_PUBLICATION_ACCEPTANCE.md and prior UE-021 acceptance notes.

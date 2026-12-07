@@ -18,6 +18,7 @@ const server=http.createServer((req,res)=>{
 });
 await new Promise(resolve=>server.listen(0,'127.0.0.1',resolve));
 const origin='http://127.0.0.1:'+server.address().port;
+const priorityRoutes=new Set(['/','/research/','/safety/science/','/arkansas/','/legislators/','/citizens/']);
 const report={commit:process.env.GITHUB_SHA||'local',date:new Date().toISOString(),scope:'Generated static site in Chromium; not a live production or human usability test',pages:[],checks:[],critical:[],observations:[]};
 let browser;
 try{
@@ -44,8 +45,12 @@ try{
     const record={route,viewport,timing,layout,...geometry,horizontalOverflow:Math.max(0,geometry.documentWidth-viewport.width),verticalOverflow:Math.max(0,geometry.documentHeight-viewport.height),violations,errors};
     report.pages.push(record);
     if(!geometry.heading||errors.length||record.horizontalOverflow>2||violations.some(v=>v.impact==='critical'||v.impact==='serious'))report.critical.push({route,viewport,reason:'Missing heading, runtime error, horizontal overflow or serious automated accessibility finding',errors,overflow:record.horizontalOverflow});
-    if((route==='/'||(['/research/','/safety/science/','/arkansas/','/legislators/','/citizens/'].includes(route)))&&record.verticalOverflow>12)report.critical.push({route,viewport,reason:'Priority dashboard screen-fit regression',overflow:record.verticalOverflow});
-    if(record.verticalOverflow>12||violations.length||geometry.images.some(i=>i.status!=='loaded'))report.observations.push({route,viewport,verticalOverflow:record.verticalOverflow,violations,images:geometry.images.filter(i=>i.status!=='loaded')});
+    if(priorityRoutes.has(route)&&record.verticalOverflow>12)report.critical.push({route,viewport,reason:'Priority dashboard screen-fit regression',overflow:record.verticalOverflow});
+    const categories=[];
+    if(record.verticalOverflow>12)categories.push(priorityRoutes.has(route)?'priority_screen_fit':'detail_vertical_scroll');
+    if(violations.length)categories.push('automated_accessibility');
+    if(geometry.images.some(i=>i.status!=='loaded'))categories.push('image_loading');
+    if(categories.length)report.observations.push({route,viewport,categories,verticalOverflow:record.verticalOverflow,violations,images:geometry.images.filter(i=>i.status!=='loaded')});
     if(record.verticalOverflow>12||['/research/','/safety/science/','/arkansas/','/research/states/map/','/citizens/media/','/economics/intelligence/scenarios/','/economics/intelligence/sensitivity/','/','/bill/','/bill/topics/standards/','/legislators/','/legislators/papers/legal/','/citizens/','/citizens/support/','/economics/calculator/','/search/'].includes(route))await page.screenshot({path:path.join(out,viewport.width+'x'+viewport.height+'-'+(route==='/'?'home':route.replaceAll('/','-').replace(/^-|-$/g,''))+'.png'),timeout:10000});
    }catch(e){report.critical.push({route,viewport,reason:e.message});}
    finally{page.off('pageerror',onError);}
@@ -263,12 +268,31 @@ try{
  const register=await page.request.get(origin+'/downloads/independent-review-register.json');
  const reviewData=await register.json();
  report.checks.push({name:'Review register has 99 unique unassigned tasks without reviewer or disposition',pass:reviewData.items.length===99&&new Set(reviewData.items.map(x=>x.id)).size===99&&reviewData.items.every(x=>x.status==='unassigned'&&x.reviewer===null&&x.disposition===null)});
+ await page.goto(origin+'/legislators/review/assignment/cl-06/');
+ await page.locator('.review-evidence summary').focus();
+ await page.keyboard.press('Enter');
+ report.checks.push({name:'Review evidence disclosure opens with keyboard',pass:await page.locator('.review-evidence[open]').count()===1&&await page.locator('.review-evidence a[href="/research/claims/cl-06/"]').isVisible()});
+ await page.setViewportSize({width:320,height:568});
+ await page.goto(origin+'/research/discovery/explore/?record=CL-06');
+ await page.locator('#discovery-record').waitFor({state:'visible'});
+ report.checks.push({name:'Small mobile graph pagination limits to two relationships',pass:await page.locator('#discovery-related li').count()===2});
+ await page.locator('#discovery-next').click();
+ report.checks.push({name:'Small mobile graph pagination retains next relationships',pass:(await page.locator('#discovery-status').innerText()).includes('showing 3–4')});
+ await page.setViewportSize({width:390,height:844});
+ await page.waitForFunction(()=>document.querySelectorAll('#discovery-related li').length===3);
+ report.checks.push({name:'Standard mobile graph pagination shows three relationships',pass:true});
+ await page.setViewportSize({width:1366,height:768});
+ await page.waitForFunction(()=>document.querySelectorAll('#discovery-related li').length===8);
+ report.checks.push({name:'Desktop graph pagination preserves eight relationships',pass:true});
  await page.close();
 }catch(e){report.critical.push({reason:'Browser or interaction test: '+e.message});}
 finally{
  if(browser)await browser.close();
  await new Promise(resolve=>server.close(resolve));
  fs.writeFileSync(path.join(out,'report.json'),JSON.stringify(report,null,2)+'\n');
- console.log(JSON.stringify({pages:report.pages.length,checks:report.checks,critical:report.critical,observations:report.observations.length,layoutSummary:report.pages.filter(p=>p.verticalOverflow>12).map(p=>({route:p.route,viewport:p.viewport,overflow:p.verticalOverflow,largest:p.layout.largest.slice(0,2)}))},null,2));
+ const categoryCounts={};for(const o of report.observations)for(const c of o.categories||[])categoryCounts[c]=(categoryCounts[c]||0)+1;
+ const observationSummary=report.observations.map(({route,viewport,categories,verticalOverflow,violations,images})=>({route,viewport,categories,verticalOverflow,violations,images}));
+ fs.writeFileSync(path.join(out,'observation-summary.json'),JSON.stringify({commit:report.commit,categoryCounts,observationSummary},null,2)+'\n');
+ console.log(JSON.stringify({pages:report.pages.length,checks:report.checks,critical:report.critical,observations:report.observations.length,categoryCounts,nonLayoutObservations:observationSummary.filter(o=>o.categories.some(c=>c!=='detail_vertical_scroll')),layoutSummary:report.pages.filter(p=>p.verticalOverflow>12).map(p=>({route:p.route,viewport:p.viewport,overflow:p.verticalOverflow,largest:p.layout.largest.slice(0,2)}))},null,2));
  if(report.critical.length||report.checks.some(x=>!x.pass))process.exitCode=1;
 }

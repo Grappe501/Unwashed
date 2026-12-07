@@ -409,3 +409,7 @@ main.dashboard{margin:0 auto;min-height:0;align-self:center;display:block;flex:1
 
 /* UE-031 review assurance */
 .review-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin:12px 0}.review-list a{display:block;border:1px solid var(--line);border-radius:4px;background:var(--white);padding:12px;text-decoration:none;color:var(--ink);min-width:0}.review-list a:hover{border-color:var(--green)}.review-list h2{font-size:21px;overflow-wrap:anywhere;margin:5px 0}.review-list p{color:var(--muted);font-size:13px}.review-question{background:#e9eee3;border-left:4px solid #52734a;padding:13px 16px;margin:12px 0}.review-question h2{margin:3px 0}.review-question p{max-width:90ch}.pair li{margin:5px 0}@media(max-width:680px){.review-list{grid-template-columns:1fr}.review-list h2{font-size:19px}}
+
+/* UE-032 progressive disclosure and mobile research scan density */
+.review-evidence{border:1px solid var(--line);background:var(--white);border-radius:4px;padding:10px 14px;margin:12px 0}.review-evidence summary{cursor:pointer;font-weight:700;color:var(--green);min-height:44px;align-content:center}.review-evidence summary:focus-visible{outline:3px solid var(--rust);outline-offset:3px}.review-evidence .sources{margin-top:4px}
+@media(max-width:680px){.discovery-list li p{font-size:12px;line-height:1.4}.discovery-list li .kicker{font-size:10px}.discovery-list li .secondary{min-height:44px;align-content:center}.review-question{padding:10px 12px}.review-evidence{padding:6px 10px}}
