@@ -28,39 +28,49 @@
           "id": "p_eligibility",
           "route": "/bill/eligibility/",
           "title": "Who qualifies?",
-          "question": "Why is § 20-58-203(b)(1) included and how could it affect people?"
+          "question": "Why is § 20-58-203(b)(1) included and how could it affect people?",
+          "status": "prepared_pending_acceptance"
         },
         {
           "id": "p_eligibility_compare",
           "route": "/bill/eligibility/comparison/",
           "title": "Who qualifies? — current law and proposal",
-          "question": "What precisely changes and what still requires review?"
+          "question": "What precisely changes and what still requires review?",
+          "status": "prepared_pending_acceptance"
         },
         {
           "id": "p_definitions",
           "route": "/bill/definitions/",
           "title": "Definitions and scope",
-          "question": "Why is § 20-58-203(b)(2) included and how could it affect people?"
+          "question": "Why is § 20-58-203(b)(2) included and how could it affect people?",
+          "status": "prepared_pending_acceptance"
         },
         {
           "id": "p_definitions_compare",
           "route": "/bill/definitions/comparison/",
           "title": "Definitions and scope — current law and proposal",
-          "question": "What precisely changes and what still requires review?"
+          "question": "What precisely changes and what still requires review?",
+          "status": "prepared_pending_acceptance"
         },
         {
           "id": "p_limits",
           "route": "/bill/limits/",
           "title": "What is excluded?",
-          "question": "Why is § 20-58-203(b)(6) included and how could it affect people?"
+          "question": "Why is § 20-58-203(b)(6) included and how could it affect people?",
+          "status": "prepared_pending_acceptance"
         },
         {
           "id": "p_limits_compare",
           "route": "/bill/limits/comparison/",
           "title": "What is excluded? — current law and proposal",
-          "question": "What precisely changes and what still requires review?"
+          "question": "What precisely changes and what still requires review?",
+          "status": "prepared_pending_acceptance"
         }
-      ]
+      ],
+      "status": "prepared_pending_critical_browser_acceptance",
+      "preparedArticles": 6,
+      "sourceModule": "website/transaction-analyses.mjs",
+      "sourceVerification": "Official 2 CAR §157-101 and 2025 secondary §§202,203,209,210 reopened 2026-12-07; official 2023 bill histories rechecked; consolidated code/counsel review outstanding."
     },
     {
       "id": "UE-078.02",
