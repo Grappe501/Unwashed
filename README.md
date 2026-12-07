@@ -32,3 +32,6 @@ Development branch dev/citizen-website / draft PR #1. No automatic merge or prod
 
 ## No signup or intake
 Owner decision: supporter registration is removed, not merely disabled. No signup route, collection form, registration laboratory or database is part of this build. Historical audit notes are retained as history; UE-036 supersedes the signup plan.
+
+## Release readiness
+CI aggregates revision-matched static, browser and publication artifacts in `release-readiness.json`. It reports engineering gates only and always holds production pending independent review and explicit owner approval. See `website/audit/UE-037_MASTER_READINESS.md` for the baseline and roadmap.

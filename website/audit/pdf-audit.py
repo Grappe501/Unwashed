@@ -1,5 +1,5 @@
 """Check all seven generated PDFs, preserving a rendered visual review artifact."""
-import hashlib,json,re,subprocess
+import hashlib,json,re,subprocess,os
 from pathlib import Path
 out=Path("dist/downloads")
 audit=Path("audit-output/publications")
@@ -53,5 +53,5 @@ for r in manifest["documents"]:
     (audit/(f.stem+".txt")).write_text(content)
     subprocess.run(["pdftoppm","-png","-r","100",str(f),str(audit/f.stem)],check=True)
     records.append({"file":f.name,"pages":pages,"bytes":f.stat().st_size,"sha256":r["sha256"],"pageWordCounts":body_counts,"sparsePagesForVisualReview":sparse})
-(audit/"report.json").write_text(json.dumps(records,indent=2)+"\n")
+(audit/"report.json").write_text(json.dumps({"commit":os.environ.get("GITHUB_SHA","local"),"documents":records},indent=2)+"\n")
 print(json.dumps(records,indent=2))

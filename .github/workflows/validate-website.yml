@@ -63,3 +63,32 @@ jobs:
           path: audit-output/
           if-no-files-found: warn
           retention-days: 14
+
+  release-readiness:
+    needs: [validate, browser-audit]
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - uses: actions/download-artifact@v4
+        with:
+          name: release-inventory
+          path: readiness-input/static
+      - uses: actions/download-artifact@v4
+        with:
+          name: publication-review
+          path: readiness-input/publications
+      - uses: actions/download-artifact@v4
+        with:
+          name: browser-audit
+          path: readiness-input/browser
+      - run: node website/audit/release-readiness.mjs
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: release-readiness
+          path: audit-output/release-readiness.json
+          if-no-files-found: warn
+          retention-days: 14
