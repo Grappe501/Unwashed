@@ -119,7 +119,7 @@ export const scienceSubjectStories={
   "/safety/appraisal/": [
     [
       "Evaluate the complete handling system",
-      "The preferred draft proposes controls from egg screening through sale, with applicable legal duties retained. A safeguard appraisal asks what each control is intended to accomplish, what evidence supports that purpose, what risks remain and what would need independent validation. The existing register contains eight unresolved control areas. It is a research worklist, not a validated hazard-control plan or HACCP certification."
+      "The preferred draft proposes controls from egg screening through sale, with applicable legal duties retained. A safeguard appraisal examines the purpose of each control. It asks what evidence supports the control, what risks remain and what an independent expert would need to verify. The register lists eight control areas that still need review. It is a research worklist, not a verified hazard-control plan or certification under a hazard analysis and critical control point (HACCP) system."
     ],
     [
       "Production, collection and washing",
