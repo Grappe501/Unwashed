@@ -841,93 +841,112 @@
           "id": "county_miller",
           "route": "/arkansas/counties/miller/",
           "title": "Miller County",
-          "question": "What does this county's agricultural inventory measure?"
+          "question": "What does this county's agricultural inventory measure?",
+          "status": "prepared_pending_acceptance"
         },
         {
           "id": "county_mississippi",
           "route": "/arkansas/counties/mississippi/",
           "title": "Mississippi County",
-          "question": "What does this county's agricultural inventory measure?"
+          "question": "What does this county's agricultural inventory measure?",
+          "status": "prepared_pending_acceptance"
         },
         {
           "id": "county_monroe",
           "route": "/arkansas/counties/monroe/",
           "title": "Monroe County",
-          "question": "What does this county's agricultural inventory measure?"
+          "question": "What does this county's agricultural inventory measure?",
+          "status": "prepared_pending_acceptance"
         },
         {
           "id": "county_montgomery",
           "route": "/arkansas/counties/montgomery/",
           "title": "Montgomery County",
-          "question": "What does this county's agricultural inventory measure?"
+          "question": "What does this county's agricultural inventory measure?",
+          "status": "prepared_pending_acceptance"
         },
         {
           "id": "county_nevada",
           "route": "/arkansas/counties/nevada/",
           "title": "Nevada County",
-          "question": "What does this county's agricultural inventory measure?"
+          "question": "What does this county's agricultural inventory measure?",
+          "status": "prepared_pending_acceptance"
         },
         {
           "id": "county_newton",
           "route": "/arkansas/counties/newton/",
           "title": "Newton County",
-          "question": "What does this county's agricultural inventory measure?"
+          "question": "What does this county's agricultural inventory measure?",
+          "status": "prepared_pending_acceptance"
         },
         {
           "id": "county_ouachita",
           "route": "/arkansas/counties/ouachita/",
           "title": "Ouachita County",
-          "question": "What does this county's agricultural inventory measure?"
+          "question": "What does this county's agricultural inventory measure?",
+          "status": "prepared_pending_acceptance"
         },
         {
           "id": "county_perry",
           "route": "/arkansas/counties/perry/",
           "title": "Perry County",
-          "question": "What does this county's agricultural inventory measure?"
+          "question": "What does this county's agricultural inventory measure?",
+          "status": "prepared_pending_acceptance"
         },
         {
           "id": "county_phillips",
           "route": "/arkansas/counties/phillips/",
           "title": "Phillips County",
-          "question": "What does this county's agricultural inventory measure?"
+          "question": "What does this county's agricultural inventory measure?",
+          "status": "prepared_pending_acceptance"
         },
         {
           "id": "county_pike",
           "route": "/arkansas/counties/pike/",
           "title": "Pike County",
-          "question": "What does this county's agricultural inventory measure?"
+          "question": "What does this county's agricultural inventory measure?",
+          "status": "prepared_pending_acceptance"
         },
         {
           "id": "county_poinsett",
           "route": "/arkansas/counties/poinsett/",
           "title": "Poinsett County",
-          "question": "What does this county's agricultural inventory measure?"
+          "question": "What does this county's agricultural inventory measure?",
+          "status": "prepared_pending_acceptance"
         },
         {
           "id": "county_polk",
           "route": "/arkansas/counties/polk/",
           "title": "Polk County",
-          "question": "What does this county's agricultural inventory measure?"
+          "question": "What does this county's agricultural inventory measure?",
+          "status": "prepared_pending_acceptance"
         },
         {
           "id": "county_pope",
           "route": "/arkansas/counties/pope/",
           "title": "Pope County",
-          "question": "What does this county's agricultural inventory measure?"
+          "question": "What does this county's agricultural inventory measure?",
+          "status": "prepared_pending_acceptance"
         },
         {
           "id": "county_prairie",
           "route": "/arkansas/counties/prairie/",
           "title": "Prairie County",
-          "question": "What does this county's agricultural inventory measure?"
+          "question": "What does this county's agricultural inventory measure?",
+          "status": "prepared_pending_acceptance"
         },
         {
           "id": "county_pulaski",
           "route": "/arkansas/counties/pulaski/",
           "title": "Pulaski County",
-          "question": "What does this county's agricultural inventory measure?"
+          "question": "What does this county's agricultural inventory measure?",
+          "status": "prepared_pending_acceptance"
         }
-      ]
+      ],
+      "status": "prepared_pending_critical_browser_acceptance",
+      "preparedArticles": 15,
+      "sourceModule": "website/county-analyses-04.mjs",
+      "sourceVerification": "2026-12-07 original USDA Table 19 pp422–424 extracted text reconciles 75 archived fields and 15 mixed-band counts; p422 screenshot inspected, pp423–424 screenshot failed. Perry constrained bound 40–41; Monroe undefined denominator; Poinsett D preserved."
     },
     {
       "id": "UE-078.12",

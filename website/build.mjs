@@ -29,6 +29,7 @@ import {economicMethodAnalyses} from './economic-method-analyses.mjs';
 import {countyAnalyses01} from './county-analyses-01.mjs';
 import {countyAnalyses02} from './county-analyses-02.mjs';
 import {countyAnalyses03} from './county-analyses-03.mjs';
+import {countyAnalyses04} from './county-analyses-04.mjs';
 import {mediaCenter} from './media-center.mjs';
 import {researchDashboard,agricultureDashboard} from './premium-dashboards.mjs';
 const data=JSON.parse(fs.readFileSync('website/bill-explorer.json','utf8'));
@@ -365,7 +366,7 @@ publicResources({page,h,link,cards,esc,out});
 execFileSync('python3',['website/share-graphics.py',out],{stdio:'inherit'});
 legalIntelligence({page,h,link,cards,esc,out,billVisuals,reading,implementationAnalyses,legalAnalyses});
 scienceCenter({page,h,link,cards,esc,sci,out,reading,scientificAnalyses,safetyAppraisalAnalyses});
-geography({page,h,link,cards,esc,states,out,reading,economicMethodAnalyses,countyAnalyses01:{...countyAnalyses01,...countyAnalyses02,...countyAnalyses03}});
+geography({page,h,link,cards,esc,states,out,reading,economicMethodAnalyses,countyAnalyses01:{...countyAnalyses01,...countyAnalyses02,...countyAnalyses03,...countyAnalyses04}});
 economicsCenter({page,h,link,cards,esc,out,reading,economicMethodAnalyses});
 mediaCenter({page,h,link,cards,esc,out,sci,states});
 discovery({page,h,link,esc,out});
@@ -480,9 +481,13 @@ const verifyDeepAnalyses=analyses=>Object.entries(analyses).map(([route,story])=
  assert.ok(start>=0&&end>start);
  const exactPage=routes.get('/bill/'+provision+'/text/');
  assert.ok(exactPage.includes('>'+esc(law.slice(start,end).trim())+'</pre>'),'Exact provision changed '+provision);
- } else { assert.ok(route==='/bill/redline/'||route==='/bill/redline/retail/'||Object.hasOwn(legalAnalyses,route)||Object.hasOwn(scientificAnalyses,route)||Object.hasOwn(safetyAppraisalAnalyses,route)||Object.hasOwn(economicMethodAnalyses,route)||Object.hasOwn(countyAnalyses01,route)||Object.hasOwn(countyAnalyses02,route)||Object.hasOwn(countyAnalyses03,route),'Unclassified analytical route '+route); }
+ } else { assert.ok(route==='/bill/redline/'||route==='/bill/redline/retail/'||Object.hasOwn(legalAnalyses,route)||Object.hasOwn(scientificAnalyses,route)||Object.hasOwn(safetyAppraisalAnalyses,route)||Object.hasOwn(economicMethodAnalyses,route)||Object.hasOwn(countyAnalyses01,route)||Object.hasOwn(countyAnalyses02,route)||Object.hasOwn(countyAnalyses03,route)||Object.hasOwn(countyAnalyses04,route),'Unclassified analytical route '+route); }
  return {route,sections:story.length,words:prose.replace(/\[([^\]]+)\]\([^)]+\)/g,(_,label)=>label).trim().split(/\s+/).length,links:expected.length};
 });
+const countyAudit04=verifyDeepAnalyses(countyAnalyses04);
+assert.deepEqual(countyAudit04.map(x=>x.route).sort(),plan500.passes[10].nodes.map(n=>n.route).sort());
+assert.ok(countyAudit04.every(x=>x.words>=250&&x.words<=450));
+fs.writeFileSync(path.join(out,'downloads','county-04-analysis-inventory.json'),JSON.stringify({scope:'UE-078.11 prepared; county inventory only; browser acceptance pending.',articles:countyAudit04},null,2)+'\n');
 const countyAudit03=verifyDeepAnalyses(countyAnalyses03);
 assert.deepEqual(countyAudit03.map(x=>x.route).sort(),plan500.passes[9].nodes.map(n=>n.route).sort());
 assert.ok(countyAudit03.every(x=>x.words>=250&&x.words<=450));

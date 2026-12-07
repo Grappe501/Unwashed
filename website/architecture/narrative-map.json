@@ -3335,7 +3335,7 @@
       "title": "Miller County",
       "question": "What does this county's agricultural inventory measure?",
       "kind": "narrative",
-      "editorialStatus": "review_required"
+      "editorialStatus": "prepared_pending_acceptance"
     },
     {
       "id": "county_miller_bands",
@@ -3353,7 +3353,7 @@
       "title": "Mississippi County",
       "question": "What does this county's agricultural inventory measure?",
       "kind": "narrative",
-      "editorialStatus": "review_required"
+      "editorialStatus": "prepared_pending_acceptance"
     },
     {
       "id": "county_mississippi_bands",
@@ -3371,7 +3371,7 @@
       "title": "Monroe County",
       "question": "What does this county's agricultural inventory measure?",
       "kind": "narrative",
-      "editorialStatus": "review_required"
+      "editorialStatus": "prepared_pending_acceptance"
     },
     {
       "id": "county_monroe_bands",
@@ -3389,7 +3389,7 @@
       "title": "Montgomery County",
       "question": "What does this county's agricultural inventory measure?",
       "kind": "narrative",
-      "editorialStatus": "review_required"
+      "editorialStatus": "prepared_pending_acceptance"
     },
     {
       "id": "county_montgomery_bands",
@@ -3407,7 +3407,7 @@
       "title": "Nevada County",
       "question": "What does this county's agricultural inventory measure?",
       "kind": "narrative",
-      "editorialStatus": "review_required"
+      "editorialStatus": "prepared_pending_acceptance"
     },
     {
       "id": "county_nevada_bands",
@@ -3425,7 +3425,7 @@
       "title": "Newton County",
       "question": "What does this county's agricultural inventory measure?",
       "kind": "narrative",
-      "editorialStatus": "review_required"
+      "editorialStatus": "prepared_pending_acceptance"
     },
     {
       "id": "county_newton_bands",
@@ -3443,7 +3443,7 @@
       "title": "Ouachita County",
       "question": "What does this county's agricultural inventory measure?",
       "kind": "narrative",
-      "editorialStatus": "review_required"
+      "editorialStatus": "prepared_pending_acceptance"
     },
     {
       "id": "county_ouachita_bands",
@@ -3461,7 +3461,7 @@
       "title": "Perry County",
       "question": "What does this county's agricultural inventory measure?",
       "kind": "narrative",
-      "editorialStatus": "review_required"
+      "editorialStatus": "prepared_pending_acceptance"
     },
     {
       "id": "county_perry_bands",
@@ -3479,7 +3479,7 @@
       "title": "Phillips County",
       "question": "What does this county's agricultural inventory measure?",
       "kind": "narrative",
-      "editorialStatus": "review_required"
+      "editorialStatus": "prepared_pending_acceptance"
     },
     {
       "id": "county_phillips_bands",
@@ -3497,7 +3497,7 @@
       "title": "Pike County",
       "question": "What does this county's agricultural inventory measure?",
       "kind": "narrative",
-      "editorialStatus": "review_required"
+      "editorialStatus": "prepared_pending_acceptance"
     },
     {
       "id": "county_pike_bands",
@@ -3515,7 +3515,7 @@
       "title": "Poinsett County",
       "question": "What does this county's agricultural inventory measure?",
       "kind": "narrative",
-      "editorialStatus": "review_required"
+      "editorialStatus": "prepared_pending_acceptance"
     },
     {
       "id": "county_poinsett_bands",
@@ -3533,7 +3533,7 @@
       "title": "Polk County",
       "question": "What does this county's agricultural inventory measure?",
       "kind": "narrative",
-      "editorialStatus": "review_required"
+      "editorialStatus": "prepared_pending_acceptance"
     },
     {
       "id": "county_polk_bands",
@@ -3551,7 +3551,7 @@
       "title": "Pope County",
       "question": "What does this county's agricultural inventory measure?",
       "kind": "narrative",
-      "editorialStatus": "review_required"
+      "editorialStatus": "prepared_pending_acceptance"
     },
     {
       "id": "county_pope_bands",
@@ -3569,7 +3569,7 @@
       "title": "Prairie County",
       "question": "What does this county's agricultural inventory measure?",
       "kind": "narrative",
-      "editorialStatus": "review_required"
+      "editorialStatus": "prepared_pending_acceptance"
     },
     {
       "id": "county_prairie_bands",
@@ -3587,7 +3587,7 @@
       "title": "Pulaski County",
       "question": "What does this county's agricultural inventory measure?",
       "kind": "narrative",
-      "editorialStatus": "review_required"
+      "editorialStatus": "prepared_pending_acceptance"
     },
     {
       "id": "county_pulaski_bands",
@@ -13894,6 +13894,456 @@
     },
     {
       "from": "county_marion",
+      "to": "county_method",
+      "phrase": "county methodology",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "county_miller",
+      "to": "county_miller_bands",
+      "phrase": "county flock-size evidence",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "county_miller",
+      "to": "p_eligibility_text",
+      "phrase": "exact eligibility provision",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "county_miller",
+      "to": "econ_threshold",
+      "phrase": "statewide threshold analysis",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "county_miller",
+      "to": "econ_measure_producer",
+      "phrase": "producer observation worksheet",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "county_miller",
+      "to": "county_method",
+      "phrase": "county methodology",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "county_mississippi",
+      "to": "county_mississippi_bands",
+      "phrase": "county flock-size evidence",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "county_mississippi",
+      "to": "p_eligibility_text",
+      "phrase": "exact eligibility provision",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "county_mississippi",
+      "to": "econ_threshold",
+      "phrase": "statewide threshold analysis",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "county_mississippi",
+      "to": "econ_measure_producer",
+      "phrase": "producer observation worksheet",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "county_mississippi",
+      "to": "county_method",
+      "phrase": "county methodology",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "county_monroe",
+      "to": "county_monroe_bands",
+      "phrase": "county flock-size evidence",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "county_monroe",
+      "to": "p_eligibility_text",
+      "phrase": "exact eligibility provision",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "county_monroe",
+      "to": "econ_threshold",
+      "phrase": "statewide threshold analysis",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "county_monroe",
+      "to": "econ_measure_producer",
+      "phrase": "producer observation worksheet",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "county_monroe",
+      "to": "county_method",
+      "phrase": "county methodology",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "county_montgomery",
+      "to": "county_montgomery_bands",
+      "phrase": "county flock-size evidence",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "county_montgomery",
+      "to": "p_eligibility_text",
+      "phrase": "exact eligibility provision",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "county_montgomery",
+      "to": "econ_threshold",
+      "phrase": "statewide threshold analysis",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "county_montgomery",
+      "to": "econ_measure_producer",
+      "phrase": "producer observation worksheet",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "county_montgomery",
+      "to": "county_method",
+      "phrase": "county methodology",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "county_nevada",
+      "to": "county_nevada_bands",
+      "phrase": "county flock-size evidence",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "county_nevada",
+      "to": "p_eligibility_text",
+      "phrase": "exact eligibility provision",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "county_nevada",
+      "to": "econ_threshold",
+      "phrase": "statewide threshold analysis",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "county_nevada",
+      "to": "econ_measure_producer",
+      "phrase": "producer observation worksheet",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "county_nevada",
+      "to": "county_method",
+      "phrase": "county methodology",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "county_newton",
+      "to": "county_newton_bands",
+      "phrase": "county flock-size evidence",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "county_newton",
+      "to": "p_eligibility_text",
+      "phrase": "exact eligibility provision",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "county_newton",
+      "to": "econ_threshold",
+      "phrase": "statewide threshold analysis",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "county_newton",
+      "to": "econ_measure_producer",
+      "phrase": "producer observation worksheet",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "county_newton",
+      "to": "county_method",
+      "phrase": "county methodology",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "county_ouachita",
+      "to": "county_ouachita_bands",
+      "phrase": "county flock-size evidence",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "county_ouachita",
+      "to": "p_eligibility_text",
+      "phrase": "exact eligibility provision",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "county_ouachita",
+      "to": "econ_threshold",
+      "phrase": "statewide threshold analysis",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "county_ouachita",
+      "to": "econ_measure_producer",
+      "phrase": "producer observation worksheet",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "county_ouachita",
+      "to": "county_method",
+      "phrase": "county methodology",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "county_perry",
+      "to": "county_perry_bands",
+      "phrase": "county flock-size evidence",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "county_perry",
+      "to": "p_eligibility_text",
+      "phrase": "exact eligibility provision",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "county_perry",
+      "to": "econ_threshold",
+      "phrase": "statewide threshold analysis",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "county_perry",
+      "to": "econ_measure_producer",
+      "phrase": "producer observation worksheet",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "county_perry",
+      "to": "county_method",
+      "phrase": "county methodology",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "county_phillips",
+      "to": "county_phillips_bands",
+      "phrase": "county flock-size evidence",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "county_phillips",
+      "to": "p_eligibility_text",
+      "phrase": "exact eligibility provision",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "county_phillips",
+      "to": "econ_threshold",
+      "phrase": "statewide threshold analysis",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "county_phillips",
+      "to": "econ_measure_producer",
+      "phrase": "producer observation worksheet",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "county_phillips",
+      "to": "county_method",
+      "phrase": "county methodology",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "county_pike",
+      "to": "county_pike_bands",
+      "phrase": "county flock-size evidence",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "county_pike",
+      "to": "p_eligibility_text",
+      "phrase": "exact eligibility provision",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "county_pike",
+      "to": "econ_threshold",
+      "phrase": "statewide threshold analysis",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "county_pike",
+      "to": "econ_measure_producer",
+      "phrase": "producer observation worksheet",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "county_pike",
+      "to": "county_method",
+      "phrase": "county methodology",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "county_poinsett",
+      "to": "county_poinsett_bands",
+      "phrase": "county flock-size evidence",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "county_poinsett",
+      "to": "p_eligibility_text",
+      "phrase": "exact eligibility provision",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "county_poinsett",
+      "to": "econ_threshold",
+      "phrase": "statewide threshold analysis",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "county_poinsett",
+      "to": "econ_measure_producer",
+      "phrase": "producer observation worksheet",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "county_poinsett",
+      "to": "county_method",
+      "phrase": "county methodology",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "county_polk",
+      "to": "county_polk_bands",
+      "phrase": "county flock-size evidence",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "county_polk",
+      "to": "p_eligibility_text",
+      "phrase": "exact eligibility provision",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "county_polk",
+      "to": "econ_threshold",
+      "phrase": "statewide threshold analysis",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "county_polk",
+      "to": "econ_measure_producer",
+      "phrase": "producer observation worksheet",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "county_polk",
+      "to": "county_method",
+      "phrase": "county methodology",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "county_pope",
+      "to": "county_pope_bands",
+      "phrase": "county flock-size evidence",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "county_pope",
+      "to": "p_eligibility_text",
+      "phrase": "exact eligibility provision",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "county_pope",
+      "to": "econ_threshold",
+      "phrase": "statewide threshold analysis",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "county_pope",
+      "to": "econ_measure_producer",
+      "phrase": "producer observation worksheet",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "county_pope",
+      "to": "county_method",
+      "phrase": "county methodology",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "county_prairie",
+      "to": "county_prairie_bands",
+      "phrase": "county flock-size evidence",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "county_prairie",
+      "to": "p_eligibility_text",
+      "phrase": "exact eligibility provision",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "county_prairie",
+      "to": "econ_threshold",
+      "phrase": "statewide threshold analysis",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "county_prairie",
+      "to": "econ_measure_producer",
+      "phrase": "producer observation worksheet",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "county_prairie",
+      "to": "county_method",
+      "phrase": "county methodology",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "county_pulaski",
+      "to": "county_pulaski_bands",
+      "phrase": "county flock-size evidence",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "county_pulaski",
+      "to": "p_eligibility_text",
+      "phrase": "exact eligibility provision",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "county_pulaski",
+      "to": "econ_threshold",
+      "phrase": "statewide threshold analysis",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "county_pulaski",
+      "to": "econ_measure_producer",
+      "phrase": "producer observation worksheet",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "county_pulaski",
       "to": "county_method",
       "phrase": "county methodology",
       "kind": "optional_contextual_link"
