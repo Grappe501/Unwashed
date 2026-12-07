@@ -1150,75 +1150,91 @@
           "id": "paper_legal",
           "route": "/legislators/papers/legal/",
           "title": "Statutory design and regulatory compatibility",
-          "question": "What does the complete working paper explain?"
+          "question": "What does the complete working paper explain?",
+          "status": "prepared_pending_acceptance"
         },
         {
           "id": "paper_science",
           "route": "/legislators/papers/science/",
           "title": "Cuticle integrity, shelf life and microbiological risk",
-          "question": "What does the complete working paper explain?"
+          "question": "What does the complete working paper explain?",
+          "status": "prepared_pending_acceptance"
         },
         {
           "id": "paper_economics",
           "route": "/legislators/papers/economics/",
           "title": "Small-farm economics and measurement framework",
-          "question": "What does the complete working paper explain?"
+          "question": "What does the complete working paper explain?",
+          "status": "prepared_pending_acceptance"
         },
         {
           "id": "paper_precedents",
           "route": "/legislators/papers/precedents/",
           "title": "Comparative state regulatory models",
-          "question": "What does the complete working paper explain?"
+          "question": "What does the complete working paper explain?",
+          "status": "prepared_pending_acceptance"
         },
         {
           "id": "paper_implementation",
           "route": "/legislators/papers/implementation/",
           "title": "Implementation, oversight and outstanding decisions",
-          "question": "What does the complete working paper explain?"
+          "question": "What does the complete working paper explain?",
+          "status": "prepared_pending_acceptance"
         },
         {
           "id": "review_group_legal",
           "route": "/legislators/review/legal/",
           "title": "Arkansas and federal legal review",
-          "question": "What independent review tasks and acceptance criteria apply?"
+          "question": "What independent review tasks and acceptance criteria apply?",
+          "status": "prepared_pending_acceptance"
         },
         {
           "id": "review_group_science",
           "route": "/legislators/review/science/",
           "title": "Scientific and food-safety appraisal",
-          "question": "What independent review tasks and acceptance criteria apply?"
+          "question": "What independent review tasks and acceptance criteria apply?",
+          "status": "prepared_pending_acceptance"
         },
         {
           "id": "review_group_states",
           "route": "/legislators/review/states/",
           "title": "State regulatory verification",
-          "question": "What independent review tasks and acceptance criteria apply?"
+          "question": "What independent review tasks and acceptance criteria apply?",
+          "status": "prepared_pending_acceptance"
         },
         {
           "id": "review_group_economics",
           "route": "/legislators/review/economics/",
           "title": "Economic and fiscal measurement",
-          "question": "What independent review tasks and acceptance criteria apply?"
+          "question": "What independent review tasks and acceptance criteria apply?",
+          "status": "prepared_pending_acceptance"
         },
         {
           "id": "review_group_data",
           "route": "/legislators/review/data/",
           "title": "Agricultural data and geography",
-          "question": "What independent review tasks and acceptance criteria apply?"
+          "question": "What independent review tasks and acceptance criteria apply?",
+          "status": "prepared_pending_acceptance"
         },
         {
           "id": "review_group_implementation",
           "route": "/legislators/review/implementation/",
           "title": "Operational safeguards and governance",
-          "question": "What independent review tasks and acceptance criteria apply?"
+          "question": "What independent review tasks and acceptance criteria apply?",
+          "status": "prepared_pending_acceptance"
         },
         {
           "id": "review_group_publication",
           "route": "/legislators/review/publication/",
           "title": "Publication and source verification",
-          "question": "What independent review tasks and acceptance criteria apply?"
+          "question": "What independent review tasks and acceptance criteria apply?",
+          "status": "prepared_pending_acceptance"
         }
-      ]
+      ],
+      "status": "prepared_pending_critical_browser_acceptance",
+      "preparedArticles": 12,
+      "sourceModule": "website/review-paper-analyses.mjs",
+      "sourceVerification": "2026-12-07 canonical public-resources.json five papers, 45 sections, 136 reference entries and valid section reference indices examined; review-register.mjs seven groups and acceptance criteria examined. Prior source appraisals retained; no independent review or new source verification claimed."
     },
     {
       "id": "UE-078.15",

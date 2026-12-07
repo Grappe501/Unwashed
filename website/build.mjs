@@ -20,6 +20,7 @@ import {reviewCenter} from './review-center.mjs';
 import {discovery} from './discovery.mjs';
 import {discoveryAnalyses} from './discovery-analyses.mjs';
 import {publicResources} from './public-resources.mjs';
+import {reviewPaperAnalyses} from './review-paper-analyses.mjs';
 import {legalIntelligence} from './legal-intelligence.mjs';
 import {scienceCenter} from './science-center.mjs';
 import {scientificAnalyses} from './scientific-analyses.mjs';
@@ -364,7 +365,7 @@ page('/arkansas/flocks/','Laying flocks','5,000 FT / USDA CENSUS',back('/arkansa
 const m=econ.directFoodSales.year2022;
 page('/arkansas/markets/','Local markets','5,000 FT / USDA DIRECT FOOD SALES',back('/arkansas/','Arkansas')+h('Direct food sales','2022 agricultural census; all qualifying food products, not eggs alone.')+ownerEditorial('owner-carton','Local food, local farms','A real farm carton provides a visual introduction to direct food sales; the census below covers all qualifying food products.')+'<div class="pair">'+box('Direct to consumers',fmt(m.consumerFarms)+' farms · $'+fmt(m.consumerSalesUSD))+box('Local retailers and institutions',fmt(m.localRetailInstitutionHubFarms)+' farms · $'+fmt(m.localRetailInstitutionHubSalesUSD))+'</div>'+link(econ.sources[1].url,'Original USDA table','secondary'));
 page('/arkansas/production/','Egg production','5,000 FT / USDA ANNUAL REPORT',back('/arkansas/','Arkansas')+h('Statewide egg production','2025 total includes hatching and table eggs.')+ownerEditorial('owner-trays','Eggs in production trays','Photograph cropped for composition; not a representative measure of statewide production.')+box('Total production',fmt(econ.annualProduction.year2025.totalEggs)+' eggs')+link(econ.sources[2].url,'USDA annual report','secondary')+link('/economics/intelligence/evidence/production-value/','Compare annual production value','primary'));
-publicResources({page,h,link,cards,esc,out});
+publicResources({page,h,link,cards,esc,out,reading,reviewPaperAnalyses});
 execFileSync('python3',['website/share-graphics.py',out],{stdio:'inherit'});
 legalIntelligence({page,h,link,cards,esc,out,billVisuals,reading,implementationAnalyses,legalAnalyses});
 scienceCenter({page,h,link,cards,esc,sci,out,reading,scientificAnalyses,safetyAppraisalAnalyses});
@@ -372,7 +373,7 @@ geography({page,h,link,cards,esc,states,out,reading,economicMethodAnalyses,disco
 economicsCenter({page,h,link,cards,esc,out,reading,economicMethodAnalyses});
 mediaCenter({page,h,link,cards,esc,out,sci,states});
 discovery({page,h,link,esc,out,reading,discoveryAnalyses});
-reviewCenter({page,h,link,cards,esc,out});
+reviewCenter({page,h,link,cards,esc,out,reading,reviewPaperAnalyses});
 execFileSync('python3',['website/publish-pdfs.py',out],{stdio:'inherit'});
 page('/search/','Search the library','RESEARCH / SEARCH',h('Find the evidence','Search bill text and research.')+'<form id="library-search" role="search" class="library-search"><label>Search terms<input name="q" type="search" placeholder="e.g. refrigeration, Arizona, cuticle"></label><label>Category<select name="category"><option value="all">All public pages</option>'+[['bill','Legislation'],['research','Research'],['safety','Food safety'],['economics','Economics'],['arkansas','Arkansas'],['legislators','Legislative papers'],['citizens','Citizen resources']].map(([v,t])=>'<option value="'+v+'">'+t+'</option>').join('')+'</select></label><button type="submit" class="primary">Search</button></form><p id="search-status" role="status" aria-live="polite">Loading the research index…</p><ol id="search-results" class="search-results"></ol><div class="actions search-pager"><button id="search-prev" class="secondary" type="button" disabled>← Previous</button><button id="search-next" class="secondary" type="button" disabled>Next →</button></div><noscript>JavaScript is required for search. Use the primary navigation to browse the library.</noscript><script type="module" src="/search.mjs"></script>');
 fs.writeFileSync(path.join(out,'search-index.json'),JSON.stringify(searchRecords));
@@ -483,9 +484,13 @@ const verifyDeepAnalyses=analyses=>Object.entries(analyses).map(([route,story])=
  assert.ok(start>=0&&end>start);
  const exactPage=routes.get('/bill/'+provision+'/text/');
  assert.ok(exactPage.includes('>'+esc(law.slice(start,end).trim())+'</pre>'),'Exact provision changed '+provision);
- } else { assert.ok(route==='/bill/redline/'||route==='/bill/redline/retail/'||Object.hasOwn(legalAnalyses,route)||Object.hasOwn(scientificAnalyses,route)||Object.hasOwn(safetyAppraisalAnalyses,route)||Object.hasOwn(economicMethodAnalyses,route)||Object.hasOwn(countyAnalyses01,route)||Object.hasOwn(countyAnalyses02,route)||Object.hasOwn(countyAnalyses03,route)||Object.hasOwn(countyAnalyses04,route)||Object.hasOwn(countyAnalyses05,route)||Object.hasOwn(discoveryAnalyses,route),'Unclassified analytical route '+route); }
+ } else { assert.ok(route==='/bill/redline/'||route==='/bill/redline/retail/'||Object.hasOwn(legalAnalyses,route)||Object.hasOwn(scientificAnalyses,route)||Object.hasOwn(safetyAppraisalAnalyses,route)||Object.hasOwn(economicMethodAnalyses,route)||Object.hasOwn(countyAnalyses01,route)||Object.hasOwn(countyAnalyses02,route)||Object.hasOwn(countyAnalyses03,route)||Object.hasOwn(countyAnalyses04,route)||Object.hasOwn(countyAnalyses05,route)||Object.hasOwn(discoveryAnalyses,route)||Object.hasOwn(reviewPaperAnalyses,route),'Unclassified analytical route '+route); }
  return {route,sections:story.length,words:prose.replace(/\[([^\]]+)\]\([^)]+\)/g,(_,label)=>label).trim().split(/\s+/).length,links:expected.length};
 });
+const reviewPaperAudit=verifyDeepAnalyses(reviewPaperAnalyses);
+assert.deepEqual(reviewPaperAudit.map(x=>x.route).sort(),plan500.passes[13].nodes.map(n=>n.route).sort());
+assert.ok(reviewPaperAudit.every(x=>x.words>=500));
+fs.writeFileSync(path.join(out,'downloads','review-paper-analysis-inventory.json'),JSON.stringify({scope:'UE-078.14 supplementary analyses; canonical publications unchanged; independent review and browser acceptance pending.',articles:reviewPaperAudit},null,2)+'\n');
 const discoveryAudit=verifyDeepAnalyses(discoveryAnalyses);
 assert.deepEqual(discoveryAudit.map(x=>x.route).sort(),plan500.passes[12].nodes.map(n=>n.route).sort());
 assert.ok(discoveryAudit.every(x=>x.words>=500));

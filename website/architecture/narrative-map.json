@@ -1985,7 +1985,7 @@
       "title": "Statutory design and regulatory compatibility",
       "question": "What does the complete working paper explain?",
       "kind": "narrative",
-      "editorialStatus": "review_required"
+      "editorialStatus": "prepared_pending_acceptance"
     },
     {
       "id": "paper_legal_full",
@@ -2093,7 +2093,7 @@
       "title": "Cuticle integrity, shelf life and microbiological risk",
       "question": "What does the complete working paper explain?",
       "kind": "narrative",
-      "editorialStatus": "review_required"
+      "editorialStatus": "prepared_pending_acceptance"
     },
     {
       "id": "paper_science_full",
@@ -2201,7 +2201,7 @@
       "title": "Small-farm economics and measurement framework",
       "question": "What does the complete working paper explain?",
       "kind": "narrative",
-      "editorialStatus": "review_required"
+      "editorialStatus": "prepared_pending_acceptance"
     },
     {
       "id": "paper_economics_full",
@@ -2309,7 +2309,7 @@
       "title": "Comparative state regulatory models",
       "question": "What does the complete working paper explain?",
       "kind": "narrative",
-      "editorialStatus": "review_required"
+      "editorialStatus": "prepared_pending_acceptance"
     },
     {
       "id": "paper_precedents_full",
@@ -2417,7 +2417,7 @@
       "title": "Implementation, oversight and outstanding decisions",
       "question": "What does the complete working paper explain?",
       "kind": "narrative",
-      "editorialStatus": "review_required"
+      "editorialStatus": "prepared_pending_acceptance"
     },
     {
       "id": "paper_implementation_full",
@@ -4244,7 +4244,7 @@
       "title": "Arkansas and federal legal review",
       "question": "What independent review tasks and acceptance criteria apply?",
       "kind": "narrative",
-      "editorialStatus": "review_required"
+      "editorialStatus": "prepared_pending_acceptance"
     },
     {
       "id": "review_group_science",
@@ -4253,7 +4253,7 @@
       "title": "Scientific and food-safety appraisal",
       "question": "What independent review tasks and acceptance criteria apply?",
       "kind": "narrative",
-      "editorialStatus": "review_required"
+      "editorialStatus": "prepared_pending_acceptance"
     },
     {
       "id": "review_group_states",
@@ -4262,7 +4262,7 @@
       "title": "State regulatory verification",
       "question": "What independent review tasks and acceptance criteria apply?",
       "kind": "narrative",
-      "editorialStatus": "review_required"
+      "editorialStatus": "prepared_pending_acceptance"
     },
     {
       "id": "review_group_economics",
@@ -4271,7 +4271,7 @@
       "title": "Economic and fiscal measurement",
       "question": "What independent review tasks and acceptance criteria apply?",
       "kind": "narrative",
-      "editorialStatus": "review_required"
+      "editorialStatus": "prepared_pending_acceptance"
     },
     {
       "id": "review_group_data",
@@ -4280,7 +4280,7 @@
       "title": "Agricultural data and geography",
       "question": "What independent review tasks and acceptance criteria apply?",
       "kind": "narrative",
-      "editorialStatus": "review_required"
+      "editorialStatus": "prepared_pending_acceptance"
     },
     {
       "id": "review_group_implementation",
@@ -4289,7 +4289,7 @@
       "title": "Operational safeguards and governance",
       "question": "What independent review tasks and acceptance criteria apply?",
       "kind": "narrative",
-      "editorialStatus": "review_required"
+      "editorialStatus": "prepared_pending_acceptance"
     },
     {
       "id": "review_group_publication",
@@ -4298,7 +4298,7 @@
       "title": "Publication and source verification",
       "question": "What independent review tasks and acceptance criteria apply?",
       "kind": "narrative",
-      "editorialStatus": "review_required"
+      "editorialStatus": "prepared_pending_acceptance"
     },
     {
       "id": "econ_measure_producer",
@@ -15252,6 +15252,630 @@
       "from": "discovery_topic_oversight",
       "to": "review_method",
       "phrase": "independent review methodology",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "paper_legal",
+      "to": "paper_legal_s1",
+      "phrase": "executive finding",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "paper_legal",
+      "to": "paper_legal_s3",
+      "phrase": "statutory crosswalk",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "paper_legal",
+      "to": "ar_209",
+      "phrase": "permit provision",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "paper_legal",
+      "to": "paper_legal_s9",
+      "phrase": "federal-overlay discussion",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "paper_legal",
+      "to": "fed_101-17",
+      "phrase": "federal labeling record",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "paper_legal",
+      "to": "fed_118-1",
+      "phrase": "production scope record",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "paper_legal",
+      "to": "paper_legal_s7",
+      "phrase": "eligible producer and product analysis",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "paper_legal",
+      "to": "paper_legal_sources",
+      "phrase": "legal reference register",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "paper_science",
+      "to": "paper_science_s1",
+      "phrase": "executive finding",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "paper_science",
+      "to": "paper_science_s2",
+      "phrase": "storage section",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "paper_science",
+      "to": "study_sci-003",
+      "phrase": "study record",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "paper_science",
+      "to": "paper_science_s3",
+      "phrase": "washing evidence section",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "paper_science",
+      "to": "study_sci-008",
+      "phrase": "Gole challenge record",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "paper_science",
+      "to": "paper_science_s8",
+      "phrase": "biological variability section",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "paper_science",
+      "to": "study_sci-012",
+      "phrase": "FDA consumer record",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "paper_science",
+      "to": "paper_science_sources",
+      "phrase": "scientific reference register",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "paper_science",
+      "to": "claim_cl-06",
+      "phrase": "comparative illness-risk claim",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "paper_economics",
+      "to": "paper_economics_s1",
+      "phrase": "population baseline",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "paper_economics",
+      "to": "paper_economics_s2",
+      "phrase": "market context section",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "paper_economics",
+      "to": "county_method",
+      "phrase": "county methodology",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "paper_economics",
+      "to": "paper_economics_s4",
+      "phrase": "scenario analysis section",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "paper_economics",
+      "to": "paper_economics_s3",
+      "phrase": "incremental cost section",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "paper_economics",
+      "to": "econ_measure_producer",
+      "phrase": "producer worksheet",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "paper_economics",
+      "to": "econ_measure_consumer",
+      "phrase": "consumer instrument",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "paper_economics",
+      "to": "paper_economics_sources",
+      "phrase": "economic reference register",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "paper_precedents",
+      "to": "paper_precedents_s1",
+      "phrase": "scope and method section",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "paper_precedents",
+      "to": "paper_precedents_s2",
+      "phrase": "Arizona section",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "paper_precedents",
+      "to": "state_wi",
+      "phrase": "Wisconsin record",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "paper_precedents",
+      "to": "paper_precedents_s3",
+      "phrase": "cleanliness-based approaches section",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "paper_precedents",
+      "to": "state_wa",
+      "phrase": "Washington record",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "paper_precedents",
+      "to": "state_mi",
+      "phrase": "Michigan record",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "paper_precedents",
+      "to": "paper_precedents_s8",
+      "phrase": "border-region analysis",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "paper_precedents",
+      "to": "state_ut",
+      "phrase": "Utah state record",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "paper_precedents",
+      "to": "paper_precedents_sources",
+      "phrase": "precedents source register",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "paper_implementation",
+      "to": "paper_implementation_s1",
+      "phrase": "proposed process section",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "paper_implementation",
+      "to": "paper_implementation_s2",
+      "phrase": "producer safeguards section",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "paper_implementation",
+      "to": "p_refrigeration_text",
+      "phrase": "exact refrigeration text",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "paper_implementation",
+      "to": "paper_implementation_s3",
+      "phrase": "agency oversight section",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "paper_implementation",
+      "to": "ar_209",
+      "phrase": "permit record",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "paper_implementation",
+      "to": "ar_214",
+      "phrase": "enforcement record",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "paper_implementation",
+      "to": "paper_implementation_s8",
+      "phrase": "batch traceability section",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "paper_implementation",
+      "to": "paper_implementation_s5",
+      "phrase": "implementation questions section",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "paper_implementation",
+      "to": "paper_implementation_sources",
+      "phrase": "implementation reference register",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "review_group_legal",
+      "to": "review_method",
+      "phrase": "review protocol",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "review_group_legal",
+      "to": "ar_202",
+      "phrase": "Arkansas definitions record",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "review_group_legal",
+      "to": "ar_203",
+      "phrase": "applicability record",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "review_group_legal",
+      "to": "paper_legal_sources",
+      "phrase": "legal paper source register",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "review_group_legal",
+      "to": "p_eligibility_text",
+      "phrase": "exact eligibility text",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "review_group_legal",
+      "to": "ar_209",
+      "phrase": "permit provision",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "review_group_legal",
+      "to": "fed_115-50",
+      "phrase": "federal retail refrigeration record",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "review_group_legal",
+      "to": "fed_101-17",
+      "phrase": "federal labeling record",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "review_group_science",
+      "to": "review_method",
+      "phrase": "review protocol",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "review_group_science",
+      "to": "paper_science_sources",
+      "phrase": "scientific paper references",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "review_group_science",
+      "to": "study_sci-007",
+      "phrase": "adherence study",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "review_group_science",
+      "to": "study_sci-016",
+      "phrase": "controlled treatment study",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "review_group_science",
+      "to": "claim_cl-01",
+      "phrase": "cuticle claim",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "review_group_science",
+      "to": "study_sci-008",
+      "phrase": "penetration experiment",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "review_group_science",
+      "to": "study_sci-003",
+      "phrase": "extended-storage experiment",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "review_group_science",
+      "to": "study_sci-012",
+      "phrase": "FDA consumer guidance",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "review_group_science",
+      "to": "review_assignment_cl06",
+      "phrase": "comparative illness-risk assignment",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "review_group_states",
+      "to": "review_method",
+      "phrase": "review protocol",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "review_group_states",
+      "to": "paper_precedents_sources",
+      "phrase": "precedents reference register",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "review_group_states",
+      "to": "state_ut",
+      "phrase": "Utah record",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "review_group_states",
+      "to": "state_ny",
+      "phrase": "New York record",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "review_group_states",
+      "to": "state_wi",
+      "phrase": "Wisconsin record",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "review_group_states",
+      "to": "state_il",
+      "phrase": "Illinois record",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "review_group_states",
+      "to": "state_wa",
+      "phrase": "Washington record",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "review_group_states",
+      "to": "state_or",
+      "phrase": "Oregon record",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "review_group_states",
+      "to": "claim_cl-06",
+      "phrase": "comparative risk claim",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "review_group_economics",
+      "to": "review_method",
+      "phrase": "review protocol",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "review_group_economics",
+      "to": "econ_measure_consumer",
+      "phrase": "consumer research instrument",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "review_group_economics",
+      "to": "paper_economics_s6",
+      "phrase": "economic paper measurement section",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "review_group_economics",
+      "to": "econ_measure_producer",
+      "phrase": "producer worksheet",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "review_group_economics",
+      "to": "paper_economics_s3",
+      "phrase": "incremental cost analysis",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "review_group_economics",
+      "to": "paper_economics_s5",
+      "phrase": "public fiscal section",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "review_group_economics",
+      "to": "ar_215",
+      "phrase": "fee provision",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "review_group_economics",
+      "to": "paper_economics_s4",
+      "phrase": "scenario section",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "review_group_economics",
+      "to": "paper_economics_sources",
+      "phrase": "economic source register",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "review_group_data",
+      "to": "review_method",
+      "phrase": "review protocol",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "review_group_data",
+      "to": "county_method",
+      "phrase": "county methodology",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "review_group_data",
+      "to": "county_lee_bands",
+      "phrase": "Lee band record",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "review_group_data",
+      "to": "county_white_bands",
+      "phrase": "White band record",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "review_group_data",
+      "to": "paper_economics_s7",
+      "phrase": "historical inventory section",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "review_group_data",
+      "to": "county_perry_bands",
+      "phrase": "Perry County band record",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "review_group_data",
+      "to": "p_eligibility_text",
+      "phrase": "exact eligibility language",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "review_group_data",
+      "to": "paper_economics_sources",
+      "phrase": "economic reference register",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "review_group_implementation",
+      "to": "review_method",
+      "phrase": "review protocol",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "review_group_implementation",
+      "to": "p_safety_text",
+      "phrase": "exact safety provision",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "review_group_implementation",
+      "to": "p_refrigeration_text",
+      "phrase": "exact refrigeration provision",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "review_group_implementation",
+      "to": "study_sci-012",
+      "phrase": "FDA consumer record",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "review_group_implementation",
+      "to": "ar_209",
+      "phrase": "permit record",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "review_group_implementation",
+      "to": "ar_214",
+      "phrase": "enforcement record",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "review_group_implementation",
+      "to": "paper_implementation_s8",
+      "phrase": "implementation paper traceability section",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "review_group_implementation",
+      "to": "p_rules_text",
+      "phrase": "exact rulemaking provision",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "review_group_implementation",
+      "to": "p_effective_date_text",
+      "phrase": "effective-date provision",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "review_group_implementation",
+      "to": "paper_implementation_s5",
+      "phrase": "implementation paper fiscal section",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "review_group_publication",
+      "to": "review_method",
+      "phrase": "review protocol",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "review_group_publication",
+      "to": "paper_legal_sources",
+      "phrase": "legal paper references",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "review_group_publication",
+      "to": "paper_science_sources",
+      "phrase": "scientific paper references",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "review_group_publication",
+      "to": "paper_economics_sources",
+      "phrase": "economic paper references",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "review_group_publication",
+      "to": "paper_precedents_sources",
+      "phrase": "precedents paper references",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "review_group_publication",
+      "to": "paper_implementation_sources",
+      "phrase": "implementation paper references",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "review_group_publication",
+      "to": "discovery_method",
+      "phrase": "relationship methodology",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "review_group_publication",
+      "to": "paper_science_full",
+      "phrase": "complete science reading room",
       "kind": "optional_contextual_link"
     }
   ],

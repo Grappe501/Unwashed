@@ -1,7 +1,7 @@
 import fs from 'node:fs';
 import {createResearchGraph} from '../research/models/research-graph.mjs';
 import {createReviewRegister} from '../research/models/review-register.mjs';
-export function reviewCenter({page,h,link,cards,esc,out}){
+export function reviewCenter({page,h,link,cards,esc,out,reading,reviewPaperAnalyses}){
  const d=createReviewRegister(),graph=createResearchGraph(),nodes=new Map(graph.nodes.map(n=>[n.id,n])),root='/legislators/review/';
  const back=(u,t)=>'<div class="breadcrumbs">'+link(u,'← '+t)+'</div>';
  const record=x=>root+'assignment/'+x.id+'/';
@@ -12,7 +12,7 @@ export function reviewCenter({page,h,link,cards,esc,out}){
  '<div class="learning-grid review-workstreams">'+d.groups.map(g=>'<a class="learning-card" href="'+root+g.id+'/"><span class="learning-number">'+d.counts[g.id]+'</span><div><h2>'+esc(g.title)+'</h2><p>'+esc(g.expertise)+'</p></div><span aria-hidden="true">→</span></a>').join('')+'</div><div class="actions">'+link(root+'method/','Review protocol','primary')+link('/downloads/independent-review-register.json','Download register','secondary')+link('/downloads/independent-review-worksheet.md','Offline worksheet','secondary')+'</div>');
  for(const g of d.groups){
   const items=d.items.filter(x=>x.group===g.id),chunks=Array.from({length:Math.ceil(items.length/8)},(_,i)=>items.slice(i*8,i*8+8)),index=i=>root+g.id+'/'+(i?'page-'+(i+1)+'/':'');
-  chunks.forEach((chunk,i)=>page(index(i),g.title,'500 FT / REVIEW WORKSTREAM',back(root,'Independent review center')+h(g.title,items.length+' prepared assignments · page '+(i+1)+' of '+chunks.length+' · no completed reviews · '+g.expertise)+list(chunk)+'<div class="actions">'+(i?link(index(i-1),'Previous','secondary'):'')+(i+1<chunks.length?link(index(i+1),'Next assignments','primary'):'')+'</div>'));
+  chunks.forEach((chunk,i)=>page(index(i),g.title,'500 FT / REVIEW WORKSTREAM',back(root,'Independent review center')+h(g.title,items.length+' prepared assignments · page '+(i+1)+' of '+chunks.length+' · no completed reviews · '+g.expertise)+(i===0?reading(reviewPaperAnalyses[index(i)],'provision-reading'):'')+list(chunk)+'<div class="actions">'+(i?link(index(i-1),'Previous','secondary'):'')+(i+1<chunks.length?link(index(i+1),'Next assignments','primary'):'')+'</div>'));
  }
  for(const x of d.items){
   const sources=x.records.map(id=>nodes.get(id));
