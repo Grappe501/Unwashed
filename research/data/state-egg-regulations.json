@@ -1,11 +1,11 @@
 {
-  "schemaVersion": "1.0.0",
+  "schemaVersion": "1.1.0",
   "asOf": "2026-12-06",
   "disclaimer": "Preliminary research only; not legal advice. No complete legal review. Federal obligations apply independently. Washing categories describe scoped evidence, not blanket statewide permission. Null means unknown.",
   "stats": {
     "states": 50,
-    "screened": 20,
-    "classified": 6,
+    "screened": 22,
+    "classified": 7,
     "complete": 0
   },
   "states": [
@@ -279,15 +279,18 @@
       "name": "Louisiana",
       "researchStatus": "screened",
       "washingModel": "unresolved",
-      "sourceType": "agency",
-      "threshold": null,
-      "channelScope": "Egg marketing license generally required",
+      "sourceType": "statute_and_rule",
+      "threshold": "<500 hens for on-farm direct licensing and assessment exemption (RS 3:845)",
+      "channelScope": "Direct from farm to consumer for exemption; retail distribution separate",
       "refrigeration": null,
-      "labeling": null,
+      "labeling": "Retail food code safe handling; other requirements pending",
       "sources": [
-        "https://www.ldaf.la.gov/food/selling/eggs"
+        "https://legis.la.gov/legis/Law.aspx?d=86646",
+        "https://www.legis.la.gov/legis/Law.aspx?d=86868",
+        "https://www.ldaf.la.gov/food/selling/eggs",
+        "https://regulations.justia.com/states/louisiana/title-51/part-xxiii/chapter-11/section-xxiii-1119/"
       ],
-      "notes": "Specific exemptions and washing rules pending.",
+      "notes": "License/assessment exemption does not repeal candling/inedible-egg controls or retail food requirements. Official RS 3:845 and candling statute reviewed. Washing status unresolved.",
       "reviewDate": "2026-12-06",
       "legalReviewComplete": false
     },
@@ -377,15 +380,16 @@
       "name": "Mississippi",
       "researchStatus": "screened",
       "washingModel": "unresolved",
-      "sourceType": "agency",
-      "threshold": null,
-      "channelScope": "Certified farmers markets",
-      "refrigeration": null,
-      "labeling": null,
+      "sourceType": "rule_and_agency",
+      "threshold": "≤500 laying hens or pullets for off-farm unclassified pathway",
+      "channelScope": "Own production directly to consumers off farm; $10 annual sanitation license under reviewed rule; NPIP testing requirement",
+      "refrigeration": "Within 36 hours after laying; ambient ≤45°F until sale; thermometer",
+      "labeling": "Producer name/address, keep refrigerated, safe handling; full carton requirements pending",
       "sources": [
-        "https://www.mdac.ms.gov/bureaus-departments/market-development/mississippi-certified-farmers-markets-program/"
+        "https://regulations.justia.com/states/mississippi/title-2/part-1/subpart-4/chapter-01/egg-producers-selling-unclassified-eggs-of-their-own-production-off-the-farm-directly-to-consumers/section-2-1-4-01-108/",
+        "https://www.mdac.ms.gov/bureaus-departments/regulatory-services/consumer-protection/"
       ],
-      "notes": "Vendor requirements linked; not yet analyzed.",
+      "notes": "Rule 2-1-4-01-108 permits agency or industry-accepted cleaning methods; not proof of optional wet washing. Confirm recognized dry methods and on-farm requirements.",
       "reviewDate": "2026-12-06",
       "legalReviewComplete": false
     },
@@ -394,15 +398,18 @@
       "name": "Missouri",
       "researchStatus": "screened",
       "washingModel": "unresolved",
-      "sourceType": "agency",
-      "threshold": null,
-      "channelScope": "On-farm own-flock licensing exception; off-farm market license",
+      "sourceType": "statute_and_agency",
+      "threshold": "No flock limit identified in §196.313 own-flock licensing exception",
+      "channelScope": "Own-flock sales except at established business off premises; markets subject to licensing",
       "refrigeration": null,
       "labeling": null,
       "sources": [
-        "https://agriculture.mo.gov/weights/device/pdf/eggrequirementsforfm.pdf"
+        "https://www.revisor.mo.gov/main/OneSection.aspx?bid=10170&section=196.313",
+        "https://www.revisor.mo.gov/main/OneChapterRng.aspx?tb1=196.311+to+196.361",
+        "https://agriculture.mo.gov/weights/device/",
+        "https://extension.missouri.edu/publications/g6223"
       ],
-      "notes": "Agency search excerpt only; PDF and washing rule still to review.",
+      "notes": "§196.313 is a license exception only. MU Extension and agency resources differ in description of market license types; confirm current limited retailer/dealer requirements. No explicit wet-washing exemption established.",
       "reviewDate": "2026-12-06",
       "legalReviewComplete": false
     },
@@ -565,16 +572,20 @@
     {
       "code": "OK",
       "name": "Oklahoma",
-      "researchStatus": "not_started",
+      "researchStatus": "screened",
       "washingModel": "unresolved",
-      "sourceType": null,
-      "threshold": null,
-      "channelScope": null,
+      "sourceType": "statute_and_agency",
+      "threshold": "≤150 dozen/month, own-flock ungraded pathway (effective 2026-11-01)",
+      "channelScope": "On-farm, farmers markets, other direct-to-consumer sales; own production",
       "refrigeration": null,
       "labeling": null,
-      "sources": [],
-      "notes": "No evidence reviewed. Unknown is not prohibited or permitted.",
-      "reviewDate": null,
+      "sources": [
+        "https://www.oklegislature.gov/BillInfo.aspx?Bill=SB2110&Session=2600",
+        "https://www.oklegislature.gov/cf_pdf/2025-26%20ENR/SB/SB2110%20ENR.PDF",
+        "https://ag.ok.gov/divisions/food-safety/"
+      ],
+      "notes": "SB2110 amended 2 O.S. §10-78; final enrolled bill pages 1–2 visually verified. Governor approved 2026-05-12 per official history. Separate washing and federal requirements unresolved. Older on-farm-only agency guidance predates amendment.",
+      "reviewDate": "2026-12-06",
       "legalReviewComplete": false
     },
     {
@@ -659,16 +670,20 @@
     {
       "code": "TN",
       "name": "Tennessee",
-      "researchStatus": "not_started",
-      "washingModel": "unresolved",
-      "sourceType": null,
-      "threshold": null,
-      "channelScope": null,
-      "refrigeration": null,
-      "labeling": null,
-      "sources": [],
-      "notes": "No evidence reviewed. Unknown is not prohibited or permitted.",
-      "reviewDate": null,
+      "researchStatus": "screened",
+      "washingModel": "cleanliness_standard",
+      "sourceType": "statute_and_extension",
+      "threshold": "<3000 laying hens, own flock and own packing (federal exemption discussed by UT; not a state ceiling)",
+      "channelScope": "UT guidance describes direct and commercial markets for qualifying producers; current food establishment requirements pending",
+      "refrigeration": "Retain applicable federal retail refrigeration; UT guidance interpretation requires reconciliation with 21 CFR 115.50",
+      "labeling": "FDA safe handling instructions; verify exact presentation",
+      "sources": [
+        "https://wapp.capitol.tn.gov/apps/BillInfo/Default?BillNumber=SB2140&ga=111",
+        "https://solutions.tennessee.edu/publication/PB1898/",
+        "https://solutions.tennessee.edu/?view_pub_pdf=457"
+      ],
+      "notes": "2020 Public Chapter 727 repealed Tennessee Egg Law. UT PB1898 pp.1–2 explicitly describes cleaning/sanitizing as not additionally mandated for scoped producer exemption; recommended as safety practice. Do not infer all sales are exempt from federal refrigeration. This classification is preliminary and scoped, not a statewide blanket permission.",
+      "reviewDate": "2026-12-06",
       "legalReviewComplete": false
     },
     {
@@ -676,15 +691,19 @@
       "name": "Texas",
       "researchStatus": "screened",
       "washingModel": "unresolved",
-      "sourceType": "agency_and_secondary_rule",
-      "threshold": null,
-      "channelScope": "Own-flock ungraded producer license exception identified",
-      "refrigeration": null,
-      "labeling": "Producer name and address",
+      "sourceType": "statute_agency_and_secondary",
+      "threshold": "Own-flock ungraded licensing exemption; <120 dozen/week exception in §132.047(b) for uncartoned display provision only",
+      "channelScope": "Own-flock to end user; farmers markets require applicable temporary food establishment license; local rules may differ",
+      "refrigeration": "Ambient ≤45°F at markets",
+      "labeling": "Ungraded, safe handling; other label details pending",
       "sources": [
-        "https://texasagriculture.gov/Regulatory-Programs/Egg-Quality-Program"
+        "https://tcss.legis.texas.gov/resources/AG/htm/AG.132.htm",
+        "https://texasagriculture.gov/Regulatory-Programs/Egg-Quality-Program",
+        "https://www.dshs.texas.gov/retail-food-establishments/texas-farmers-market",
+        "https://regulations.justia.com/states/texas/title-25/part-1/chapter-228/subchapter-c/section-228-62/",
+        "https://healthyfoodsystems.org/eggs/"
       ],
-      "notes": "Washing optional reported by advocacy source; not classified without official verification.",
+      "notes": "DSHS market guidance does not expressly mandate washing, and receiving rule §228.62 requires clean/sound eggs. Advocacy source expressly reports optional washing but no controlling rule or agency statement establishing that scope yet; leave unresolved. Do not generalize uncartoned display exemption into a wholesale license.",
       "reviewDate": "2026-12-06",
       "legalReviewComplete": false
     },
