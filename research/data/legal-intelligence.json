@@ -395,8 +395,9 @@
       "summary": "Applicable intrastate and interstate shell eggs held for retail distribution must be refrigerated at an ambient maximum of 45°F, subject to the specified treatment exception. §115.50(g) bars warmer state/local retail refrigeration for unpasteurized eggs; no flock-size exception in this provision.",
       "limit": "Retail rule is distinct from the production threshold. Retain applicable requirements.",
       "url": "https://www.law.cornell.edu/cfr/text/21/115.50",
-      "verification": "Current eCFR, authoritative but unofficial online edition rechecked 2026-12-07; transaction applicability outstanding.",
-      "primarySource": "https://www.ecfr.gov/current/title-21/chapter-I/subchapter-B/part-115/section-115.50"
+      "verification": "Current eCFR, authoritative but unofficial online edition rechecked 2026-12-07; transaction applicability outstanding. UE-052 transport found a successful HTTP redirect to an access-block page; direct current regulation link remains for provenance. FDA guidance below rechecked as corroboration, not replacement for current text.",
+      "primarySource": "https://www.ecfr.gov/current/title-21/chapter-I/subchapter-B/part-115/section-115.50",
+      "guidanceSource": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/small-entity-compliance-guide-safe-handling-statements-labeling-shell-eggs-and-refrigeration-shell"
     },
     {
       "id": "101-17",
@@ -405,8 +406,9 @@
       "summary": "Requires a safe-handling statement and specified prominent placement, bold heading and box; specified Salmonella-destroying treatment exception. §101.17(h)(9) bars less stringent state/local safe-handling labeling.",
       "limit": "State unwashed disclosure cannot replace federal safe-handling instructions.",
       "url": "https://www.law.cornell.edu/cfr/text/21/101.17",
-      "verification": "Current eCFR, authoritative but unofficial online edition rechecked 2026-12-07; transaction applicability outstanding.",
-      "primarySource": "https://www.ecfr.gov/current/title-21/chapter-I/subchapter-B/part-101/subpart-A/section-101.17"
+      "verification": "Current eCFR, authoritative but unofficial online edition rechecked 2026-12-07; transaction applicability outstanding. UE-052 transport found a successful HTTP redirect to an access-block page; direct current regulation link remains for provenance. FDA guidance below rechecked as corroboration, not replacement for current text.",
+      "primarySource": "https://www.ecfr.gov/current/title-21/chapter-I/subchapter-B/part-101/subpart-A/section-101.17",
+      "guidanceSource": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/small-entity-compliance-guide-safe-handling-statements-labeling-shell-eggs-and-refrigeration-shell"
     },
     {
       "id": "118-1",
@@ -415,8 +417,9 @@
       "summary": "Specified table-egg farms with 3,000 or more laying hens that do not sell all eggs directly to consumers are subject to some or all requirements; separate transport/holding scope. Coverage is farm-specific; treatment and all-direct-consumer sales distinctions matter.",
       "limit": "Exclusion from this part does not waive retail refrigeration or labeling.",
       "url": "https://www.law.cornell.edu/cfr/text/21/118.1",
-      "verification": "Current eCFR, authoritative but unofficial online edition rechecked 2026-12-07; transaction applicability outstanding.",
-      "primarySource": "https://www.ecfr.gov/current/title-21/chapter-I/subchapter-B/part-118/section-118.1"
+      "verification": "Current eCFR, authoritative but unofficial online edition rechecked 2026-12-07; transaction applicability outstanding. UE-052 transport found a successful HTTP redirect to an access-block page; direct current regulation link remains for provenance. FDA guidance below rechecked as corroboration, not replacement for current text.",
+      "primarySource": "https://www.ecfr.gov/current/title-21/chapter-I/subchapter-B/part-118/section-118.1",
+      "guidanceSource": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/small-entity-compliance-guide-prevention-salmonella-enteritidis-shell-eggs-during-production"
     },
     {
       "id": "57-100",

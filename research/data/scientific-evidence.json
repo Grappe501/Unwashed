@@ -311,13 +311,15 @@
       "url": "https://www.efsa.europa.eu/en/press/news/140731",
       "design": "EFSA assessment of storage and Salmonella risk",
       "finding": "Longer storage at home or retail increases modeled food poisoning risk.",
-      "limitation": "EU assumptions and supply chains; not an Arkansas-specific assessment.",
+      "limitation": "EU assumptions and supply chains; not an Arkansas-specific assessment. UE-052 original opinion abstract rechecked; relative risk scenarios are modeled under 2014 EU assumptions, not measured Arkansas illness or safe-storage durations. No full-text methods reappraisal.",
       "reviewLevel": "agency_summary",
       "direction": "safety",
-      "reviewDate": "2026-12-06",
+      "reviewDate": "2026-12-07",
       "expertReviewed": false,
       "fullTextVerified": false,
-      "additionalSources": []
+      "additionalSources": [
+        "https://efsa.onlinelibrary.wiley.com/doi/10.2903/j.efsa.2014.3782"
+      ]
     },
     {
       "id": "SCI-012",
@@ -327,7 +329,7 @@
       "url": "https://www.fda.gov/food/buy-store-serve-safe-food/what-you-need-know-about-egg-safety",
       "design": "FDA consumer advice",
       "finding": "Even clean intact eggs can contain Salmonella; refrigerate at ≤40°F, use within three weeks for best quality, cook thoroughly or use pasteurized eggs for raw preparations.",
-      "limitation": "Guidance not an experimental comparison; year not verified precisely, use access date in public citation.",
+      "limitation": "Guidance not an experimental comparison; year not verified precisely, use access date in public citation. Current FDA consumer guidance reopened 2026-12-07; legacy URL redirects to this document.",
       "reviewLevel": "agency_guidance_rechecked",
       "direction": "safety",
       "reviewDate": "2026-12-07",

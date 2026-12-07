@@ -4,6 +4,8 @@ on:
     branches: [dev/citizen-website]
     paths:
       - 'website/audit/external-source-audit.mjs'
+      - 'website/audit/source-destination.mjs'
+      - 'research/data/source-review-register.json'
       - 'research/data/state-egg-regulations.json'
       - 'research/data/legal-intelligence.json'
       - 'research/data/scientific-evidence.json'

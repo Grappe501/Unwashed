@@ -103,7 +103,7 @@
         ],
         [
           "Rulemaking, federal overlay and unresolved legal dependencies",
-          "Proposed subsection (c) directs the Arkansas Board of Animal Health to adopt implementing rules and limits a wet-wash requirement imposed solely on qualifying unwashed eggs. It expressly preserves lawful disease-control and stop-sale actions. Sections 2 and 3 contemplate coordination with agriculture and health agencies and an operative date of January 1, 2028, which is a placeholder. Counsel should evaluate the effective-date mechanism, delegation language, administrative rule process and whether a delayed operative date is necessary.\n\nThe federal provisions in the register regulate different activities. Section 115.50 addresses retail refrigeration; section 101.17(h) addresses safe-handling labeling; section 118.1 concerns the scope of federal production and related holding or transportation requirements. The fewer-than-3,000 production threshold cannot be substituted for the Arkansas draft's fewer-than-700 threshold or used to waive all federal duties. USDA restricted-egg and temperature provisions require separate review. The current Arkansas rule and its official PDF are complementary sources; the online version remains the primary version check.\n\nA counsel-reviewed decision record should identify the exact version of each affected provision, the intended legal effect, any conflict with a definition or cross-reference, and the disposition of that conflict. Issues not resolved by the available text include permit applicability to farm packing, cooling before packing, record retention, label placement, mixed cartons and agency responsibilities. No finding of preemption, constitutionality, administrative approval or current exemption is made here.\n\nSelected source reappraisal on December 7, 2026, identifies distinct regulatory layers. Approved Acts 467 and 598 retain washing in the retailer-purchase exception. Act 285 of 2025 permits narrow retailer replacement under matching and cleanliness conditions; online 2 CAR §157-103(c) still states a general container-transfer prohibition. This apparent statute-rule discrepancy requires agency reconciliation, not a finding that unwashed sales are authorized.\n\nCurrent eCFR §§115.50 and 101.17(h) expressly constrain less protective state or local retail refrigeration and labeling. Part 118 uses farm-specific laying-hen and channel criteria. The 2026 annual CFR USDA producer-packer exception in §590.50 expressly preserves FDA safe-handling labels; restricted-egg exemptions under §57.100 have separate conditions. Food Freedom Act secondary text does not establish a shell-egg exemption. These observations identify counsel questions, not transaction-specific permission or independent legal approval.",
+          "Proposed subsection (c) directs the Arkansas Board of Animal Health to adopt implementing rules and limits a wet-wash requirement imposed solely on qualifying unwashed eggs. It expressly preserves lawful disease-control and stop-sale actions. Sections 2 and 3 contemplate coordination with agriculture and health agencies and an operative date of January 1, 2028, which is a placeholder. Counsel should evaluate the effective-date mechanism, delegation language, administrative rule process and whether a delayed operative date is necessary.\n\nThe federal provisions in the register regulate different activities. Section 115.50 addresses retail refrigeration; section 101.17(h) addresses safe-handling labeling; section 118.1 concerns the scope of federal production and related holding or transportation requirements. The fewer-than-3,000 production threshold cannot be substituted for the Arkansas draft's fewer-than-700 threshold or used to waive all federal duties. USDA restricted-egg and temperature provisions require separate review. The current Arkansas rule and its official PDF are complementary sources; the online version remains the primary version check.\n\nA counsel-reviewed decision record should identify the exact version of each affected provision, the intended legal effect, any conflict with a definition or cross-reference, and the disposition of that conflict. Issues not resolved by the available text include permit applicability to farm packing, cooling before packing, record retention, label placement, mixed cartons and agency responsibilities. No finding of preemption, constitutionality, administrative approval or current exemption is made here.\n\nSelected source reappraisal on December 7, 2026, identifies distinct regulatory layers. Approved Acts 467 and 598 retain washing in the retailer-purchase exception. Act 285 of 2025 permits narrow retailer replacement under matching and cleanliness conditions; online 2 CAR §157-103(c) still states a general container-transfer prohibition. This apparent statute-rule discrepancy requires agency reconciliation, not a finding that unwashed sales are authorized.\n\nCurrent eCFR §§115.50 and 101.17(h) expressly constrain less protective state or local retail refrigeration and labeling. Part 118 uses farm-specific laying-hen and channel criteria. The 2026 annual CFR USDA producer-packer exception in §590.50 expressly preserves FDA safe-handling labels; restricted-egg exemptions under §57.100 have separate conditions. Food Freedom Act secondary text does not establish a shell-egg exemption. These observations identify counsel questions, not transaction-specific permission or independent legal approval.\n\nThe source transport audit detected three eCFR URLs that returned success after redirecting to an access-block page. FDA's retail and production compliance guides corroborate the separate scopes described above, but their 2001 and 2010 dates do not establish current consolidated text. Retain original regulatory references and require counsel verification of current provisions and subsequent amendments.",
           [
             2,
             3,
@@ -125,7 +125,9 @@
             26,
             27,
             28,
-            29
+            29,
+            30,
+            31
           ]
         ]
       ],
@@ -245,6 +247,14 @@
         [
           "Food Freedom Act §20-57-503 secondary reproduction",
           "https://law.justia.com/codes/arkansas/title-20/subtitle-4/chapter-57/subchapter-5/section-20-57-503/"
+        ],
+        [
+          "FDA retail labeling and refrigeration guidance (2001; not current consolidated text)",
+          "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/small-entity-compliance-guide-safe-handling-statements-labeling-shell-eggs-and-refrigeration-shell"
+        ],
+        [
+          "FDA Part 118 production guidance (2010; not current consolidated text)",
+          "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/small-entity-compliance-guide-prevention-salmonella-enteritidis-shell-eggs-during-production"
         ]
       ],
       "related": [
@@ -261,7 +271,7 @@
           "Selected legal findings and counsel worklist"
         ]
       ],
-      "version": "0.4",
+      "version": "0.5",
       "reviewStatus": "Expanded research synthesis; independent review outstanding"
     },
     {
@@ -318,13 +328,14 @@
         ],
         [
           "Refrigeration and consumer guidance",
-          "The extended storage literature is most useful for understanding how temperature affects physical quality and spoilage. Experimental duration is not a consumer storage recommendation. A lack of visible spoilage does not establish that Salmonella is absent. EFSA’s storage-risk work emphasizes that longer storage can increase modeled foodborne illness risk; the assumptions of that work do not directly quantify Arkansas small-farm risk.\n\nFDA consumer guidance advises refrigeration at 40°F or below, use within three weeks for best quality, thorough cooking and pasteurized eggs for preparations served raw or undercooked. This should remain the basis of the website’s home-storage advice. The proposal retains applicable retail refrigeration and does not establish a room-temperature sales exemption.",
+          "The extended storage literature is most useful for understanding how temperature affects physical quality and spoilage. Experimental duration is not a consumer storage recommendation. A lack of visible spoilage does not establish that Salmonella is absent. EFSA’s storage-risk work emphasizes that longer storage can increase modeled foodborne illness risk; the assumptions of that work do not directly quantify Arkansas small-farm risk.\n\nFDA consumer guidance advises refrigeration at 40°F or below, use within three weeks for best quality, thorough cooking and pasteurized eggs for preparations served raw or undercooked. This should remain the basis of the website’s home-storage advice. The proposal retains applicable retail refrigeration and does not establish a room-temperature sales exemption.\n\nThe original EFSA 2014 opinion abstract was reopened. Its modeled extension of the sell-by date from 21 to 28 days while leaving the best-before date unchanged increases estimated relative illness risk for uncooked and lightly cooked egg meals. These are EU model scenarios, not observed Arkansas illness rates, and refrigeration does not justify indefinite storage.",
           [
             3,
             4,
             5,
             11,
-            12
+            12,
+            37
           ]
         ],
         [
@@ -545,6 +556,10 @@
         [
           "FDA retail refrigeration and labeling compliance guidance",
           "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/small-entity-compliance-guide-safe-handling-statements-labeling-shell-eggs-and-refrigeration-shell"
+        ],
+        [
+          "SCI-011 · EFSA original 2014 scientific opinion (abstract rechecked)",
+          "https://efsa.onlinelibrary.wiley.com/doi/10.2903/j.efsa.2014.3782"
         ]
       ],
       "related": [
@@ -561,7 +576,7 @@
           "Proposed safeguards and residual-risk appraisal"
         ]
       ],
-      "version": "0.9",
+      "version": "0.10",
       "reviewStatus": "Expanded research synthesis; independent review outstanding"
     },
     {
@@ -740,7 +755,7 @@
         ],
         [
           "Cleanliness-based approaches",
-          "Vermont agency guidance expressly distinguishes washing from the requirement for visibly clean, intact shells. North Carolina Extension describes a clean-not-necessarily-washed approach; its own-production/on-premises or 30-dozen weekly grading exemption is a separate legal variable. Cornell Extension describes discretionary washing in its New York guidance, but the primary legal crosswalk remains pending.\n\nMinnesota agency guidance recognizes dry cleaning and distinguishes own-farm and off-farm requirements. It does not imply that every alternative cleaning method or every sales channel qualifies. These examples suggest useful questions for Arkansas about product definitions and cleaning methods. None establishes comparative illness risk, and incomplete source review limits legal conclusions.\n\nPennsylvania's May 2026 small-flock guidance treats washing as conditional, while requiring rejection of unsuitable eggs and applicable grade, refrigeration and labeling safeguards. Oregon's farm-direct guidance permits visibly clean eggs requiring no cleaning; its licensing exemption and label requirements appear separately in Division 25. Washington's current cleaning rule recognizes dry cleaning as an alternative to washing. These are not identical regulatory mechanisms.\n\nWisconsin's explicit nest-run category applies to sales to licensed egg handlers, not an established direct-household exemption. Its distinct small-producer licensing provisions do not resolve the consumer washing question. This distinction is particularly important when evaluating precedents for Arkansas's narrower proposed household pathway.",
+          "Vermont agency guidance expressly distinguishes washing from the requirement for visibly clean, intact shells. North Carolina Extension describes a clean-not-necessarily-washed approach; its own-production/on-premises or 30-dozen weekly grading exemption is a separate legal variable. Cornell Extension describes discretionary washing in its New York guidance, but the primary legal crosswalk remains pending.\n\nMinnesota agency guidance recognizes dry cleaning and distinguishes own-farm and off-farm requirements. It does not imply that every alternative cleaning method or every sales channel qualifies. These examples suggest useful questions for Arkansas about product definitions and cleaning methods. None establishes comparative illness risk, and incomplete source review limits legal conclusions.\n\nPennsylvania's May 2026 small-flock guidance treats washing as conditional, while requiring rejection of unsuitable eggs and applicable grade, refrigeration and labeling safeguards. Oregon's farm-direct guidance permits visibly clean eggs requiring no cleaning; its licensing exemption and label requirements appear separately in Division 25. Washington's current cleaning rule recognizes dry cleaning as an alternative to washing. These are not identical regulatory mechanisms.\n\nWisconsin's explicit nest-run category applies to sales to licensed egg handlers, not an established direct-household exemption. Its distinct small-producer licensing provisions do not resolve the consumer washing question. This distinction is particularly important when evaluating precedents for Arkansas's narrower proposed household pathway.\n\nThe earlier Cornell small-flock article now redirects to a general program page. New York's official AGM §§160-a and 160-c distinguish fitness and grading requirements from own-production grade notification; secondary reproductions of 1 NYCRR §§190.7 and 271-2.2(c) define cleanliness and scoped retail requirements. These support a limited cleanliness-standard comparison, not a general unwashed sales exemption. Current official rule text and transaction scope require counsel review.",
           [
             2,
             3,
@@ -751,7 +766,11 @@
             18,
             19,
             20,
-            21
+            21,
+            34,
+            35,
+            36,
+            37
           ]
         ],
         [
@@ -977,6 +996,22 @@
         [
           "Florida · UE-042 scoped reference (official source)",
           "https://www.fdacs.gov/Business-Services/Food/Food-Establishments/Limited-Poultry-and-Egg-Farms"
+        ],
+        [
+          "New York AGM §160-a · official statute",
+          "https://www.nysenate.gov/legislation/laws/AGM/160-A"
+        ],
+        [
+          "New York AGM §160-c · official statute",
+          "https://www.nysenate.gov/legislation/laws/AGM/160-C"
+        ],
+        [
+          "1 NYCRR §190.7 · secondary reproduction",
+          "https://www.law.cornell.edu/regulations/new-york/1-NYCRR-190.7"
+        ],
+        [
+          "1 NYCRR §271-2.2 · secondary reproduction",
+          "https://www.law.cornell.edu/regulations/new-york/1-NYCRR-271-2.2"
         ]
       ],
       "related": [
@@ -989,7 +1024,7 @@
           "Policy alternatives"
         ]
       ],
-      "version": "0.8",
+      "version": "0.9",
       "reviewStatus": "Expanded research synthesis; independent review outstanding"
     },
     {

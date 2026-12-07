@@ -559,16 +559,20 @@
       "name": "New York",
       "researchStatus": "screened",
       "washingModel": "cleanliness_standard",
-      "sourceType": "extension",
+      "sourceType": "statute_and_secondary_rules_and_extension",
       "threshold": null,
-      "channelScope": "Small-flock egg sales; channel scope pending",
+      "channelScope": "Article 13-A and scoped retail cleanliness standards; own-production grade notification exception; full direct-sale applicability unresolved",
       "refrigeration": null,
       "labeling": null,
       "sources": [
-        "https://swnydlfc.cce.cornell.edu/submission.php?crumb=livestock%7C10&id=1117"
+        "https://swnydlfc.cce.cornell.edu/submission.php?crumb=livestock%7C10&id=1117",
+        "https://www.nysenate.gov/legislation/laws/AGM/160-A",
+        "https://www.nysenate.gov/legislation/laws/AGM/160-C",
+        "https://www.law.cornell.edu/regulations/new-york/1-NYCRR-190.7",
+        "https://www.law.cornell.edu/regulations/new-york/1-NYCRR-271-2.2"
       ],
-      "notes": "Cornell states washing discretionary; no adhering dirt or prominent stains. Primary law review pending.",
-      "reviewDate": "2026-12-06",
+      "notes": "Prior Cornell Extension article now redirects to general program homepage; retain as historical provenance, not current article access. Official AGM §§160-a and 160-c prohibit unfit eggs and distinguish grade notification for sales other than own production. Secondary 1 NYCRR §§190.7 and 271-2.2(c) define cleanliness and scoped retail requirements. Retain cleanliness-standard classification only within reviewed scope; neither grade notification exception nor cleanliness definition establishes universal wet-washing permission. Counsel and official rule verification outstanding.",
+      "reviewDate": "2026-12-07",
       "legalReviewComplete": false
     },
     {

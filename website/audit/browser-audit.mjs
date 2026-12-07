@@ -336,6 +336,10 @@ try{
  report.checks.push({name:'UE-050 traceability appraisal does not claim completed recall or comparative risk',pass:(await page.locator('main').innerText()).includes('no real recall exercise performed')&&await page.locator('main a[href*="outbreak-investigation-salmonella-eggs-july-2026"]').count()===1});
  await page.goto(origin+'/research/studies/sci-018/');
  report.checks.push({name:'UE-050 final FDA outbreak record and comparative limits',pass:(await page.locator('main').innerText()).includes('134 cases')&&(await page.locator('main').innerText()).includes('No washing-status comparison')});
+ await page.goto(origin+'/research/discovery/sources/');
+ report.checks.push({name:'UE-052 historical queue and independent review status',pass:(await page.locator('main').innerText()).includes('39 exception and redirect records')&&(await page.locator('main').innerText()).includes('No independent review')});
+ await page.goto(origin+'/research/discovery/sources/access_block_destination/');
+ report.checks.push({name:'UE-052 blocked federal destinations are not source verification',pass:await page.locator('main article').count()===3&&(await page.locator('main').innerText()).includes('access-block page')});
  await page.close();
  // Separate strict-CSP contexts; no axe injection or external navigation.
  const secure=await browser.newContext({viewport:{width:320,height:568},reducedMotion:'reduce'});
