@@ -380,7 +380,7 @@
         ],
         [
           "EC-03 · February 17 2026 report, printed p6",
-          "https://www.nass.usda.gov/Publications/Todays_Reports/reports/ckegan26.pdf"
+          "https://esmis.nal.usda.gov/sites/default/release-files/795778/ckegan26.pdf"
         ],
         [
           "EC-04 · August 2026, example budget",
@@ -409,7 +409,7 @@
           "Census data"
         ]
       ],
-      "version": "0.3",
+      "version": "0.4",
       "reviewStatus": "Research synthesis; independent review outstanding"
     },
     {
@@ -634,7 +634,7 @@
         ],
         [
           "FDA guidance",
-          "https://www.fda.gov/food/buy-store-serve-safe-food/what-you-need-to-know-about-egg-safety"
+          "https://www.fda.gov/Food/ResourcesForYou/Consumers/ucm077342.htm"
         ],
         [
           "Working draft",
@@ -659,7 +659,7 @@
           "Complete draft"
         ]
       ],
-      "version": "0.2",
+      "version": "0.3",
       "reviewStatus": "Research synthesis; independent review outstanding"
     }
   ],
