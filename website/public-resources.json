@@ -320,10 +320,11 @@
       "sections": [
         [
           "Population baseline",
-          "The 2022 agricultural census records 4,525 Arkansas farms with layers, with 14,421,929 layers overall. Of these farms, 3,734 had 1–49 layers, 265 had 50–99 and 93 had 100–399. The three bands contain 4,092 farms and 93,745 layers, approximately 90.4% of farms with layers and 0.65% of the layer inventory. These calculations describe a strongly concentrated inventory alongside a numerous small-flock segment.\n\nThe census cannot identify the exact number of operations eligible for the draft. Its 400–3,199 band crosses the fewer-than-700 threshold, and the census definition of a farm omits some household flocks. Farm counts are not necessarily producer counts, and a farm with hens need not sell shell eggs. No statewide adoption rate can be derived from these data.",
+          "The 2022 agricultural census records 4,525 Arkansas farms with layers, with 14,421,929 layers overall. Of these farms, 3,734 had 1–49 layers, 265 had 50–99 and 93 had 100–399. The three bands contain 4,092 farms and 93,745 layers, approximately 90.4% of farms with layers and 0.65% of the layer inventory. These calculations describe a strongly concentrated inventory alongside a numerous small-flock segment.\n\nThe census cannot identify the exact number of operations eligible for the draft. Its 400–3,199 band crosses the fewer-than-700 threshold, and the census definition of a farm omits some household flocks. Farm counts are not necessarily producer counts, and a farm with hens need not sell shell eggs. No statewide adoption rate can be derived from these data.\n\nAll 75 county counts were transcribed from Table 19 and reconcile to the statewide farm count and three small-flock bands. Eight county layer totals are withheld; no values are imputed. County inventories do not measure consumer preferences or support.",
           [
             1,
-            5
+            5,
+            7
           ]
         ],
         [
@@ -392,6 +393,10 @@
         [
           "Calculation engine",
           "https://github.com/Grappe501/Unwashed/blob/research/arkansas-egg-marketing/research/models/egg-economics.mjs"
+        ],
+        [
+          "UE-017 USDA county poultry inventory",
+          "https://www.nass.usda.gov/sites/default/files/publications/agcensus/2022/Full_Report/Volume_1,_Chapter_2_County_Level/Arkansas/st05_2_019_019.pdf"
         ]
       ],
       "related": [
@@ -404,7 +409,7 @@
           "Census data"
         ]
       ],
-      "version": "0.2",
+      "version": "0.3",
       "reviewStatus": "Research synthesis; independent review outstanding"
     },
     {
@@ -414,7 +419,7 @@
       "sections": [
         [
           "Scope and method",
-          "The national register contains 50 states, 22 screened jurisdictions, seven scoped washing classifications and no completed formal legal reviews. The remaining 28 have not been screened. The classifications are attached to particular sales pathways; they should not be rendered as a binary map of states that allow or prohibit unwashed eggs. In particular, an unknown classification is neither permission nor prohibition.\n\nFor meaningful comparison, record the source type, effective date, eligible producer, flock or volume threshold, own-production condition, channel, product definition, required cleaning, grading, packaging, refrigeration, permits and enforcement. A statute is distinct from agency guidance and Extension interpretation. Incomplete records should disclose which variables remain unresolved.",
+          "The national register contains 50 states, 50 initially screened jurisdictions, eight scoped washing classifications and no completed formal legal reviews. The other 42 remain unresolved. The classifications are attached to particular sales pathways; they should not be rendered as a binary map of states that allow or prohibit unwashed eggs. In particular, an unknown classification is neither permission nor prohibition.\n\nFor meaningful comparison, record the source type, effective date, eligible producer, flock or volume threshold, own-production condition, channel, product definition, required cleaning, grading, packaging, refrigeration, permits and enforcement. A statute is distinct from agency guidance and Extension interpretation. Incomplete records should disclose which variables remain unresolved.",
           [
             13,
             14
@@ -467,7 +472,7 @@
         ],
         [
           "Policy transfer limits",
-          "A comparison is most valuable when it reveals alternative regulatory mechanisms and identifies unanswered questions. Differences in distribution, production practices, public health systems and enforcement prevent a simple inference that one state’s approach will have the same consequences elsewhere. The existence of a category is evidence of regulatory precedent, not evidence of safety equivalence or fiscal benefit.\n\nThe next comparative review should resolve the 15 screened but unclassified records, screen the remaining 28 states, and verify all relevant source language and effective dates before any classification is described as complete. The draft may be evaluated alongside precedents, but the decision on Arkansas scope and safeguards requires independent legal and scientific review.",
+          "A comparison is most valuable when it reveals alternative regulatory mechanisms and identifies unanswered questions. Differences in distribution, production practices, public health systems and enforcement prevent a simple inference that one state’s approach will have the same consequences elsewhere. The existence of a category is evidence of regulatory precedent, not evidence of safety equivalence or fiscal benefit.\n\nThe next comparative review should resolve the 42 screened but unclassified records, and verify all relevant source language and effective dates before any classification is described as complete. The draft may be evaluated alongside precedents, but the decision on Arkansas scope and safeguards requires independent legal and scientific review.",
           [
             13,
             14
@@ -542,7 +547,7 @@
           "Policy alternatives"
         ]
       ],
-      "version": "0.2",
+      "version": "0.3",
       "reviewStatus": "Research synthesis; independent review outstanding"
     },
     {
