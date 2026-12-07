@@ -197,3 +197,13 @@ main{min-height:0;flex:1 0 auto;width:100%}
  .support-form .consent{font-size:12px}
  .support-form input:not([type=checkbox]){min-height:36px}
 }
+
+/* UE-014: research reading room. Overview indexes remain compact; documents have normal reading flow. */
+.reading-room{max-width:960px;margin:12px 0}
+.reading-room article{margin:0 0 12px;padding:20px 24px}
+.reading-room article>p{font-size:16px;line-height:1.65;color:var(--ink);margin:0 0 12px}
+.reading-room h2{margin-top:0;font-size:24px}
+.section-citations{border-top:1px solid var(--line);padding-top:9px;font-size:12px;line-height:1.6;overflow-wrap:anywhere;color:var(--muted)}
+.section-citations a{text-underline-offset:3px}
+@media(max-width:680px){.reading-room article{padding:13px}.reading-room article>p{font-size:15px;line-height:1.55}.reading-room h2{font-size:20px}.section-citations{font-size:12px}}
+@media print{.reading-room{max-width:none}.reading-room article{padding:0;margin:0 0 12pt;break-inside:auto}.reading-room article>p{font-size:11pt;line-height:1.5}.reading-room h2{font-size:15pt;break-after:avoid}.section-citations{font-size:9pt}.reading-room a{overflow-wrap:anywhere}}
