@@ -15,6 +15,14 @@ jobs:
         with:
           node-version: '22'
       - run: node website/build.mjs
+      - run: node website/audit/release-inventory.mjs
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: release-inventory
+          path: audit-output/release-inventory.json
+          if-no-files-found: warn
+          retention-days: 14
       - run: node --test research/models/egg-economics.test.mjs research/models/advanced-economics.test.mjs website/support-governance.test.mjs
   browser-audit:
     runs-on: ubuntu-24.04
