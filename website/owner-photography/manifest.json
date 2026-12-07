@@ -1,6 +1,6 @@
 {
   "source": "Owner-supplied photographs, visually matched against conversation uploads; December 7, 2026",
-  "policy": "No people in public derivatives. No original files copied to dist. Strip metadata and retain rights.",
+  "policy": "No human faces in public imagery; hands are allowed by owner. No original files copied to dist. Strip metadata and retain rights.",
   "assets": [
     {
       "id": "owner-bowl",
@@ -105,11 +105,11 @@
       "title": "Freshly gathered eggs",
       "alt": "Two eggs held in a hand",
       "crop": null,
-      "placement": "Reference only; contains hand",
-      "publish": false,
+      "placement": "Fresh egg collection and farm-to-carton education",
+      "publish": true,
       "credit": "Project owner — original photography",
       "rights": "Copyright retained; authorized for this project",
-      "context": "Freshly gathered, according to photographer; reference only."
+      "context": "Freshly gathered, according to photographer; appearance alone does not establish safety."
     },
     {
       "id": "owner-pasture",
