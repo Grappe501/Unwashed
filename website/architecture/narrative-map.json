@@ -3875,7 +3875,7 @@
       "title": "Inventory threshold bounds",
       "question": "What data, assumptions, uncertainties and measurement limits apply?",
       "kind": "narrative",
-      "editorialStatus": "review_required"
+      "editorialStatus": "prepared_pending_acceptance"
     },
     {
       "id": "econ_markets",
@@ -3884,7 +3884,7 @@
       "title": "Historical food sales",
       "question": "What data, assumptions, uncertainties and measurement limits apply?",
       "kind": "narrative",
-      "editorialStatus": "review_required"
+      "editorialStatus": "prepared_pending_acceptance"
     },
     {
       "id": "econ_budget",
@@ -3893,7 +3893,7 @@
       "title": "Regional enterprise budget",
       "question": "What data, assumptions, uncertainties and measurement limits apply?",
       "kind": "narrative",
-      "editorialStatus": "review_required"
+      "editorialStatus": "prepared_pending_acceptance"
     },
     {
       "id": "econ_production",
@@ -3902,7 +3902,7 @@
       "title": "Egg production value",
       "question": "What data, assumptions, uncertainties and measurement limits apply?",
       "kind": "narrative",
-      "editorialStatus": "review_required"
+      "editorialStatus": "prepared_pending_acceptance"
     },
     {
       "id": "econ_measurement",
@@ -3911,7 +3911,7 @@
       "title": "Empirical measurement protocol",
       "question": "What data, assumptions, uncertainties and measurement limits apply?",
       "kind": "narrative",
-      "editorialStatus": "review_required"
+      "editorialStatus": "prepared_pending_acceptance"
     },
     {
       "id": "econ_fiscal",
@@ -3920,7 +3920,7 @@
       "title": "Fiscal impact and uncertainties",
       "question": "What data, assumptions, uncertainties and measurement limits apply?",
       "kind": "narrative",
-      "editorialStatus": "review_required"
+      "editorialStatus": "prepared_pending_acceptance"
     },
     {
       "id": "learn_law",
@@ -4334,7 +4334,7 @@
       "title": "Statewide flock-size distribution",
       "question": "How do farm counts and layer inventory differ?",
       "kind": "narrative",
-      "editorialStatus": "review_required"
+      "editorialStatus": "prepared_pending_acceptance"
     },
     {
       "id": "atlas_history",
@@ -4343,7 +4343,7 @@
       "title": "Historical statewide inventory",
       "question": "What changed between two census snapshots?",
       "kind": "narrative",
-      "editorialStatus": "review_required"
+      "editorialStatus": "prepared_pending_acceptance"
     },
     {
       "id": "atlas_rankings",
@@ -12324,6 +12324,228 @@
       "from": "appraisal_verification",
       "to": "study_sci-012",
       "phrase": "FDA consumer safety record",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "econ_threshold",
+      "to": "p_eligibility_text",
+      "phrase": "exact eligibility language",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "econ_threshold",
+      "to": "paper_economics_sources",
+      "phrase": "economic working paper source register",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "econ_threshold",
+      "to": "county_method",
+      "phrase": "county source and methodology",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "econ_threshold",
+      "to": "econ_measure_producer",
+      "phrase": "producer observation worksheet",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "econ_markets",
+      "to": "paper_economics_sources",
+      "phrase": "economic working paper source register",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "econ_markets",
+      "to": "p_limits_text",
+      "phrase": "transaction limits text",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "econ_markets",
+      "to": "econ_measure_consumer",
+      "phrase": "consumer research instrument",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "econ_budget",
+      "to": "paper_economics_sources",
+      "phrase": "economic working paper source register",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "econ_budget",
+      "to": "econ_measure_producer",
+      "phrase": "producer observation worksheet",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "econ_budget",
+      "to": "p_refrigeration_text",
+      "phrase": "exact refrigeration text",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "econ_budget",
+      "to": "batch",
+      "phrase": "batch cost worksheet",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "econ_production",
+      "to": "paper_economics_sources",
+      "phrase": "economic working paper source register",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "econ_production",
+      "to": "p_eligibility_text",
+      "phrase": "exact eligibility provision",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "econ_production",
+      "to": "county_method",
+      "phrase": "county source and methodology",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "econ_production",
+      "to": "econ_measure_producer",
+      "phrase": "producer observation worksheet",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "econ_production",
+      "to": "econ_measure_consumer",
+      "phrase": "consumer research instrument",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "econ_measurement",
+      "to": "econ_measure_producer",
+      "phrase": "producer observation worksheet",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "econ_measurement",
+      "to": "county_method",
+      "phrase": "county source and methodology",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "econ_measurement",
+      "to": "batch",
+      "phrase": "batch worksheet",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "econ_measurement",
+      "to": "p_safety_text",
+      "phrase": "exact screening provision",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "econ_measurement",
+      "to": "econ_measure_consumer",
+      "phrase": "consumer research instrument",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "econ_measurement",
+      "to": "paper_economics_sources",
+      "phrase": "economic working paper source register",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "econ_fiscal",
+      "to": "paper_economics_sources",
+      "phrase": "economic working paper source register",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "econ_fiscal",
+      "to": "p_rules_text",
+      "phrase": "exact rulemaking provision",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "econ_fiscal",
+      "to": "ar_209",
+      "phrase": "handler permit record",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "econ_fiscal",
+      "to": "ar_215",
+      "phrase": "inspection fee record",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "econ_fiscal",
+      "to": "ar_214",
+      "phrase": "enforcement authority record",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "econ_fiscal",
+      "to": "study_sci-018",
+      "phrase": "shell-egg outbreak evidence record",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "econ_fiscal",
+      "to": "econ_measure_producer",
+      "phrase": "producer observation worksheet",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "atlas_distribution",
+      "to": "county_method",
+      "phrase": "county source and methodology",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "atlas_distribution",
+      "to": "econ_threshold",
+      "phrase": "threshold arithmetic narrative",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "atlas_distribution",
+      "to": "p_eligibility_text",
+      "phrase": "exact eligibility wording",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "atlas_distribution",
+      "to": "econ_measure_producer",
+      "phrase": "producer observation worksheet",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "atlas_history",
+      "to": "paper_economics_sources",
+      "phrase": "economic working paper source register",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "atlas_history",
+      "to": "atlas_distribution",
+      "phrase": "statewide distribution analysis",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "atlas_history",
+      "to": "county_method",
+      "phrase": "county source and methodology",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "atlas_history",
+      "to": "p_eligibility_text",
+      "phrase": "exact eligibility provision",
       "kind": "optional_contextual_link"
     }
   ],

@@ -1,7 +1,7 @@
 import fs from 'node:fs';
 import assert from 'node:assert/strict';
 import {agriculturalAtlas} from './agricultural-atlas.mjs';
-export function geography({page,h,link,cards,esc,states,out}){
+export function geography({page,h,link,cards,esc,states,out,reading,economicMethodAnalyses}){
  const d=JSON.parse(fs.readFileSync('research/data/arkansas-county-poultry.json','utf8'));
  const back=(u,t)=>'<div class="breadcrumbs">'+link(u,'← '+t)+'</div>';
  const fmt=n=>n===null?'Withheld (D)':n.toLocaleString('en-US');
@@ -36,6 +36,6 @@ export function geography({page,h,link,cards,esc,states,out}){
  page(u+'bands/',c.name+' County flock sizes','5 FT / USDA TABLE 19',back(u,c.name+' County')+h('Small-flock inventory',c.name+' County · 2022 · printed page '+c.printedPage)+'<div class="chart">'+[['1–49 layers',c.bands.oneTo49],['50–99 layers',c.bands.fiftyTo99],['100–399 layers',c.bands.hundredTo399]].map(([t,v])=>'<div class="chart-row"><b>'+t+'</b><span style="--w:'+(100*v/Math.max(1,c.smallFlockFarms))+'%"></span><strong>'+v+'</strong></div>').join('')+'</div><p class="muted">The 400–3,199 band crosses the 700-hen threshold. These counts do not establish eligibility.</p>'+link(d.source+'#page='+(c.printedPage-415),'Original table','primary'));
  }
  page('/arkansas/counties/method/','County methodology','5 FT / SOURCE AND VALIDATION',back('/arkansas/counties/','County explorer')+h('County data methodology','USDA 2022 Table 19, printed pp. 416–426.')+box('Reconciliation','75 county rows reconcile to 4,525 farms with layers and 4,092 farms in the three small-flock bands.')+box('Missing values','Eight layer inventory values are withheld (D). They are not estimated or treated as zero. Published dashes are transcribed as zero.')+box('Scope',d.method)+'<div class="actions">'+link(d.source,'Original USDA table','primary')+link(d.profiles,'Official county profiles','secondary')+link('/downloads/arkansas-county-poultry.json','Download county data','secondary')+'</div>');
- agriculturalAtlas({page,h,link,cards,esc,out,d});
+ agriculturalAtlas({page,h,link,cards,esc,out,d,reading,economicMethodAnalyses});
  fs.writeFileSync(out+'/downloads/arkansas-county-poultry.json',JSON.stringify(d,null,2)+'\n');
 }

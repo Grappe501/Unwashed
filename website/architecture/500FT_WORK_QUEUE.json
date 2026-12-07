@@ -422,51 +422,63 @@
           "id": "econ_threshold",
           "route": "/economics/intelligence/evidence/threshold/",
           "title": "Inventory threshold bounds",
-          "question": "What data, assumptions, uncertainties and measurement limits apply?"
+          "question": "What data, assumptions, uncertainties and measurement limits apply?",
+          "status": "prepared_pending_acceptance"
         },
         {
           "id": "econ_markets",
           "route": "/economics/intelligence/evidence/markets/",
           "title": "Historical food sales",
-          "question": "What data, assumptions, uncertainties and measurement limits apply?"
+          "question": "What data, assumptions, uncertainties and measurement limits apply?",
+          "status": "prepared_pending_acceptance"
         },
         {
           "id": "econ_budget",
           "route": "/economics/intelligence/evidence/budget/",
           "title": "Regional enterprise budget",
-          "question": "What data, assumptions, uncertainties and measurement limits apply?"
+          "question": "What data, assumptions, uncertainties and measurement limits apply?",
+          "status": "prepared_pending_acceptance"
         },
         {
           "id": "econ_production",
           "route": "/economics/intelligence/evidence/production-value/",
           "title": "Egg production value",
-          "question": "What data, assumptions, uncertainties and measurement limits apply?"
+          "question": "What data, assumptions, uncertainties and measurement limits apply?",
+          "status": "prepared_pending_acceptance"
         },
         {
           "id": "econ_measurement",
           "route": "/economics/intelligence/measurement/",
           "title": "Empirical measurement protocol",
-          "question": "What data, assumptions, uncertainties and measurement limits apply?"
+          "question": "What data, assumptions, uncertainties and measurement limits apply?",
+          "status": "prepared_pending_acceptance"
         },
         {
           "id": "econ_fiscal",
           "route": "/economics/intelligence/fiscal/",
           "title": "Fiscal impact and uncertainties",
-          "question": "What data, assumptions, uncertainties and measurement limits apply?"
+          "question": "What data, assumptions, uncertainties and measurement limits apply?",
+          "status": "prepared_pending_acceptance"
         },
         {
           "id": "atlas_distribution",
           "route": "/arkansas/atlas/distribution/",
           "title": "Statewide flock-size distribution",
-          "question": "How do farm counts and layer inventory differ?"
+          "question": "How do farm counts and layer inventory differ?",
+          "status": "prepared_pending_acceptance"
         },
         {
           "id": "atlas_history",
           "route": "/arkansas/atlas/history/",
           "title": "Historical statewide inventory",
-          "question": "What changed between two census snapshots?"
+          "question": "What changed between two census snapshots?",
+          "status": "prepared_pending_acceptance"
         }
-      ]
+      ],
+      "status": "prepared_pending_critical_browser_acceptance",
+      "preparedArticles": 8,
+      "sourceModule": "website/economic-method-analyses.mjs",
+      "sourceVerification": "2026-12-07 USDA April 2026 production and value printed p12 visually rechecked; Missouri Extension G741 HTML and BLR research role reopened; original census table endpoints inaccessible, alternate official publication corroborates aggregate and market figures; detailed historical and band data retain prior appraisal."
     },
     {
       "id": "UE-078.08",
