@@ -1,4 +1,5 @@
 import fs from 'node:fs';
+import {loadAnalyticalInventory,checkpoint} from './analytical-inventory.mjs';
 const stateInventory=JSON.parse(fs.readFileSync('research/data/state-egg-regulations.json','utf8'));
 const stateClassified=stateInventory.states.filter(s=>s.washingModel!=='unresolved').length;
 const stateUnresolved=stateInventory.states.length-stateClassified;
@@ -28,12 +29,13 @@ let browser;
 try{
  browser=await chromium.launch({headless:true});
  const viewports=[{width:1440,height:900},{width:1366,height:768},{width:390,height:844},{width:320,height:568}];
+ const analyticalInventory=loadAnalyticalInventory(root);
  const narrativeInventory=JSON.parse(fs.readFileSync(path.join(root,'downloads','narrative-acceptance-inventory.json'),'utf8'));
  const routes=['/','/overview/','/bill/','/bill/topics/access/','/bill/topics/standards/','/bill/topics/implementation/','/bill/eligibility/','/bill/eligibility/comparison/','/bill/eligibility/text/','/research/','/research/discovery/','/research/discovery/explore/','/research/discovery/gaps/','/research/discovery/method/','/research/discovery/topics/science/','/research/discovery/topics/science/page-4/','/research/states/','/legislators/','/legislators/review/','/legislators/review/legal/','/legislators/review/states/','/legislators/review/assignment/ar-203/','/legislators/review/assignment/cl-06/','/legislators/review/method/','/legislators/papers/legal/','/citizens/','/citizens/learn/','/citizens/learn/law/','/citizens/learn/science/','/citizens/learn/handling/','/citizens/learn/farms/','/citizens/learn/economics/','/citizens/learn/evidence/','/citizens/participation/','/citizens/share/','/economics/','/economics/calculator/','/search/','/bill/status/','/bill/options/','/bill/redline/','/bill/redline/direct/','/bill/redline/retail/','/legislators/legal/','/legislators/legal/state/203/','/legislators/legal/findings/','/legislators/legal/findings/repackaging/','/legislators/legal/federal/590-50/','/safety/appraisal/','/safety/appraisal/washing/','/safety/appraisal/temperature/','/legislators/papers/science/read/','/legislators/packet/','/safety/','/safety/science/','/safety/science/faq/spoilage/','/research/studies/sci-007/','/research/states/map/','/arkansas/','/arkansas/counties/','/arkansas/counties/white/','/arkansas/atlas/','/arkansas/atlas/rankings/','/arkansas/atlas/compare/','/arkansas/atlas/history/','/arkansas/atlas/distribution/','/economics/intelligence/','/economics/intelligence/evidence/threshold/','/economics/intelligence/evidence/budget/','/economics/intelligence/evidence/markets/','/economics/intelligence/scenarios/','/economics/intelligence/sensitivity/','/citizens/media/','/citizens/media/farms/'];
- for(const r of narrativeInventory.narratives)if(!routes.includes(r.route))routes.push(r.route);
+ for(const r of [...narrativeInventory.narratives,...analyticalInventory])if(!routes.includes(r.route))routes.push(r.route);
  for(const viewport of viewports){
   const context=await browser.newContext({viewport,deviceScaleFactor:1,bypassCSP:true});
-  const page=await context.newPage();
+  const page=await context.newPage();page.setDefaultTimeout(10000);page.setDefaultNavigationTimeout(15000);
   for(const route of routes){
    const errors=[];const onError=e=>errors.push(e.message);page.on('pageerror',onError);
    try{
@@ -49,7 +51,7 @@ try{
     const timing=await page.evaluate(()=>{const t=performance.getEntriesByType('navigation')[0];return {domContentLoadedMs:Math.round(t?.domContentLoadedEventEnd||0),transferBytes:t?.transferSize||0};});
     const layout=await page.evaluate(()=>({main:[...document.querySelectorAll('main')].map(e=>({height:Math.round(e.getBoundingClientRect().height),display:getComputedStyle(e).display,flex:getComputedStyle(e).flex})),children:[...document.querySelectorAll('main > *')].map(e=>({tag:e.tagName,cls:e.className,top:Math.round(e.getBoundingClientRect().top),height:Math.round(e.getBoundingClientRect().height),display:getComputedStyle(e).display,gridRows:getComputedStyle(e).gridTemplateRows})),largest:[...document.querySelectorAll('main *')].map(e=>({tag:e.tagName,cls:typeof e.className==='string'?e.className:'svg',height:Math.round(e.getBoundingClientRect().height),bottom:Math.round(e.getBoundingClientRect().bottom)})).sort((a,b)=>b.height-a.height).slice(0,6)}));
     const record={route,viewport,timing,layout,...geometry,horizontalOverflow:Math.max(0,geometry.documentWidth-viewport.width),verticalOverflow:Math.max(0,geometry.documentHeight-viewport.height),violations,errors};
-    report.pages.push(record);
+    report.pages.push(record);checkpoint(path.join(out,'checkpoint.json'),report,viewport.width+' '+route);
     if(!geometry.heading||errors.length||record.horizontalOverflow>2||violations.some(v=>v.impact==='critical'||v.impact==='serious'))report.critical.push({route,viewport,reason:'Missing heading, runtime error, horizontal overflow or serious automated accessibility finding',errors,overflow:record.horizontalOverflow});
     if(priorityRoutes.has(route)&&record.verticalOverflow>12)report.critical.push({route,viewport,reason:'Priority dashboard screen-fit regression',overflow:record.verticalOverflow});
     const categories=[];
@@ -57,7 +59,7 @@ try{
     if(violations.length)categories.push('automated_accessibility');
     if(geometry.images.some(i=>i.status!=='loaded'))categories.push('image_loading');
     if(categories.length)report.observations.push({route,viewport,categories,verticalOverflow:record.verticalOverflow,violations,images:geometry.images.filter(i=>i.status!=='loaded')});
-    if(record.verticalOverflow>12||['/research/','/safety/science/','/arkansas/','/research/states/map/','/citizens/media/','/economics/intelligence/scenarios/','/economics/intelligence/sensitivity/','/','/bill/','/bill/topics/standards/','/legislators/','/legislators/papers/legal/','/citizens/','/economics/calculator/','/search/'].includes(route))await page.screenshot({path:path.join(out,viewport.width+'x'+viewport.height+'-'+(route==='/'?'home':route.replaceAll('/','-').replace(/^-|-$/g,''))+'.png'),timeout:10000});
+    if(record.horizontalOverflow>2||['/research/','/safety/science/','/arkansas/','/research/states/map/','/citizens/media/','/economics/intelligence/scenarios/','/economics/intelligence/sensitivity/','/','/bill/','/bill/topics/standards/','/legislators/','/legislators/papers/legal/','/citizens/','/economics/calculator/','/search/'].includes(route))await page.screenshot({path:path.join(out,viewport.width+'x'+viewport.height+'-'+(route==='/'?'home':route.replaceAll('/','-').replace(/^-|-$/g,''))+'.png'),timeout:10000});
    }catch(e){report.critical.push({route,viewport,reason:e.message});}
    finally{page.off('pageerror',onError);}
   }
@@ -65,7 +67,7 @@ try{
  }
  report.checks.push({name:'UE-077 all 42 narratives covered by full browser geometry and accessibility scan at four widths',pass:narrativeInventory.narratives.length===42&&narrativeInventory.narratives.every(n=>viewports.every(v=>report.pages.some(p=>p.route===n.route&&p.viewport.width===v.width&&p.viewport.height===v.height)))});
  report.checks.push({name:'UE-077 no unresolved mapped route mismatches',pass:narrativeInventory.missingMappedRoutes.length===0,details:narrativeInventory.missingMappedRoutes});
- const page=await browser.newPage({viewport:{width:1366,height:768}});
+ const page=await browser.newPage({viewport:{width:1366,height:768}});page.setDefaultTimeout(10000);page.setDefaultNavigationTimeout(15000);
  // UE-077.1: all legal-text regions must accept keyboard focus, and a scrollable draft must scroll with keys.
  for(const width of [1440,390,320]){
   await page.setViewportSize({width,height:width===1440?900:568});
@@ -313,6 +315,17 @@ try{
  report.checks.push({name:'UE-076.6 all prepared social resources directly reachable',pass:await page.locator('.resource-direct-library li a').count()===12});
  const subjectInventory=await (await page.request.get(origin+'/downloads/subject-narrative-inventory.json')).json();
  report.checks.push({name:'UE-076.6 reconciled 33 distinct authored subjects',pass:subjectInventory.subjects.length===33&&new Set(subjectInventory.subjects.map(s=>s.route)).size===33});
+ // UE-078.01: every analytical article readable, linked and scrollable across narrow and desktop widths.
+ for(const width of [1440,390,320]){
+  await page.setViewportSize({width,height:width===1440?900:844});
+  for(const entry of analyticalInventory){
+   const route=entry.route;await page.goto(origin+route);
+   const article=page.locator(entry.selector);
+   const metrics=await article.evaluate(el=>({words:el.innerText.trim().split(/\s+/).length,links:[...el.querySelectorAll('p a.reading-link')].map(a=>a.getAttribute('href')),visible:[...el.querySelectorAll('p')].every(p=>p.getBoundingClientRect().height>0),overflow:document.documentElement.scrollWidth>innerWidth+2}));
+   report.checks.push({name:'UE-078 analytical narrative '+route+' '+width,pass:metrics.words>=entry.minimumWords&&metrics.visible&&!metrics.overflow&&metrics.links.includes(entry.requiredLink)&&metrics.links.length===entry.links&&(entry.inventory==='implementation-analysis-inventory.json'||metrics.links.length>=7)});
+   if(width===1440)for(const href of new Set(metrics.links)){const response=await page.request.get(origin+href,{timeout:10000});report.checks.push({name:'UE-078 analytical contextual link '+route+' → '+href,pass:response.ok()});}
+  }
+ }
  // UE-070: every layer has substantive reading and contextual links.
  for(const viewport of [{width:1440,height:900},{width:390,height:844},{width:320,height:568}]){
   await page.setViewportSize(viewport);
@@ -690,7 +703,8 @@ try{
 }catch(e){report.critical.push({reason:'Browser or interaction test: '+e.message});}
 finally{
  if(browser)await browser.close();
- await new Promise(resolve=>server.close(resolve));
+ server.closeAllConnections();await new Promise(resolve=>server.close(resolve));
+ report.complete=true;
  fs.writeFileSync(path.join(out,'report.json'),JSON.stringify(report,null,2)+'\n');
  const categoryCounts={};for(const o of report.observations)for(const c of o.categories||[])categoryCounts[c]=(categoryCounts[c]||0)+1;
  const observationSummary=report.observations.map(({route,viewport,categories,verticalOverflow,violations,images})=>({route,viewport,categories,verticalOverflow,violations,images}));

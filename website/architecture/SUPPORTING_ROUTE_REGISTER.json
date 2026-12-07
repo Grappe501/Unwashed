@@ -1,0 +1,843 @@
+{
+  "baseline": "db69b61d9da598e2733977cd711f0c32e3885ada",
+  "deploy": "6b16f72d39e92d014373c756",
+  "workflowRun": 47889193306,
+  "mapped": 499,
+  "generated": 707,
+  "additional": 208,
+  "scope": "Supporting-route register, distinct from editorial depth work queue. Classifications based on audited route paths, not separate content appraisal.",
+  "routes": [
+    {
+      "route": "/research/states/northeast/",
+      "category": "regional state index"
+    },
+    {
+      "route": "/research/states/northeast/page-2/",
+      "category": "pagination alias"
+    },
+    {
+      "route": "/research/states/midwest/",
+      "category": "regional state index"
+    },
+    {
+      "route": "/research/states/midwest/page-2/",
+      "category": "pagination alias"
+    },
+    {
+      "route": "/research/states/south/",
+      "category": "regional state index"
+    },
+    {
+      "route": "/research/states/south/page-2/",
+      "category": "pagination alias"
+    },
+    {
+      "route": "/research/states/south/page-3/",
+      "category": "pagination alias"
+    },
+    {
+      "route": "/research/states/west/",
+      "category": "regional state index"
+    },
+    {
+      "route": "/research/states/west/page-2/",
+      "category": "pagination alias"
+    },
+    {
+      "route": "/research/states/west/page-3/",
+      "category": "pagination alias"
+    },
+    {
+      "route": "/research/studies/group/quality/",
+      "category": "research topic index"
+    },
+    {
+      "route": "/research/studies/group/quality/page-2/",
+      "category": "pagination alias"
+    },
+    {
+      "route": "/research/studies/group/quality/page-3/",
+      "category": "pagination alias"
+    },
+    {
+      "route": "/research/studies/group/counter/",
+      "category": "research topic index"
+    },
+    {
+      "route": "/research/studies/group/counter/page-2/",
+      "category": "pagination alias"
+    },
+    {
+      "route": "/research/studies/group/guidance/",
+      "category": "research topic index"
+    },
+    {
+      "route": "/research/claims/page-2/",
+      "category": "pagination alias"
+    },
+    {
+      "route": "/research/claims/page-3/",
+      "category": "pagination alias"
+    },
+    {
+      "route": "/legislators/papers/legal/page-2/",
+      "category": "pagination alias"
+    },
+    {
+      "route": "/legislators/papers/science/page-2/",
+      "category": "pagination alias"
+    },
+    {
+      "route": "/legislators/papers/economics/page-2/",
+      "category": "pagination alias"
+    },
+    {
+      "route": "/legislators/papers/precedents/page-2/",
+      "category": "pagination alias"
+    },
+    {
+      "route": "/legislators/papers/implementation/page-2/",
+      "category": "pagination alias"
+    },
+    {
+      "route": "/citizens/facts/1/",
+      "category": "individual fact record"
+    },
+    {
+      "route": "/citizens/facts/2/",
+      "category": "individual fact record"
+    },
+    {
+      "route": "/citizens/facts/3/",
+      "category": "individual fact record"
+    },
+    {
+      "route": "/citizens/facts/4/",
+      "category": "individual fact record"
+    },
+    {
+      "route": "/citizens/facts/5/",
+      "category": "individual fact record"
+    },
+    {
+      "route": "/citizens/share/page-2/",
+      "category": "pagination alias"
+    },
+    {
+      "route": "/citizens/share/page-3/",
+      "category": "pagination alias"
+    },
+    {
+      "route": "/citizens/share/page-4/",
+      "category": "pagination alias"
+    },
+    {
+      "route": "/citizens/writing/outline/",
+      "category": "writing outline"
+    },
+    {
+      "route": "/legislators/legal/state/group/scope/",
+      "category": "research topic index"
+    },
+    {
+      "route": "/legislators/legal/state/group/quality/",
+      "category": "research topic index"
+    },
+    {
+      "route": "/legislators/legal/state/group/handling/",
+      "category": "research topic index"
+    },
+    {
+      "route": "/legislators/legal/state/group/enforcement/",
+      "category": "research topic index"
+    },
+    {
+      "route": "/safety/science/topics/",
+      "category": "science topic index"
+    },
+    {
+      "route": "/safety/science/topics/anatomy/page-2/",
+      "category": "pagination alias"
+    },
+    {
+      "route": "/safety/science/topics/methods/page-2/",
+      "category": "pagination alias"
+    },
+    {
+      "route": "/safety/science/topics/methods/page-3/",
+      "category": "pagination alias"
+    },
+    {
+      "route": "/safety/science/topics/storage/page-2/",
+      "category": "pagination alias"
+    },
+    {
+      "route": "/safety/science/topics/risk/page-2/",
+      "category": "pagination alias"
+    },
+    {
+      "route": "/safety/science/topics/risk/page-3/",
+      "category": "pagination alias"
+    },
+    {
+      "route": "/safety/science/faq/",
+      "category": "technical question"
+    },
+    {
+      "route": "/safety/science/faq/page-2/",
+      "category": "pagination alias"
+    },
+    {
+      "route": "/safety/science/faq/bloom/",
+      "category": "technical question"
+    },
+    {
+      "route": "/safety/science/faq/washing/",
+      "category": "technical question"
+    },
+    {
+      "route": "/safety/science/faq/quality/",
+      "category": "technical question"
+    },
+    {
+      "route": "/safety/science/faq/spoilage/",
+      "category": "technical question"
+    },
+    {
+      "route": "/safety/science/faq/salmonella/",
+      "category": "technical question"
+    },
+    {
+      "route": "/safety/science/faq/temperature/",
+      "category": "technical question"
+    },
+    {
+      "route": "/safety/science/faq/backyard/",
+      "category": "technical question"
+    },
+    {
+      "route": "/safety/science/faq/commercial/",
+      "category": "technical question"
+    },
+    {
+      "route": "/safety/science/faq/international/",
+      "category": "technical question"
+    },
+    {
+      "route": "/safety/science/faq/research/",
+      "category": "technical question"
+    },
+    {
+      "route": "/safety/science/method/",
+      "category": "method record"
+    },
+    {
+      "route": "/arkansas/counties/page-2/",
+      "category": "pagination alias"
+    },
+    {
+      "route": "/arkansas/counties/page-3/",
+      "category": "pagination alias"
+    },
+    {
+      "route": "/arkansas/counties/page-4/",
+      "category": "pagination alias"
+    },
+    {
+      "route": "/arkansas/counties/page-5/",
+      "category": "pagination alias"
+    },
+    {
+      "route": "/arkansas/counties/page-6/",
+      "category": "pagination alias"
+    },
+    {
+      "route": "/arkansas/counties/page-7/",
+      "category": "pagination alias"
+    },
+    {
+      "route": "/arkansas/counties/page-8/",
+      "category": "pagination alias"
+    },
+    {
+      "route": "/arkansas/counties/page-9/",
+      "category": "pagination alias"
+    },
+    {
+      "route": "/arkansas/counties/page-10/",
+      "category": "pagination alias"
+    },
+    {
+      "route": "/arkansas/counties/page-11/",
+      "category": "pagination alias"
+    },
+    {
+      "route": "/arkansas/counties/page-12/",
+      "category": "pagination alias"
+    },
+    {
+      "route": "/arkansas/counties/page-13/",
+      "category": "pagination alias"
+    },
+    {
+      "route": "/arkansas/counties/page-14/",
+      "category": "pagination alias"
+    },
+    {
+      "route": "/arkansas/counties/page-15/",
+      "category": "pagination alias"
+    },
+    {
+      "route": "/economics/intelligence/evidence/",
+      "category": "evidence detail"
+    },
+    {
+      "route": "/economics/intelligence/fiscal/worklist/",
+      "category": "fiscal worklist"
+    },
+    {
+      "route": "/economics/intelligence/fiscal/method/",
+      "category": "method record"
+    },
+    {
+      "route": "/citizens/media/editorial/law/",
+      "category": "editorial source desk subdivision"
+    },
+    {
+      "route": "/citizens/media/editorial/science/",
+      "category": "editorial source desk subdivision"
+    },
+    {
+      "route": "/citizens/media/editorial/data/",
+      "category": "editorial source desk subdivision"
+    },
+    {
+      "route": "/citizens/media/editorial/comparison/",
+      "category": "editorial source desk subdivision"
+    },
+    {
+      "route": "/research/discovery/sources/unresolved/",
+      "category": "source reference"
+    },
+    {
+      "route": "/research/discovery/sources/prior_selected_appraisal/",
+      "category": "source reference"
+    },
+    {
+      "route": "/research/discovery/sources/alternate_abstract_only/",
+      "category": "source reference"
+    },
+    {
+      "route": "/research/discovery/sources/identity_metadata_only/",
+      "category": "source reference"
+    },
+    {
+      "route": "/research/discovery/sources/identity_confirmed/",
+      "category": "source reference"
+    },
+    {
+      "route": "/research/discovery/sources/destination_mismatch/",
+      "category": "source reference"
+    },
+    {
+      "route": "/research/discovery/sources/access_block_destination/",
+      "category": "source reference"
+    },
+    {
+      "route": "/research/discovery/sources/scoped_content_rechecked/",
+      "category": "source reference"
+    },
+    {
+      "route": "/research/discovery/topics/law/page-2/",
+      "category": "pagination alias"
+    },
+    {
+      "route": "/research/discovery/topics/law/page-3/",
+      "category": "pagination alias"
+    },
+    {
+      "route": "/research/discovery/topics/science/page-2/",
+      "category": "pagination alias"
+    },
+    {
+      "route": "/research/discovery/topics/science/page-3/",
+      "category": "pagination alias"
+    },
+    {
+      "route": "/research/discovery/topics/science/page-4/",
+      "category": "pagination alias"
+    },
+    {
+      "route": "/research/discovery/topics/storage/page-2/",
+      "category": "pagination alias"
+    },
+    {
+      "route": "/research/discovery/topics/storage/page-3/",
+      "category": "pagination alias"
+    },
+    {
+      "route": "/research/discovery/topics/storage/page-4/",
+      "category": "pagination alias"
+    },
+    {
+      "route": "/research/discovery/topics/farms/page-2/",
+      "category": "pagination alias"
+    },
+    {
+      "route": "/research/discovery/topics/farms/page-3/",
+      "category": "pagination alias"
+    },
+    {
+      "route": "/research/discovery/topics/farms/page-4/",
+      "category": "pagination alias"
+    },
+    {
+      "route": "/research/discovery/topics/precedents/page-2/",
+      "category": "pagination alias"
+    },
+    {
+      "route": "/research/discovery/topics/precedents/page-3/",
+      "category": "pagination alias"
+    },
+    {
+      "route": "/research/discovery/topics/precedents/page-4/",
+      "category": "pagination alias"
+    },
+    {
+      "route": "/research/discovery/topics/oversight/page-2/",
+      "category": "pagination alias"
+    },
+    {
+      "route": "/research/discovery/topics/oversight/page-3/",
+      "category": "pagination alias"
+    },
+    {
+      "route": "/research/discovery/topics/oversight/page-4/",
+      "category": "pagination alias"
+    },
+    {
+      "route": "/legislators/review/legal/page-2/",
+      "category": "pagination alias"
+    },
+    {
+      "route": "/legislators/review/legal/page-3/",
+      "category": "pagination alias"
+    },
+    {
+      "route": "/legislators/review/science/page-2/",
+      "category": "pagination alias"
+    },
+    {
+      "route": "/legislators/review/states/page-2/",
+      "category": "pagination alias"
+    },
+    {
+      "route": "/legislators/review/states/page-3/",
+      "category": "pagination alias"
+    },
+    {
+      "route": "/legislators/review/states/page-4/",
+      "category": "pagination alias"
+    },
+    {
+      "route": "/legislators/review/states/page-5/",
+      "category": "pagination alias"
+    },
+    {
+      "route": "/legislators/review/states/page-6/",
+      "category": "pagination alias"
+    },
+    {
+      "route": "/legislators/review/states/page-7/",
+      "category": "pagination alias"
+    },
+    {
+      "route": "/legislators/review/assignment/ar-201/",
+      "category": "review assignment record"
+    },
+    {
+      "route": "/legislators/review/assignment/ar-202/",
+      "category": "review assignment record"
+    },
+    {
+      "route": "/legislators/review/assignment/ar-203/",
+      "category": "review assignment record"
+    },
+    {
+      "route": "/legislators/review/assignment/ar-204/",
+      "category": "review assignment record"
+    },
+    {
+      "route": "/legislators/review/assignment/ar-205/",
+      "category": "review assignment record"
+    },
+    {
+      "route": "/legislators/review/assignment/ar-206/",
+      "category": "review assignment record"
+    },
+    {
+      "route": "/legislators/review/assignment/ar-207/",
+      "category": "review assignment record"
+    },
+    {
+      "route": "/legislators/review/assignment/ar-208/",
+      "category": "review assignment record"
+    },
+    {
+      "route": "/legislators/review/assignment/ar-209/",
+      "category": "review assignment record"
+    },
+    {
+      "route": "/legislators/review/assignment/ar-210/",
+      "category": "review assignment record"
+    },
+    {
+      "route": "/legislators/review/assignment/ar-211/",
+      "category": "review assignment record"
+    },
+    {
+      "route": "/legislators/review/assignment/ar-212/",
+      "category": "review assignment record"
+    },
+    {
+      "route": "/legislators/review/assignment/ar-213/",
+      "category": "review assignment record"
+    },
+    {
+      "route": "/legislators/review/assignment/ar-214/",
+      "category": "review assignment record"
+    },
+    {
+      "route": "/legislators/review/assignment/ar-215/",
+      "category": "review assignment record"
+    },
+    {
+      "route": "/legislators/review/assignment/ar-216/",
+      "category": "review assignment record"
+    },
+    {
+      "route": "/legislators/review/assignment/fed-115-50/",
+      "category": "review assignment record"
+    },
+    {
+      "route": "/legislators/review/assignment/fed-101-17/",
+      "category": "review assignment record"
+    },
+    {
+      "route": "/legislators/review/assignment/fed-118-1/",
+      "category": "review assignment record"
+    },
+    {
+      "route": "/legislators/review/assignment/fed-57-100/",
+      "category": "review assignment record"
+    },
+    {
+      "route": "/legislators/review/assignment/fed-590-50/",
+      "category": "review assignment record"
+    },
+    {
+      "route": "/legislators/review/assignment/ar-rule/",
+      "category": "review assignment record"
+    },
+    {
+      "route": "/legislators/review/assignment/cl-01/",
+      "category": "review assignment record"
+    },
+    {
+      "route": "/legislators/review/assignment/cl-02/",
+      "category": "review assignment record"
+    },
+    {
+      "route": "/legislators/review/assignment/cl-03/",
+      "category": "review assignment record"
+    },
+    {
+      "route": "/legislators/review/assignment/cl-04/",
+      "category": "review assignment record"
+    },
+    {
+      "route": "/legislators/review/assignment/cl-05/",
+      "category": "review assignment record"
+    },
+    {
+      "route": "/legislators/review/assignment/cl-07/",
+      "category": "review assignment record"
+    },
+    {
+      "route": "/legislators/review/assignment/cl-08/",
+      "category": "review assignment record"
+    },
+    {
+      "route": "/legislators/review/assignment/cl-09/",
+      "category": "review assignment record"
+    },
+    {
+      "route": "/legislators/review/assignment/cl-11/",
+      "category": "review assignment record"
+    },
+    {
+      "route": "/legislators/review/assignment/cl-12/",
+      "category": "review assignment record"
+    },
+    {
+      "route": "/legislators/review/assignment/cl-13/",
+      "category": "review assignment record"
+    },
+    {
+      "route": "/legislators/review/assignment/state-al/",
+      "category": "review assignment record"
+    },
+    {
+      "route": "/legislators/review/assignment/state-ak/",
+      "category": "review assignment record"
+    },
+    {
+      "route": "/legislators/review/assignment/state-az/",
+      "category": "review assignment record"
+    },
+    {
+      "route": "/legislators/review/assignment/state-ar/",
+      "category": "review assignment record"
+    },
+    {
+      "route": "/legislators/review/assignment/state-ca/",
+      "category": "review assignment record"
+    },
+    {
+      "route": "/legislators/review/assignment/state-co/",
+      "category": "review assignment record"
+    },
+    {
+      "route": "/legislators/review/assignment/state-ct/",
+      "category": "review assignment record"
+    },
+    {
+      "route": "/legislators/review/assignment/state-de/",
+      "category": "review assignment record"
+    },
+    {
+      "route": "/legislators/review/assignment/state-fl/",
+      "category": "review assignment record"
+    },
+    {
+      "route": "/legislators/review/assignment/state-ga/",
+      "category": "review assignment record"
+    },
+    {
+      "route": "/legislators/review/assignment/state-hi/",
+      "category": "review assignment record"
+    },
+    {
+      "route": "/legislators/review/assignment/state-id/",
+      "category": "review assignment record"
+    },
+    {
+      "route": "/legislators/review/assignment/state-il/",
+      "category": "review assignment record"
+    },
+    {
+      "route": "/legislators/review/assignment/state-in/",
+      "category": "review assignment record"
+    },
+    {
+      "route": "/legislators/review/assignment/state-ia/",
+      "category": "review assignment record"
+    },
+    {
+      "route": "/legislators/review/assignment/state-ks/",
+      "category": "review assignment record"
+    },
+    {
+      "route": "/legislators/review/assignment/state-ky/",
+      "category": "review assignment record"
+    },
+    {
+      "route": "/legislators/review/assignment/state-la/",
+      "category": "review assignment record"
+    },
+    {
+      "route": "/legislators/review/assignment/state-me/",
+      "category": "review assignment record"
+    },
+    {
+      "route": "/legislators/review/assignment/state-md/",
+      "category": "review assignment record"
+    },
+    {
+      "route": "/legislators/review/assignment/state-ma/",
+      "category": "review assignment record"
+    },
+    {
+      "route": "/legislators/review/assignment/state-mi/",
+      "category": "review assignment record"
+    },
+    {
+      "route": "/legislators/review/assignment/state-mn/",
+      "category": "review assignment record"
+    },
+    {
+      "route": "/legislators/review/assignment/state-ms/",
+      "category": "review assignment record"
+    },
+    {
+      "route": "/legislators/review/assignment/state-mo/",
+      "category": "review assignment record"
+    },
+    {
+      "route": "/legislators/review/assignment/state-mt/",
+      "category": "review assignment record"
+    },
+    {
+      "route": "/legislators/review/assignment/state-ne/",
+      "category": "review assignment record"
+    },
+    {
+      "route": "/legislators/review/assignment/state-nv/",
+      "category": "review assignment record"
+    },
+    {
+      "route": "/legislators/review/assignment/state-nh/",
+      "category": "review assignment record"
+    },
+    {
+      "route": "/legislators/review/assignment/state-nj/",
+      "category": "review assignment record"
+    },
+    {
+      "route": "/legislators/review/assignment/state-nm/",
+      "category": "review assignment record"
+    },
+    {
+      "route": "/legislators/review/assignment/state-ny/",
+      "category": "review assignment record"
+    },
+    {
+      "route": "/legislators/review/assignment/state-nc/",
+      "category": "review assignment record"
+    },
+    {
+      "route": "/legislators/review/assignment/state-nd/",
+      "category": "review assignment record"
+    },
+    {
+      "route": "/legislators/review/assignment/state-oh/",
+      "category": "review assignment record"
+    },
+    {
+      "route": "/legislators/review/assignment/state-ok/",
+      "category": "review assignment record"
+    },
+    {
+      "route": "/legislators/review/assignment/state-or/",
+      "category": "review assignment record"
+    },
+    {
+      "route": "/legislators/review/assignment/state-pa/",
+      "category": "review assignment record"
+    },
+    {
+      "route": "/legislators/review/assignment/state-ri/",
+      "category": "review assignment record"
+    },
+    {
+      "route": "/legislators/review/assignment/state-sc/",
+      "category": "review assignment record"
+    },
+    {
+      "route": "/legislators/review/assignment/state-sd/",
+      "category": "review assignment record"
+    },
+    {
+      "route": "/legislators/review/assignment/state-tn/",
+      "category": "review assignment record"
+    },
+    {
+      "route": "/legislators/review/assignment/state-tx/",
+      "category": "review assignment record"
+    },
+    {
+      "route": "/legislators/review/assignment/state-ut/",
+      "category": "review assignment record"
+    },
+    {
+      "route": "/legislators/review/assignment/state-vt/",
+      "category": "review assignment record"
+    },
+    {
+      "route": "/legislators/review/assignment/state-va/",
+      "category": "review assignment record"
+    },
+    {
+      "route": "/legislators/review/assignment/state-wa/",
+      "category": "review assignment record"
+    },
+    {
+      "route": "/legislators/review/assignment/state-wv/",
+      "category": "review assignment record"
+    },
+    {
+      "route": "/legislators/review/assignment/state-wi/",
+      "category": "review assignment record"
+    },
+    {
+      "route": "/legislators/review/assignment/state-wy/",
+      "category": "review assignment record"
+    },
+    {
+      "route": "/legislators/review/assignment/cl-10/",
+      "category": "review assignment record"
+    },
+    {
+      "route": "/legislators/review/assignment/producer-costs/",
+      "category": "review assignment record"
+    },
+    {
+      "route": "/legislators/review/assignment/fiscal/",
+      "category": "review assignment record"
+    },
+    {
+      "route": "/legislators/review/assignment/model/",
+      "category": "review assignment record"
+    },
+    {
+      "route": "/legislators/review/assignment/county-history/",
+      "category": "review assignment record"
+    },
+    {
+      "route": "/legislators/review/assignment/county-geometry/",
+      "category": "review assignment record"
+    },
+    {
+      "route": "/legislators/review/assignment/safeguards/",
+      "category": "review assignment record"
+    },
+    {
+      "route": "/legislators/review/assignment/rulemaking/",
+      "category": "review assignment record"
+    },
+    {
+      "route": "/legislators/review/assignment/paper-legal/",
+      "category": "review assignment record"
+    },
+    {
+      "route": "/legislators/review/assignment/paper-science/",
+      "category": "review assignment record"
+    },
+    {
+      "route": "/legislators/review/assignment/paper-economics/",
+      "category": "review assignment record"
+    },
+    {
+      "route": "/legislators/review/assignment/paper-precedents/",
+      "category": "review assignment record"
+    },
+    {
+      "route": "/legislators/review/assignment/paper-implementation/",
+      "category": "review assignment record"
+    },
+    {
+      "route": "/legislators/review/assignment/publication-quality/",
+      "category": "review assignment record"
+    }
+  ]
+}
