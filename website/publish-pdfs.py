@@ -31,7 +31,7 @@ styles={
  "heading":ParagraphStyle("heading",fontName="Times-Bold",fontSize=16,leading=20,textColor=GREEN,spaceBefore=12,spaceAfter=5,keepWithNext=True),
  "body":ParagraphStyle("body",fontName="Times-Roman",fontSize=11.5,leading=15.5,textColor=INK,spaceAfter=8,allowWidows=0,allowOrphans=0),
  "refs":ParagraphStyle("refs",fontName="Helvetica",fontSize=9,leading=12,textColor=MUTED,spaceAfter=8),
- "source":ParagraphStyle("source",fontName="Helvetica",fontSize=9,leading=12,textColor=INK,spaceAfter=6,splitLongWords=True),
+ "source":ParagraphStyle("source",fontName="Helvetica",fontSize=9,leading=11.5,textColor=INK,spaceAfter=5,splitLongWords=True),
  "toc":ParagraphStyle("toc",fontName="Helvetica",fontSize=12,leading=17,textColor=INK,spaceAfter=12),
 }
 def p(text,style="body"):
@@ -71,8 +71,8 @@ def paper_story(paper,data):
         result.append(p(heading,"heading"))
         result.extend(p(t) for t in re.split(r"\n\n+",body) if t.strip())
         result.append(rich("Sources: "+", ".join(url_markup(paper["sources"][n-1][1],f"[{n}]") for n in refs),"refs"))
-    result.append(p("Source register","heading"))
-    result.extend(source_entry(label,url,i) for i,(label,url) in enumerate(paper["sources"],1))
+    result.extend([PageBreak(),p("SOURCE REGISTER  /  "+paper["id"].upper(),"kicker"),p(paper["title"],"title"),p("Source register","heading")])
+    result.extend(KeepTogether([source_entry(label,url,i)]) for i,(label,url) in enumerate(paper["sources"],1))
     return result
 def build_pdf(dest,title,story,asof,subject):
     doc=SimpleDocTemplate(str(dest),pagesize=letter,rightMargin=48,leftMargin=48,topMargin=60,bottomMargin=55,
@@ -109,11 +109,14 @@ def main():
     fact=[p("PUBLIC FACTUAL REFERENCE  /  EDITION "+EDITION,"kicker"),p(lines[0][2:],"title")]
     for line in lines[1:]:
         if not line.strip():continue
-        if line.startswith("## "):fact.append(p(line[3:],"heading"))
+        if line.startswith("## "):
+            if line=="## Egg quality is not egg safety":
+                fact.extend([PageBreak(),p("PUBLIC FACTUAL REFERENCE  /  CONTINUED","kicker")])
+            fact.append(p(line[3:],"heading"))
         elif line.startswith("- ["):
             match=re.fullmatch(r"- \[(.+)\]\((https://.+)\)",line)
             if not match:raise ValueError("Unrecognized fact-sheet citation: "+line)
-            fact.append(source_entry(*match.groups()))
+            fact.append(KeepTogether([source_entry(*match.groups())]))
         elif line.startswith("**Limitations:** "):
             fact.append(rich("<b>Limitations:</b> "+escape(line[len("**Limitations:** "):]),"body"))
         else:fact.append(p(line,"body"))
