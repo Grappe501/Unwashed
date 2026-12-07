@@ -507,7 +507,7 @@
         ],
         [
           "Market context and scale",
-          "The 2022 census records 1,436 farms with $8.537 million in direct-to-consumer food sales and 513 farms with $43.712 million in sales to local retailers, institutions and food hubs. The figures span qualifying food products and the farm populations may overlap. They indicate that local channels exist, but do not measure the volume or price of unwashed eggs.\n\nThe 2025 USDA annual production estimate is approximately 4.005 billion eggs including table and hatching eggs. That large aggregate is not a suitable denominator for direct household sales or proof of potential demand. The 2017 small-flock count was 3,879 compared with 4,092 in 2022, about 5.5% growth. This is a historical inventory comparison, not a forecast.",
+          "The 2022 census records 1,436 farms with $8.537 million in direct-to-consumer food sales and 513 farms with $43.712 million in sales to local retailers, institutions and food hubs. The figures span qualifying food products and the farm populations may overlap. They indicate that local channels exist, but do not measure the volume or price of unwashed eggs.\n\nThe 2025 USDA annual production estimate is approximately 4.005 billion eggs including table and hatching eggs. That large aggregate is not a suitable denominator for direct household sales or proof of potential demand. The 2017 small-flock count was 3,879 compared with 4,092 in 2022, about 5.5% growth. This is a historical inventory comparison, not a forecast.\n\nFrom the 2017 and 2022 census snapshots, direct consumer food sales declined about 7.4% in nominal dollars, while sales to local retailers, institutions and food hubs increased about 91.4%. These are all-food categories, not an egg-price series or a measure of demand for the proposed product. Inflation, changes in reported farm composition and overlap between channels limit interpretation.",
           [
             1,
             2,
@@ -517,11 +517,12 @@
         ],
         [
           "Incremental cost structure",
-          "An evaluation should compare the actual marginal expenses of each lawful production method, not the total cost of a flock. Potential avoidable costs include washing time, supplies, water and energy. Equipment already purchased is a sunk cost unless the proposed change avoids future replacement or operation. Additional costs may include more careful sorting, nest management, discarded eggs, labels and records. Existing refrigeration costs should not be counted as savings because the proposed route retains the cold chain.\n\nThe out-of-state Extension example reports $3.37 per dozen excluding labor over its illustrative budget. That value is not an Arkansas estimate. Separate cash expenses from unpaid owner time: valuing an hour of time may describe a useful economic opportunity, but it does not mean that money leaves or enters a farm account.",
+          "An evaluation should compare the actual marginal expenses of each lawful production method, not the total cost of a flock. Potential avoidable costs include washing time, supplies, water and energy. Equipment already purchased is a sunk cost unless the proposed change avoids future replacement or operation. Additional costs may include more careful sorting, nest management, discarded eggs, labels and records. Existing refrigeration costs should not be counted as savings because the proposed route retains the cold chain.\n\nThe out-of-state Extension example reports $3.37 per dozen excluding labor over its illustrative budget. That value is not an Arkansas estimate. Separate cash expenses from unpaid owner time: valuing an hour of time may describe a useful economic opportunity, but it does not mean that money leaves or enters a farm account.\n\nMissouri Extension's September 2025 mobile laying-hen planning budget illustrates how scale and capital affect total costs. The published models for 60 and 600 hens report costs of $11.50 and $5.69 per dozen, including labor, with combined cleaning and grading of 1.5 and 4 hours per week, respectively. Both assume $4.70 per dozen; both show negative income over total cost. These figures are planning estimates, not observed Arkansas data or measured marginal savings. The cleaning and grading task combines activities that may still be necessary under the proposal. Table 4's small-model labor-hour entry does not reconcile with the weekly total and annual labor cost; the narrative laying-rate arithmetic also differs from its stated annual rate. Use the published comparison cautiously and do not impute a washing-only cost from it.",
           [
             4,
             5,
-            6
+            6,
+            10
           ]
         ],
         [
@@ -548,7 +549,7 @@
         ],
         [
           "Inventory denominators and historical comparison",
-          "The 2022 census counts 4,525 Arkansas farms with layers, versus 4,249 in 2017. The three smallest published inventory bands contain 4,092 farms in 2022 and 3,879 in 2017. The difference is 213 farms, approximately 5.5% of the earlier count. These are census snapshots, not matched farms or a measured rate of new entry. Changes in reported inventories, farm composition and census coverage may contribute. The three bands contain 93,745 layers in 2022, less than one percent of the statewide layer inventory.\n\nThe eight farms in the 400–3,199 band are not individually classified by the proposed fewer-than-700 threshold. Neither the published band nor its combined inventory identifies how many qualify. In addition, the draft uses hens across production locations, while the census reports farms with layers. Eligibility also requires own production and a qualifying sales channel. A small-flock census count is consequently not a count of qualifying businesses, sellers, households or supporters.\n\nThe direct consumer food-sales measure covers all products: approximately $8.537 million among 1,436 reporting farms in 2022, compared with $9.215 million among 1,509 in 2017. The separate local retail, institutional and hub channel includes different transactions and may overlap in farm count. The annual egg production report includes hatching eggs as well as table eggs. None of these denominators can be treated as a direct estimate of the market for unwashed shell eggs.",
+          "The 2022 census counts 4,525 Arkansas farms with layers, versus 4,249 in 2017. The three smallest published inventory bands contain 4,092 farms in 2022 and 3,879 in 2017. The difference is 213 farms, approximately 5.5% of the earlier count. These are census snapshots, not matched farms or a measured rate of new entry. Changes in reported inventories, farm composition and census coverage may contribute. The three bands contain 93,745 layers in 2022, less than one percent of the statewide layer inventory.\n\nThe eight farms in the 400–3,199 band are not individually classified by the proposed fewer-than-700 threshold. Neither the published band nor its combined inventory identifies how many qualify. In addition, the draft uses hens across production locations, while the census reports farms with layers. Eligibility also requires own production and a qualifying sales channel. A small-flock census count is consequently not a count of qualifying businesses, sellers, households or supporters.\n\nThe direct consumer food-sales measure covers all products: approximately $8.537 million among 1,436 reporting farms in 2022, compared with $9.215 million among 1,509 in 2017. The separate local retail, institutional and hub channel includes different transactions and may overlap in farm count. The annual egg production report includes hatching eggs as well as table eggs. None of these denominators can be treated as a direct estimate of the market for unwashed shell eggs.\n\nThe mixed census band contains eight farms and 6,800 layers. If all eight had fewer than 700 layers, their maximum combined inventory would be 5,592. Therefore at least one has 700 or more; zero through seven could be below 700 under the published band limits and total. The feasible statewide count of census farms with fewer than 700 layers is thus 4,092–4,099. This is a mathematical bound, not a count of eligible sellers, and the underlying census table was previously transcribed rather than newly reopened during this pass.",
           [
             1,
             2,
@@ -613,6 +614,10 @@
         [
           "UE-018 economic measurement protocol",
           "https://github.com/Grappe501/Unwashed/blob/7c6422ace0ca28c167e4a20d396d1fbef558d372/research/UE-018_ECONOMIC_MEASUREMENT.md"
+        ],
+        [
+          "EC-05 · Missouri Extension G741, September 2025, Tables 1–4",
+          "https://extension.missouri.edu/publications/g741"
         ]
       ],
       "related": [
@@ -623,9 +628,13 @@
         [
           "/arkansas/flocks/",
           "Census data"
+        ],
+        [
+          "/economics/intelligence/evidence/",
+          "Economic evidence and limits"
         ]
       ],
-      "version": "0.6",
+      "version": "0.7",
       "reviewStatus": "Expanded research synthesis; independent review outstanding"
     },
     {

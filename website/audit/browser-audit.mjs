@@ -154,7 +154,7 @@ try{
  await page.goto(origin+'/arkansas/');
  report.checks.push({name:'Agriculture dashboard shows reconciled counts and three flock bands',pass:(await page.locator('.intel-strip').innerText()).includes('4,092')&&(await page.locator('.intel-strip').innerText()).includes('4,525')&&await page.locator('.intel-bar').count()===3});
  await page.goto(origin+'/research/');
- report.checks.push({name:'Research dashboard metrics match current evidence inventory',pass:(await page.locator('.intel-strip').innerText()).includes('23')&&(await page.locator('.intel-strip').innerText()).includes('13')});
+ report.checks.push({name:'Research dashboard metrics match current evidence inventory',pass:(await page.locator('.intel-strip').innerText()).includes('24')&&(await page.locator('.intel-strip').innerText()).includes('13')});
  await page.goto(origin+'/bill/status/method/');
  report.checks.push({name:'Filing methodology remains accessible',pass:(await page.locator('main').innerText()).includes('Title-level screening')});
  await page.goto(origin+'/economics/intelligence/scenarios/');
@@ -320,6 +320,12 @@ try{
  report.checks.push({name:'Extended quality study records first-trial failure and limits',pass:(await page.locator('main').innerText()).includes('equipment failure')&&(await page.locator('main').innerText()).includes('not food-safety tests')});
  await page.goto(origin+'/research/studies/sci-024/');
  report.checks.push({name:'New 2026 quality study distinguishes temperature experiments from safety and washing',pass:(await page.locator('main').innerText()).includes('1,500')&&(await page.locator('main').innerText()).includes('no controlled washed-versus-unwashed comparison')&&(await page.locator('main').innerText()).includes('not storage advice')});
+ await page.goto(origin+'/economics/intelligence/evidence/threshold/');
+ report.checks.push({name:'Inventory threshold bound distinguishes farm counts from eligible sellers',pass:(await page.locator('main').innerText()).includes('4,092–4,099')&&(await page.locator('main').innerText()).includes('5,592')&&(await page.locator('main').innerText()).includes('No eligible seller count')});
+ await page.goto(origin+'/economics/intelligence/evidence/budget/');
+ report.checks.push({name:'Regional budget preserves illustrative scope and combined cleaning grading limitation',pass:(await page.locator('main').innerText()).includes('$11.50')&&(await page.locator('main').innerText()).includes('$5.69')&&(await page.locator('main').innerText()).includes('not measured Arkansas costs')&&(await page.locator('main').innerText()).includes('washing-only marginal time')});
+ await page.goto(origin+'/economics/intelligence/evidence/markets/');
+ report.checks.push({name:'Historical nominal markets retain non-egg scope',pass:(await page.locator('main').innerText()).includes('-7.4%')&&(await page.locator('main').innerText()).includes('91.4%')&&(await page.locator('main').innerText()).includes('not inflation-adjusted or egg-specific')});
  await page.close();
 }catch(e){report.critical.push({reason:'Browser or interaction test: '+e.message});}
 finally{

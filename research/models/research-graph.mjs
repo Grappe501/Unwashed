@@ -24,6 +24,9 @@ export function createResearchGraph(){
  ['DATA-distribution','Flock-size distribution','/arkansas/atlas/distribution/','USDA 2022','Farm counts and layer counts are distinct'],
  ['MODEL-economics','Economic scenario calculator','/economics/calculator/','Illustrative model','Not measured profit or statewide impact'],
  ['MODEL-scenarios','Economic scenarios','/economics/intelligence/scenarios/','Illustrative model','Adverse and favorable assumptions'],
+ ['DATA-threshold','Census inventory threshold bounds','/economics/intelligence/evidence/threshold/','Derived from USDA 2022 aggregates','Anonymous inventory range, not eligible sellers'],
+ ['DATA-markets','Historical direct food sales','/economics/intelligence/evidence/markets/','USDA 2017 and 2022','Nominal all-food sales, not egg demand'],
+ ['MODEL-budget','Regional mobile laying hen budget','/economics/intelligence/evidence/budget/','Missouri Extension illustrative budget','Combined cleaning and grading, not marginal washing costs'],
  ['STATUS-draft','Legislative status','/bill/status/','Dated title-level screening','No official bill number or confirmed sponsor'],
  ['REVIEW','Independent review questions','/legislators/review/','Outstanding','Counsel and specialist review required']
  ])node(id,id.startsWith('DATA')?'dataset':id.startsWith('MODEL')?'model':'review',title,route,status,summary);
@@ -37,7 +40,7 @@ export function createResearchGraph(){
  {id:'law',title:'Eligibility and legal scope',question:'What would change, and which sales are excluded?',records:['BILL-eligibility','BILL-definitions','BILL-limits','AR-203','AR-202','AR-RULE','FED-118-1','PAPER-legal','STATUS-draft']},
  {id:'science',title:'Washing, cuticle and microbial risk',question:'What does the scientific record establish and what remains uncertain?',records:['CL-01','CL-02','CL-05','CL-06','CL-09','CL-11','CL-13','BILL-safety','PAPER-science','REVIEW']},
  {id:'storage',title:'Refrigeration and shelf life',question:'How do storage quality, spoilage and safety differ?',records:['CL-03','CL-04','CL-07','CL-12','SCI-012','BILL-refrigeration','AR-210','FED-115-50','FED-590-50','PAPER-science']},
- {id:'farms',title:'Arkansas farms and economics',question:'What do farm inventories and illustrative scenarios measure?',records:['DATA-atlas','DATA-history','DATA-distribution','MODEL-economics','MODEL-scenarios','CL-10','BILL-eligibility','PAPER-economics']},
+ {id:'farms',title:'Arkansas farms and economics',question:'What do farm inventories and illustrative scenarios measure?',records:['DATA-atlas','DATA-history','DATA-distribution','MODEL-economics','MODEL-scenarios','DATA-threshold','DATA-markets','MODEL-budget','CL-10','BILL-eligibility','PAPER-economics']},
  {id:'precedents',title:'Regulatory pathways and precedents',question:'Which specific sales pathways have been examined?',records:['STATE-AZ','STATE-AR','STATE-WI','STATE-WA','STATE-MN','STATE-OR','STATE-PA','STATE-TN','CL-08','PAPER-precedents','BILL-limits']},
  {id:'oversight',title:'Implementation and safeguards',question:'What controls and independent decisions remain?',records:['BILL-packaging','BILL-records','BILL-grading','BILL-rules','BILL-implementation','BILL-effective-date','AR-209','AR-214','FED-101-17','PAPER-implementation','REVIEW']}
  ];

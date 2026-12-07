@@ -20,3 +20,29 @@ export function batchCost({dozens,minutes,waterGallons,waterPerGallon,energyKwh,
  const water=waterGallons*waterPerGallon,energy=energyKwh*energyPerKwh,equipment=annualAvoidableEquipment/annualBatches;
  return {cashPerDozen:(water+energy+supplies+equipment)/dozens,minutesPerDozen:minutes/dozens,water,energy,supplies,equipment};
 }
+
+// Exact feasible number below a cutoff in a published inventory band, given its total.
+// This is integer arithmetic on anonymous aggregates; no individual farm inference.
+export function thresholdBandBounds({farms,layers,min,max},cutoff){
+ if(![farms,layers,min,max,cutoff].every(Number.isSafeInteger)||farms<0||min<0||max<min||cutoff<=min||cutoff>max||layers<farms*min||layers>farms*max||farms>1000000||!Number.isSafeInteger(farms*max))throw new RangeError('Invalid inventory band');
+ const feasible=[];
+ for(let k=0;k<=farms;k++){
+  const lower=k*min+(farms-k)*cutoff;
+  const upper=k*(cutoff-1)+(farms-k)*max;
+  if(layers>=lower&&layers<=upper)feasible.push(k);
+ }
+ if(!feasible.length)throw new RangeError('Inconsistent inventory totals');
+ return {minimum:feasible[0],maximum:feasible.at(-1),feasible};
+}
+export function inventoryThresholdBounds(inventory,cutoff){
+ if(!Number.isSafeInteger(cutoff)||cutoff<1)throw new RangeError('Invalid cutoff');
+ let minimum=0,maximum=0;
+ for(const b of inventory.bands){
+  if(b.max!==null&&b.max<cutoff){minimum+=b.farms;maximum+=b.farms;}
+  else if(b.min<cutoff){
+   const range=thresholdBandBounds(b,cutoff);
+   minimum+=range.minimum;maximum+=range.maximum;
+  }
+ }
+ return {minimum,maximum};
+}

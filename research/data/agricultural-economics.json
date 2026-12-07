@@ -25,6 +25,12 @@
       "url": "https://www.udel.edu/academics/colleges/canr/cooperative-extension/fact-sheets/backyard-layer-flock-economics/",
       "locator": "August 2026, example budget",
       "review": "HTML reviewed"
+    },
+    {
+      "id": "EC-05",
+      "url": "https://extension.missouri.edu/publications/g741",
+      "locator": "September 2025, Tables 1–4",
+      "review": "HTML reviewed 2026-12-06; planning assumptions, not observed costs"
     }
   ],
   "inventory": {
@@ -138,5 +144,44 @@
     "400–3199 bin straddles 700 threshold.",
     "Backyard operations below census farm definition may be omitted.",
     "No measured demand, incremental sales, statewide impact or washing labor savings."
-  ]
+  ],
+  "mobileEnterpriseBudget": {
+    "source": "EC-05",
+    "published": "2025-09",
+    "scope": "Missouri Extension pasture/mobile-house planning scenarios, not Arkansas observed costs, prices, profits or incremental washing savings.",
+    "assumedEggPricePerDozen": 4.7,
+    "assumedHourlyLaborValue": 19.5,
+    "reported": [
+      {
+        "hens": 60,
+        "annualDozens": 937,
+        "totalCostPerDozen": 11.5,
+        "laborCostPerDozen": 6.49,
+        "cleaningGradingHoursWeekly": 1.5,
+        "totalHoursWeekly": 6,
+        "facilityInvestment": 6072,
+        "washerInvestment": 400,
+        "annualWasherCost": 62,
+        "incomeOverTotalCost": -6160.07
+      },
+      {
+        "hens": 600,
+        "annualDozens": 9372,
+        "totalCostPerDozen": 5.69,
+        "laborCostPerDozen": 1.57,
+        "cleaningGradingHoursWeekly": 4,
+        "totalHoursWeekly": 14.5,
+        "facilityInvestment": 90048,
+        "washerInvestment": 9000,
+        "annualWasherCost": 810,
+        "incomeOverTotalCost": -7167.47
+      }
+    ],
+    "limitations": [
+      "Cleaning and grading are combined tasks; a washing-only marginal time effect cannot be recovered.",
+      "600-hen washer investment includes candling; not necessarily avoidable.",
+      "Source Table 4 displays 31.20 labor hours for the small case, whereas Table 2 and annual labor cost imply 312; unresolved transcription or source inconsistency. Narrative 37 weeks × 5.25 eggs also differs from stated 187 eggs per hen. Retain published budget results, do not silently reconcile assumptions.",
+      "No premium or change in price attributable to washing status is measured. Neither enterprise budget establishes actual farm profits."
+    ]
+  }
 }
