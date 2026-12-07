@@ -313,6 +313,17 @@ try{
  report.checks.push({name:'UE-076.6 all prepared social resources directly reachable',pass:await page.locator('.resource-direct-library li a').count()===12});
  const subjectInventory=await (await page.request.get(origin+'/downloads/subject-narrative-inventory.json')).json();
  report.checks.push({name:'UE-076.6 reconciled 33 distinct authored subjects',pass:subjectInventory.subjects.length===33&&new Set(subjectInventory.subjects.map(s=>s.route)).size===33});
+ // UE-078.01: every analytical article readable, linked and scrollable across narrow and desktop widths.
+ for(const width of [1440,390,320]){
+  await page.setViewportSize({width,height:width===1440?900:844});
+  for(const id of ['eligibility','definitions','limits'])for(const suffix of ['','comparison/']){
+   const route='/bill/'+id+'/'+suffix;await page.goto(origin+route);
+   const article=page.locator(suffix?'.comparison-reading':'.provision-reading');
+   const metrics=await article.evaluate(el=>({words:el.innerText.trim().split(/\s+/).length,links:[...el.querySelectorAll('p a.reading-link')].map(a=>a.getAttribute('href')),visible:[...el.querySelectorAll('p')].every(p=>p.getBoundingClientRect().height>0),overflow:document.documentElement.scrollWidth>innerWidth+2}));
+   report.checks.push({name:'UE-078.01 analytical narrative '+route+' '+width,pass:metrics.words>=500&&metrics.visible&&!metrics.overflow&&metrics.links.includes('/bill/'+id+'/text/')&&metrics.links.length>=7});
+   if(width===1440)for(const href of new Set(metrics.links)){const response=await page.request.get(origin+href);report.checks.push({name:'UE-078.01 contextual link '+route+' → '+href,pass:response.ok()});}
+  }
+ }
  // UE-070: every layer has substantive reading and contextual links.
  for(const viewport of [{width:1440,height:900},{width:390,height:844},{width:320,height:568}]){
   await page.setViewportSize(viewport);
