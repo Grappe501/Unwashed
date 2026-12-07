@@ -1,0 +1,39 @@
+name: Capture licensed photo assets
+on:
+  push:
+    branches: [dev/citizen-website]
+    paths: ['.github/workflows/capture-photos.yml']
+permissions:
+  contents: read
+jobs:
+  capture:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Capture public JPEG thumbnails
+        run: |
+          node --input-type=module <<'NODE'
+          import fs from 'node:fs';
+          import crypto from 'node:crypto';
+          const {assets}=JSON.parse(fs.readFileSync('website/photo-assets.json','utf8'));
+          fs.mkdirSync('photo-capture',{recursive:true});
+          for(const p of assets){
+            const res=await fetch(p.url,{headers:{'User-Agent':'ArkansasUnwashedEggs/1.0 (educational website, photo credit retained)'},signal:AbortSignal.timeout(20000)});
+            if(!res.ok)throw Error(p.id+' HTTP '+res.status);
+            const b=Buffer.from(await res.arrayBuffer());
+            if(b.length>2000000||b[0]!==255||b[1]!==216||b.at(-2)!==255||b.at(-1)!==217)throw Error('Invalid JPEG '+p.id);
+            fs.writeFileSync('photo-capture/'+p.id+'.jpg',b);
+            const encoded=b.toString('base64'), hash=crypto.createHash('sha256').update(b).digest('hex');
+            console.log('PHOTO_META '+p.id+' '+b.length+' '+hash+' '+Math.ceil(encoded.length/3000));
+            for(let i=0;i<encoded.length;i+=3000)console.log('PHOTO_PART '+p.id+' '+(i/3000)+' '+encoded.slice(i,i+3000));
+          }
+          NODE
+      - uses: actions/upload-artifact@v4
+        with:
+          name: licensed-photo-capture
+          path: photo-capture/
+          retention-days: 14
