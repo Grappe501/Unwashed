@@ -1,0 +1,98 @@
+name: UE-064 read-only production acceptance
+on:
+  push:
+    branches: [audit/ue-064-production-verification]
+    paths: ['.github/workflows/ue-064-production-audit.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  production-acceptance:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm install --no-save --no-package-lock playwright@1.51.1
+      - run: npx playwright install --with-deps chromium
+      - name: Verify production alias and immutable deployment
+        shell: bash
+        run: |
+          mkdir -p audit-output
+          cat > ue064-audit.mjs <<'NODE'
+          import fs from 'node:fs';
+          import {createHash} from 'node:crypto';
+          import {chromium} from 'playwright';
+          const sha='f312d0c0d99c6914a82ad2d32b81a62c2eeb1032';
+          const accepted=JSON.parse(fs.readFileSync('website/audit/UE-060_CANDIDATE.json','utf8'));
+          const origins=['https://unwashed-eggs.netlify.app','https://6b16d2fa6043fb7ea900301c--unwashed-eggs.netlify.app'];
+          const routes=['/','/research/','/safety/science/','/legislators/','/citizens/','/search/?q=refrigeration','/economics/calculator/','/research/discovery/explore/?record=CL-06','/economics/intelligence/evidence/budget/','/legislators/legal/findings/repackaging/','/safety/appraisal/washing/','/research/discovery/sources/','/economics/intelligence/evidence/production-value/','/citizens/share/post-1/'];
+          const retired=['/citizens/support/','/citizens/support/thanks/','/citizens/privacy/','/legislators/review/assignment/privacy/'];
+          const requiredCsp={"default-src":["'self'"],"script-src":["'self'"],"connect-src":["'self'"],"font-src":["'self'"],"object-src":["'none'"],"base-uri":["'none'"],"frame-ancestors":["'none'"],"form-action":["'none'"],"img-src":["'self'","data:","blob:"],"style-src":["'self'","'unsafe-inline'"]};
+          const report={revision:sha,acceptedRevision:accepted.revision,checks:[],scope:'Read-only HTTP and Chromium production smoke; not expert approval or human accessibility certification.'};
+          const check=(origin,name,pass,detail)=>report.checks.push({origin,name,pass:Boolean(pass),detail});
+          const browser=await chromium.launch({headless:true});
+          try {
+            for(const origin of origins){
+              const context=await browser.newContext({viewport:{width:390,height:844},reducedMotion:'reduce'});
+              try {
+                const manifestRes=await context.request.get(origin+'/route-manifest.json',{maxRedirects:0,timeout:15000});
+                const manifest=await manifestRes.json();
+                check(origin,'Exact manifest revision and route count',manifestRes.ok()&&manifest.revision===sha&&manifest.routes.length===696,{revision:manifest.revision,count:manifest.routes.length});
+                const pubRes=await context.request.get(origin+'/downloads/publication-manifest.json',{maxRedirects:0,timeout:15000});
+                const pub=await pubRes.json();
+                check(origin,'Edition and exact accepted publication manifest',pubRes.ok()&&pub.edition==='1.6'&&pub.documents.length===7&&accepted.publication.documents.every(d=>pub.documents.some(x=>x.file===d.file&&x.sha256===d.sha256&&x.bytes===d.bytes)),{edition:pub.edition,count:pub.documents.length});
+                for(const d of accepted.publication.documents){
+                  const response=await context.request.get(origin+'/downloads/'+d.file,{maxRedirects:0,timeout:15000});
+                  const bytes=await response.body(),hash=createHash('sha256').update(bytes).digest('hex');
+                  check(origin,'Accepted PDF bytes '+d.file,response.ok()&&response.headers()['content-type']?.includes('application/pdf')&&bytes.subarray(0,5).toString()==='%PDF-'&&hash===d.sha256&&bytes.length===d.bytes,{sha256:hash,bytes:bytes.length,expected:d.sha256});
+                }
+                const external=[],nonRead=[],errors=[];
+                for(const route of routes){
+                  const page=await context.newPage();
+                  page.on('request',r=>{if(!r.url().startsWith(origin+'/')&&!/^(data:|blob:)/.test(r.url()))external.push({route,url:r.url()});if(!['GET','HEAD'].includes(r.method()))nonRead.push({route,method:r.method()});});
+                  page.on('pageerror',e=>errors.push({route,error:e.message}));
+                  page.on('requestfailed',r=>errors.push({route,error:r.failure()?.errorText,url:r.url()}));
+                  page.on('console',m=>{if(m.type()==='error'&&/content security policy|refused to (?:load|connect|execute)/i.test(m.text()))errors.push({route,error:m.text()});});
+                  try {
+                    const response=await page.goto(origin+route,{waitUntil:'load',timeout:30000});
+                    const h=response.headers();
+                    const csp=Object.fromEntries((h['content-security-policy']||'').split(';').map(x=>x.trim().split(/\s+/)).filter(x=>x[0]).map(([k,...v])=>[k,v.sort()]));
+                    check(origin,'Security headers '+route,response.ok()&&new URL(response.url()).origin===origin&&h['x-content-type-options']==='nosniff'&&h['x-frame-options']==='DENY'&&h['referrer-policy']==='strict-origin-when-cross-origin'&&/noindex/i.test(h['x-robots-tag']||'')&&/nofollow/i.test(h['x-robots-tag']||'')&&['camera','microphone','geolocation','payment'].every(k=>h['permissions-policy']?.includes(k+'=()'))&&Object.entries(requiredCsp).every(([k,v])=>JSON.stringify(csp[k])===JSON.stringify(v.slice().sort())),{status:response.status(),robots:h['x-robots-tag'],csp:h['content-security-policy']});
+                    if(route.startsWith('/search/'))await page.locator('#search-results li').first().waitFor({timeout:10000});
+                    if(route==='/economics/calculator/')await page.locator('#results strong').first().waitFor({timeout:10000});
+                    if(route.startsWith('/research/discovery/explore/'))await page.locator('#discovery-related li').first().waitFor({timeout:10000});
+                    const m=await page.evaluate(()=>({heading:document.querySelector('h1')?.textContent||null,overflow:Math.max(0,document.documentElement.scrollWidth-innerWidth),robots:document.querySelector('meta[name="robots"]')?.content||''}));
+                    check(origin,'Rendered route '+route,!!m.heading&&m.overflow<=2&&/noindex/i.test(m.robots)&&/nofollow/i.test(m.robots),m);
+                    if(route==='/citizens/share/post-1/'){
+                      const share=page.locator('.share-post'),copy=page.locator('.copy-post');
+                      check(origin,'External sharing disabled and copy-only mode',await share.count()===1&&await share.isDisabled()&&await share.getAttribute('data-published')==='false'&&await copy.getAttribute('data-published')==='false'&&/copy text only/i.test(await copy.innerText()),{shareDisabled:await share.isDisabled()});
+                    }
+                  }catch(e){check(origin,'Route execution '+route,false,String(e));}finally{await page.close();}
+                }
+                for(const route of retired){
+                  const r=await context.request.get(origin+route,{maxRedirects:0,timeout:15000});
+                  check(origin,'Retired intake route '+route,r.status()===404,r.status());
+                }
+                check(origin,'No external or non-read requests',external.length===0&&nonRead.length===0,{external,nonRead});
+                check(origin,'No runtime, request or security errors',errors.length===0,errors);
+              }catch(e){check(origin,'Audit execution',false,String(e));}finally{await context.close();}
+            }
+          }finally{
+            await browser.close();
+            report.passed=report.checks.length===88&&report.checks.every(x=>x.pass);
+            report.total=report.checks.length;report.passedCount=report.checks.filter(x=>x.pass).length;
+            fs.writeFileSync('audit-output/ue064-production-audit.json',JSON.stringify(report,null,2));
+            console.log(JSON.stringify(report,null,2));
+            if(!report.passed)process.exitCode=1;
+          }
+          NODE
+          node ue064-audit.mjs
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: ue064-production-audit
+          path: audit-output/ue064-production-audit.json
+          if-no-files-found: warn
