@@ -1,0 +1,142 @@
+{
+  "schemaVersion": "1.0.0",
+  "asOf": "2026-12-06",
+  "sources": [
+    {
+      "id": "EC-01",
+      "url": "https://www.nass.usda.gov/sites/default/files/publications/agcensus/2022/Full_Report/Volume_1,_Chapter_1_State_Level/Arkansas/st05_1_030_031.pdf",
+      "locator": "Table 30, printed p23",
+      "review": "visually verified"
+    },
+    {
+      "id": "EC-02",
+      "url": "https://www.nass.usda.gov/sites/default/files/publications/agcensus/2022/Full_Report/Volume_1,_Chapter_1_State_Level/Arkansas/st05_1_002_002.pdf",
+      "locator": "Table 2, printed p6",
+      "review": "visually verified"
+    },
+    {
+      "id": "EC-03",
+      "url": "https://www.nass.usda.gov/Publications/Todays_Reports/reports/ckegan26.pdf",
+      "locator": "February 17 2026 report, printed p6",
+      "review": "visually verified"
+    },
+    {
+      "id": "EC-04",
+      "url": "https://www.udel.edu/academics/colleges/canr/cooperative-extension/fact-sheets/backyard-layer-flock-economics/",
+      "locator": "August 2026, example budget",
+      "review": "HTML reviewed"
+    }
+  ],
+  "inventory": {
+    "source": "EC-01",
+    "year2022": {
+      "farms": 4525,
+      "layers": 14421929,
+      "bands": [
+        {
+          "min": 1,
+          "max": 49,
+          "farms": 3734,
+          "layers": 61403
+        },
+        {
+          "min": 50,
+          "max": 99,
+          "farms": 265,
+          "layers": 16820
+        },
+        {
+          "min": 100,
+          "max": 399,
+          "farms": 93,
+          "layers": 15522
+        },
+        {
+          "min": 400,
+          "max": 3199,
+          "farms": 8,
+          "layers": 6800
+        },
+        {
+          "min": 3200,
+          "max": 9999,
+          "farms": 31,
+          "layers": 239833
+        },
+        {
+          "min": 10000,
+          "max": 19999,
+          "farms": 135,
+          "layers": 2061320
+        },
+        {
+          "min": 20000,
+          "max": 49999,
+          "farms": 232,
+          "layers": 6912429
+        },
+        {
+          "min": 50000,
+          "max": 99999,
+          "farms": 23,
+          "layers": 1355344
+        },
+        {
+          "min": 100000,
+          "max": null,
+          "farms": 4,
+          "layers": 3752458
+        }
+      ]
+    },
+    "year2017": {
+      "farms": 4249,
+      "layers": 12285533,
+      "smallBandFarms": [
+        3463,
+        326,
+        90
+      ]
+    }
+  },
+  "directFoodSales": {
+    "source": "EC-02",
+    "year2022": {
+      "consumerFarms": 1436,
+      "consumerSalesUSD": 8537000,
+      "localRetailInstitutionHubFarms": 513,
+      "localRetailInstitutionHubSalesUSD": 43712000
+    },
+    "year2017": {
+      "consumerFarms": 1509,
+      "consumerSalesUSD": 9215000,
+      "localRetailInstitutionHubFarms": 250,
+      "localRetailInstitutionHubSalesUSD": 22835000
+    },
+    "scope": "All qualifying food products, not egg-specific. Farm counts across channels may overlap."
+  },
+  "annualProduction": {
+    "source": "EC-03",
+    "year2025": {
+      "averageLayers": 15728000,
+      "eggsPerLayer": 255,
+      "totalEggs": 4004800000
+    },
+    "scope": "Total eggs including hatching and table eggs; not small-farm demand."
+  },
+  "extensionExample": {
+    "source": "EC-04",
+    "hens": 10,
+    "years": 3,
+    "reportedCostPerDozenExcludingLabor": 3.37,
+    "reportedExpenses": 1759,
+    "reportedDozens": 522,
+    "scope": "Illustrative out-of-state budget; not Arkansas market data. Extension recommends cleaning and sanitation."
+  },
+  "limitations": [
+    "Census counts inventory, not shell egg sellers or legal eligibility.",
+    "400–3199 bin straddles 700 threshold.",
+    "Backyard operations below census farm definition may be omitted.",
+    "No measured demand, incremental sales, statewide impact or washing labor savings."
+  ]
+}
