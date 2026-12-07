@@ -1,5 +1,6 @@
 // Read-only smoke test for an immutable Netlify preview; no production requests or writes.
 import fs from 'node:fs';
+import {createHash} from 'node:crypto';
 import {chromium} from 'playwright';
 const origin=String(process.env.LIVE_AUDIT_URL||'').replace(/\/$/,'');
 const revision=process.env.LIVE_AUDIT_REVISION||'';
@@ -16,6 +17,25 @@ try{
  const manifestResponse=await context.request.get(origin+'/route-manifest.json',{maxRedirects:0,timeout:15000});
  const manifest=await manifestResponse.json();
  check('Revision binding',manifestResponse.ok()&&(baseline?manifest.routes.length===668:manifest.revision===revision),{actualRevision:manifest.revision||null,routes:manifest.routes.length});
+ // Exact CI reference for the frozen candidate; other revisions only verify their own manifest.
+ const candidate=JSON.parse(fs.readFileSync('website/audit/UE-047_CANDIDATE.json','utf8'));
+ const expectedFiles=['research-paper-legal.pdf','research-paper-science.pdf','research-paper-economics.pdf','research-paper-precedents.pdf','research-paper-implementation.pdf','legislative-research-packet.pdf','public-fact-sheet.pdf'];
+ const pr=await context.request.get(origin+'/downloads/publication-manifest.json',{maxRedirects:0,timeout:15000});
+ if(!pr.ok())throw Error('Publication manifest HTTP '+pr.status());
+ const pm=await pr.json();
+ const files=Array.isArray(pm.documents)?pm.documents:[];
+ check('Publication manifest inventory',files.length===expectedFiles.length&&new Set(files.map(d=>d.file)).size===expectedFiles.length&&expectedFiles.every(f=>files.some(d=>d.file===f)),{edition:pm.edition,files:files.map(d=>d.file)});
+ report.publicationComparison=revision===candidate.revision?'CI manifest plus live byte checks':'Live manifest and byte checks only; separate CI comparison required';
+ if(revision===candidate.revision){
+  check('Candidate publication edition',pm.edition===candidate.publication.edition,pm.edition);
+  check('Candidate publication manifest matches CI',files.length===expectedFiles.length&&candidate.publication.documents.every(d=>files.some(f=>f.file===d.file&&f.sha256===d.sha256&&f.bytes===d.bytes)),{ciArtifact:candidate.publication.artifactId});
+ }
+ for(const file of expectedFiles){
+  const d=files.find(x=>x.file===file);
+  const res=await context.request.get(origin+'/downloads/'+file,{maxRedirects:0,timeout:15000});
+  const bytes=await res.body(),hash=createHash('sha256').update(bytes).digest('hex');
+  check('Deployed PDF '+file,res.ok()&&res.headers()['content-type']?.toLowerCase().includes('application/pdf')&&bytes.subarray(0,5).toString()==='%PDF-'&&d?.sha256===hash&&d?.bytes===bytes.length,{status:res.status(),bytes:bytes.length,sha256:hash});
+ }
  const routes=['/','/research/','/safety/science/','/legislators/','/citizens/','/search/?q=refrigeration','/economics/calculator/','/research/discovery/explore/?record=CL-06','/economics/intelligence/evidence/budget/'];
  const policy={"default-src":["'self'"],"script-src":["'self'"],"connect-src":["'self'"],"font-src":["'self'"],"object-src":["'none'"],"base-uri":["'none'"],"frame-ancestors":["'none'"],"form-action":["'none'"],"img-src":["'self'","data:","blob:"],"style-src":["'self'","'unsafe-inline'"]};
  for(const route of routes){

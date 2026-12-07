@@ -28,8 +28,8 @@ jobs:
       - run: npx playwright install --with-deps chromium
       - run: node website/audit/live-preview-audit.mjs
         env:
-          LIVE_AUDIT_URL: ${{ github.event_name == 'workflow_dispatch' && inputs.preview_url || 'https://6b1647626dd0c0860977571d--unwashed-eggs.netlify.app' }}
-          LIVE_AUDIT_REVISION: ${{ github.event_name == 'workflow_dispatch' && inputs.revision || '939cce9d8dec1f18769a1085057e3b0d0eca1566' }}
+          LIVE_AUDIT_URL: ${{ github.event_name == 'workflow_dispatch' && inputs.preview_url || 'https://6b16483d4def8474f14af3cd--unwashed-eggs.netlify.app' }}
+          LIVE_AUDIT_REVISION: ${{ github.event_name == 'workflow_dispatch' && inputs.revision || '392e6fd1d16e241f1471faa510fcad20f83b1b78' }}
           LIVE_AUDIT_BASELINE: 'false'
       - uses: actions/upload-artifact@v4
         if: always()
