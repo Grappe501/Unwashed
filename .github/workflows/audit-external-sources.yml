@@ -12,6 +12,10 @@ on:
       - 'research/data/agricultural-economics.json'
       - 'website/public-resources.json'
       - 'website/economics-center.mjs'
+      - 'website/media-center.mjs'
+      - 'website/public-resources.mjs'
+      - 'website/publish-pdfs.py'
+      - 'website/build.mjs'
       - 'website/photo-assets.json'
       - '.github/workflows/audit-external-sources.yml'
   workflow_dispatch:

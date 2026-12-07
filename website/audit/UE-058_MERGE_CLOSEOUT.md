@@ -9,3 +9,6 @@ Owner direction 2026-12-07: close issues, then merge main. No new research expan
 - Exact source audit and Netlify deploy ready; obtain exact publication artifact and inspect rendered output; verify new seven PDF hashes on immutable deploy, not mutable alias.
 - Record actual source-review limitations and legal/safety/accessibility status. No research result, specialist approval, human accessibility acceptance, branch protection or staging exercise manufactured. Owner must decide whether public discussion-draft release with documented outstanding independent reviews is acceptable; engineering success is not specialist endorsement. Existing eight governance gates remain outstanding.
 - Verify current main/PR head, mergeability and PR checks; explicitly identify intended production effect and rollback target. Do not merge while checks fail or unresolved release decision remains. No registration, external-sharing activation, indexing changes or production mutation in this pass.
+
+## Source audit coverage correction
+Original UE-058 push did not trigger external transport because media-center and publication renderer paths were omitted. Include these and the build entrypoint in workflow paths; the follow-up commit triggers exact transport and application evidence. No source URLs intentionally changed.
