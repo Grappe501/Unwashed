@@ -106,7 +106,7 @@ export const legislativeSubjectStories={
     [
       "What the filing check actually establishes",
       "The project’s December 6, 2026 filing snapshot reports a manual review of displayed titles on the official 2027 House and Senate bill listings. No matching title was identified in the pages reviewed. That is a limited observation: it was not a full-text search, it does not rule out a differently titled proposal, and it is not continuously updated. No official legislative events for this draft are recorded in the project.",
-      "The dated result below should be interpreted as a snapshot, not as proof that no related bill could exist at another time. Use the official House and Senate filing links in the filing-method record to check more recent listings. A later official bill would need to be matched to its actual language, number, sponsor and status before the project could describe it as this proposal."
+      "The dated result below should be interpreted as a snapshot, not as proof that no related bill could exist at another time. Use the official House and Senate filing links in the [filing-method record](/bill/status/method/) to check more recent listings. A later official bill would need to be matched to its actual language, number, sponsor and status before the project could describe it as this proposal."
     ],
     [
       "Drafting, filing and enactment are different milestones",
