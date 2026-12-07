@@ -1,0 +1,408 @@
+{
+  "baseline": "5e192575ff3bcb72a2240bb0075e83d432fb5ea6",
+  "auditedSourceRevision": "94cfc2e0af668fa0ea4e94ae1b6f6df8dd1ed3a4",
+  "scope": "Simulated ten-disciplinary-review lenses, not independent human reviewers. Source inspection, exact prior build and deployment metadata, selected external source checks; no direct screenshot inspection or completed browser certification.",
+  "rows": [
+    {
+      "route": "/",
+      "level": 30000,
+      "sections": 5,
+      "words": 516,
+      "grade": 4.9,
+      "links": 9
+    },
+    {
+      "route": "/overview/",
+      "level": 30000,
+      "sections": 6,
+      "words": 539,
+      "grade": 4.9,
+      "links": 9
+    },
+    {
+      "route": "/bill/",
+      "level": 15000,
+      "sections": 5,
+      "words": 607,
+      "grade": 10.3,
+      "links": 10
+    },
+    {
+      "route": "/research/",
+      "level": 15000,
+      "sections": 5,
+      "words": 457,
+      "grade": 12.2,
+      "links": 7
+    },
+    {
+      "route": "/safety/",
+      "level": 15000,
+      "sections": 5,
+      "words": 497,
+      "grade": 11.1,
+      "links": 6
+    },
+    {
+      "route": "/economics/",
+      "level": 15000,
+      "sections": 5,
+      "words": 478,
+      "grade": 8.9,
+      "links": 6
+    },
+    {
+      "route": "/arkansas/",
+      "level": 15000,
+      "sections": 5,
+      "words": 480,
+      "grade": 10,
+      "links": 6
+    },
+    {
+      "route": "/legislators/",
+      "level": 15000,
+      "sections": 5,
+      "words": 499,
+      "grade": 12.6,
+      "links": 8
+    },
+    {
+      "route": "/citizens/",
+      "level": 15000,
+      "sections": 5,
+      "words": 478,
+      "grade": 9.4,
+      "links": 9
+    },
+    {
+      "route": "/bill/topics/access/",
+      "level": 5000,
+      "sections": 5,
+      "words": 464,
+      "grade": 12.5,
+      "links": 10
+    },
+    {
+      "route": "/bill/topics/standards/",
+      "level": 5000,
+      "sections": 5,
+      "words": 495,
+      "grade": 12.6,
+      "links": 10
+    },
+    {
+      "route": "/bill/topics/implementation/",
+      "level": 5000,
+      "sections": 5,
+      "words": 463,
+      "grade": 13,
+      "links": 9
+    },
+    {
+      "route": "/bill/options/",
+      "level": 5000,
+      "sections": 5,
+      "words": 436,
+      "grade": 13,
+      "links": 8
+    },
+    {
+      "route": "/bill/status/",
+      "level": 5000,
+      "sections": 4,
+      "words": 422,
+      "grade": 11,
+      "links": 5
+    },
+    {
+      "route": "/legislators/legal/",
+      "level": 5000,
+      "sections": 5,
+      "words": 432,
+      "grade": 14.1,
+      "links": 13
+    },
+    {
+      "route": "/bill/history/",
+      "level": 5000,
+      "sections": 5,
+      "words": 462,
+      "grade": 12.1,
+      "links": 11
+    },
+    {
+      "route": "/safety/bloom/",
+      "level": 5000,
+      "sections": 5,
+      "words": 423,
+      "grade": 11.8,
+      "links": 9
+    },
+    {
+      "route": "/safety/storage/",
+      "level": 5000,
+      "sections": 5,
+      "words": 404,
+      "grade": 12.6,
+      "links": 8
+    },
+    {
+      "route": "/safety/handling/",
+      "level": 5000,
+      "sections": 5,
+      "words": 421,
+      "grade": 12,
+      "links": 8
+    },
+    {
+      "route": "/safety/science/",
+      "level": 5000,
+      "sections": 5,
+      "words": 383,
+      "grade": 14.2,
+      "links": 10
+    },
+    {
+      "route": "/research/studies/",
+      "level": 5000,
+      "sections": 5,
+      "words": 370,
+      "grade": 13.8,
+      "links": 10
+    },
+    {
+      "route": "/safety/appraisal/",
+      "level": 5000,
+      "sections": 5,
+      "words": 413,
+      "grade": 14.1,
+      "links": 11
+    },
+    {
+      "route": "/research/claims/",
+      "level": 5000,
+      "sections": 5,
+      "words": 419,
+      "grade": 12.9,
+      "links": 13
+    },
+    {
+      "route": "/research/states/",
+      "level": 5000,
+      "sections": 5,
+      "words": 470,
+      "grade": 13.1,
+      "links": 11
+    },
+    {
+      "route": "/research/legal/",
+      "level": 5000,
+      "sections": 5,
+      "words": 442,
+      "grade": 14.1,
+      "links": 12
+    },
+    {
+      "route": "/research/discovery/",
+      "level": 5000,
+      "sections": 5,
+      "words": 426,
+      "grade": 13.8,
+      "links": 12
+    },
+    {
+      "route": "/legislators/review/",
+      "level": 5000,
+      "sections": 5,
+      "words": 435,
+      "grade": 13.9,
+      "links": 11
+    },
+    {
+      "route": "/economics/hand-washing/",
+      "level": 5000,
+      "sections": 5,
+      "words": 502,
+      "grade": 10.4,
+      "links": 6
+    },
+    {
+      "route": "/economics/costs/",
+      "level": 5000,
+      "sections": 5,
+      "words": 432,
+      "grade": 11.8,
+      "links": 8
+    },
+    {
+      "route": "/economics/demand/",
+      "level": 5000,
+      "sections": 5,
+      "words": 441,
+      "grade": 12.8,
+      "links": 8
+    },
+    {
+      "route": "/economics/intelligence/",
+      "level": 5000,
+      "sections": 5,
+      "words": 418,
+      "grade": 12.2,
+      "links": 10
+    },
+    {
+      "route": "/arkansas/flocks/",
+      "level": 5000,
+      "sections": 5,
+      "words": 423,
+      "grade": 10.6,
+      "links": 7
+    },
+    {
+      "route": "/arkansas/markets/",
+      "level": 5000,
+      "sections": 5,
+      "words": 433,
+      "grade": 12.1,
+      "links": 7
+    },
+    {
+      "route": "/arkansas/production/",
+      "level": 5000,
+      "sections": 5,
+      "words": 398,
+      "grade": 12.6,
+      "links": 6
+    },
+    {
+      "route": "/arkansas/atlas/",
+      "level": 5000,
+      "sections": 5,
+      "words": 410,
+      "grade": 12,
+      "links": 8
+    },
+    {
+      "route": "/arkansas/counties/",
+      "level": 5000,
+      "sections": 5,
+      "words": 396,
+      "grade": 11.6,
+      "links": 9
+    },
+    {
+      "route": "/legislators/papers/",
+      "level": 5000,
+      "sections": 5,
+      "words": 373,
+      "grade": 14,
+      "links": 8
+    },
+    {
+      "route": "/legislators/packet/",
+      "level": 5000,
+      "sections": 5,
+      "words": 385,
+      "grade": 12.9,
+      "links": 10
+    },
+    {
+      "route": "/citizens/learn/",
+      "level": 5000,
+      "sections": 5,
+      "words": 383,
+      "grade": 11.4,
+      "links": 10
+    },
+    {
+      "route": "/citizens/facts/",
+      "level": 5000,
+      "sections": 5,
+      "words": 376,
+      "grade": 12.1,
+      "links": 9
+    },
+    {
+      "route": "/citizens/participation/",
+      "level": 5000,
+      "sections": 5,
+      "words": 373,
+      "grade": 12.1,
+      "links": 9
+    },
+    {
+      "route": "/citizens/media/",
+      "level": 5000,
+      "sections": 5,
+      "words": 394,
+      "grade": 12.6,
+      "links": 10
+    }
+  ],
+  "missingSourceGraphLinks": [],
+  "counts": {
+    "articles": 42,
+    "words": 18468,
+    "links": 376,
+    "sections": 210
+  },
+  "gates": [
+    "Full browser/accessibility report and deployed visual inspection",
+    "Human readability assessment, especially technical summaries",
+    "Independent legal, food-safety and source review",
+    "Exact revision static validation, frozen publication hashes and security headers",
+    "Resolve graph route mismatches and classify remaining generated routes"
+  ],
+  "baselineEngineering": {
+    "run": 47886666304,
+    "static": "passed",
+    "browser": "in progress at last inspection",
+    "routes": 707,
+    "provisionAnchors": 11,
+    "deploy": "6b16f59aaa48e56f13cb681f",
+    "deployState": "ready"
+  },
+  "critics": [
+    [
+      "01 Editorial architecture",
+      "Source graph covers all 42 articles; 499 nodes / 797 edges. Added generated-route comparison and exact rendered-link assertions. Remaining non-graph routes need classification."
+    ],
+    [
+      "02 Reading complexity",
+      "Heuristic estimated grade varies. Simplified selected introductions in four modules. Human review remains outstanding; no certification from readability formula."
+    ],
+    [
+      "03 Legislative fidelity",
+      "Canonical v0.1 unchanged. Retailer pathway and proposed direct household sales distinct; no sponsor, filing or enactment invented. Counsel review outstanding."
+    ],
+    [
+      "04 Food safety and science",
+      "Selected official FDA guidance and cuticle-study abstracts rechecked. Distinguish quality, viable pathogens and illness. Independent risk assessment remains outstanding."
+    ],
+    [
+      "05 Agricultural data and economics",
+      "USDA Table 30 extracted text confirms denominators; screenshot retrieval failed this pass. Prior county verification retained. Do not infer sellers, demographics or policy savings."
+    ],
+    [
+      "06 Visual design and photography",
+      "14 original-photo manifest records retained, with subject headers and meaningful charts. No new visual acceptance claimed without inspecting rendered screenshots."
+    ],
+    [
+      "07 Mobile experience",
+      "Prior narrow-home defect addressed in UE-076.5 code; expanded full geometry scan to all 42 narratives at four widths. Runtime confirmation pending."
+    ],
+    [
+      "08 Accessibility",
+      "Existing axe checks plus expanded route coverage; keyboard and screen-reader human tests remain open. Decorative image alt text is intentionally empty."
+    ],
+    [
+      "09 Navigation and direct access",
+      "Exact source links checked, complete paper and county directories retained. Fixed collection test to count unique paper URLs rather than repeated inline links."
+    ],
+    [
+      "10 Engineering and release",
+      "Baseline static passed and exact deploy ready. Prior browser audit incomplete/cancelled; corrected head not yet accepted. No merge, no data or PDF edits. Security and specialist gates remain."
+    ]
+  ]
+}
