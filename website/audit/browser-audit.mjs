@@ -41,7 +41,7 @@ try{
     const record={route,viewport,...geometry,horizontalOverflow:Math.max(0,geometry.documentWidth-viewport.width),verticalOverflow:Math.max(0,geometry.documentHeight-viewport.height),violations,errors};
     report.pages.push(record);
     if(!geometry.heading||errors.length||record.horizontalOverflow>2||violations.some(v=>v.impact==='critical'||v.impact==='serious'))report.critical.push({route,viewport,reason:'Missing heading, runtime error, horizontal overflow or serious automated accessibility finding',errors,overflow:record.horizontalOverflow});
-    if(route==='/'&&viewport.width>=390&&record.verticalOverflow>12)report.critical.push({route,viewport,reason:'Homepage screen-fit regression',overflow:record.verticalOverflow});
+    if(route==='/'&&record.verticalOverflow>12)report.critical.push({route,viewport,reason:'Homepage screen-fit regression',overflow:record.verticalOverflow});
     if(record.verticalOverflow>12||violations.length||geometry.images.some(i=>i.status!=='loaded'))report.observations.push({route,viewport,verticalOverflow:record.verticalOverflow,violations,images:geometry.images.filter(i=>i.status!=='loaded')});
     if(['/','/bill/','/bill/topics/standards/','/legislators/','/legislators/papers/legal/','/citizens/','/citizens/support/','/economics/calculator/','/search/'].includes(route))await page.screenshot({path:path.join(out,viewport.width+'x'+viewport.height+'-'+(route==='/'?'home':route.replaceAll('/','-').replace(/^-|-$/g,''))+'.png'),timeout:10000});
    }catch(e){report.critical.push({route,viewport,reason:e.message});}
@@ -66,12 +66,13 @@ try{
  await page.goto(origin+'/economics/calculator/');
  await page.waitForFunction(()=>document.querySelectorAll('#results strong').length===6);
  const initial=await page.locator('#results').innerText();
+ await page.locator('.calc-settings > summary').click();
  await page.locator('.calc-group summary').first().click();
  await page.locator('input[name=hens]').fill('200');
  await page.waitForFunction(before=>document.querySelector('#results').innerText!==before,initial);
  report.checks.push({name:'Calculator changes results after input',pass:true});
  await page.locator('button[type=reset]').click();
- await page.waitForFunction(before=>document.querySelector('#results').innerText===before,initial);
+ await page.waitForFunction(before=>document.querySelector('#results').innerText===before&&document.querySelector('input[name=hens]').value==='100',initial,{timeout:8000});
  report.checks.push({name:'Calculator reset restores original result',pass:true});
  await page.setViewportSize({width:390,height:844});
  await page.goto(origin+'/');
