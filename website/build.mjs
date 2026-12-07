@@ -469,7 +469,7 @@ const verifyDeepAnalyses=analyses=>Object.entries(analyses).map(([route,story])=
  }
  const provision=route.split('/')[2],s=data.sections.find(s=>s.id===provision);
  if(s){
- const start=law.indexOf(s.from),end=law.indexOf(s.to,start+s.from.length);
+ const start=law.indexOf(s.from),end=s.to==='## Alternative A'?law.length:law.indexOf(s.to,start+s.from.length);
  assert.ok(start>=0&&end>start);
  const exactPage=routes.get('/bill/'+provision+'/text/');
  assert.ok(exactPage.includes('>'+esc(law.slice(start,end).trim())+'</pre>'),'Exact provision changed '+provision);
