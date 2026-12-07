@@ -610,3 +610,9 @@ main.home:has(.home-reading){height:auto!important;max-height:none!important;ove
 .narrative-reading.source-reading ul{line-height:1.6;font-size:15px;overflow-wrap:anywhere}
 .legal-intro{margin-bottom:14px}
 @media(max-width:680px){.narrative-reading{margin:16px auto 22px;padding:0 4px}.narrative-reading h2{font-size:24px}.narrative-reading p{font-size:16px;line-height:1.65}.narrative-hub .hub-reading{margin:16px auto 22px}.home .home-reading{margin-top:18px}.home .narrative-audiences{grid-template-columns:1fr;gap:8px}.home .narrative-audiences .audience-card{min-height:70px}.home .narrative-evidence .home-evidence-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+/* UE-071 — original monochrome Capitol photo, preserve architectural composition. */
+.nav-photo-heading[data-header-photo="capitol"]{grid-template-columns:minmax(0,1fr) minmax(0,37%);background:#f7f2e5}
+.nav-photo-heading[data-header-photo="capitol"] .section-photo{aspect-ratio:16/9;align-self:center;min-height:0;height:auto;background:#e3e3df}
+.nav-photo-heading[data-header-photo="capitol"] .section-photo img{object-fit:contain;object-position:center}
+@media(max-width:680px){.nav-photo-heading[data-header-photo="capitol"]{grid-template-columns:minmax(0,1fr)}.nav-photo-heading[data-header-photo="capitol"] .section-photo{width:100%;aspect-ratio:16/9;max-height:none}.nav-photo-heading[data-header-photo="capitol"]>div:first-child{padding:12px}}
