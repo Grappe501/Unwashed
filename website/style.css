@@ -616,3 +616,20 @@ main.home:has(.home-reading){height:auto!important;max-height:none!important;ove
 .nav-photo-heading[data-header-photo="capitol"] .section-photo{aspect-ratio:16/9;align-self:center;min-height:0;height:auto;background:#e3e3df}
 .nav-photo-heading[data-header-photo="capitol"] .section-photo img{object-fit:contain;object-position:center}
 @media(max-width:680px){.nav-photo-heading[data-header-photo="capitol"]{grid-template-columns:minmax(0,1fr)}.nav-photo-heading[data-header-photo="capitol"] .section-photo{width:100%;aspect-ratio:16/9;max-height:none}.nav-photo-heading[data-header-photo="capitol"]>div:first-child{padding:12px}}
+
+/* UE-073 — a familiar legislative sheet, not a decorative photograph. */
+.bill-document-preview,.bill-document-collection{max-width:82ch;margin:22px auto;padding:16px;border:1px solid #c9c7bd;background:#f4f2eb;min-width:0}
+.bill-document-preview{display:grid;grid-template-columns:minmax(0,240px) minmax(0,1fr);align-items:start;gap:20px}
+.bill-document-preview h2,.bill-document-collection h2{font:700 clamp(22px,2.4vw,29px)/1.2 Georgia,serif;margin:7px 0 12px}
+.bill-document-copy p{font-size:15px;line-height:1.55;margin:0 0 12px}
+.bill-thumbnail{display:flex;flex-direction:column;align-items:center;gap:6px;margin:12px 0;min-width:0}
+.bill-sheet-image{display:block;max-width:100%;width:220px;text-decoration:none}
+.bill-sheet-image img{display:block;width:100%;height:auto;aspect-ratio:17/22;object-fit:contain;border:1px solid #a7a59c;background:white;box-shadow:0 2px 5px #00000012}
+.bill-thumbnail figcaption{font:600 12px/1.4 system-ui,sans-serif;color:#475349;text-align:center;max-width:100%;overflow-wrap:anywhere}
+.bill-document-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.bill-document-grid .bill-sheet-image{width:100%}
+.policy-option .bill-thumbnail{margin:8px 0 12px}
+.policy-option .bill-sheet-image{width:172px}
+.bill-sheet-list{margin:12px 0;font-size:14px;line-height:1.55}
+.bill-sheet-list summary{font-weight:650;cursor:pointer;padding:8px 0}
+@media(max-width:680px){.bill-document-preview{grid-template-columns:minmax(0,115px) minmax(0,1fr);gap:10px;padding:10px}.bill-document-preview h2{font-size:21px}.bill-document-copy p{font-size:14px}.bill-document-grid{gap:8px}.bill-document-collection{padding:10px}.bill-thumbnail figcaption{font-size:11px}.policy-option .bill-thumbnail{align-items:flex-start}.policy-option .bill-sheet-image{width:160px}}
