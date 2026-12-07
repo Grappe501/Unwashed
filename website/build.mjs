@@ -123,7 +123,7 @@ fs.copyFileSync('website/share.mjs',path.join(out,'share.mjs'));
 fs.copyFileSync('website/search.mjs',path.join(out,'search.mjs'));
 fs.copyFileSync('research/models/egg-economics.mjs',path.join(out,'egg-economics.mjs'));
 
-for(const [route,html] of routes) for(const [,href] of html.matchAll(/href="(\/[^"]*)"/g)){const target=href.split('#')[0];assert.ok(routes.has(target)||(target.startsWith('/downloads/')&&fs.existsSync(path.join(out,target.slice(1))))||['/style.css','/downloads/working-bill.md'].includes(target),route+' broken link '+href);}
+for(const [route,html] of routes) for(const [,href] of html.matchAll(/href="(\/[^"]*)"/g)){const target=href.split(/[?#]/)[0];assert.ok(routes.has(target)||(target.startsWith('/downloads/')&&fs.existsSync(path.join(out,target.slice(1))))||['/style.css','/downloads/working-bill.md'].includes(target),route+' broken link '+href);}
 for(const [route,html] of routes) for(const [,src] of html.matchAll(/\bsrc="(\/[^"?]*)"/g)){assert.ok(fs.existsSync(path.join(out,src.slice(1))),route+' missing local asset '+src);}
 assert.equal(new Set(searchRecords.map(r=>r.route)).size,searchRecords.length);
 assert.ok(searchRecords.every(r=>routes.has(r.route)));
