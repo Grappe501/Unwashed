@@ -277,7 +277,7 @@
       "title": "Hand-washing labor",
       "question": "How does washing time accumulate under explicit assumptions?",
       "kind": "narrative",
-      "editorialStatus": "written_owner_review_pending",
+      "editorialStatus": "owner_advanced_to_next_pass",
       "readabilityTarget": "Grades 11–12 editorial target"
     },
     {
@@ -287,7 +287,7 @@
       "title": "Production costs",
       "question": "Which costs could change and which remain?",
       "kind": "narrative",
-      "editorialStatus": "written_owner_review_pending",
+      "editorialStatus": "owner_advanced_to_next_pass",
       "readabilityTarget": "Grades 11–12 editorial target"
     },
     {
@@ -297,7 +297,7 @@
       "title": "Consumer demand",
       "question": "What must be measured before forecasting demand?",
       "kind": "narrative",
-      "editorialStatus": "written_owner_review_pending",
+      "editorialStatus": "owner_advanced_to_next_pass",
       "readabilityTarget": "Grades 11–12 editorial target"
     },
     {
@@ -307,7 +307,7 @@
       "title": "Economic research",
       "question": "How do measured data and hypothetical scenarios differ?",
       "kind": "narrative",
-      "editorialStatus": "written_owner_review_pending",
+      "editorialStatus": "owner_advanced_to_next_pass",
       "readabilityTarget": "Grades 11–12 editorial target"
     },
     {
@@ -317,7 +317,8 @@
       "title": "Small-flock inventory",
       "question": "What do the published size bands measure?",
       "kind": "narrative",
-      "editorialStatus": "review_required"
+      "editorialStatus": "written_owner_review_pending",
+      "readabilityTarget": "Grades 11–12 editorial target"
     },
     {
       "id": "markets",
@@ -326,7 +327,8 @@
       "title": "Local markets",
       "question": "What do all-product direct sales data establish?",
       "kind": "narrative",
-      "editorialStatus": "review_required"
+      "editorialStatus": "written_owner_review_pending",
+      "readabilityTarget": "Grades 11–12 editorial target"
     },
     {
       "id": "production",
@@ -335,7 +337,8 @@
       "title": "Egg production",
       "question": "How do statewide annual totals differ from small-farm production?",
       "kind": "narrative",
-      "editorialStatus": "review_required"
+      "editorialStatus": "written_owner_review_pending",
+      "readabilityTarget": "Grades 11–12 editorial target"
     },
     {
       "id": "atlas",
@@ -344,7 +347,8 @@
       "title": "Agricultural atlas",
       "question": "How do geographical and historical comparisons work?",
       "kind": "narrative",
-      "editorialStatus": "review_required"
+      "editorialStatus": "written_owner_review_pending",
+      "readabilityTarget": "Grades 11–12 editorial target"
     },
     {
       "id": "counties",
@@ -353,7 +357,8 @@
       "title": "County agricultural data",
       "question": "How should local inventories and withheld data be interpreted?",
       "kind": "narrative",
-      "editorialStatus": "review_required"
+      "editorialStatus": "written_owner_review_pending",
+      "readabilityTarget": "Grades 11–12 editorial target"
     },
     {
       "id": "legal",
@@ -4290,6 +4295,51 @@
       "question": "How can hypothetical preferences be examined without bias?",
       "kind": "source_record",
       "editorialStatus": "review_required"
+    },
+    {
+      "id": "county_method",
+      "level": 5,
+      "route": "/arkansas/counties/method/",
+      "title": "County data methodology",
+      "question": "How are county records transcribed and reconciled?",
+      "kind": "source_record",
+      "editorialStatus": "review_required"
+    },
+    {
+      "id": "atlas_distribution",
+      "level": 500,
+      "route": "/arkansas/atlas/distribution/",
+      "title": "Statewide flock-size distribution",
+      "question": "How do farm counts and layer inventory differ?",
+      "kind": "narrative",
+      "editorialStatus": "review_required"
+    },
+    {
+      "id": "atlas_history",
+      "level": 500,
+      "route": "/arkansas/atlas/history/",
+      "title": "Historical statewide inventory",
+      "question": "What changed between two census snapshots?",
+      "kind": "narrative",
+      "editorialStatus": "review_required"
+    },
+    {
+      "id": "atlas_rankings",
+      "level": null,
+      "route": "/arkansas/atlas/rankings/",
+      "title": "County inventory rankings",
+      "question": "How can readers sort and compare county inventories?",
+      "kind": "utility",
+      "editorialStatus": "review_required"
+    },
+    {
+      "id": "atlas_compare",
+      "level": null,
+      "route": "/arkansas/atlas/compare/",
+      "title": "County comparison",
+      "question": "How can readers compare two counties?",
+      "kind": "utility",
+      "editorialStatus": "review_required"
     }
   ],
   "edges": [
@@ -5824,21 +5874,9 @@
       "kind": "optional_contextual_link"
     },
     {
-      "from": "counties",
-      "to": "county_arkansas",
-      "phrase": "Arkansas County",
-      "kind": "optional_contextual_link"
-    },
-    {
       "from": "county_arkansas",
       "to": "county_arkansas_bands",
       "phrase": "underlying flock-size bands",
-      "kind": "optional_contextual_link"
-    },
-    {
-      "from": "counties",
-      "to": "county_ashley",
-      "phrase": "Ashley County",
       "kind": "optional_contextual_link"
     },
     {
@@ -5848,21 +5886,9 @@
       "kind": "optional_contextual_link"
     },
     {
-      "from": "counties",
-      "to": "county_baxter",
-      "phrase": "Baxter County",
-      "kind": "optional_contextual_link"
-    },
-    {
       "from": "county_baxter",
       "to": "county_baxter_bands",
       "phrase": "underlying flock-size bands",
-      "kind": "optional_contextual_link"
-    },
-    {
-      "from": "counties",
-      "to": "county_benton",
-      "phrase": "Benton County",
       "kind": "optional_contextual_link"
     },
     {
@@ -5872,21 +5898,9 @@
       "kind": "optional_contextual_link"
     },
     {
-      "from": "counties",
-      "to": "county_boone",
-      "phrase": "Boone County",
-      "kind": "optional_contextual_link"
-    },
-    {
       "from": "county_boone",
       "to": "county_boone_bands",
       "phrase": "underlying flock-size bands",
-      "kind": "optional_contextual_link"
-    },
-    {
-      "from": "counties",
-      "to": "county_bradley",
-      "phrase": "Bradley County",
       "kind": "optional_contextual_link"
     },
     {
@@ -5896,21 +5910,9 @@
       "kind": "optional_contextual_link"
     },
     {
-      "from": "counties",
-      "to": "county_calhoun",
-      "phrase": "Calhoun County",
-      "kind": "optional_contextual_link"
-    },
-    {
       "from": "county_calhoun",
       "to": "county_calhoun_bands",
       "phrase": "underlying flock-size bands",
-      "kind": "optional_contextual_link"
-    },
-    {
-      "from": "counties",
-      "to": "county_carroll",
-      "phrase": "Carroll County",
       "kind": "optional_contextual_link"
     },
     {
@@ -5920,21 +5922,9 @@
       "kind": "optional_contextual_link"
     },
     {
-      "from": "counties",
-      "to": "county_chicot",
-      "phrase": "Chicot County",
-      "kind": "optional_contextual_link"
-    },
-    {
       "from": "county_chicot",
       "to": "county_chicot_bands",
       "phrase": "underlying flock-size bands",
-      "kind": "optional_contextual_link"
-    },
-    {
-      "from": "counties",
-      "to": "county_clark",
-      "phrase": "Clark County",
       "kind": "optional_contextual_link"
     },
     {
@@ -5944,21 +5934,9 @@
       "kind": "optional_contextual_link"
     },
     {
-      "from": "counties",
-      "to": "county_clay",
-      "phrase": "Clay County",
-      "kind": "optional_contextual_link"
-    },
-    {
       "from": "county_clay",
       "to": "county_clay_bands",
       "phrase": "underlying flock-size bands",
-      "kind": "optional_contextual_link"
-    },
-    {
-      "from": "counties",
-      "to": "county_cleburne",
-      "phrase": "Cleburne County",
       "kind": "optional_contextual_link"
     },
     {
@@ -5968,21 +5946,9 @@
       "kind": "optional_contextual_link"
     },
     {
-      "from": "counties",
-      "to": "county_cleveland",
-      "phrase": "Cleveland County",
-      "kind": "optional_contextual_link"
-    },
-    {
       "from": "county_cleveland",
       "to": "county_cleveland_bands",
       "phrase": "underlying flock-size bands",
-      "kind": "optional_contextual_link"
-    },
-    {
-      "from": "counties",
-      "to": "county_columbia",
-      "phrase": "Columbia County",
       "kind": "optional_contextual_link"
     },
     {
@@ -5992,21 +5958,9 @@
       "kind": "optional_contextual_link"
     },
     {
-      "from": "counties",
-      "to": "county_conway",
-      "phrase": "Conway County",
-      "kind": "optional_contextual_link"
-    },
-    {
       "from": "county_conway",
       "to": "county_conway_bands",
       "phrase": "underlying flock-size bands",
-      "kind": "optional_contextual_link"
-    },
-    {
-      "from": "counties",
-      "to": "county_craighead",
-      "phrase": "Craighead County",
       "kind": "optional_contextual_link"
     },
     {
@@ -6016,21 +5970,9 @@
       "kind": "optional_contextual_link"
     },
     {
-      "from": "counties",
-      "to": "county_crawford",
-      "phrase": "Crawford County",
-      "kind": "optional_contextual_link"
-    },
-    {
       "from": "county_crawford",
       "to": "county_crawford_bands",
       "phrase": "underlying flock-size bands",
-      "kind": "optional_contextual_link"
-    },
-    {
-      "from": "counties",
-      "to": "county_crittenden",
-      "phrase": "Crittenden County",
       "kind": "optional_contextual_link"
     },
     {
@@ -6040,21 +5982,9 @@
       "kind": "optional_contextual_link"
     },
     {
-      "from": "counties",
-      "to": "county_cross",
-      "phrase": "Cross County",
-      "kind": "optional_contextual_link"
-    },
-    {
       "from": "county_cross",
       "to": "county_cross_bands",
       "phrase": "underlying flock-size bands",
-      "kind": "optional_contextual_link"
-    },
-    {
-      "from": "counties",
-      "to": "county_dallas",
-      "phrase": "Dallas County",
       "kind": "optional_contextual_link"
     },
     {
@@ -6064,21 +5994,9 @@
       "kind": "optional_contextual_link"
     },
     {
-      "from": "counties",
-      "to": "county_desha",
-      "phrase": "Desha County",
-      "kind": "optional_contextual_link"
-    },
-    {
       "from": "county_desha",
       "to": "county_desha_bands",
       "phrase": "underlying flock-size bands",
-      "kind": "optional_contextual_link"
-    },
-    {
-      "from": "counties",
-      "to": "county_drew",
-      "phrase": "Drew County",
       "kind": "optional_contextual_link"
     },
     {
@@ -6088,21 +6006,9 @@
       "kind": "optional_contextual_link"
     },
     {
-      "from": "counties",
-      "to": "county_faulkner",
-      "phrase": "Faulkner County",
-      "kind": "optional_contextual_link"
-    },
-    {
       "from": "county_faulkner",
       "to": "county_faulkner_bands",
       "phrase": "underlying flock-size bands",
-      "kind": "optional_contextual_link"
-    },
-    {
-      "from": "counties",
-      "to": "county_franklin",
-      "phrase": "Franklin County",
       "kind": "optional_contextual_link"
     },
     {
@@ -6112,21 +6018,9 @@
       "kind": "optional_contextual_link"
     },
     {
-      "from": "counties",
-      "to": "county_fulton",
-      "phrase": "Fulton County",
-      "kind": "optional_contextual_link"
-    },
-    {
       "from": "county_fulton",
       "to": "county_fulton_bands",
       "phrase": "underlying flock-size bands",
-      "kind": "optional_contextual_link"
-    },
-    {
-      "from": "counties",
-      "to": "county_garland",
-      "phrase": "Garland County",
       "kind": "optional_contextual_link"
     },
     {
@@ -6136,21 +6030,9 @@
       "kind": "optional_contextual_link"
     },
     {
-      "from": "counties",
-      "to": "county_grant",
-      "phrase": "Grant County",
-      "kind": "optional_contextual_link"
-    },
-    {
       "from": "county_grant",
       "to": "county_grant_bands",
       "phrase": "underlying flock-size bands",
-      "kind": "optional_contextual_link"
-    },
-    {
-      "from": "counties",
-      "to": "county_greene",
-      "phrase": "Greene County",
       "kind": "optional_contextual_link"
     },
     {
@@ -6160,21 +6042,9 @@
       "kind": "optional_contextual_link"
     },
     {
-      "from": "counties",
-      "to": "county_hempstead",
-      "phrase": "Hempstead County",
-      "kind": "optional_contextual_link"
-    },
-    {
       "from": "county_hempstead",
       "to": "county_hempstead_bands",
       "phrase": "underlying flock-size bands",
-      "kind": "optional_contextual_link"
-    },
-    {
-      "from": "counties",
-      "to": "county_hot-spring",
-      "phrase": "Hot Spring County",
       "kind": "optional_contextual_link"
     },
     {
@@ -6184,21 +6054,9 @@
       "kind": "optional_contextual_link"
     },
     {
-      "from": "counties",
-      "to": "county_howard",
-      "phrase": "Howard County",
-      "kind": "optional_contextual_link"
-    },
-    {
       "from": "county_howard",
       "to": "county_howard_bands",
       "phrase": "underlying flock-size bands",
-      "kind": "optional_contextual_link"
-    },
-    {
-      "from": "counties",
-      "to": "county_independence",
-      "phrase": "Independence County",
       "kind": "optional_contextual_link"
     },
     {
@@ -6208,21 +6066,9 @@
       "kind": "optional_contextual_link"
     },
     {
-      "from": "counties",
-      "to": "county_izard",
-      "phrase": "Izard County",
-      "kind": "optional_contextual_link"
-    },
-    {
       "from": "county_izard",
       "to": "county_izard_bands",
       "phrase": "underlying flock-size bands",
-      "kind": "optional_contextual_link"
-    },
-    {
-      "from": "counties",
-      "to": "county_jackson",
-      "phrase": "Jackson County",
       "kind": "optional_contextual_link"
     },
     {
@@ -6232,21 +6078,9 @@
       "kind": "optional_contextual_link"
     },
     {
-      "from": "counties",
-      "to": "county_jefferson",
-      "phrase": "Jefferson County",
-      "kind": "optional_contextual_link"
-    },
-    {
       "from": "county_jefferson",
       "to": "county_jefferson_bands",
       "phrase": "underlying flock-size bands",
-      "kind": "optional_contextual_link"
-    },
-    {
-      "from": "counties",
-      "to": "county_johnson",
-      "phrase": "Johnson County",
       "kind": "optional_contextual_link"
     },
     {
@@ -6256,21 +6090,9 @@
       "kind": "optional_contextual_link"
     },
     {
-      "from": "counties",
-      "to": "county_lafayette",
-      "phrase": "Lafayette County",
-      "kind": "optional_contextual_link"
-    },
-    {
       "from": "county_lafayette",
       "to": "county_lafayette_bands",
       "phrase": "underlying flock-size bands",
-      "kind": "optional_contextual_link"
-    },
-    {
-      "from": "counties",
-      "to": "county_lawrence",
-      "phrase": "Lawrence County",
       "kind": "optional_contextual_link"
     },
     {
@@ -6280,21 +6102,9 @@
       "kind": "optional_contextual_link"
     },
     {
-      "from": "counties",
-      "to": "county_lee",
-      "phrase": "Lee County",
-      "kind": "optional_contextual_link"
-    },
-    {
       "from": "county_lee",
       "to": "county_lee_bands",
       "phrase": "underlying flock-size bands",
-      "kind": "optional_contextual_link"
-    },
-    {
-      "from": "counties",
-      "to": "county_lincoln",
-      "phrase": "Lincoln County",
       "kind": "optional_contextual_link"
     },
     {
@@ -6304,21 +6114,9 @@
       "kind": "optional_contextual_link"
     },
     {
-      "from": "counties",
-      "to": "county_little-river",
-      "phrase": "Little River County",
-      "kind": "optional_contextual_link"
-    },
-    {
       "from": "county_little-river",
       "to": "county_little-river_bands",
       "phrase": "underlying flock-size bands",
-      "kind": "optional_contextual_link"
-    },
-    {
-      "from": "counties",
-      "to": "county_logan",
-      "phrase": "Logan County",
       "kind": "optional_contextual_link"
     },
     {
@@ -6328,21 +6126,9 @@
       "kind": "optional_contextual_link"
     },
     {
-      "from": "counties",
-      "to": "county_lonoke",
-      "phrase": "Lonoke County",
-      "kind": "optional_contextual_link"
-    },
-    {
       "from": "county_lonoke",
       "to": "county_lonoke_bands",
       "phrase": "underlying flock-size bands",
-      "kind": "optional_contextual_link"
-    },
-    {
-      "from": "counties",
-      "to": "county_madison",
-      "phrase": "Madison County",
       "kind": "optional_contextual_link"
     },
     {
@@ -6352,21 +6138,9 @@
       "kind": "optional_contextual_link"
     },
     {
-      "from": "counties",
-      "to": "county_marion",
-      "phrase": "Marion County",
-      "kind": "optional_contextual_link"
-    },
-    {
       "from": "county_marion",
       "to": "county_marion_bands",
       "phrase": "underlying flock-size bands",
-      "kind": "optional_contextual_link"
-    },
-    {
-      "from": "counties",
-      "to": "county_miller",
-      "phrase": "Miller County",
       "kind": "optional_contextual_link"
     },
     {
@@ -6376,21 +6150,9 @@
       "kind": "optional_contextual_link"
     },
     {
-      "from": "counties",
-      "to": "county_mississippi",
-      "phrase": "Mississippi County",
-      "kind": "optional_contextual_link"
-    },
-    {
       "from": "county_mississippi",
       "to": "county_mississippi_bands",
       "phrase": "underlying flock-size bands",
-      "kind": "optional_contextual_link"
-    },
-    {
-      "from": "counties",
-      "to": "county_monroe",
-      "phrase": "Monroe County",
       "kind": "optional_contextual_link"
     },
     {
@@ -6400,21 +6162,9 @@
       "kind": "optional_contextual_link"
     },
     {
-      "from": "counties",
-      "to": "county_montgomery",
-      "phrase": "Montgomery County",
-      "kind": "optional_contextual_link"
-    },
-    {
       "from": "county_montgomery",
       "to": "county_montgomery_bands",
       "phrase": "underlying flock-size bands",
-      "kind": "optional_contextual_link"
-    },
-    {
-      "from": "counties",
-      "to": "county_nevada",
-      "phrase": "Nevada County",
       "kind": "optional_contextual_link"
     },
     {
@@ -6424,21 +6174,9 @@
       "kind": "optional_contextual_link"
     },
     {
-      "from": "counties",
-      "to": "county_newton",
-      "phrase": "Newton County",
-      "kind": "optional_contextual_link"
-    },
-    {
       "from": "county_newton",
       "to": "county_newton_bands",
       "phrase": "underlying flock-size bands",
-      "kind": "optional_contextual_link"
-    },
-    {
-      "from": "counties",
-      "to": "county_ouachita",
-      "phrase": "Ouachita County",
       "kind": "optional_contextual_link"
     },
     {
@@ -6448,21 +6186,9 @@
       "kind": "optional_contextual_link"
     },
     {
-      "from": "counties",
-      "to": "county_perry",
-      "phrase": "Perry County",
-      "kind": "optional_contextual_link"
-    },
-    {
       "from": "county_perry",
       "to": "county_perry_bands",
       "phrase": "underlying flock-size bands",
-      "kind": "optional_contextual_link"
-    },
-    {
-      "from": "counties",
-      "to": "county_phillips",
-      "phrase": "Phillips County",
       "kind": "optional_contextual_link"
     },
     {
@@ -6472,21 +6198,9 @@
       "kind": "optional_contextual_link"
     },
     {
-      "from": "counties",
-      "to": "county_pike",
-      "phrase": "Pike County",
-      "kind": "optional_contextual_link"
-    },
-    {
       "from": "county_pike",
       "to": "county_pike_bands",
       "phrase": "underlying flock-size bands",
-      "kind": "optional_contextual_link"
-    },
-    {
-      "from": "counties",
-      "to": "county_poinsett",
-      "phrase": "Poinsett County",
       "kind": "optional_contextual_link"
     },
     {
@@ -6496,21 +6210,9 @@
       "kind": "optional_contextual_link"
     },
     {
-      "from": "counties",
-      "to": "county_polk",
-      "phrase": "Polk County",
-      "kind": "optional_contextual_link"
-    },
-    {
       "from": "county_polk",
       "to": "county_polk_bands",
       "phrase": "underlying flock-size bands",
-      "kind": "optional_contextual_link"
-    },
-    {
-      "from": "counties",
-      "to": "county_pope",
-      "phrase": "Pope County",
       "kind": "optional_contextual_link"
     },
     {
@@ -6520,21 +6222,9 @@
       "kind": "optional_contextual_link"
     },
     {
-      "from": "counties",
-      "to": "county_prairie",
-      "phrase": "Prairie County",
-      "kind": "optional_contextual_link"
-    },
-    {
       "from": "county_prairie",
       "to": "county_prairie_bands",
       "phrase": "underlying flock-size bands",
-      "kind": "optional_contextual_link"
-    },
-    {
-      "from": "counties",
-      "to": "county_pulaski",
-      "phrase": "Pulaski County",
       "kind": "optional_contextual_link"
     },
     {
@@ -6544,21 +6234,9 @@
       "kind": "optional_contextual_link"
     },
     {
-      "from": "counties",
-      "to": "county_randolph",
-      "phrase": "Randolph County",
-      "kind": "optional_contextual_link"
-    },
-    {
       "from": "county_randolph",
       "to": "county_randolph_bands",
       "phrase": "underlying flock-size bands",
-      "kind": "optional_contextual_link"
-    },
-    {
-      "from": "counties",
-      "to": "county_st-francis",
-      "phrase": "St. Francis County",
       "kind": "optional_contextual_link"
     },
     {
@@ -6568,21 +6246,9 @@
       "kind": "optional_contextual_link"
     },
     {
-      "from": "counties",
-      "to": "county_saline",
-      "phrase": "Saline County",
-      "kind": "optional_contextual_link"
-    },
-    {
       "from": "county_saline",
       "to": "county_saline_bands",
       "phrase": "underlying flock-size bands",
-      "kind": "optional_contextual_link"
-    },
-    {
-      "from": "counties",
-      "to": "county_scott",
-      "phrase": "Scott County",
       "kind": "optional_contextual_link"
     },
     {
@@ -6592,21 +6258,9 @@
       "kind": "optional_contextual_link"
     },
     {
-      "from": "counties",
-      "to": "county_searcy",
-      "phrase": "Searcy County",
-      "kind": "optional_contextual_link"
-    },
-    {
       "from": "county_searcy",
       "to": "county_searcy_bands",
       "phrase": "underlying flock-size bands",
-      "kind": "optional_contextual_link"
-    },
-    {
-      "from": "counties",
-      "to": "county_sebastian",
-      "phrase": "Sebastian County",
       "kind": "optional_contextual_link"
     },
     {
@@ -6616,21 +6270,9 @@
       "kind": "optional_contextual_link"
     },
     {
-      "from": "counties",
-      "to": "county_sevier",
-      "phrase": "Sevier County",
-      "kind": "optional_contextual_link"
-    },
-    {
       "from": "county_sevier",
       "to": "county_sevier_bands",
       "phrase": "underlying flock-size bands",
-      "kind": "optional_contextual_link"
-    },
-    {
-      "from": "counties",
-      "to": "county_sharp",
-      "phrase": "Sharp County",
       "kind": "optional_contextual_link"
     },
     {
@@ -6640,21 +6282,9 @@
       "kind": "optional_contextual_link"
     },
     {
-      "from": "counties",
-      "to": "county_stone",
-      "phrase": "Stone County",
-      "kind": "optional_contextual_link"
-    },
-    {
       "from": "county_stone",
       "to": "county_stone_bands",
       "phrase": "underlying flock-size bands",
-      "kind": "optional_contextual_link"
-    },
-    {
-      "from": "counties",
-      "to": "county_union",
-      "phrase": "Union County",
       "kind": "optional_contextual_link"
     },
     {
@@ -6664,21 +6294,9 @@
       "kind": "optional_contextual_link"
     },
     {
-      "from": "counties",
-      "to": "county_van-buren",
-      "phrase": "Van Buren County",
-      "kind": "optional_contextual_link"
-    },
-    {
       "from": "county_van-buren",
       "to": "county_van-buren_bands",
       "phrase": "underlying flock-size bands",
-      "kind": "optional_contextual_link"
-    },
-    {
-      "from": "counties",
-      "to": "county_washington",
-      "phrase": "Washington County",
       "kind": "optional_contextual_link"
     },
     {
@@ -6688,33 +6306,15 @@
       "kind": "optional_contextual_link"
     },
     {
-      "from": "counties",
-      "to": "county_white",
-      "phrase": "White County",
-      "kind": "optional_contextual_link"
-    },
-    {
       "from": "county_white",
       "to": "county_white_bands",
       "phrase": "underlying flock-size bands",
       "kind": "optional_contextual_link"
     },
     {
-      "from": "counties",
-      "to": "county_woodruff",
-      "phrase": "Woodruff County",
-      "kind": "optional_contextual_link"
-    },
-    {
       "from": "county_woodruff",
       "to": "county_woodruff_bands",
       "phrase": "underlying flock-size bands",
-      "kind": "optional_contextual_link"
-    },
-    {
-      "from": "counties",
-      "to": "county_yell",
-      "phrase": "Yell County",
       "kind": "optional_contextual_link"
     },
     {
@@ -6811,24 +6411,6 @@
       "from": "p_rules",
       "to": "rule",
       "phrase": "existing rule",
-      "kind": "optional_contextual_link"
-    },
-    {
-      "from": "flocks",
-      "to": "econ_threshold",
-      "phrase": "inventory threshold arithmetic",
-      "kind": "optional_contextual_link"
-    },
-    {
-      "from": "markets",
-      "to": "econ_markets",
-      "phrase": "historical sales",
-      "kind": "optional_contextual_link"
-    },
-    {
-      "from": "production",
-      "to": "econ_production",
-      "phrase": "production value",
       "kind": "optional_contextual_link"
     },
     {
@@ -8810,6 +8392,790 @@
       "to": "review_group_economics",
       "phrase": "independent economic review workstream",
       "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "flocks",
+      "to": "atlas_distribution",
+      "phrase": "statewide flock-size distribution",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "flocks",
+      "to": "p_eligibility",
+      "phrase": "preferred eligibility provision",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "flocks",
+      "to": "econ_threshold",
+      "phrase": "threshold arithmetic",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "flocks",
+      "to": "markets",
+      "phrase": "local food-sales data",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "flocks",
+      "to": "atlas_history",
+      "phrase": "historical inventory comparison",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "flocks",
+      "to": "counties",
+      "phrase": "county explorer",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "flocks",
+      "to": "econ_intel",
+      "phrase": "economic research center",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "markets",
+      "to": "econ_markets",
+      "phrase": "historical food-sales comparison",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "markets",
+      "to": "access",
+      "phrase": "proposed direct household route",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "markets",
+      "to": "option_c",
+      "phrase": "separate retail concept",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "markets",
+      "to": "flocks",
+      "phrase": "small-flock inventory",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "markets",
+      "to": "demand",
+      "phrase": "consumer demand research",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "markets",
+      "to": "econ_measure_consumer",
+      "phrase": "neutral consumer instrument",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "markets",
+      "to": "calculator",
+      "phrase": "farm economics model",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "production",
+      "to": "flocks",
+      "phrase": "census inventory",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "production",
+      "to": "econ_production",
+      "phrase": "annual production and value comparison",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "production",
+      "to": "states",
+      "phrase": "state regulatory comparison",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "production",
+      "to": "econ_budget",
+      "phrase": "regional enterprise planning budget",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "production",
+      "to": "access",
+      "phrase": "preferred legislative route",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "production",
+      "to": "econ_intel",
+      "phrase": "economic research center",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "atlas",
+      "to": "counties",
+      "phrase": "county inventory explorer",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "atlas",
+      "to": "county_method",
+      "phrase": "county methodology",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "atlas",
+      "to": "atlas_rankings",
+      "phrase": "county ranking tool",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "atlas",
+      "to": "atlas_compare",
+      "phrase": "side-by-side county comparison",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "atlas",
+      "to": "atlas_distribution",
+      "phrase": "flock-size distribution",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "atlas",
+      "to": "atlas_history",
+      "phrase": "2017–2022 statewide comparison",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "atlas",
+      "to": "access",
+      "phrase": "eligibility explanation",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "atlas",
+      "to": "review_group_data",
+      "phrase": "independent agricultural data review",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "counties",
+      "to": "county_method",
+      "phrase": "county methodology",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "counties",
+      "to": "county_washington",
+      "phrase": "Washington County",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "counties",
+      "to": "county_benton",
+      "phrase": "Benton County",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "counties",
+      "to": "county_faulkner",
+      "phrase": "Faulkner County",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "counties",
+      "to": "county_white",
+      "phrase": "White County",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "counties",
+      "to": "atlas_compare",
+      "phrase": "county comparison tool",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "counties",
+      "to": "econ_threshold",
+      "phrase": "statewide threshold analysis",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "counties",
+      "to": "atlas",
+      "phrase": "agricultural atlas",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "counties",
+      "to": "atlas_rankings",
+      "phrase": "ranking tool",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "counties",
+      "to": "county_arkansas",
+      "phrase": "Arkansas County",
+      "kind": "optional_directory_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "counties",
+      "to": "county_ashley",
+      "phrase": "Ashley County",
+      "kind": "optional_directory_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "counties",
+      "to": "county_baxter",
+      "phrase": "Baxter County",
+      "kind": "optional_directory_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "counties",
+      "to": "county_benton",
+      "phrase": "Benton County",
+      "kind": "optional_directory_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "counties",
+      "to": "county_boone",
+      "phrase": "Boone County",
+      "kind": "optional_directory_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "counties",
+      "to": "county_bradley",
+      "phrase": "Bradley County",
+      "kind": "optional_directory_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "counties",
+      "to": "county_calhoun",
+      "phrase": "Calhoun County",
+      "kind": "optional_directory_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "counties",
+      "to": "county_carroll",
+      "phrase": "Carroll County",
+      "kind": "optional_directory_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "counties",
+      "to": "county_chicot",
+      "phrase": "Chicot County",
+      "kind": "optional_directory_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "counties",
+      "to": "county_clark",
+      "phrase": "Clark County",
+      "kind": "optional_directory_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "counties",
+      "to": "county_clay",
+      "phrase": "Clay County",
+      "kind": "optional_directory_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "counties",
+      "to": "county_cleburne",
+      "phrase": "Cleburne County",
+      "kind": "optional_directory_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "counties",
+      "to": "county_cleveland",
+      "phrase": "Cleveland County",
+      "kind": "optional_directory_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "counties",
+      "to": "county_columbia",
+      "phrase": "Columbia County",
+      "kind": "optional_directory_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "counties",
+      "to": "county_conway",
+      "phrase": "Conway County",
+      "kind": "optional_directory_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "counties",
+      "to": "county_craighead",
+      "phrase": "Craighead County",
+      "kind": "optional_directory_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "counties",
+      "to": "county_crawford",
+      "phrase": "Crawford County",
+      "kind": "optional_directory_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "counties",
+      "to": "county_crittenden",
+      "phrase": "Crittenden County",
+      "kind": "optional_directory_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "counties",
+      "to": "county_cross",
+      "phrase": "Cross County",
+      "kind": "optional_directory_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "counties",
+      "to": "county_dallas",
+      "phrase": "Dallas County",
+      "kind": "optional_directory_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "counties",
+      "to": "county_desha",
+      "phrase": "Desha County",
+      "kind": "optional_directory_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "counties",
+      "to": "county_drew",
+      "phrase": "Drew County",
+      "kind": "optional_directory_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "counties",
+      "to": "county_faulkner",
+      "phrase": "Faulkner County",
+      "kind": "optional_directory_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "counties",
+      "to": "county_franklin",
+      "phrase": "Franklin County",
+      "kind": "optional_directory_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "counties",
+      "to": "county_fulton",
+      "phrase": "Fulton County",
+      "kind": "optional_directory_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "counties",
+      "to": "county_garland",
+      "phrase": "Garland County",
+      "kind": "optional_directory_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "counties",
+      "to": "county_grant",
+      "phrase": "Grant County",
+      "kind": "optional_directory_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "counties",
+      "to": "county_greene",
+      "phrase": "Greene County",
+      "kind": "optional_directory_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "counties",
+      "to": "county_hempstead",
+      "phrase": "Hempstead County",
+      "kind": "optional_directory_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "counties",
+      "to": "county_hot-spring",
+      "phrase": "Hot Spring County",
+      "kind": "optional_directory_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "counties",
+      "to": "county_howard",
+      "phrase": "Howard County",
+      "kind": "optional_directory_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "counties",
+      "to": "county_independence",
+      "phrase": "Independence County",
+      "kind": "optional_directory_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "counties",
+      "to": "county_izard",
+      "phrase": "Izard County",
+      "kind": "optional_directory_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "counties",
+      "to": "county_jackson",
+      "phrase": "Jackson County",
+      "kind": "optional_directory_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "counties",
+      "to": "county_jefferson",
+      "phrase": "Jefferson County",
+      "kind": "optional_directory_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "counties",
+      "to": "county_johnson",
+      "phrase": "Johnson County",
+      "kind": "optional_directory_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "counties",
+      "to": "county_lafayette",
+      "phrase": "Lafayette County",
+      "kind": "optional_directory_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "counties",
+      "to": "county_lawrence",
+      "phrase": "Lawrence County",
+      "kind": "optional_directory_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "counties",
+      "to": "county_lee",
+      "phrase": "Lee County",
+      "kind": "optional_directory_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "counties",
+      "to": "county_lincoln",
+      "phrase": "Lincoln County",
+      "kind": "optional_directory_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "counties",
+      "to": "county_little-river",
+      "phrase": "Little River County",
+      "kind": "optional_directory_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "counties",
+      "to": "county_logan",
+      "phrase": "Logan County",
+      "kind": "optional_directory_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "counties",
+      "to": "county_lonoke",
+      "phrase": "Lonoke County",
+      "kind": "optional_directory_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "counties",
+      "to": "county_madison",
+      "phrase": "Madison County",
+      "kind": "optional_directory_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "counties",
+      "to": "county_marion",
+      "phrase": "Marion County",
+      "kind": "optional_directory_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "counties",
+      "to": "county_miller",
+      "phrase": "Miller County",
+      "kind": "optional_directory_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "counties",
+      "to": "county_mississippi",
+      "phrase": "Mississippi County",
+      "kind": "optional_directory_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "counties",
+      "to": "county_monroe",
+      "phrase": "Monroe County",
+      "kind": "optional_directory_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "counties",
+      "to": "county_montgomery",
+      "phrase": "Montgomery County",
+      "kind": "optional_directory_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "counties",
+      "to": "county_nevada",
+      "phrase": "Nevada County",
+      "kind": "optional_directory_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "counties",
+      "to": "county_newton",
+      "phrase": "Newton County",
+      "kind": "optional_directory_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "counties",
+      "to": "county_ouachita",
+      "phrase": "Ouachita County",
+      "kind": "optional_directory_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "counties",
+      "to": "county_perry",
+      "phrase": "Perry County",
+      "kind": "optional_directory_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "counties",
+      "to": "county_phillips",
+      "phrase": "Phillips County",
+      "kind": "optional_directory_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "counties",
+      "to": "county_pike",
+      "phrase": "Pike County",
+      "kind": "optional_directory_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "counties",
+      "to": "county_poinsett",
+      "phrase": "Poinsett County",
+      "kind": "optional_directory_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "counties",
+      "to": "county_polk",
+      "phrase": "Polk County",
+      "kind": "optional_directory_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "counties",
+      "to": "county_pope",
+      "phrase": "Pope County",
+      "kind": "optional_directory_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "counties",
+      "to": "county_prairie",
+      "phrase": "Prairie County",
+      "kind": "optional_directory_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "counties",
+      "to": "county_pulaski",
+      "phrase": "Pulaski County",
+      "kind": "optional_directory_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "counties",
+      "to": "county_randolph",
+      "phrase": "Randolph County",
+      "kind": "optional_directory_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "counties",
+      "to": "county_st-francis",
+      "phrase": "St. Francis County",
+      "kind": "optional_directory_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "counties",
+      "to": "county_saline",
+      "phrase": "Saline County",
+      "kind": "optional_directory_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "counties",
+      "to": "county_scott",
+      "phrase": "Scott County",
+      "kind": "optional_directory_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "counties",
+      "to": "county_searcy",
+      "phrase": "Searcy County",
+      "kind": "optional_directory_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "counties",
+      "to": "county_sebastian",
+      "phrase": "Sebastian County",
+      "kind": "optional_directory_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "counties",
+      "to": "county_sevier",
+      "phrase": "Sevier County",
+      "kind": "optional_directory_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "counties",
+      "to": "county_sharp",
+      "phrase": "Sharp County",
+      "kind": "optional_directory_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "counties",
+      "to": "county_stone",
+      "phrase": "Stone County",
+      "kind": "optional_directory_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "counties",
+      "to": "county_union",
+      "phrase": "Union County",
+      "kind": "optional_directory_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "counties",
+      "to": "county_van-buren",
+      "phrase": "Van Buren County",
+      "kind": "optional_directory_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "counties",
+      "to": "county_washington",
+      "phrase": "Washington County",
+      "kind": "optional_directory_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "counties",
+      "to": "county_white",
+      "phrase": "White County",
+      "kind": "optional_directory_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "counties",
+      "to": "county_woodruff",
+      "phrase": "Woodruff County",
+      "kind": "optional_directory_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "counties",
+      "to": "county_yell",
+      "phrase": "Yell County",
+      "kind": "optional_directory_link",
       "implementation": "authored_pending_browser_acceptance"
     }
   ],
