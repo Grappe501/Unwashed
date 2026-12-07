@@ -2795,7 +2795,7 @@
       "title": "Craighead County",
       "question": "What does this county's agricultural inventory measure?",
       "kind": "narrative",
-      "editorialStatus": "review_required"
+      "editorialStatus": "prepared_pending_acceptance"
     },
     {
       "id": "county_craighead_bands",
@@ -2813,7 +2813,7 @@
       "title": "Crawford County",
       "question": "What does this county's agricultural inventory measure?",
       "kind": "narrative",
-      "editorialStatus": "review_required"
+      "editorialStatus": "prepared_pending_acceptance"
     },
     {
       "id": "county_crawford_bands",
@@ -2831,7 +2831,7 @@
       "title": "Crittenden County",
       "question": "What does this county's agricultural inventory measure?",
       "kind": "narrative",
-      "editorialStatus": "review_required"
+      "editorialStatus": "prepared_pending_acceptance"
     },
     {
       "id": "county_crittenden_bands",
@@ -2849,7 +2849,7 @@
       "title": "Cross County",
       "question": "What does this county's agricultural inventory measure?",
       "kind": "narrative",
-      "editorialStatus": "review_required"
+      "editorialStatus": "prepared_pending_acceptance"
     },
     {
       "id": "county_cross_bands",
@@ -2867,7 +2867,7 @@
       "title": "Dallas County",
       "question": "What does this county's agricultural inventory measure?",
       "kind": "narrative",
-      "editorialStatus": "review_required"
+      "editorialStatus": "prepared_pending_acceptance"
     },
     {
       "id": "county_dallas_bands",
@@ -2885,7 +2885,7 @@
       "title": "Desha County",
       "question": "What does this county's agricultural inventory measure?",
       "kind": "narrative",
-      "editorialStatus": "review_required"
+      "editorialStatus": "prepared_pending_acceptance"
     },
     {
       "id": "county_desha_bands",
@@ -2903,7 +2903,7 @@
       "title": "Drew County",
       "question": "What does this county's agricultural inventory measure?",
       "kind": "narrative",
-      "editorialStatus": "review_required"
+      "editorialStatus": "prepared_pending_acceptance"
     },
     {
       "id": "county_drew_bands",
@@ -2921,7 +2921,7 @@
       "title": "Faulkner County",
       "question": "What does this county's agricultural inventory measure?",
       "kind": "narrative",
-      "editorialStatus": "review_required"
+      "editorialStatus": "prepared_pending_acceptance"
     },
     {
       "id": "county_faulkner_bands",
@@ -2939,7 +2939,7 @@
       "title": "Franklin County",
       "question": "What does this county's agricultural inventory measure?",
       "kind": "narrative",
-      "editorialStatus": "review_required"
+      "editorialStatus": "prepared_pending_acceptance"
     },
     {
       "id": "county_franklin_bands",
@@ -2957,7 +2957,7 @@
       "title": "Fulton County",
       "question": "What does this county's agricultural inventory measure?",
       "kind": "narrative",
-      "editorialStatus": "review_required"
+      "editorialStatus": "prepared_pending_acceptance"
     },
     {
       "id": "county_fulton_bands",
@@ -2975,7 +2975,7 @@
       "title": "Garland County",
       "question": "What does this county's agricultural inventory measure?",
       "kind": "narrative",
-      "editorialStatus": "review_required"
+      "editorialStatus": "prepared_pending_acceptance"
     },
     {
       "id": "county_garland_bands",
@@ -2993,7 +2993,7 @@
       "title": "Grant County",
       "question": "What does this county's agricultural inventory measure?",
       "kind": "narrative",
-      "editorialStatus": "review_required"
+      "editorialStatus": "prepared_pending_acceptance"
     },
     {
       "id": "county_grant_bands",
@@ -3011,7 +3011,7 @@
       "title": "Greene County",
       "question": "What does this county's agricultural inventory measure?",
       "kind": "narrative",
-      "editorialStatus": "review_required"
+      "editorialStatus": "prepared_pending_acceptance"
     },
     {
       "id": "county_greene_bands",
@@ -3029,7 +3029,7 @@
       "title": "Hempstead County",
       "question": "What does this county's agricultural inventory measure?",
       "kind": "narrative",
-      "editorialStatus": "review_required"
+      "editorialStatus": "prepared_pending_acceptance"
     },
     {
       "id": "county_hempstead_bands",
@@ -3047,7 +3047,7 @@
       "title": "Hot Spring County",
       "question": "What does this county's agricultural inventory measure?",
       "kind": "narrative",
-      "editorialStatus": "review_required"
+      "editorialStatus": "prepared_pending_acceptance"
     },
     {
       "id": "county_hot-spring_bands",
@@ -12994,6 +12994,456 @@
     },
     {
       "from": "county_conway",
+      "to": "county_method",
+      "phrase": "county methodology",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "county_craighead",
+      "to": "county_craighead_bands",
+      "phrase": "county flock-size evidence",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "county_craighead",
+      "to": "p_eligibility_text",
+      "phrase": "exact eligibility wording",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "county_craighead",
+      "to": "econ_threshold",
+      "phrase": "statewide threshold analysis",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "county_craighead",
+      "to": "econ_measure_producer",
+      "phrase": "producer observation worksheet",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "county_craighead",
+      "to": "county_method",
+      "phrase": "county methodology",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "county_crawford",
+      "to": "county_crawford_bands",
+      "phrase": "county flock-size evidence",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "county_crawford",
+      "to": "p_eligibility_text",
+      "phrase": "exact eligibility wording",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "county_crawford",
+      "to": "econ_threshold",
+      "phrase": "statewide threshold analysis",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "county_crawford",
+      "to": "econ_measure_producer",
+      "phrase": "producer observation worksheet",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "county_crawford",
+      "to": "county_method",
+      "phrase": "county methodology",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "county_crittenden",
+      "to": "county_crittenden_bands",
+      "phrase": "county flock-size evidence",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "county_crittenden",
+      "to": "p_eligibility_text",
+      "phrase": "exact eligibility wording",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "county_crittenden",
+      "to": "econ_threshold",
+      "phrase": "statewide threshold analysis",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "county_crittenden",
+      "to": "econ_measure_producer",
+      "phrase": "producer observation worksheet",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "county_crittenden",
+      "to": "county_method",
+      "phrase": "county methodology",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "county_cross",
+      "to": "county_cross_bands",
+      "phrase": "county flock-size evidence",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "county_cross",
+      "to": "p_eligibility_text",
+      "phrase": "exact eligibility wording",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "county_cross",
+      "to": "econ_threshold",
+      "phrase": "statewide threshold analysis",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "county_cross",
+      "to": "econ_measure_producer",
+      "phrase": "producer observation worksheet",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "county_cross",
+      "to": "county_method",
+      "phrase": "county methodology",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "county_dallas",
+      "to": "county_dallas_bands",
+      "phrase": "county flock-size evidence",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "county_dallas",
+      "to": "p_eligibility_text",
+      "phrase": "exact eligibility wording",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "county_dallas",
+      "to": "econ_threshold",
+      "phrase": "statewide threshold analysis",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "county_dallas",
+      "to": "econ_measure_producer",
+      "phrase": "producer observation worksheet",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "county_dallas",
+      "to": "county_method",
+      "phrase": "county methodology",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "county_desha",
+      "to": "county_desha_bands",
+      "phrase": "county flock-size evidence",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "county_desha",
+      "to": "p_eligibility_text",
+      "phrase": "exact eligibility wording",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "county_desha",
+      "to": "econ_threshold",
+      "phrase": "statewide threshold analysis",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "county_desha",
+      "to": "econ_measure_producer",
+      "phrase": "producer observation worksheet",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "county_desha",
+      "to": "county_method",
+      "phrase": "county methodology",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "county_drew",
+      "to": "county_drew_bands",
+      "phrase": "county flock-size evidence",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "county_drew",
+      "to": "p_eligibility_text",
+      "phrase": "exact eligibility wording",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "county_drew",
+      "to": "econ_threshold",
+      "phrase": "statewide threshold analysis",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "county_drew",
+      "to": "econ_measure_producer",
+      "phrase": "producer observation worksheet",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "county_drew",
+      "to": "county_method",
+      "phrase": "county methodology",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "county_faulkner",
+      "to": "county_faulkner_bands",
+      "phrase": "county flock-size evidence",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "county_faulkner",
+      "to": "p_eligibility_text",
+      "phrase": "exact eligibility wording",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "county_faulkner",
+      "to": "econ_threshold",
+      "phrase": "statewide threshold analysis",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "county_faulkner",
+      "to": "econ_measure_producer",
+      "phrase": "producer observation worksheet",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "county_faulkner",
+      "to": "county_method",
+      "phrase": "county methodology",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "county_franklin",
+      "to": "county_franklin_bands",
+      "phrase": "county flock-size evidence",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "county_franklin",
+      "to": "p_eligibility_text",
+      "phrase": "exact eligibility wording",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "county_franklin",
+      "to": "econ_threshold",
+      "phrase": "statewide threshold analysis",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "county_franklin",
+      "to": "econ_measure_producer",
+      "phrase": "producer observation worksheet",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "county_franklin",
+      "to": "county_method",
+      "phrase": "county methodology",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "county_fulton",
+      "to": "county_fulton_bands",
+      "phrase": "county flock-size evidence",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "county_fulton",
+      "to": "p_eligibility_text",
+      "phrase": "exact eligibility wording",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "county_fulton",
+      "to": "econ_threshold",
+      "phrase": "statewide threshold analysis",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "county_fulton",
+      "to": "econ_measure_producer",
+      "phrase": "producer observation worksheet",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "county_fulton",
+      "to": "county_method",
+      "phrase": "county methodology",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "county_garland",
+      "to": "county_garland_bands",
+      "phrase": "county flock-size evidence",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "county_garland",
+      "to": "p_eligibility_text",
+      "phrase": "exact eligibility wording",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "county_garland",
+      "to": "econ_threshold",
+      "phrase": "statewide threshold analysis",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "county_garland",
+      "to": "econ_measure_producer",
+      "phrase": "producer observation worksheet",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "county_garland",
+      "to": "county_method",
+      "phrase": "county methodology",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "county_grant",
+      "to": "county_grant_bands",
+      "phrase": "county flock-size evidence",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "county_grant",
+      "to": "p_eligibility_text",
+      "phrase": "exact eligibility wording",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "county_grant",
+      "to": "econ_threshold",
+      "phrase": "statewide threshold analysis",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "county_grant",
+      "to": "econ_measure_producer",
+      "phrase": "producer observation worksheet",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "county_grant",
+      "to": "county_method",
+      "phrase": "county methodology",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "county_greene",
+      "to": "county_greene_bands",
+      "phrase": "county flock-size evidence",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "county_greene",
+      "to": "p_eligibility_text",
+      "phrase": "exact eligibility wording",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "county_greene",
+      "to": "econ_threshold",
+      "phrase": "statewide threshold analysis",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "county_greene",
+      "to": "econ_measure_producer",
+      "phrase": "producer observation worksheet",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "county_greene",
+      "to": "county_method",
+      "phrase": "county methodology",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "county_hempstead",
+      "to": "county_hempstead_bands",
+      "phrase": "county flock-size evidence",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "county_hempstead",
+      "to": "p_eligibility_text",
+      "phrase": "exact eligibility wording",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "county_hempstead",
+      "to": "econ_threshold",
+      "phrase": "statewide threshold analysis",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "county_hempstead",
+      "to": "econ_measure_producer",
+      "phrase": "producer observation worksheet",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "county_hempstead",
+      "to": "county_method",
+      "phrase": "county methodology",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "county_hot-spring",
+      "to": "county_hot-spring_bands",
+      "phrase": "county flock-size evidence",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "county_hot-spring",
+      "to": "p_eligibility_text",
+      "phrase": "exact eligibility wording",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "county_hot-spring",
+      "to": "econ_threshold",
+      "phrase": "statewide threshold analysis",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "county_hot-spring",
+      "to": "econ_measure_producer",
+      "phrase": "producer observation worksheet",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "county_hot-spring",
       "to": "county_method",
       "phrase": "county methodology",
       "kind": "optional_contextual_link"

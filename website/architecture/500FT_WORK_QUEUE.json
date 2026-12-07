@@ -607,93 +607,112 @@
           "id": "county_craighead",
           "route": "/arkansas/counties/craighead/",
           "title": "Craighead County",
-          "question": "What does this county's agricultural inventory measure?"
+          "question": "What does this county's agricultural inventory measure?",
+          "status": "prepared_pending_acceptance"
         },
         {
           "id": "county_crawford",
           "route": "/arkansas/counties/crawford/",
           "title": "Crawford County",
-          "question": "What does this county's agricultural inventory measure?"
+          "question": "What does this county's agricultural inventory measure?",
+          "status": "prepared_pending_acceptance"
         },
         {
           "id": "county_crittenden",
           "route": "/arkansas/counties/crittenden/",
           "title": "Crittenden County",
-          "question": "What does this county's agricultural inventory measure?"
+          "question": "What does this county's agricultural inventory measure?",
+          "status": "prepared_pending_acceptance"
         },
         {
           "id": "county_cross",
           "route": "/arkansas/counties/cross/",
           "title": "Cross County",
-          "question": "What does this county's agricultural inventory measure?"
+          "question": "What does this county's agricultural inventory measure?",
+          "status": "prepared_pending_acceptance"
         },
         {
           "id": "county_dallas",
           "route": "/arkansas/counties/dallas/",
           "title": "Dallas County",
-          "question": "What does this county's agricultural inventory measure?"
+          "question": "What does this county's agricultural inventory measure?",
+          "status": "prepared_pending_acceptance"
         },
         {
           "id": "county_desha",
           "route": "/arkansas/counties/desha/",
           "title": "Desha County",
-          "question": "What does this county's agricultural inventory measure?"
+          "question": "What does this county's agricultural inventory measure?",
+          "status": "prepared_pending_acceptance"
         },
         {
           "id": "county_drew",
           "route": "/arkansas/counties/drew/",
           "title": "Drew County",
-          "question": "What does this county's agricultural inventory measure?"
+          "question": "What does this county's agricultural inventory measure?",
+          "status": "prepared_pending_acceptance"
         },
         {
           "id": "county_faulkner",
           "route": "/arkansas/counties/faulkner/",
           "title": "Faulkner County",
-          "question": "What does this county's agricultural inventory measure?"
+          "question": "What does this county's agricultural inventory measure?",
+          "status": "prepared_pending_acceptance"
         },
         {
           "id": "county_franklin",
           "route": "/arkansas/counties/franklin/",
           "title": "Franklin County",
-          "question": "What does this county's agricultural inventory measure?"
+          "question": "What does this county's agricultural inventory measure?",
+          "status": "prepared_pending_acceptance"
         },
         {
           "id": "county_fulton",
           "route": "/arkansas/counties/fulton/",
           "title": "Fulton County",
-          "question": "What does this county's agricultural inventory measure?"
+          "question": "What does this county's agricultural inventory measure?",
+          "status": "prepared_pending_acceptance"
         },
         {
           "id": "county_garland",
           "route": "/arkansas/counties/garland/",
           "title": "Garland County",
-          "question": "What does this county's agricultural inventory measure?"
+          "question": "What does this county's agricultural inventory measure?",
+          "status": "prepared_pending_acceptance"
         },
         {
           "id": "county_grant",
           "route": "/arkansas/counties/grant/",
           "title": "Grant County",
-          "question": "What does this county's agricultural inventory measure?"
+          "question": "What does this county's agricultural inventory measure?",
+          "status": "prepared_pending_acceptance"
         },
         {
           "id": "county_greene",
           "route": "/arkansas/counties/greene/",
           "title": "Greene County",
-          "question": "What does this county's agricultural inventory measure?"
+          "question": "What does this county's agricultural inventory measure?",
+          "status": "prepared_pending_acceptance"
         },
         {
           "id": "county_hempstead",
           "route": "/arkansas/counties/hempstead/",
           "title": "Hempstead County",
-          "question": "What does this county's agricultural inventory measure?"
+          "question": "What does this county's agricultural inventory measure?",
+          "status": "prepared_pending_acceptance"
         },
         {
           "id": "county_hot-spring",
           "route": "/arkansas/counties/hot-spring/",
           "title": "Hot Spring County",
-          "question": "What does this county's agricultural inventory measure?"
+          "question": "What does this county's agricultural inventory measure?",
+          "status": "prepared_pending_acceptance"
         }
-      ]
+      ],
+      "status": "prepared_pending_critical_browser_acceptance",
+      "preparedArticles": 15,
+      "sourceModule": "website/county-analyses-02.mjs",
+      "sourceVerification": "2026-12-07 official USDA Table 19 extracted text pp418–420 reopened; all 75 archived inventory fields matched, zero mixed-band farms verified for all 15. Screenshot rendering failed; earlier visual verification retained."
     },
     {
       "id": "UE-078.10",
