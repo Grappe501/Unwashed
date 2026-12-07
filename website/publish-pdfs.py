@@ -18,7 +18,7 @@ INK=colors.HexColor("#24392d")
 MUTED=colors.HexColor("#536253")
 RUST=colors.HexColor("#884b35")
 LINE=colors.HexColor("#cbb17d")
-EDITION="1.0"
+EDITION="1.1"
 TITLE="Arkansas Unwashed Egg Consumer Choice Act"
 NOTICE="Discussion draft - not filed or enacted. Current law remains in effect. Independent legal and food-safety review outstanding."
 
@@ -91,7 +91,7 @@ def main():
     for paper in data["papers"]:
         name="research-paper-"+paper["id"]+".pdf"
         rec=build_pdf(downloads/name,paper["title"],paper_story(paper,data),data["asOf"],"Working paper v"+paper["version"])
-        rec.update({"sourceVersion":paper["version"],"sourceSections":len(paper["sections"]),"sourceEntries":len(paper["sources"])})
+        rec.update({"sourceVersion":paper["version"],"sourceSections":len(paper["sections"]),"sourceEntries":len(paper["sources"]),"sourceWords":sum(len(s[1].split()) for s in paper["sections"])})
         manifest["documents"].append(rec)
     cover=[Spacer(1,48),p("RESEARCH COLLECTION  /  EDITION "+EDITION,"kicker"),p(TITLE,"cover"),
            p("Five working research papers","title"),p("Research snapshot "+data["asOf"],"meta"),p(NOTICE,"notice"),
