@@ -42,3 +42,6 @@ CI aggregates revision-matched static, browser and publication artifacts in `rel
 
 ## Release operator governance
 See `website/audit/UE-048_RELEASE_RUNBOOK.md` and `UE-048_GOVERNANCE.json`. The frozen candidate passed exact live checks, but production remains on HOLD. Governance verification is read-only and cannot authorize release.
+
+## Current engineering candidate (UE-056)
+Frozen UE-055 revision `05103b6ffe8495b50ff9499058b0d50c61698cda`; exact CI and source transport passed. See `website/audit/UE-056_CANDIDATE.json`, `UE-056_GOVERNANCE.json` and `UE-056_RELEASE_ACCEPTANCE.md`. Live proof pending; production HOLD. Historical UE-047/048 records preserved.

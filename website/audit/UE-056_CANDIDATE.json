@@ -1,0 +1,149 @@
+{
+  "schemaVersion": "1.1",
+  "revision": "05103b6ffe8495b50ff9499058b0d50c61698cda",
+  "deployId": "6b16ae006df9c46742f21349",
+  "immutableUrl": "https://6b16ae006df9c46742f21349--unwashed-eggs.netlify.app",
+  "productionAuthorized": false,
+  "decision": "HOLD",
+  "supersedesEngineeringCandidate": "392e6fd1d16e241f1471faa510fcad20f83b1b78",
+  "ci": {
+    "runId": 47825929790,
+    "validate": "success",
+    "browser": "success",
+    "readiness": "success",
+    "routes": 696,
+    "searchRecords": 695,
+    "links": 21113,
+    "external": 232,
+    "browserAssessments": 256,
+    "browserChecks": 158,
+    "critical": 0,
+    "detailScroll": 114
+  },
+  "publication": {
+    "edition": "1.5",
+    "artifactId": 16062975275,
+    "packetPages": 34,
+    "paragraphs": 136,
+    "uniqueSourceUrls": 126,
+    "bookmarks": 55,
+    "sparseFlags": 0,
+    "linkAnnotations": 473,
+    "paperWords": 8982,
+    "paperSourceEntries": 136,
+    "manifestAsOf": "2026-12-06",
+    "latestResearchDate": "2026-12-07",
+    "visualSample": "34 packet thumbnails examined; full-size individual publications and human accessibility not accepted",
+    "accessibility": {
+      "taggedDocuments": 0,
+      "languageMetadataDocuments": 0,
+      "extractableTextDocuments": 7,
+      "certifiedAccessibleDocuments": 0
+    },
+    "documents": [
+      {
+        "file": "research-paper-legal.pdf",
+        "sha256": "82f0be3fc4623a0b6b2e495d0b489f37e93898b77b3fbe94738f6846bdd8b1e2",
+        "bytes": 49440,
+        "sourceVersion": "0.5",
+        "sourceEntries": 31,
+        "sourceWords": 1599
+      },
+      {
+        "file": "research-paper-science.pdf",
+        "sha256": "33aba48732ed28b739b273d27f56e51b13c4da4ebbbce0e9af416a801f2ac1c5",
+        "bytes": 54743,
+        "sourceVersion": "0.10",
+        "sourceEntries": 37,
+        "sourceWords": 2294
+      },
+      {
+        "file": "research-paper-economics.pdf",
+        "sha256": "2ede7fb69fe02e361a682a394467e8925206a646c3092cb74789fae870efa962",
+        "bytes": 33937,
+        "sourceVersion": "0.8",
+        "sourceEntries": 14,
+        "sourceWords": 1881
+      },
+      {
+        "file": "research-paper-precedents.pdf",
+        "sha256": "5027a0c19e0b90037c24f8f3b4ad82a867f7332ef08c979e2fc8da4f27f276f4",
+        "bytes": 60647,
+        "sourceVersion": "0.10",
+        "sourceEntries": 45,
+        "sourceWords": 1849
+      },
+      {
+        "file": "research-paper-implementation.pdf",
+        "sha256": "6813cccb5be593554c12b3f504cf72b58bb550f762c2093860c78a12dff66211",
+        "bytes": 30615,
+        "sourceVersion": "0.6",
+        "sourceEntries": 9,
+        "sourceWords": 1359
+      },
+      {
+        "file": "legislative-research-packet.pdf",
+        "sha256": "1592da919ca8380e5a1f672bc19d701544c5e6ad5d02eb0ae2f20d44ede75df9",
+        "bytes": 226366
+      },
+      {
+        "file": "public-fact-sheet.pdf",
+        "sha256": "266da15b4d483fcd9454228f8af88b08e919aecc141699b9e213d43ce9ea7498",
+        "bytes": 8535
+      }
+    ]
+  },
+  "live": {
+    "status": "pending_exact_candidate",
+    "expectedChecks": 43,
+    "revision": "05103b6ffe8495b50ff9499058b0d50c61698cda"
+  },
+  "sourceTransport": {
+    "status": "success",
+    "revision": "05103b6ffe8495b50ff9499058b0d50c61698cda",
+    "runId": 47825929561,
+    "artifactId": 16061329203,
+    "urls": 232,
+    "reviewQueue": 43,
+    "graphOnly": 0,
+    "totals": {
+      "reachable": 189,
+      "redirect_reachable": 6,
+      "access_limited": 31,
+      "network_unverified": 1,
+      "destination_mismatch": 1,
+      "access_block_destination": 3,
+      "not_found": 1
+    }
+  },
+  "research": {
+    "statesScreened": 50,
+    "statesClassified": 18,
+    "statesUnresolved": 32,
+    "independentLegalReviews": 0,
+    "scienceRecords": 24,
+    "selectedFullTextAppraisals": 7,
+    "claims": 13,
+    "independentSafetyReviews": 0,
+    "counties": 75,
+    "fiscalVerifiedTasks": 0,
+    "fiscalTasks": 8
+  },
+  "outstanding": [
+    "independent_legal",
+    "independent_safety",
+    "human_accessibility",
+    "substantive_sources",
+    "full_publication_visual",
+    "branch_governance",
+    "authorized_staging_rollback",
+    "owner_release"
+  ],
+  "editorialFindings": [
+    {
+      "id": "snapshot_date",
+      "status": "outstanding",
+      "detail": "Publication manifest and cover show December 6 although selected research updated December 7. Correct in a subsequent product revision and revalidate."
+    }
+  ]
+}
