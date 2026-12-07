@@ -9,7 +9,7 @@ Node 22, Python 3.12 recommended. From repository root:
 python3 -m pip install -r website/requirements-pdf.txt
 node website/build.mjs
 node website/audit/release-inventory.mjs
-node --test research/models/egg-economics.test.mjs research/models/advanced-economics.test.mjs website/support-governance.test.mjs
+node --test research/models/egg-economics.test.mjs research/models/advanced-economics.test.mjs
 python3 website/audit/pdf-audit.py
 npm install --no-save --no-package-lock playwright@1.51.1 axe-core@4.10.3
 npx playwright install chromium
@@ -28,7 +28,7 @@ PDF audit needs Poppler pdfinfo/pdftotext/pdftoppm. Serve generated dist locally
 
 ## Release boundaries
 
-Development branch dev/citizen-website / draft PR #1. No automatic merge or production promotion. Preview is publicly addressable; noindex is not access control. Registration is disabled at code level, and external sharing is disabled. No personal data or private reviewer findings in the repository. Independent legal, food-safety, editorial and human accessibility review remain outstanding. Explicit owner acceptance and tested rollback procedure required before production promotion. See website/audit/UE-032_PUBLICATION_ACCEPTANCE.md and prior UE-021 acceptance notes.
+Development branch dev/citizen-website / draft PR #1. No automatic merge or production promotion. Preview is publicly addressable; noindex is not access control. The supporter signup feature is removed; no personal-information intake is part of the site. External sharing is disabled. No personal data or private reviewer findings in the repository. Independent legal, food-safety, editorial and human accessibility review remain outstanding. Explicit owner acceptance and tested rollback procedure required before production promotion. See website/audit/UE-032_PUBLICATION_ACCEPTANCE.md and prior UE-021 acceptance notes.
 
-## Registration laboratory
-`registration-lab/` is an isolated fake-data-only reference with no live endpoint or storage. Run `node --test registration-lab/offline-registry.test.mjs`. Never publish it into dist. See `website/audit/UE-035_REGISTRATION_ARCHITECTURE.md`. Provider selection and activation are separate approvals.
+## No signup or intake
+Owner decision: supporter registration is removed, not merely disabled. No signup route, collection form, registration laboratory or database is part of this build. Historical audit notes are retained as history; UE-036 supersedes the signup plan.

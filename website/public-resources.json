@@ -516,7 +516,7 @@
         ],
         [
           "Producer and consumer measurement",
-          "The proposed producer questionnaire asks about current practices, time and expenses, channels, customer inquiries and possible new obligations. Consumer questions distinguish purchasing habits, preferences at equal price, hypothetical price differences and concerns. Neither should imply that one product is inherently safer or longer-lasting. Report actual observation and hypothetical answers separately.\n\nA voluntary convenience sample cannot provide a representative statewide estimate or a probability-sample margin of error. Report denominators, missing responses, dates and recruitment methods, and suppress small cells. Keep survey responses separate from any supporter registration. Before fielding, establish consent, privacy and retention procedures; no responses have been collected.",
+          "The proposed producer questionnaire asks about current practices, time and expenses, channels, customer inquiries and possible new obligations. Consumer questions distinguish purchasing habits, preferences at equal price, hypothetical price differences and concerns. Neither should imply that one product is inherently safer or longer-lasting. Report actual observation and hypothetical answers separately.\n\nA voluntary convenience sample cannot provide a representative statewide estimate or a probability-sample margin of error. Report denominators, missing responses, dates and recruitment methods, and suppress small cells. Before fielding, establish consent, privacy and retention procedures; no responses have been collected.",
           [
             5
           ]
@@ -600,7 +600,7 @@
           "Census data"
         ]
       ],
-      "version": "0.5",
+      "version": "0.6",
       "reviewStatus": "Expanded research synthesis; independent review outstanding"
     },
     {
@@ -900,7 +900,7 @@
         ],
         [
           "Readiness and decision gates",
-          "The draft should be evaluated through four independent review categories: legal compatibility, scientific risk, producer and consumer economics, and administrative feasibility. Each should have a named issue, evidence source, status and responsible reviewer before the final text is treated as filing-ready. Unresolved questions should remain visible rather than being silently removed from the public summary.\n\nThe public education platform can explain the working draft and its limitations without asserting official approval. It should retain the versioned original text, evidence records and a visible current-law notice. Supporter registration is a distinct website operation requiring privacy and access controls, not a mechanism for validating scientific evidence or official legislative status.",
+          "The draft should be evaluated through four independent review categories: legal compatibility, scientific risk, producer and consumer economics, and administrative feasibility. Each should have a named issue, evidence source, status and responsible reviewer before the final text is treated as filing-ready. Unresolved questions should remain visible rather than being silently removed from the public summary.\n\nThe public education platform can explain the working draft and its limitations without asserting official approval. It should retain the versioned original text, evidence records and a visible current-law notice. The research website does not operate a supporter registration system. Public participation does not validate scientific evidence or establish official legislative status.",
           [
             1,
             4,
@@ -930,7 +930,7 @@
         ],
         [
           "Acceptance criteria, measurement and review disposition",
-          "A prospective implementation assessment should distinguish three kinds of evidence: a documented legal authority, an operational capability and an observed outcome. The existence of draft language is not an operational capability. A prepared template is not evidence that a producer follows it. A completed inspection is not automatically evidence of a specific population-level risk reduction. Each proposed requirement should have a defined reviewer and a documented disposition.\n\nThe current project includes blank economic and fiscal worksheets, a scientific register, a legal crosswalk and a comparative state register. They can support review but do not supply measured adoption, demand, statewide savings, agency costs or comparative illness rates. Any future evaluation should state the observation period, denominator, source and missing information. Small samples and convenience surveys should not be presented as representative statewide evidence.\n\nA decision record should distinguish accepted provisions, provisions requiring revision, unresolved evidence and matters outside the proposed route. Important open questions include permit applicability, screening methods, dry cleaning, timing of refrigeration, carton disclosure, the two-year records proposal, rulemaking authority and operative date. Independent legal and food-safety review remain outstanding. No registration or survey collection is active, and this implementation analysis does not authorize present sales or the future release of a collection system.",
+          "A prospective implementation assessment should distinguish three kinds of evidence: a documented legal authority, an operational capability and an observed outcome. The existence of draft language is not an operational capability. A prepared template is not evidence that a producer follows it. A completed inspection is not automatically evidence of a specific population-level risk reduction. Each proposed requirement should have a defined reviewer and a documented disposition.\n\nThe current project includes blank economic and fiscal worksheets, a scientific register, a legal crosswalk and a comparative state register. They can support review but do not supply measured adoption, demand, statewide savings, agency costs or comparative illness rates. Any future evaluation should state the observation period, denominator, source and missing information. Small samples and convenience surveys should not be presented as representative statewide evidence.\n\nA decision record should distinguish accepted provisions, provisions requiring revision, unresolved evidence and matters outside the proposed route. Important open questions include permit applicability, screening methods, dry cleaning, timing of refrigeration, carton disclosure, the two-year records proposal, rulemaking authority and operative date. Independent legal and food-safety review remain outstanding. The website has no supporter registration or survey collection. This implementation analysis does not authorize present sales.",
           [
             1,
             3,
@@ -981,7 +981,7 @@
           "Complete draft"
         ]
       ],
-      "version": "0.4",
+      "version": "0.5",
       "reviewStatus": "Expanded research synthesis; independent review outstanding"
     }
   ],

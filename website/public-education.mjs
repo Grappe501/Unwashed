@@ -169,7 +169,7 @@ export function publicEducation({page,h,link,esc}){
  const back=(u,t)=>'<div class="breadcrumbs">'+link(u,'← '+t)+'</div>';
  const nav=(items)=>'<div class="actions">'+items.map(([u,t])=>link(u,t,'secondary')).join('')+'</div>';
  const route=l=>root+l.id+'/';
- page(root,'Public learning center','5,000 FT / PUBLIC EDUCATION',back('/citizens/','Citizen center')+h('Understand the issue, step by step','Six independent learning modules. Explore in any order; no registration, tracking or personal data required.')+
+ page(root,'Public learning center','5,000 FT / PUBLIC EDUCATION',back('/citizens/','Citizen center')+h('Understand the issue, step by step','Six independent learning modules. Explore in any order; no personal information is requested.')+
  '<div class="learning-grid">'+lessons.map((l,i)=>'<a class="learning-card" href="'+route(l)+'"><span class="learning-number">'+String(i+1).padStart(2,'0')+'</span><div><h2>'+esc(l.title)+'</h2><p>'+esc(l.summary)+'</p><span class="learning-meta">3 concepts · 1 self-check</span></div><span aria-hidden="true">→</span></a>').join('')+'</div>'+
  '<p class="muted">Discussion draft only. Current law remains in effect; independent specialist review is outstanding. Sources are linked in every module.</p>'+nav([['/citizens/facts/','Fact sheet'],['/research/','Research center'],['/legislators/papers/','Working papers']]));
  for(const [i,l] of lessons.entries()){
@@ -179,8 +179,8 @@ export function publicEducation({page,h,link,esc}){
   '<section class="lesson-check"><span class="kicker">CHECK YOUR UNDERSTANDING</span><h2>'+esc(l.check[0])+'</h2><details><summary>Reveal explanation</summary><p>'+esc(l.check[1])+'</p>'+link(l.check[2],'Read the evidence')+'</details><p class="muted">Self-check only. No answer is submitted or stored.</p></section>'+
   nav([...(i>0?[[route(lessons[i-1]),'Previous module']]:[]),...(i+1<lessons.length?[[route(lessons[i+1]),'Next module →']]:[]),[root,'All modules']]));
  }
- page('/citizens/participation/','Civic information and participation','5,000 FT / PUBLIC INFORMATION',back('/citizens/','Citizen center')+h('Explore civic participation','Understand the proposal, examine official records and decide independently how to participate.')+
+ page('/citizens/participation/','Civic information and participation','5,000 FT / PUBLIC INFORMATION',back('/citizens/','Citizen center')+h('Explore civic participation','Understand the proposal, examine official records and decide independently how to participate. This research site has no signup or personal-information submission form.')+
  '<div class="learning-grid">'+[
- ['/bill/status/','Check legislative status','Dated project record; follow official sources for updates.'],['/citizens/contact/','Official legislative directory','Find public contact information and express your own views.'],['/citizens/support/','Voluntary support preview','Registration is disabled. No information is collected.'],['/citizens/privacy/','Privacy and consent','Review the proposed data safeguards and current collection status.']
+ ['/bill/status/','Check legislative status','Dated project record; follow official sources for updates.'],['/citizens/contact/','Official legislative directory','Find public contact information and express your own views.'],['/research/','Research library','Examine the evidence and its limitations.'],['/citizens/facts/','Factual reference','Read qualified summaries and original sources.']
  ].map(([u,t,d],i)=>'<a class="learning-card" href="'+u+'"><span class="learning-number">'+String(i+1).padStart(2,'0')+'</span><div><h2>'+esc(t)+'</h2><p>'+esc(d)+'</p></div><span aria-hidden="true">→</span></a>').join('')+'</div>'+nav([['/bill/full-text/','Read the working draft'],[root,'Public learning center']]));
 }

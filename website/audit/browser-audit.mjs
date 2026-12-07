@@ -24,7 +24,7 @@ let browser;
 try{
  browser=await chromium.launch({headless:true});
  const viewports=[{width:1440,height:900},{width:1366,height:768},{width:390,height:844},{width:320,height:568}];
- const routes=['/','/bill/','/bill/topics/standards/','/research/','/research/discovery/','/research/discovery/explore/','/research/discovery/gaps/','/research/discovery/method/','/research/discovery/topics/science/','/research/states/','/legislators/','/legislators/review/','/legislators/review/legal/','/legislators/review/states/','/legislators/review/assignment/ar-203/','/legislators/review/assignment/cl-06/','/legislators/review/method/','/legislators/papers/legal/','/citizens/','/citizens/learn/','/citizens/learn/law/','/citizens/learn/science/','/citizens/learn/handling/','/citizens/learn/farms/','/citizens/learn/economics/','/citizens/learn/evidence/','/citizens/participation/','/citizens/share/','/citizens/support/','/economics/calculator/','/search/','/bill/status/','/bill/redline/','/legislators/legal/','/legislators/legal/state/203/','/safety/','/safety/science/','/safety/science/faq/spoilage/','/research/studies/sci-007/','/research/states/map/','/arkansas/','/arkansas/counties/','/arkansas/counties/white/','/arkansas/atlas/','/arkansas/atlas/rankings/','/arkansas/atlas/compare/','/arkansas/atlas/history/','/arkansas/atlas/distribution/','/economics/intelligence/','/economics/intelligence/scenarios/','/economics/intelligence/sensitivity/','/citizens/media/','/citizens/media/farms/','/citizens/privacy/'];
+ const routes=['/','/bill/','/bill/topics/standards/','/research/','/research/discovery/','/research/discovery/explore/','/research/discovery/gaps/','/research/discovery/method/','/research/discovery/topics/science/','/research/states/','/legislators/','/legislators/review/','/legislators/review/legal/','/legislators/review/states/','/legislators/review/assignment/ar-203/','/legislators/review/assignment/cl-06/','/legislators/review/method/','/legislators/papers/legal/','/citizens/','/citizens/learn/','/citizens/learn/law/','/citizens/learn/science/','/citizens/learn/handling/','/citizens/learn/farms/','/citizens/learn/economics/','/citizens/learn/evidence/','/citizens/participation/','/citizens/share/','/economics/calculator/','/search/','/bill/status/','/bill/redline/','/legislators/legal/','/legislators/legal/state/203/','/safety/','/safety/science/','/safety/science/faq/spoilage/','/research/studies/sci-007/','/research/states/map/','/arkansas/','/arkansas/counties/','/arkansas/counties/white/','/arkansas/atlas/','/arkansas/atlas/rankings/','/arkansas/atlas/compare/','/arkansas/atlas/history/','/arkansas/atlas/distribution/','/economics/intelligence/','/economics/intelligence/scenarios/','/economics/intelligence/sensitivity/','/citizens/media/','/citizens/media/farms/'];
  for(const viewport of viewports){
   const context=await browser.newContext({viewport,deviceScaleFactor:1,bypassCSP:true});
   const page=await context.newPage();
@@ -51,7 +51,7 @@ try{
     if(violations.length)categories.push('automated_accessibility');
     if(geometry.images.some(i=>i.status!=='loaded'))categories.push('image_loading');
     if(categories.length)report.observations.push({route,viewport,categories,verticalOverflow:record.verticalOverflow,violations,images:geometry.images.filter(i=>i.status!=='loaded')});
-    if(record.verticalOverflow>12||['/research/','/safety/science/','/arkansas/','/research/states/map/','/citizens/media/','/economics/intelligence/scenarios/','/economics/intelligence/sensitivity/','/','/bill/','/bill/topics/standards/','/legislators/','/legislators/papers/legal/','/citizens/','/citizens/support/','/economics/calculator/','/search/'].includes(route))await page.screenshot({path:path.join(out,viewport.width+'x'+viewport.height+'-'+(route==='/'?'home':route.replaceAll('/','-').replace(/^-|-$/g,''))+'.png'),timeout:10000});
+    if(record.verticalOverflow>12||['/research/','/safety/science/','/arkansas/','/research/states/map/','/citizens/media/','/economics/intelligence/scenarios/','/economics/intelligence/sensitivity/','/','/bill/','/bill/topics/standards/','/legislators/','/legislators/papers/legal/','/citizens/','/economics/calculator/','/search/'].includes(route))await page.screenshot({path:path.join(out,viewport.width+'x'+viewport.height+'-'+(route==='/'?'home':route.replaceAll('/','-').replace(/^-|-$/g,''))+'.png'),timeout:10000});
    }catch(e){report.critical.push({route,viewport,reason:e.message});}
    finally{page.off('pageerror',onError);}
   }
@@ -69,8 +69,6 @@ try{
  await page.locator('#library-search button[type=submit]').click();
  await page.waitForFunction(()=>document.querySelector('#search-status').textContent.includes('No matching'));
  report.checks.push({name:'Search empty state',pass:true});
- await page.goto(origin+'/citizens/support/');
- report.checks.push({name:'Support collection disabled in QA build',pass:await page.locator('form[name=bill-support]').count()===0&&await page.locator('.support-form button:disabled').count()===1});
  await page.goto(origin+'/economics/calculator/');
  await page.waitForFunction(()=>document.querySelectorAll('#results strong').length===6);
  const initial=await page.locator('#results').innerText();
@@ -136,12 +134,6 @@ try{
  report.checks.push({name:'Second page contains new factual resource links',pass:await page.locator('main a[href="/citizens/share/post-6/"]').count()===1});
  await page.goto(origin+'/citizens/share/post-6/');
  report.checks.push({name:'New factual resource retains preview sharing gate',pass:await page.locator('.share-post:disabled').count()===1});
- await page.goto(origin+'/citizens/support/');
- report.checks.push({name:'Support preview has no submission form and all personal inputs are disabled',pass:await page.locator('main form').count()===0&&await page.locator('.support-form input:not(:disabled)').count()===0&&await page.locator('.support-form input').count()===5});
- await page.goto(origin+'/citizens/privacy/');
- report.checks.push({name:'Privacy proposal discloses disabled collection and unapproved status',pass:(await page.locator('main').innerText()).includes('No collection in any environment')&&(await page.locator('main').innerText()).includes('not yet approved')});
- await page.goto(origin+'/citizens/support/thanks/');
- report.checks.push({name:'Disabled registration confirmation does not imply receipt',pass:(await page.locator('main').innerText()).includes('No submission has been recorded')});
  await page.setViewportSize({width:1366,height:768});
  await page.goto(origin+'/');
  await page.keyboard.press('Tab');
@@ -244,7 +236,7 @@ try{
  await page.keyboard.press('Enter');
  report.checks.push({name:'Self-check opens by keyboard and preserves Salmonella caveat',pass:await page.locator('.lesson-check details[open]').count()===1&&(await page.locator('.lesson-check details').innerText()).includes('not proof of pathogen absence')});
  await page.goto(origin+'/citizens/participation/');
- report.checks.push({name:'Civic information retains disabled signup and privacy routes',pass:await page.locator('main a[href="/citizens/support/"]').count()===1&&await page.locator('main a[href="/citizens/privacy/"]').count()===1&&(await page.locator('main').innerText()).includes('Registration is disabled')});
+ report.checks.push({name:'Civic information has no personal-information intake',pass:await page.locator('main form').count()===0&&await page.locator('main a[href^="/citizens/support/"]').count()===0&&(await page.locator('main').innerText()).includes('no signup')});
  await page.goto(origin+'/research/discovery/');
  report.checks.push({name:'Research discovery provides six source-linked pathways',pass:await page.locator('.learning-grid a').count()===6});
  await page.goto(origin+'/research/discovery/explore/?record=CL-06');
@@ -264,10 +256,10 @@ try{
  await page.goto(origin+'/legislators/review/states/page-7/');
  report.checks.push({name:'All fifty state review tasks are paginated to last two entries',pass:await page.locator('.review-list a').count()===2});
  await page.goto(origin+'/legislators/review/method/');
- report.checks.push({name:'Review protocol permits contradiction and preserves collection gate',pass:(await page.locator('main').innerText()).includes('contradicted')&&(await page.locator('main').innerText()).includes('All collection remains disabled')});
+ report.checks.push({name:'Review protocol permits contradiction and excludes personal-information intake',pass:(await page.locator('main').innerText()).includes('contradicted')&&(await page.locator('main').innerText()).includes('no supporter signup')});
  const register=await page.request.get(origin+'/downloads/independent-review-register.json');
  const reviewData=await register.json();
- report.checks.push({name:'Review register has 99 unique unassigned tasks without reviewer or disposition',pass:reviewData.items.length===99&&new Set(reviewData.items.map(x=>x.id)).size===99&&reviewData.items.every(x=>x.status==='unassigned'&&x.reviewer===null&&x.disposition===null)});
+ report.checks.push({name:'Review register has 98 unique unassigned tasks without reviewer or disposition',pass:reviewData.items.length===98&&new Set(reviewData.items.map(x=>x.id)).size===98&&reviewData.items.every(x=>x.status==='unassigned'&&x.reviewer===null&&x.disposition===null)});
  await page.goto(origin+'/legislators/review/assignment/cl-06/');
  await page.locator('.review-evidence summary').focus();
  await page.keyboard.press('Enter');
@@ -292,6 +284,14 @@ try{
  report.checks.push({name:'2025 study keeps surface count reductions separate from pathogen risk',pass:await page.locator('main').innerText().then(t=>['600','1.23','1.48','not pathogen-specific','Selected full-text methods and results reviewed'].every(x=>t.includes(x)))});
  await page.goto(origin+'/research/studies/sci-023/');
  report.checks.push({name:'Processing evidence preserves sampling-overlap and illness-risk caveats',pass:await page.locator('main').innerText().then(t=>t.includes('sampling overlap')&&t.includes('does not establish comparative illness rates'))});
+ for(const route of ['/citizens/support/','/citizens/support/thanks/','/citizens/privacy/','/legislators/review/assignment/privacy/']){
+  const response=await page.request.get(origin+route);
+  report.checks.push({name:'Removed route unavailable: '+route,pass:response.status()===404});
+ }
+ for(const route of ['/','/citizens/','/citizens/participation/']){
+  await page.goto(origin+route);
+  report.checks.push({name:'No signup link or form: '+route,pass:await page.locator('a[href^="/citizens/support/"],a[href="/citizens/privacy/"],.support-form,form[name=bill-support]').count()===0});
+ }
  await page.close();
 }catch(e){report.critical.push({reason:'Browser or interaction test: '+e.message});}
 finally{
