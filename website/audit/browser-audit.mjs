@@ -23,7 +23,7 @@ let browser;
 try{
  browser=await chromium.launch({headless:true});
  const viewports=[{width:1440,height:900},{width:1366,height:768},{width:390,height:844},{width:320,height:568}];
- const routes=['/','/bill/','/bill/topics/standards/','/research/','/research/states/','/legislators/','/legislators/papers/legal/','/citizens/','/citizens/share/','/citizens/support/','/economics/calculator/','/search/'];
+ const routes=['/','/bill/','/bill/topics/standards/','/research/','/research/states/','/legislators/','/legislators/papers/legal/','/citizens/','/citizens/share/','/citizens/support/','/economics/calculator/','/search/','/bill/status/','/bill/redline/','/legislators/legal/','/legislators/legal/state/203/','/safety/','/safety/science/','/safety/science/faq/spoilage/','/research/studies/sci-007/','/research/states/map/','/arkansas/','/arkansas/counties/','/arkansas/counties/white/','/economics/intelligence/','/economics/intelligence/scenarios/','/economics/intelligence/sensitivity/','/citizens/media/','/citizens/media/farms/','/citizens/privacy/'];
  for(const viewport of viewports){
   const context=await browser.newContext({viewport,deviceScaleFactor:1});
   const page=await context.newPage();
@@ -34,11 +34,13 @@ try{
     if(!response||!response.ok())throw Error('HTTP '+response?.status());
     if(route==='/search/')await page.waitForFunction(()=>document.querySelector('#search-status')?.textContent.includes('results'));
     if(route==='/economics/calculator/')await page.waitForFunction(()=>document.querySelectorAll('#results strong').length===6);
+    if(route.startsWith('/economics/intelligence/')&&['scenarios','sensitivity'].some(x=>route.includes(x)))await page.waitForFunction(()=>document.querySelector('#advanced-results')?.children.length>0);
     await page.evaluate(async()=>{await Promise.race([Promise.all([...document.images].map(img=>img.decode().catch(()=>{}))),new Promise(r=>setTimeout(r,2200))]);});
     const geometry=await page.evaluate(()=>({documentWidth:document.documentElement.scrollWidth,viewportWidth:innerWidth,documentHeight:document.documentElement.scrollHeight,viewportHeight:innerHeight,images:[...document.images].map(i=>({src:i.getAttribute('src'),status:i.naturalWidth>0?'loaded':i.complete?'failed':'pending'})),heading:document.querySelector('h1')?.textContent||null}));
     await page.addScriptTag({path:require.resolve('axe-core/axe.min.js')});
     const violations=await page.evaluate(async()=>{const r=await window.axe.run(document,{runOnly:{type:'tag',values:['wcag2a','wcag2aa','wcag21aa']}});return r.violations.map(v=>({id:v.id,impact:v.impact,nodes:v.nodes.length,description:v.description}));});
-    const record={route,viewport,...geometry,horizontalOverflow:Math.max(0,geometry.documentWidth-viewport.width),verticalOverflow:Math.max(0,geometry.documentHeight-viewport.height),violations,errors};
+    const timing=await page.evaluate(()=>{const t=performance.getEntriesByType('navigation')[0];return {domContentLoadedMs:Math.round(t?.domContentLoadedEventEnd||0),transferBytes:t?.transferSize||0};});
+    const record={route,viewport,timing,...geometry,horizontalOverflow:Math.max(0,geometry.documentWidth-viewport.width),verticalOverflow:Math.max(0,geometry.documentHeight-viewport.height),violations,errors};
     report.pages.push(record);
     if(!geometry.heading||errors.length||record.horizontalOverflow>2||violations.some(v=>v.impact==='critical'||v.impact==='serious'))report.critical.push({route,viewport,reason:'Missing heading, runtime error, horizontal overflow or serious automated accessibility finding',errors,overflow:record.horizontalOverflow});
     if(route==='/'&&record.verticalOverflow>12)report.critical.push({route,viewport,reason:'Homepage screen-fit regression',overflow:record.verticalOverflow});
@@ -134,6 +136,23 @@ try{
  report.checks.push({name:'Privacy proposal discloses disabled collection and unapproved status',pass:(await page.locator('main').innerText()).includes('No collection in any environment')&&(await page.locator('main').innerText()).includes('not yet approved')});
  await page.goto(origin+'/citizens/support/thanks/');
  report.checks.push({name:'Disabled registration confirmation does not imply receipt',pass:(await page.locator('main').innerText()).includes('No submission has been recorded')});
+ await page.setViewportSize({width:1366,height:768});
+ await page.goto(origin+'/');
+ await page.keyboard.press('Tab');
+ report.checks.push({name:'Keyboard reaches skip navigation',pass:await page.locator('.skip').evaluate(e=>e===document.activeElement)});
+ await page.keyboard.press('Enter');
+ report.checks.push({name:'Skip link targets main',pass:new URL(page.url()).hash==='#main'});
+ for(const id of ['law','farms','safety','states']){
+  await page.goto(origin+'/citizens/media/'+id+'/');
+  await page.waitForFunction(()=>document.querySelector('.fact-graphic')?.naturalWidth===1080);
+  const dimensions=await page.evaluate(async()=>{
+   const s=await fetch(document.querySelector('.fact-graphic').src).then(r=>r.text());
+   const doc=new DOMParser().parseFromString(s,'image/svg+xml');
+   const svg=document.importNode(doc.documentElement,true);svg.style.position='absolute';svg.style.left='-20000px';document.body.append(svg);
+   const bounds=[...svg.querySelectorAll('text')].map(t=>{const b=t.getBBox();return b.x>=0&&b.x+b.width<=1080&&b.y>=0&&b.y+b.height<=1080;});svg.remove();return bounds.every(Boolean);
+  });
+  report.checks.push({name:'Media graphic text within canvas: '+id,pass:dimensions});
+ }
  await page.close();
 }catch(e){report.critical.push({reason:'Browser or interaction test: '+e.message});}
 finally{
