@@ -177,7 +177,7 @@
       "title": "Scientific studies",
       "question": "What evidence supports or qualifies each conclusion?",
       "kind": "narrative",
-      "editorialStatus": "written_owner_review_pending",
+      "editorialStatus": "owner_advanced_to_next_pass",
       "readabilityTarget": "Grades 11–12 editorial target"
     },
     {
@@ -187,7 +187,8 @@
       "title": "Evidence claims",
       "question": "Which assertions are supported or unresolved?",
       "kind": "narrative",
-      "editorialStatus": "review_required"
+      "editorialStatus": "written_owner_review_pending",
+      "readabilityTarget": "Grades 11–12 editorial target"
     },
     {
       "id": "states",
@@ -196,7 +197,8 @@
       "title": "State comparisons",
       "question": "What comparable sales pathways exist?",
       "kind": "narrative",
-      "editorialStatus": "review_required"
+      "editorialStatus": "written_owner_review_pending",
+      "readabilityTarget": "Grades 11–12 editorial target"
     },
     {
       "id": "legal_sources",
@@ -205,7 +207,8 @@
       "title": "Legal source library",
       "question": "Which legal documents underpin the research?",
       "kind": "narrative",
-      "editorialStatus": "review_required"
+      "editorialStatus": "written_owner_review_pending",
+      "readabilityTarget": "Grades 11–12 editorial target"
     },
     {
       "id": "discovery",
@@ -214,7 +217,8 @@
       "title": "Research relationships",
       "question": "How do evidence and unresolved questions connect?",
       "kind": "narrative",
-      "editorialStatus": "review_required"
+      "editorialStatus": "written_owner_review_pending",
+      "readabilityTarget": "Grades 11–12 editorial target"
     },
     {
       "id": "bloom",
@@ -223,7 +227,7 @@
       "title": "Natural cuticle",
       "question": "What does the shell barrier do and not do?",
       "kind": "narrative",
-      "editorialStatus": "written_owner_review_pending",
+      "editorialStatus": "owner_advanced_to_next_pass",
       "readabilityTarget": "Grades 11–12 editorial target"
     },
     {
@@ -233,7 +237,7 @@
       "title": "Refrigeration and storage",
       "question": "What differs between home and sales requirements?",
       "kind": "narrative",
-      "editorialStatus": "written_owner_review_pending",
+      "editorialStatus": "owner_advanced_to_next_pass",
       "readabilityTarget": "Grades 11–12 editorial target"
     },
     {
@@ -243,7 +247,7 @@
       "title": "Safe handling",
       "question": "What safeguards matter from collection through purchase?",
       "kind": "narrative",
-      "editorialStatus": "written_owner_review_pending",
+      "editorialStatus": "owner_advanced_to_next_pass",
       "readabilityTarget": "Grades 11–12 editorial target"
     },
     {
@@ -253,7 +257,7 @@
       "title": "Scientific synthesis",
       "question": "How do microbiological, quality and storage outcomes differ?",
       "kind": "narrative",
-      "editorialStatus": "written_owner_review_pending",
+      "editorialStatus": "owner_advanced_to_next_pass",
       "readabilityTarget": "Grades 11–12 editorial target"
     },
     {
@@ -263,7 +267,7 @@
       "title": "Safeguard appraisal",
       "question": "Which controls address which risks and what remains uncertain?",
       "kind": "narrative",
-      "editorialStatus": "written_owner_review_pending",
+      "editorialStatus": "owner_advanced_to_next_pass",
       "readabilityTarget": "Grades 11–12 editorial target"
     },
     {
@@ -392,7 +396,8 @@
       "title": "Independent review",
       "question": "What must qualified reviewers independently examine?",
       "kind": "narrative",
-      "editorialStatus": "review_required"
+      "editorialStatus": "written_owner_review_pending",
+      "readabilityTarget": "Grades 11–12 editorial target"
     },
     {
       "id": "learn",
@@ -4092,6 +4097,177 @@
       "question": "Qualified specialist review of the complete handling pathway, counterevidence, sampling design and residual risk; establish acceptance criteria before any lawful implementation.",
       "kind": "narrative",
       "editorialStatus": "review_required"
+    },
+    {
+      "id": "discovery_method",
+      "level": 5,
+      "route": "/research/discovery/method/",
+      "title": "Research graph methodology",
+      "question": "How are recorded relationships distinguished from evidence of agreement?",
+      "kind": "source_record",
+      "editorialStatus": "review_required"
+    },
+    {
+      "id": "discovery_explore",
+      "level": null,
+      "route": "/research/discovery/explore/",
+      "title": "Research relationship explorer",
+      "question": "Which typed links connect an individual record?",
+      "kind": "utility",
+      "editorialStatus": "review_required"
+    },
+    {
+      "id": "discovery_gaps",
+      "level": 500,
+      "route": "/research/discovery/gaps/",
+      "title": "Research gaps",
+      "question": "Which grouped questions remain unresolved?",
+      "kind": "narrative",
+      "editorialStatus": "review_required"
+    },
+    {
+      "id": "source_review",
+      "level": 500,
+      "route": "/research/discovery/sources/",
+      "title": "Source review register",
+      "question": "What does the historical source exception queue establish?",
+      "kind": "narrative",
+      "editorialStatus": "review_required"
+    },
+    {
+      "id": "review_method",
+      "level": 5,
+      "route": "/legislators/review/method/",
+      "title": "Independent review protocol",
+      "question": "How should an independent disposition be documented?",
+      "kind": "source_record",
+      "editorialStatus": "review_required"
+    },
+    {
+      "id": "review_assignment_cl06",
+      "level": 5,
+      "route": "/legislators/review/assignment/cl-06/",
+      "title": "Comparative illness-risk review assignment",
+      "question": "What evidence and criteria must a specialist examine?",
+      "kind": "source_record",
+      "editorialStatus": "review_required"
+    },
+    {
+      "id": "discovery_topic_law",
+      "level": 500,
+      "route": "/research/discovery/topics/law/",
+      "title": "Eligibility and legal scope",
+      "question": "What records address this research question?",
+      "kind": "narrative",
+      "editorialStatus": "review_required"
+    },
+    {
+      "id": "discovery_topic_science",
+      "level": 500,
+      "route": "/research/discovery/topics/science/",
+      "title": "Washing and microbial risk",
+      "question": "What records address this research question?",
+      "kind": "narrative",
+      "editorialStatus": "review_required"
+    },
+    {
+      "id": "discovery_topic_storage",
+      "level": 500,
+      "route": "/research/discovery/topics/storage/",
+      "title": "Refrigeration and shelf life",
+      "question": "What records address this research question?",
+      "kind": "narrative",
+      "editorialStatus": "review_required"
+    },
+    {
+      "id": "discovery_topic_farms",
+      "level": 500,
+      "route": "/research/discovery/topics/farms/",
+      "title": "Arkansas farms and economics",
+      "question": "What records address this research question?",
+      "kind": "narrative",
+      "editorialStatus": "review_required"
+    },
+    {
+      "id": "discovery_topic_precedents",
+      "level": 500,
+      "route": "/research/discovery/topics/precedents/",
+      "title": "Regulatory pathways",
+      "question": "What records address this research question?",
+      "kind": "narrative",
+      "editorialStatus": "review_required"
+    },
+    {
+      "id": "discovery_topic_oversight",
+      "level": 500,
+      "route": "/research/discovery/topics/oversight/",
+      "title": "Implementation and safeguards",
+      "question": "What records address this research question?",
+      "kind": "narrative",
+      "editorialStatus": "review_required"
+    },
+    {
+      "id": "review_group_legal",
+      "level": 500,
+      "route": "/legislators/review/legal/",
+      "title": "Arkansas and federal legal review",
+      "question": "What independent review tasks and acceptance criteria apply?",
+      "kind": "narrative",
+      "editorialStatus": "review_required"
+    },
+    {
+      "id": "review_group_science",
+      "level": 500,
+      "route": "/legislators/review/science/",
+      "title": "Scientific and food-safety appraisal",
+      "question": "What independent review tasks and acceptance criteria apply?",
+      "kind": "narrative",
+      "editorialStatus": "review_required"
+    },
+    {
+      "id": "review_group_states",
+      "level": 500,
+      "route": "/legislators/review/states/",
+      "title": "State regulatory verification",
+      "question": "What independent review tasks and acceptance criteria apply?",
+      "kind": "narrative",
+      "editorialStatus": "review_required"
+    },
+    {
+      "id": "review_group_economics",
+      "level": 500,
+      "route": "/legislators/review/economics/",
+      "title": "Economic and fiscal measurement",
+      "question": "What independent review tasks and acceptance criteria apply?",
+      "kind": "narrative",
+      "editorialStatus": "review_required"
+    },
+    {
+      "id": "review_group_data",
+      "level": 500,
+      "route": "/legislators/review/data/",
+      "title": "Agricultural data and geography",
+      "question": "What independent review tasks and acceptance criteria apply?",
+      "kind": "narrative",
+      "editorialStatus": "review_required"
+    },
+    {
+      "id": "review_group_implementation",
+      "level": 500,
+      "route": "/legislators/review/implementation/",
+      "title": "Operational safeguards and governance",
+      "question": "What independent review tasks and acceptance criteria apply?",
+      "kind": "narrative",
+      "editorialStatus": "review_required"
+    },
+    {
+      "id": "review_group_publication",
+      "level": 500,
+      "route": "/legislators/review/publication/",
+      "title": "Publication and source verification",
+      "question": "What independent review tasks and acceptance criteria apply?",
+      "kind": "narrative",
+      "editorialStatus": "review_required"
     }
   ],
   "edges": [
@@ -4294,12 +4470,6 @@
       "kind": "optional_contextual_link"
     },
     {
-      "from": "claims",
-      "to": "claim_cl-01",
-      "phrase": "The cuticle contributes to the shell's natural microbial barrier.",
-      "kind": "optional_contextual_link"
-    },
-    {
       "from": "claim_cl-01",
       "to": "study_sci-001",
       "phrase": "SCI-001",
@@ -4321,12 +4491,6 @@
       "from": "claim_cl-01",
       "to": "study_sci-020",
       "phrase": "SCI-020",
-      "kind": "optional_contextual_link"
-    },
-    {
-      "from": "claims",
-      "to": "claim_cl-02",
-      "phrase": "Washing can reduce cuticle coverage, but effects are protocol dependent.",
       "kind": "optional_contextual_link"
     },
     {
@@ -4366,12 +4530,6 @@
       "kind": "optional_contextual_link"
     },
     {
-      "from": "claims",
-      "to": "claim_cl-03",
-      "phrase": "Unwashed eggs always last longer than washed eggs.",
-      "kind": "optional_contextual_link"
-    },
-    {
       "from": "claim_cl-03",
       "to": "study_sci-002",
       "phrase": "SCI-002",
@@ -4387,12 +4545,6 @@
       "from": "claim_cl-03",
       "to": "study_sci-004",
       "phrase": "SCI-004",
-      "kind": "optional_contextual_link"
-    },
-    {
-      "from": "claims",
-      "to": "claim_cl-04",
-      "phrase": "Refrigeration preserves egg quality across washing treatments.",
       "kind": "optional_contextual_link"
     },
     {
@@ -4432,12 +4584,6 @@
       "kind": "optional_contextual_link"
     },
     {
-      "from": "claims",
-      "to": "claim_cl-05",
-      "phrase": "Proper commercial washing can reduce shell bacterial contamination.",
-      "kind": "optional_contextual_link"
-    },
-    {
       "from": "claim_cl-05",
       "to": "study_sci-009",
       "phrase": "SCI-009",
@@ -4471,12 +4617,6 @@
       "from": "claim_cl-05",
       "to": "study_sci-023",
       "phrase": "SCI-023",
-      "kind": "optional_contextual_link"
-    },
-    {
-      "from": "claims",
-      "to": "claim_cl-06",
-      "phrase": "Clean unwashed eggs are safer or equally safe than washed eggs in Arkansas direct sales.",
       "kind": "optional_contextual_link"
     },
     {
@@ -4552,12 +4692,6 @@
       "kind": "optional_contextual_link"
     },
     {
-      "from": "claims",
-      "to": "claim_cl-07",
-      "phrase": "An intact bloom makes unrefrigerated retail sale or extended household storage safe.",
-      "kind": "optional_contextual_link"
-    },
-    {
       "from": "claim_cl-07",
       "to": "study_sci-003",
       "phrase": "SCI-003",
@@ -4594,39 +4728,15 @@
       "kind": "optional_contextual_link"
     },
     {
-      "from": "claims",
-      "to": "claim_cl-08",
-      "phrase": "Other regulatory systems recognize nonwashed eggs.",
-      "kind": "optional_contextual_link"
-    },
-    {
       "from": "claim_cl-08",
       "to": "study_sci-014",
       "phrase": "SCI-014",
       "kind": "optional_contextual_link"
     },
     {
-      "from": "claims",
-      "to": "claim_cl-09",
-      "phrase": "Clean intact eggs can still contain Salmonella.",
-      "kind": "optional_contextual_link"
-    },
-    {
       "from": "claim_cl-09",
       "to": "study_sci-012",
       "phrase": "SCI-012",
-      "kind": "optional_contextual_link"
-    },
-    {
-      "from": "claims",
-      "to": "claim_cl-10",
-      "phrase": "Small-farm customers want unwashed eggs and will pay a premium.",
-      "kind": "optional_contextual_link"
-    },
-    {
-      "from": "claims",
-      "to": "claim_cl-11",
-      "phrase": "Natural cuticle coverage varies by hen genotype and age.",
       "kind": "optional_contextual_link"
     },
     {
@@ -4642,12 +4752,6 @@
       "kind": "optional_contextual_link"
     },
     {
-      "from": "claims",
-      "to": "claim_cl-12",
-      "phrase": "The 2026 spoilage experiment establishes safe storage for six months.",
-      "kind": "optional_contextual_link"
-    },
-    {
       "from": "claim_cl-12",
       "to": "study_sci-005",
       "phrase": "SCI-005",
@@ -4657,12 +4761,6 @@
       "from": "claim_cl-12",
       "to": "study_sci-012",
       "phrase": "SCI-012",
-      "kind": "optional_contextual_link"
-    },
-    {
-      "from": "claims",
-      "to": "claim_cl-13",
-      "phrase": "A positive PCR result establishes viable Salmonella and consumer illness risk.",
       "kind": "optional_contextual_link"
     },
     {
@@ -4879,12 +4977,6 @@
       "from": "science_international",
       "to": "study_sci-014",
       "phrase": "Commission Delegated Regulation (EU) 2023/2465",
-      "kind": "optional_contextual_link"
-    },
-    {
-      "from": "states",
-      "to": "pathways",
-      "phrase": "compare sales pathways",
       "kind": "optional_contextual_link"
     },
     {
@@ -6700,12 +6792,6 @@
       "kind": "optional_contextual_link"
     },
     {
-      "from": "states",
-      "to": "state_map",
-      "phrase": "State map",
-      "kind": "optional_contextual_link"
-    },
-    {
       "from": "home",
       "to": "search",
       "phrase": "Research search",
@@ -6781,18 +6867,6 @@
       "from": "production",
       "to": "econ_production",
       "phrase": "production value",
-      "kind": "optional_contextual_link"
-    },
-    {
-      "from": "legal_sources",
-      "to": "legal",
-      "phrase": "statutory crosswalk",
-      "kind": "optional_contextual_link"
-    },
-    {
-      "from": "review",
-      "to": "findings",
-      "phrase": "counsel questions",
       "kind": "optional_contextual_link"
     },
     {
@@ -8136,6 +8210,419 @@
       "from": "appraisal",
       "to": "draft",
       "phrase": "complete working draft",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "claims",
+      "to": "claim_cl-01",
+      "phrase": "natural barrier claim",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "claims",
+      "to": "claim_cl-02",
+      "phrase": "washing and cuticle claim",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "claims",
+      "to": "claim_cl-05",
+      "phrase": "commercial washing claim",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "claims",
+      "to": "claim_cl-06",
+      "phrase": "comparative illness-risk claim",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "claims",
+      "to": "claim_cl-13",
+      "phrase": "molecular detection claim",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "claims",
+      "to": "claim_cl-04",
+      "phrase": "refrigeration and quality claim",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "claims",
+      "to": "claim_cl-03",
+      "phrase": "universal shelf-life claim",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "claims",
+      "to": "claim_cl-12",
+      "phrase": "six-month safety claim",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "claims",
+      "to": "claim_cl-09",
+      "phrase": "clean-shell safety claim",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "claims",
+      "to": "claim_cl-08",
+      "phrase": "regulatory comparison claim",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "claims",
+      "to": "claim_cl-10",
+      "phrase": "consumer demand claim",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "claims",
+      "to": "studies",
+      "phrase": "scientific evidence library",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "claims",
+      "to": "review",
+      "phrase": "independent review center",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "states",
+      "to": "pathways",
+      "phrase": "sales pathway comparison",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "states",
+      "to": "state_az",
+      "phrase": "Arizona record",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "states",
+      "to": "state_wi",
+      "phrase": "Wisconsin record",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "states",
+      "to": "state_ar",
+      "phrase": "Arkansas record",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "states",
+      "to": "state_ks",
+      "phrase": "Kansas",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "states",
+      "to": "state_wa",
+      "phrase": "Washington record",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "states",
+      "to": "state_or",
+      "phrase": "Oregon record",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "states",
+      "to": "state_mo",
+      "phrase": "Missouri record",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "states",
+      "to": "federal",
+      "phrase": "federal regulatory crosswalk",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "states",
+      "to": "state_map",
+      "phrase": "national tile map",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "states",
+      "to": "options",
+      "phrase": "proposed Arkansas alternatives",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "legal_sources",
+      "to": "ar_statutes",
+      "phrase": "Arkansas statutory crosswalk",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "legal_sources",
+      "to": "rule",
+      "phrase": "existing egg-marketing rule",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "legal_sources",
+      "to": "finding_repackaging",
+      "phrase": "repackaging reconciliation question",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "legal_sources",
+      "to": "federal",
+      "phrase": "federal crosswalk",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "legal_sources",
+      "to": "finding_federal",
+      "phrase": "federal applicability finding",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "legal_sources",
+      "to": "study_sci-012",
+      "phrase": "FDA household egg safety guidance",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "legal_sources",
+      "to": "draft",
+      "phrase": "complete working draft",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "legal_sources",
+      "to": "history",
+      "phrase": "legislative history",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "legal_sources",
+      "to": "status",
+      "phrase": "dated filing record",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "legal_sources",
+      "to": "source_review",
+      "phrase": "source review register",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "legal_sources",
+      "to": "findings",
+      "phrase": "legal findings",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "legal_sources",
+      "to": "review_method",
+      "phrase": "independent review protocol",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "discovery",
+      "to": "discovery_method",
+      "phrase": "relationship methodology",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "discovery",
+      "to": "claim_cl-06",
+      "phrase": "comparative illness-risk claim",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "discovery",
+      "to": "discovery_explore",
+      "phrase": "record explorer",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "discovery",
+      "to": "discovery_topic_law",
+      "phrase": "eligibility and legal-scope pathway",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "discovery",
+      "to": "discovery_topic_science",
+      "phrase": "washing and microbial-risk pathway",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "discovery",
+      "to": "discovery_topic_storage",
+      "phrase": "refrigeration pathway",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "discovery",
+      "to": "discovery_topic_farms",
+      "phrase": "Arkansas farms and economics pathway",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "discovery",
+      "to": "discovery_topic_precedents",
+      "phrase": "regulatory precedent pathway",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "discovery",
+      "to": "discovery_topic_oversight",
+      "phrase": "implementation pathway",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "discovery",
+      "to": "discovery_gaps",
+      "phrase": "research gaps register",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "discovery",
+      "to": "source_review",
+      "phrase": "source review register",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "discovery",
+      "to": "review",
+      "phrase": "independent review center",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "review",
+      "to": "review_method",
+      "phrase": "review protocol",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "review",
+      "to": "review_group_legal",
+      "phrase": "Arkansas and federal legal workstream",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "review",
+      "to": "review_group_science",
+      "phrase": "science and food-safety workstream",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "review",
+      "to": "review_assignment_cl06",
+      "phrase": "comparative illness-risk assignment",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "review",
+      "to": "review_group_states",
+      "phrase": "state regulatory workstream",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "review",
+      "to": "review_group_economics",
+      "phrase": "economic workstream",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "review",
+      "to": "review_group_data",
+      "phrase": "agricultural data workstream",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "review",
+      "to": "review_group_implementation",
+      "phrase": "implementation workstream",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "review",
+      "to": "review_group_publication",
+      "phrase": "publication workstream",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "review",
+      "to": "draft",
+      "phrase": "working draft",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "review",
+      "to": "appraisal",
+      "phrase": "safeguard appraisal",
       "kind": "optional_contextual_link",
       "implementation": "authored_pending_browser_acceptance"
     }
