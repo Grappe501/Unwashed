@@ -1,6 +1,6 @@
 {
   "asOf": "2026-12-06",
-  "note": "Illustrative photos, not evidence of washing status or producer location. Display crops only; no endorsement implied.",
+  "note": "Illustrative photos, not evidence of washing status or producer location. Display crops only; no endorsement implied. Barn image retired in UE-021F pending independent license provenance review; economics uses the existing egg photograph.",
   "assets": [
     {
       "id": "eggs",
@@ -41,16 +41,6 @@
       "source": "https://commons.wikimedia.org/wiki/File:Hen_in_grass.jpg",
       "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Hen_in_grass.jpg/330px-Hen_in_grass.jpg",
       "alt": "Brown hen in grass"
-    },
-    {
-      "id": "barn",
-      "title": "Red Barn (Unsplash)",
-      "credit": "Hauke Irrgang",
-      "license": "CC0 1.0",
-      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
-      "source": "https://commons.wikimedia.org/wiki/File:Red_Barn_(Unsplash).jpg",
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Red_Barn_(Unsplash).jpg/330px-Red_Barn_(Unsplash).jpg",
-      "alt": "Red barn among trees and golden grasses"
     },
     {
       "id": "river",
