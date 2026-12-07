@@ -490,93 +490,112 @@
           "id": "county_arkansas",
           "route": "/arkansas/counties/arkansas/",
           "title": "Arkansas County",
-          "question": "What does this county's agricultural inventory measure?"
+          "question": "What does this county's agricultural inventory measure?",
+          "status": "prepared_pending_acceptance"
         },
         {
           "id": "county_ashley",
           "route": "/arkansas/counties/ashley/",
           "title": "Ashley County",
-          "question": "What does this county's agricultural inventory measure?"
+          "question": "What does this county's agricultural inventory measure?",
+          "status": "prepared_pending_acceptance"
         },
         {
           "id": "county_baxter",
           "route": "/arkansas/counties/baxter/",
           "title": "Baxter County",
-          "question": "What does this county's agricultural inventory measure?"
+          "question": "What does this county's agricultural inventory measure?",
+          "status": "prepared_pending_acceptance"
         },
         {
           "id": "county_benton",
           "route": "/arkansas/counties/benton/",
           "title": "Benton County",
-          "question": "What does this county's agricultural inventory measure?"
+          "question": "What does this county's agricultural inventory measure?",
+          "status": "prepared_pending_acceptance"
         },
         {
           "id": "county_boone",
           "route": "/arkansas/counties/boone/",
           "title": "Boone County",
-          "question": "What does this county's agricultural inventory measure?"
+          "question": "What does this county's agricultural inventory measure?",
+          "status": "prepared_pending_acceptance"
         },
         {
           "id": "county_bradley",
           "route": "/arkansas/counties/bradley/",
           "title": "Bradley County",
-          "question": "What does this county's agricultural inventory measure?"
+          "question": "What does this county's agricultural inventory measure?",
+          "status": "prepared_pending_acceptance"
         },
         {
           "id": "county_calhoun",
           "route": "/arkansas/counties/calhoun/",
           "title": "Calhoun County",
-          "question": "What does this county's agricultural inventory measure?"
+          "question": "What does this county's agricultural inventory measure?",
+          "status": "prepared_pending_acceptance"
         },
         {
           "id": "county_carroll",
           "route": "/arkansas/counties/carroll/",
           "title": "Carroll County",
-          "question": "What does this county's agricultural inventory measure?"
+          "question": "What does this county's agricultural inventory measure?",
+          "status": "prepared_pending_acceptance"
         },
         {
           "id": "county_chicot",
           "route": "/arkansas/counties/chicot/",
           "title": "Chicot County",
-          "question": "What does this county's agricultural inventory measure?"
+          "question": "What does this county's agricultural inventory measure?",
+          "status": "prepared_pending_acceptance"
         },
         {
           "id": "county_clark",
           "route": "/arkansas/counties/clark/",
           "title": "Clark County",
-          "question": "What does this county's agricultural inventory measure?"
+          "question": "What does this county's agricultural inventory measure?",
+          "status": "prepared_pending_acceptance"
         },
         {
           "id": "county_clay",
           "route": "/arkansas/counties/clay/",
           "title": "Clay County",
-          "question": "What does this county's agricultural inventory measure?"
+          "question": "What does this county's agricultural inventory measure?",
+          "status": "prepared_pending_acceptance"
         },
         {
           "id": "county_cleburne",
           "route": "/arkansas/counties/cleburne/",
           "title": "Cleburne County",
-          "question": "What does this county's agricultural inventory measure?"
+          "question": "What does this county's agricultural inventory measure?",
+          "status": "prepared_pending_acceptance"
         },
         {
           "id": "county_cleveland",
           "route": "/arkansas/counties/cleveland/",
           "title": "Cleveland County",
-          "question": "What does this county's agricultural inventory measure?"
+          "question": "What does this county's agricultural inventory measure?",
+          "status": "prepared_pending_acceptance"
         },
         {
           "id": "county_columbia",
           "route": "/arkansas/counties/columbia/",
           "title": "Columbia County",
-          "question": "What does this county's agricultural inventory measure?"
+          "question": "What does this county's agricultural inventory measure?",
+          "status": "prepared_pending_acceptance"
         },
         {
           "id": "county_conway",
           "route": "/arkansas/counties/conway/",
           "title": "Conway County",
-          "question": "What does this county's agricultural inventory measure?"
+          "question": "What does this county's agricultural inventory measure?",
+          "status": "prepared_pending_acceptance"
         }
-      ]
+      ],
+      "status": "prepared_pending_critical_browser_acceptance",
+      "preparedArticles": 15,
+      "sourceModule": "website/county-analyses-01.mjs",
+      "sourceVerification": "2026-12-07 alternate official USDA Table 19 PDF extracted text pp416–418 corroborated all 15 archived rows; canonical URL inaccessible; screenshot service failed, prior visual verification retained."
     },
     {
       "id": "UE-078.09",

@@ -2525,7 +2525,7 @@
       "title": "Arkansas County",
       "question": "What does this county's agricultural inventory measure?",
       "kind": "narrative",
-      "editorialStatus": "review_required"
+      "editorialStatus": "prepared_pending_acceptance"
     },
     {
       "id": "county_arkansas_bands",
@@ -2543,7 +2543,7 @@
       "title": "Ashley County",
       "question": "What does this county's agricultural inventory measure?",
       "kind": "narrative",
-      "editorialStatus": "review_required"
+      "editorialStatus": "prepared_pending_acceptance"
     },
     {
       "id": "county_ashley_bands",
@@ -2561,7 +2561,7 @@
       "title": "Baxter County",
       "question": "What does this county's agricultural inventory measure?",
       "kind": "narrative",
-      "editorialStatus": "review_required"
+      "editorialStatus": "prepared_pending_acceptance"
     },
     {
       "id": "county_baxter_bands",
@@ -2579,7 +2579,7 @@
       "title": "Benton County",
       "question": "What does this county's agricultural inventory measure?",
       "kind": "narrative",
-      "editorialStatus": "review_required"
+      "editorialStatus": "prepared_pending_acceptance"
     },
     {
       "id": "county_benton_bands",
@@ -2597,7 +2597,7 @@
       "title": "Boone County",
       "question": "What does this county's agricultural inventory measure?",
       "kind": "narrative",
-      "editorialStatus": "review_required"
+      "editorialStatus": "prepared_pending_acceptance"
     },
     {
       "id": "county_boone_bands",
@@ -2615,7 +2615,7 @@
       "title": "Bradley County",
       "question": "What does this county's agricultural inventory measure?",
       "kind": "narrative",
-      "editorialStatus": "review_required"
+      "editorialStatus": "prepared_pending_acceptance"
     },
     {
       "id": "county_bradley_bands",
@@ -2633,7 +2633,7 @@
       "title": "Calhoun County",
       "question": "What does this county's agricultural inventory measure?",
       "kind": "narrative",
-      "editorialStatus": "review_required"
+      "editorialStatus": "prepared_pending_acceptance"
     },
     {
       "id": "county_calhoun_bands",
@@ -2651,7 +2651,7 @@
       "title": "Carroll County",
       "question": "What does this county's agricultural inventory measure?",
       "kind": "narrative",
-      "editorialStatus": "review_required"
+      "editorialStatus": "prepared_pending_acceptance"
     },
     {
       "id": "county_carroll_bands",
@@ -2669,7 +2669,7 @@
       "title": "Chicot County",
       "question": "What does this county's agricultural inventory measure?",
       "kind": "narrative",
-      "editorialStatus": "review_required"
+      "editorialStatus": "prepared_pending_acceptance"
     },
     {
       "id": "county_chicot_bands",
@@ -2687,7 +2687,7 @@
       "title": "Clark County",
       "question": "What does this county's agricultural inventory measure?",
       "kind": "narrative",
-      "editorialStatus": "review_required"
+      "editorialStatus": "prepared_pending_acceptance"
     },
     {
       "id": "county_clark_bands",
@@ -2705,7 +2705,7 @@
       "title": "Clay County",
       "question": "What does this county's agricultural inventory measure?",
       "kind": "narrative",
-      "editorialStatus": "review_required"
+      "editorialStatus": "prepared_pending_acceptance"
     },
     {
       "id": "county_clay_bands",
@@ -2723,7 +2723,7 @@
       "title": "Cleburne County",
       "question": "What does this county's agricultural inventory measure?",
       "kind": "narrative",
-      "editorialStatus": "review_required"
+      "editorialStatus": "prepared_pending_acceptance"
     },
     {
       "id": "county_cleburne_bands",
@@ -2741,7 +2741,7 @@
       "title": "Cleveland County",
       "question": "What does this county's agricultural inventory measure?",
       "kind": "narrative",
-      "editorialStatus": "review_required"
+      "editorialStatus": "prepared_pending_acceptance"
     },
     {
       "id": "county_cleveland_bands",
@@ -2759,7 +2759,7 @@
       "title": "Columbia County",
       "question": "What does this county's agricultural inventory measure?",
       "kind": "narrative",
-      "editorialStatus": "review_required"
+      "editorialStatus": "prepared_pending_acceptance"
     },
     {
       "id": "county_columbia_bands",
@@ -2777,7 +2777,7 @@
       "title": "Conway County",
       "question": "What does this county's agricultural inventory measure?",
       "kind": "narrative",
-      "editorialStatus": "review_required"
+      "editorialStatus": "prepared_pending_acceptance"
     },
     {
       "id": "county_conway_bands",
@@ -12546,6 +12546,456 @@
       "from": "atlas_history",
       "to": "p_eligibility_text",
       "phrase": "exact eligibility provision",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "county_arkansas",
+      "to": "county_arkansas_bands",
+      "phrase": "county flock-size evidence",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "county_arkansas",
+      "to": "p_eligibility_text",
+      "phrase": "exact eligibility language",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "county_arkansas",
+      "to": "econ_threshold",
+      "phrase": "statewide threshold analysis",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "county_arkansas",
+      "to": "econ_measure_producer",
+      "phrase": "producer observation worksheet",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "county_arkansas",
+      "to": "county_method",
+      "phrase": "county methodology",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "county_ashley",
+      "to": "county_ashley_bands",
+      "phrase": "county flock-size evidence",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "county_ashley",
+      "to": "p_eligibility_text",
+      "phrase": "exact eligibility language",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "county_ashley",
+      "to": "econ_threshold",
+      "phrase": "statewide threshold analysis",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "county_ashley",
+      "to": "econ_measure_producer",
+      "phrase": "producer observation worksheet",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "county_ashley",
+      "to": "county_method",
+      "phrase": "county methodology",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "county_baxter",
+      "to": "county_baxter_bands",
+      "phrase": "county flock-size evidence",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "county_baxter",
+      "to": "p_eligibility_text",
+      "phrase": "exact eligibility language",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "county_baxter",
+      "to": "econ_threshold",
+      "phrase": "statewide threshold analysis",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "county_baxter",
+      "to": "econ_measure_producer",
+      "phrase": "producer observation worksheet",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "county_baxter",
+      "to": "county_method",
+      "phrase": "county methodology",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "county_benton",
+      "to": "county_benton_bands",
+      "phrase": "county flock-size evidence",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "county_benton",
+      "to": "p_eligibility_text",
+      "phrase": "exact eligibility language",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "county_benton",
+      "to": "econ_threshold",
+      "phrase": "statewide threshold analysis",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "county_benton",
+      "to": "econ_measure_producer",
+      "phrase": "producer observation worksheet",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "county_benton",
+      "to": "county_method",
+      "phrase": "county methodology",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "county_boone",
+      "to": "county_boone_bands",
+      "phrase": "county flock-size evidence",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "county_boone",
+      "to": "p_eligibility_text",
+      "phrase": "exact eligibility language",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "county_boone",
+      "to": "econ_threshold",
+      "phrase": "statewide threshold analysis",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "county_boone",
+      "to": "econ_measure_producer",
+      "phrase": "producer observation worksheet",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "county_boone",
+      "to": "county_method",
+      "phrase": "county methodology",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "county_bradley",
+      "to": "county_bradley_bands",
+      "phrase": "county flock-size evidence",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "county_bradley",
+      "to": "p_eligibility_text",
+      "phrase": "exact eligibility language",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "county_bradley",
+      "to": "econ_threshold",
+      "phrase": "statewide threshold analysis",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "county_bradley",
+      "to": "econ_measure_producer",
+      "phrase": "producer observation worksheet",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "county_bradley",
+      "to": "county_method",
+      "phrase": "county methodology",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "county_calhoun",
+      "to": "county_calhoun_bands",
+      "phrase": "county flock-size evidence",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "county_calhoun",
+      "to": "p_eligibility_text",
+      "phrase": "exact eligibility language",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "county_calhoun",
+      "to": "econ_threshold",
+      "phrase": "statewide threshold analysis",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "county_calhoun",
+      "to": "econ_measure_producer",
+      "phrase": "producer observation worksheet",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "county_calhoun",
+      "to": "county_method",
+      "phrase": "county methodology",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "county_carroll",
+      "to": "county_carroll_bands",
+      "phrase": "county flock-size evidence",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "county_carroll",
+      "to": "p_eligibility_text",
+      "phrase": "exact eligibility language",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "county_carroll",
+      "to": "econ_threshold",
+      "phrase": "statewide threshold analysis",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "county_carroll",
+      "to": "econ_measure_producer",
+      "phrase": "producer observation worksheet",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "county_carroll",
+      "to": "county_method",
+      "phrase": "county methodology",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "county_chicot",
+      "to": "county_chicot_bands",
+      "phrase": "county flock-size evidence",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "county_chicot",
+      "to": "p_eligibility_text",
+      "phrase": "exact eligibility language",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "county_chicot",
+      "to": "econ_threshold",
+      "phrase": "statewide threshold analysis",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "county_chicot",
+      "to": "econ_measure_producer",
+      "phrase": "producer observation worksheet",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "county_chicot",
+      "to": "county_method",
+      "phrase": "county methodology",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "county_clark",
+      "to": "county_clark_bands",
+      "phrase": "county flock-size evidence",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "county_clark",
+      "to": "p_eligibility_text",
+      "phrase": "exact eligibility language",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "county_clark",
+      "to": "econ_threshold",
+      "phrase": "statewide threshold analysis",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "county_clark",
+      "to": "econ_measure_producer",
+      "phrase": "producer observation worksheet",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "county_clark",
+      "to": "county_method",
+      "phrase": "county methodology",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "county_clay",
+      "to": "county_clay_bands",
+      "phrase": "county flock-size evidence",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "county_clay",
+      "to": "p_eligibility_text",
+      "phrase": "exact eligibility language",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "county_clay",
+      "to": "econ_threshold",
+      "phrase": "statewide threshold analysis",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "county_clay",
+      "to": "econ_measure_producer",
+      "phrase": "producer observation worksheet",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "county_clay",
+      "to": "county_method",
+      "phrase": "county methodology",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "county_cleburne",
+      "to": "county_cleburne_bands",
+      "phrase": "county flock-size evidence",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "county_cleburne",
+      "to": "p_eligibility_text",
+      "phrase": "exact eligibility language",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "county_cleburne",
+      "to": "econ_threshold",
+      "phrase": "statewide threshold analysis",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "county_cleburne",
+      "to": "econ_measure_producer",
+      "phrase": "producer observation worksheet",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "county_cleburne",
+      "to": "county_method",
+      "phrase": "county methodology",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "county_cleveland",
+      "to": "county_cleveland_bands",
+      "phrase": "county flock-size evidence",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "county_cleveland",
+      "to": "p_eligibility_text",
+      "phrase": "exact eligibility language",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "county_cleveland",
+      "to": "econ_threshold",
+      "phrase": "statewide threshold analysis",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "county_cleveland",
+      "to": "econ_measure_producer",
+      "phrase": "producer observation worksheet",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "county_cleveland",
+      "to": "county_method",
+      "phrase": "county methodology",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "county_columbia",
+      "to": "county_columbia_bands",
+      "phrase": "county flock-size evidence",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "county_columbia",
+      "to": "p_eligibility_text",
+      "phrase": "exact eligibility language",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "county_columbia",
+      "to": "econ_threshold",
+      "phrase": "statewide threshold analysis",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "county_columbia",
+      "to": "econ_measure_producer",
+      "phrase": "producer observation worksheet",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "county_columbia",
+      "to": "county_method",
+      "phrase": "county methodology",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "county_conway",
+      "to": "county_conway_bands",
+      "phrase": "county flock-size evidence",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "county_conway",
+      "to": "p_eligibility_text",
+      "phrase": "exact eligibility language",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "county_conway",
+      "to": "econ_threshold",
+      "phrase": "statewide threshold analysis",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "county_conway",
+      "to": "econ_measure_producer",
+      "phrase": "producer observation worksheet",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "county_conway",
+      "to": "county_method",
+      "phrase": "county methodology",
       "kind": "optional_contextual_link"
     }
   ],
