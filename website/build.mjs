@@ -3,6 +3,7 @@ import {execFileSync} from 'node:child_process';
 import {createHash} from 'node:crypto';
 import path from 'node:path';
 import assert from 'node:assert/strict';
+import {transactionAnalyses} from './transaction-analyses.mjs';
 import {resourceSubjectStories} from './resource-subjects.mjs';
 import {agricultureSubjectStories} from './agriculture-subjects.mjs';
 import {economicsSubjectStories} from './economics-subjects.mjs';
@@ -277,8 +278,8 @@ for(const s of data.sections){
   ['What still needs to be resolved?',s.open+' Independent legal and food-safety review remains outstanding.'+related],
   ['Read the actual language','The relevant provision is '+s.reference+'. You can [read the exact proposed statutory text]('+route+'text/) directly, or examine the [complete working draft](/bill/full-text/).']
  ];
- page(route,s.title,'500 FT / PROVISION EXPLANATION',sub+h(s.title,s.summary)+reading(sectionStory,'provision-reading')+'<section class="narrative-reading source-reading">'+sources+'</section>');
- page(route+'comparison/',s.title+' — comparison','500 FT / LEGAL COMPARISON',sub+h(s.title,'How the existing framework differs from the proposed provision.')+reading([
+ page(route,s.title,'500 FT / PROVISION EXPLANATION',sub+h(s.title,s.summary)+reading(transactionAnalyses[route]||sectionStory,'provision-reading')+'<section class="narrative-reading source-reading">'+sources+'</section>');
+ page(route+'comparison/',s.title+' — comparison','500 FT / LEGAL COMPARISON',sub+h(s.title,'How the existing framework differs from the proposed provision.')+reading(transactionAnalyses[route+'comparison/']||[
   ['The existing framework',s.current],
   ['What the proposed text would change',s.change],
   ctx,
@@ -449,6 +450,32 @@ assert.equal(queueIds.length,162);
 assert.equal(new Set(queueIds).size,162);
 assert.deepEqual([...queueIds].sort(),narrativeGraph.nodes.filter(n=>n.level===500).map(n=>n.id).sort());
 fs.writeFileSync(path.join(out,'downloads','narrative-acceptance-inventory.json'),JSON.stringify({scope:'Static generated article and graph reconciliation. Estimated grade uses heuristic syllable counts, not certified reading levels. Browser and specialist acceptance are separate.',narratives:narrativeAudit,mappedNodes:narrativeGraph.nodes.length,graphEdges:narrativeGraph.edges.length,generatedRoutes:routes.size,missingMappedRoutes,unmappedRoutes:unmappedRoutes.map(route=>({route,category:classify(route)})),planned500FootSubjects:queueIds.length},null,2)+'\n');
+// UE-078.01: verify the six prepared analytical articles and their original source connections.
+const transactionAudit=Object.entries(transactionAnalyses).map(([route,story])=>{
+ const node=narrativeGraph.nodes.find(n=>n.route===route&&n.level===500);
+ assert.ok(node&&routes.has(route),'Missing analytical node '+route);
+ const prose=story.flatMap(s=>s.slice(1)).join(' ');
+ const expected=[...prose.matchAll(/\[([^\]]+)\]\((\/[^)]+)\)/g)];
+ const html=routes.get(route),cls=route.endsWith('/comparison/')?'comparison-reading':'provision-reading';
+ const article=[...html.matchAll(/<article class="narrative-reading ([^"]*)"[^>]*>([\s\S]*?)<\/article>/g)].filter(m=>m[1].includes(cls));
+ assert.equal(article.length,1,'Missing unique analytical article '+route);
+ const rendered=[...article[0][2].matchAll(/<a class="reading-link" href="([^"]+)">([^<]*)<\/a>/g)].map(m=>[m[1],m[2]]);
+ assert.deepEqual(rendered,expected.map(m=>[esc(m[2]),esc(m[1])]));
+ for(const [,phrase,target] of expected){
+  const dest=narrativeGraph.nodes.find(n=>n.route===target);
+  assert.ok(dest&&routes.has(target)&&narrativeGraph.edges.some(e=>e.from===node.id&&e.to===dest.id&&e.phrase===phrase),'Missing analysis edge '+route+' '+target);
+ }
+ const provision=route.split('/')[2],s=data.sections.find(s=>s.id===provision);
+ const start=law.indexOf(s.from),end=law.indexOf(s.to,start+s.from.length);
+ assert.ok(start>=0&&end>start);
+ const exactPage=routes.get('/bill/'+provision+'/text/');
+ assert.ok(exactPage.includes('>'+esc(law.slice(start,end).trim())+'</pre>'),'Exact provision changed '+provision);
+ return {route,sections:story.length,words:prose.replace(/\[([^\]]+)\]\([^)]+\)/g,(_,label)=>label).trim().split(/\s+/).length,links:expected.length};
+});
+assert.equal(transactionAudit.length,6);
+assert.deepEqual(transactionAudit.map(x=>x.route).sort(),plan500.passes[0].nodes.map(n=>n.route).sort());
+fs.writeFileSync(path.join(out,'downloads','transaction-analysis-inventory.json'),JSON.stringify({scope:'Prepared UE-078.01 articles; independent legal review and browser acceptance remain outstanding.',articles:transactionAudit},null,2)+'\n');
+console.log('UE-078.01 reconciled '+transactionAudit.length+' analytical articles and exact provisions.');
 console.log('UE-077 reconciled '+narrativeAudit.length+' rendered narratives; '+missingMappedRoutes.length+' mapped route mismatches; '+unmappedRoutes.length+' generated routes outside graph.');
 console.log('UE-076.6 reconciled '+subjectAudit.length+' subject narratives.');
 console.log('Built and validated '+routes.size+' pages and '+data.sections.length+' provision anchors.');
