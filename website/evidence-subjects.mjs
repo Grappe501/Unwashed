@@ -103,12 +103,12 @@ export const evidenceSubjectStories={
   "/legislators/review/": [
     [
       "Prepared research is not the same as independent review",
-      "The project has organized ninety-eight proposed review assignments across seven workstreams. Every assignment is recorded as unassigned, with no reviewer, findings or disposition. Preparing a question and collecting its supporting records makes independent examination easier, but it does not establish that a qualified person has examined the evidence or approved the proposed law.",
+      "The project has organized ninety-eight proposed review assignments across seven workstreams. Every assignment is recorded as unassigned, with no reviewer, findings or disposition. Preparing questions and gathering records makes review easier. It does not show that a qualified person has checked the evidence or approved the draft.",
       "The review process is designed to allow a specialist to confirm, qualify, contradict or reject an interpretation. It is not a request for agreement. The [review protocol](/legislators/review/method/) defines the proposed process, including the reviewed revision, sources, expertise, conflicts and acceptance criteria."
     ],
     [
       "Legal and scientific review address different questions",
-      "The [Arkansas and federal legal workstream](/legislators/review/legal/) covers authoritative text, applicable transactions, exemptions, permits and the interaction between the draft and existing law. An assignment about §20-58-203 would require the authoritative consolidated text, amendment history and a precise analysis of the proposed household route. It cannot be closed merely because a secondary text is accessible.",
+      "The [Arkansas and federal legal workstream](/legislators/review/legal/) covers authoritative text, applicable transactions, exemptions, permits and the interaction between the draft and existing law. An assignment about §20-58-203 requires the current official legal text, the history of changes to that text and a careful analysis of the proposed household route. It cannot be closed merely because a secondary text is accessible.",
       "The [science and food-safety workstream](/legislators/review/science/) asks specialists to examine study methods, endpoints, limitations and counterevidence. The [comparative illness-risk assignment](/legislators/review/assignment/cl-06/) requires the reviewer to distinguish physical egg quality, microbial measurements and actual illness risk. It is still unassigned."
     ],
     [
@@ -122,7 +122,7 @@ export const evidenceSubjectStories={
     ],
     [
       "What would close an assignment?",
-      "A qualified review should record its scope, the exact source or draft revision, what was checked, findings including contrary evidence, unresolved issues and a disposition. The project vocabulary includes confirmed within scope, qualified or revised, contradicted, insufficient evidence and not applicable with reason. A completed response does not automatically satisfy the acceptance criteria.",
+      "A qualified reviewer should record the scope, the exact source or draft version and what was checked. The record should include findings, evidence that disagrees with them, open questions and a final assessment. The project vocabulary includes confirmed within scope, qualified or revised, contradicted, insufficient evidence and not applicable with reason. A completed response does not automatically satisfy the acceptance criteria.",
       "The offline worksheet and register below support this process. No personal-information collection, online submission or completed outreach is recorded. The project's proposed release gates are internal acceptance controls, not legal determinations or evidence of approval. The [working draft](/bill/full-text/) remains a discussion document, and the [safeguard appraisal](/safety/appraisal/) remains an unresolved research worklist."
     ]
   ]
