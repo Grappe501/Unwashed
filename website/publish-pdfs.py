@@ -18,7 +18,7 @@ INK=colors.HexColor("#24392d")
 MUTED=colors.HexColor("#536253")
 RUST=colors.HexColor("#884b35")
 LINE=colors.HexColor("#cbb17d")
-EDITION="1.2"
+EDITION="1.3"
 TITLE="Arkansas Unwashed Egg Consumer Choice Act"
 NOTICE="Discussion draft - not filed or enacted. Current law remains in effect. Independent legal and food-safety review outstanding."
 
@@ -31,7 +31,7 @@ styles={
  "heading":ParagraphStyle("heading",fontName="Times-Bold",fontSize=16,leading=20,textColor=GREEN,spaceBefore=10,spaceAfter=5,keepWithNext=True),
  "body":ParagraphStyle("body",fontName="Times-Roman",fontSize=11.5,leading=15,textColor=INK,spaceAfter=8,allowWidows=0,allowOrphans=0),
  "refs":ParagraphStyle("refs",fontName="Helvetica",fontSize=9,leading=12,textColor=MUTED,spaceAfter=8),
- "source":ParagraphStyle("source",fontName="Helvetica",fontSize=9,leading=11.5,textColor=INK,spaceAfter=5,splitLongWords=True),
+ "source":ParagraphStyle("source",fontName="Helvetica",fontSize=9,leading=10.5,textColor=INK,spaceAfter=3,splitLongWords=True),
  "toc":ParagraphStyle("toc",fontName="Helvetica",fontSize=12,leading=17,textColor=INK,spaceAfter=12),
 }
 styles.update({
@@ -124,6 +124,9 @@ def paper_story(paper,data,inputs):
             p(f'{paper["subtitle"]}  |  Paper v{version}  |  Research snapshot {data["asOf"]}',"meta"),
             p(NOTICE,"notice"),panel(paper,inputs),p(data["researchMethod"],"body")]
     for i,(heading,body,refs) in enumerate(paper["sections"],1):
+        # Keep the implementation conclusion with its source register.
+        if paper["id"]=="implementation" and i==len(paper["sections"]):
+            result.append(PageBreak())
         if not refs or any(not isinstance(n,int) or n<1 or n>len(paper["sources"]) for n in refs):
             raise ValueError("Invalid citation mapping")
         result.extend([p(f"SECTION {i:02d} / {len(paper['sections']):02d}","section_number"),marked(p(heading,"heading"),f"{paper['id']}-section-{i}",heading,1)])
@@ -185,7 +188,7 @@ def main():
     for k,f in {"economics":"agricultural-economics.json","science":"scientific-evidence.json","states":"state-egg-regulations.json","legal":"legal-intelligence.json"}.items():
         path=Path("research/data")/f
         manifest["sourceHashes"][str(path)]=hashlib.sha256(path.read_bytes()).hexdigest()
-    manifest["design"]={"format":"US Letter","navigation":"PDF bookmarks and linked collection contents","sourceRegister":"flowing with numbered links","analytics":"canonical dataset snapshots; no new research findings"}
+    manifest["design"]={"format":"US Letter","navigation":"PDF bookmarks and linked collection contents","sourceRegister":"compact numbered links; implementation conclusion begins on dedicated final section page","analytics":"canonical dataset snapshots; no new research findings"}
     (downloads/"publication-manifest.json").write_text(json.dumps(manifest,indent=2)+"\n",encoding="utf-8")
     print("Generated",len(manifest["documents"]),"versioned PDF editions.")
 if __name__=="__main__":main()

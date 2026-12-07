@@ -10,6 +10,7 @@ python3 -m pip install -r website/requirements-pdf.txt
 node website/build.mjs
 node website/audit/release-inventory.mjs
 node --test research/models/egg-economics.test.mjs research/models/advanced-economics.test.mjs
+python3 -m pip install pypdf==5.9.0
 python3 website/audit/pdf-audit.py
 npm install --no-save --no-package-lock playwright@1.51.1 axe-core@4.10.3
 npx playwright install chromium
