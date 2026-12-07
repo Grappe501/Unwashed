@@ -81,6 +81,12 @@ try{
  report.checks.push({name:'Mobile navigation reaches bill',pass:new URL(page.url()).pathname==='/bill/'});
  await page.goto(origin+'/citizens/share/post-1/');
  report.checks.push({name:'Preview external sharing disabled',pass:await page.locator('.share-post:disabled').count()===1});
+ await page.goto(origin+'/bill/status/');
+ report.checks.push({name:'Status distinguishes draft from official filing',pass:(await page.locator('main').innerText()).includes('No official bill number or sponsor confirmed')&&(await page.locator('main').innerText()).includes('Manual snapshot')});
+ await page.goto(origin+'/legislators/legal/state/203/');
+ report.checks.push({name:'Legal record opens with source link',pass:await page.locator('main a[href*="section-20-58-203"]').count()===1});
+ await page.goto(origin+'/bill/redline/minimum/');
+ report.checks.push({name:'Exact alternative remains tied to draft',pass:(await page.locator('.legal').innerText()).includes('Amend §20-58-203(1)')});
  await page.close();
 }catch(e){report.critical.push({reason:'Browser or interaction test: '+e.message});}
 finally{
