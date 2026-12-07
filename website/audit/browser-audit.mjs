@@ -204,6 +204,20 @@ try{
  }
  await page.goto(origin+'/bill/history/');
  report.checks.push({name:'UE-076.1 six historical source records',pass:await page.locator('.subject-history li').count()===6});
+ // UE-076.2: six self-contained science narratives with original photography and visual explanations.
+ for(const viewport of [{width:1440,height:900},{width:390,height:844},{width:320,height:568}]){
+  await page.setViewportSize(viewport);
+  for(const route of ['/safety/bloom/','/safety/storage/','/safety/handling/','/safety/science/','/research/studies/','/safety/appraisal/']){
+   await page.goto(origin+route);
+   const article=page.locator('.science-subject-reading');
+   const metrics=await article.evaluate(el=>({words:el.innerText.trim().split(/\s+/).length,links:el.querySelectorAll('p a.reading-link').length,visible:[...el.querySelectorAll('p')].every(p=>p.getBoundingClientRect().height>0),overflow:document.documentElement.scrollWidth>innerWidth+2}));
+   const visual=page.locator('.science-subject-figure');
+   const header=page.locator('[data-header-photo] img').first();
+   report.checks.push({name:'UE-076.2 science narrative '+route+' '+viewport.width,pass:metrics.words>=350&&metrics.links>=6&&metrics.visible&&!metrics.overflow&&await visual.isVisible()&&await header.evaluate(async im=>{await im.decode();return im.naturalWidth>0&&im.getBoundingClientRect().height>20;})});
+  }
+ }
+ await page.goto(origin+'/safety/storage/');
+ report.checks.push({name:'UE-076.2 distinct proposed and household temperatures',pass:(await page.locator('.science-temperature').innerText()).includes('45°F')&&(await page.locator('.science-temperature').innerText()).includes('40°F')&&(await page.locator('.science-subject-reading').innerText()).includes('not safe consumption periods')});
  // UE-070: every layer has substantive reading and contextual links.
  for(const viewport of [{width:1440,height:900},{width:390,height:844},{width:320,height:568}]){
   await page.setViewportSize(viewport);
@@ -476,7 +490,7 @@ try{
  await page.goto(origin+'/legislators/legal/federal/590-50/');
  report.checks.push({name:'UE-049 USDA exemption preserves FDA labeling',pass:(await page.locator('main').innerText()).includes('FDA §101.17(h) labeling remains expressly required')&&await page.locator('main a[href*="govinfo.gov"]').count()===1});
  await page.goto(origin+'/safety/appraisal/');
- report.checks.push({name:'UE-050 eight safeguard review routes remain outstanding',pass:await page.locator('main a[href^="/safety/appraisal/"]').count()===8&&(await page.locator('main').innerText()).includes('Not HACCP certification')});
+ report.checks.push({name:'UE-050 eight safeguard review routes remain outstanding',pass:await page.locator('main .cards a[href^="/safety/appraisal/"]').count()===8&&(await page.locator('main').innerText()).includes('Not HACCP certification')});
  await page.goto(origin+'/safety/appraisal/traceability/');
  report.checks.push({name:'UE-050 traceability appraisal does not claim completed recall or comparative risk',pass:(await page.locator('main').innerText()).includes('no real recall exercise performed')&&await page.locator('main a[href*="outbreak-investigation-salmonella-eggs-july-2026"]').count()===1});
  await page.goto(origin+'/research/studies/sci-018/');
