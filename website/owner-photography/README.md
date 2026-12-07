@@ -1,21 +1,21 @@
 # Owner-supplied original photography
 
-Upload the thirteen original JPEGs here with their existing filenames. The photographer has stated ownership of copyright and authorized their use in this project. Keep original files unchanged; publication derivatives will be separately generated, with metadata stripped. No people, hands, legs or silhouettes in published imagery. No framed-wall staging. Originals 1000021915.jpg and 1000021910.jpg require people-free derivative or exclusion from public assets. Originals are not automatically copied into dist.
+All thirteen uploaded JPEGs were visually matched to the owner's original submissions. The photographer states copyright ownership and authorizes project use. Keep originals unchanged; generate separate web derivatives with metadata stripped. **No human faces. Hands are allowed.** No framed-wall staging. The production tray crop remains for composition. Original files are not copied directly into dist.
 
-| Asset | Filename | Intended use |
+| Asset | Actual uploaded filename | Placement |
 |---|---|---|
-| 001 | 1000021917.jpg | Egg diversity / consumer education |
-| 002 | 1000021914.jpg | Farmhouse carton / local food |
-| 003 | 1000021916.jpg | Homepage editorial hero |
-| 004 | 1000021913.jpg | Harvest / farm economics |
-| 005 | 1000021915.jpg | Production trays; crop out lower human figure |
-| 006 | 1000021912.jpg | Hand-washing labor; photographer account |
-| 007 | 1000021909.jpg | Hand-washed close-up; photographer account |
-| 008 | 1000021910.jpg | Freshly gathered eggs; reference only until people-free derivative approved |
-| 009 | 1000021911.jpg | Pasture flock / replace stock hen |
-| 010 | 1000021907.jpg | Chicken reaction memes |
-| 011 | 1000021908.jpg | Rooster humor |
-| 012 | 1000021906.jpg | Flock banner / group memes |
-| 013 | 1000021905.jpg | Crested rooster humor |
+| 001 | FB_IMG_1796659037567.jpg | Consumer education |
+| 002 | FB_IMG_1796658968760.jpg | Local food and citizen education |
+| 003 | FB_IMG_1796659000716.jpg | Homepage hero |
+| 004 | FB_IMG_1796658924340.jpg | Farm economics |
+| 005 | FB_IMG_1796658990476.jpg | Packaging and production |
+| 006 | FB_IMG_1796658917288.jpg | Firsthand labor example |
+| 007 | FB_IMG_1796658876703.jpg | Washing and shell education |
+| 008 | FB_IMG_1796658889968.jpg | Fresh egg collection and farm-to-carton education |
+| 009 | FB_IMG_1796658903558.jpg | Replace stock hen |
+| 010 | FB_IMG_1796658849947.jpg | Humorous reaction graphic |
+| 011 | FB_IMG_1796658862972.jpg | Humorous graphic |
+| 012 | FB_IMG_1796658832467.jpg | Agriculture and group humor |
+| 013 | FB_IMG_1796658822368.jpg | Humorous graphic |
 
-Photographs illustrate real farm activities; do not infer microbiological safety, washing status (unless supplied by photographer), producer eligibility, location or economic outcomes from appearance alone.
+Photographs illustrate real farm activities. Do not infer microbiological safety, producer eligibility, location, or economic outcomes from appearance alone. Washing and collection context is attributed to the photographer.
