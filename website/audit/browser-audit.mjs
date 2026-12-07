@@ -330,6 +330,12 @@ try{
  report.checks.push({name:'UE-049 apparent statute-rule discrepancy remains unresolved',pass:(await page.locator('main').innerText()).includes('Apparent statute-rule discrepancy')&&(await page.locator('main').innerText()).includes('independent counsel review outstanding')});
  await page.goto(origin+'/legislators/legal/federal/590-50/');
  report.checks.push({name:'UE-049 USDA exemption preserves FDA labeling',pass:(await page.locator('main').innerText()).includes('FDA §101.17(h) labeling remains expressly required')&&await page.locator('main a[href*="govinfo.gov"]').count()===1});
+ await page.goto(origin+'/safety/appraisal/');
+ report.checks.push({name:'UE-050 eight safeguard review routes remain outstanding',pass:await page.locator('main a[href^="/safety/appraisal/"]').count()===8&&(await page.locator('main').innerText()).includes('Not HACCP certification')});
+ await page.goto(origin+'/safety/appraisal/traceability/');
+ report.checks.push({name:'UE-050 traceability appraisal does not claim completed recall or comparative risk',pass:(await page.locator('main').innerText()).includes('no real recall exercise performed')&&await page.locator('main a[href*="outbreak-investigation-salmonella-eggs-july-2026"]').count()===1});
+ await page.goto(origin+'/research/studies/sci-018/');
+ report.checks.push({name:'UE-050 final FDA outbreak record and comparative limits',pass:(await page.locator('main').innerText()).includes('134 cases')&&(await page.locator('main').innerText()).includes('No washing-status comparison')});
  await page.close();
  // Separate strict-CSP contexts; no axe injection or external navigation.
  const secure=await browser.newContext({viewport:{width:320,height:568},reducedMotion:'reduce'});

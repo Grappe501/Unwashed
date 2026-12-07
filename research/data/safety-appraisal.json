@@ -1,0 +1,169 @@
+{
+  "schemaVersion": "1.0",
+  "asOf": "2026-12-07",
+  "scope": "Qualitative AI-assisted hazard/control crosswalk for discussion draft v0.1. Not HACCP certification, validated handling procedure, quantitative risk assessment, or independent food-safety approval.",
+  "draftVersion": "0.1",
+  "independentReviewComplete": false,
+  "comparativeIllnessRisk": "unresolved",
+  "items": [
+    {
+      "id": "flock",
+      "title": "Flock environment and internal contamination",
+      "stage": "Before laying and collection",
+      "draftLocator": "203(b)(3)(A)–(B)",
+      "proposed": "Visible cleanliness and screening are proposed. They do not directly control infection in a flock or internal contamination.",
+      "evidenceFinding": "Clean, intact shells may contain Salmonella; backyard birds can shed pathogens without visible illness.",
+      "reviewQuestion": "Determine whether proportionate flock-health, sanitation, pest-control and outbreak-response safeguards are needed. Do not import Part 118 duties wholesale without scope review.",
+      "evidence": [
+        "SCI-012",
+        "SCI-013",
+        "SCI-018"
+      ],
+      "external": [
+        "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/small-entity-compliance-guide-prevention-salmonella-enteritidis-shell-eggs-during-production",
+        "https://www.cdc.gov/salmonella/outbreaks/saintpaul-04-26/index.html",
+        "https://www.fda.gov/food/outbreaks-foodborne-illness/outbreak-investigation-salmonella-eggs-july-2026"
+      ],
+      "status": "unresolved_independent_review",
+      "reviewer": null,
+      "disposition": null
+    },
+    {
+      "id": "collection",
+      "title": "Collection and screening",
+      "stage": "Collection and acceptance",
+      "draftLocator": "203(b)(3)(A)–(B)",
+      "proposed": "Reject visibly contaminated, cracked, leaking or inedible eggs; screening methods remain to be specified.",
+      "evidenceFinding": "Frequent collection and rejection of cracked eggs reduce some opportunities for contamination. Visual inspection cannot detect all contamination or microcracks.",
+      "reviewQuestion": "Define acceptance and rejection criteria, method validation and disposition of rejected eggs. No unvalidated cleaning instructions.",
+      "evidence": [
+        "SCI-013",
+        "SCI-019",
+        "SCI-012"
+      ],
+      "external": [
+        "https://www.cdc.gov/salmonella/outbreaks/saintpaul-04-26/index.html"
+      ],
+      "status": "unresolved_independent_review",
+      "reviewer": null,
+      "disposition": null
+    },
+    {
+      "id": "washing",
+      "title": "Washing and cuticle tradeoffs",
+      "stage": "Handling",
+      "draftLocator": "203(b)(2)(A), (c)",
+      "proposed": "Unwashed means no liquid treatment; qualifying eggs would not be subject to a wet-wash requirement solely under this route.",
+      "evidenceFinding": "Washing can damage cuticle coverage in specific protocols; properly controlled commercial washing can also reduce surface contamination. Challenge-study culture and PCR results differ.",
+      "reviewQuestion": "Compare actual handling systems, including surface and internal viable pathogen endpoints. No universal safety superiority, no approved dry-cleaning protocol.",
+      "evidence": [
+        "SCI-008",
+        "SCI-009",
+        "SCI-016",
+        "SCI-017"
+      ],
+      "external": [],
+      "status": "unresolved_independent_review",
+      "reviewer": null,
+      "disposition": null
+    },
+    {
+      "id": "packaging",
+      "title": "Packaging and cross-contamination",
+      "stage": "Packing",
+      "draftLocator": "203(b)(3)(C)–(E)",
+      "proposed": "Clean suitable cartons and producer identity; reused cartons require removal of prior marks.",
+      "evidenceFinding": "Contaminated surfaces and containers can transfer microorganisms. Removing markings does not sanitize cartons.",
+      "reviewQuestion": "Determine whether reused cartons require exclusion or validated sanitation, and ensure batch and label legibility.",
+      "evidence": [
+        "SCI-012",
+        "SCI-018"
+      ],
+      "external": [
+        "https://www.fda.gov/food/outbreaks-foodborne-illness/outbreak-investigation-salmonella-eggs-july-2026"
+      ],
+      "status": "unresolved_independent_review",
+      "reviewer": null,
+      "disposition": null
+    },
+    {
+      "id": "temperature",
+      "title": "Cold chain and cooling",
+      "stage": "Packing, storage, delivery",
+      "draftLocator": "203(b)(3)(F)",
+      "proposed": "Proposed 45°F ambient maximum from packing through transfer; preserve earlier applicable cooling duties.",
+      "evidenceFinding": "Refrigeration slows growth but does not eliminate Salmonella. Physical quality studies cannot establish safe storage duration.",
+      "reviewQuestion": "Define monitoring, excursions, cooling before packing, thermometer accuracy and corrective action with regulators; no unsupported time-temperature limits.",
+      "evidence": [
+        "SCI-004",
+        "SCI-011",
+        "SCI-012",
+        "SCI-024"
+      ],
+      "external": [
+        "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/small-entity-compliance-guide-safe-handling-statements-labeling-shell-eggs-and-refrigeration-shell"
+      ],
+      "status": "unresolved_independent_review",
+      "reviewer": null,
+      "disposition": null
+    },
+    {
+      "id": "consumer",
+      "title": "Household disclosure and use",
+      "stage": "Transfer and consumption",
+      "draftLocator": "203(b)(3)(D)–(E)",
+      "proposed": "Visible washing status and required safe-handling and refrigeration labels.",
+      "evidenceFinding": "Labels inform rather than kill pathogens. FDA household advice: 40°F or below, use within three weeks for best quality, cook thoroughly; pasteurized eggs for raw or undercooked dishes.",
+      "reviewQuestion": "Test legibility and comprehension, especially for vulnerable consumers; preserve federal label requirements. No recommendation to consume raw unpasteurized eggs.",
+      "evidence": [
+        "SCI-012",
+        "SCI-013"
+      ],
+      "external": [
+        "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/small-entity-compliance-guide-safe-handling-statements-labeling-shell-eggs-and-refrigeration-shell"
+      ],
+      "status": "unresolved_independent_review",
+      "reviewer": null,
+      "disposition": null
+    },
+    {
+      "id": "traceability",
+      "title": "Batch identity and recall readiness",
+      "stage": "Records and incident response",
+      "draftLocator": "203(b)(4), (6), (c)",
+      "proposed": "Proposed packing date, quantity and sale channel/date records for two years; no buyer identities required solely by this subsection.",
+      "evidenceFinding": "FDA 2026 investigation combined traceback, epidemiology and environmental sequencing. Records assist response, not prevention.",
+      "reviewQuestion": "Test a hypothetical offline batch trace without personal information. Determine batch specificity, notification, retention and stop-sale authority; no real recall exercise performed.",
+      "evidence": [
+        "SCI-018"
+      ],
+      "external": [
+        "https://www.fda.gov/food/outbreaks-foodborne-illness/outbreak-investigation-salmonella-eggs-july-2026"
+      ],
+      "status": "unresolved_independent_review",
+      "reviewer": null,
+      "disposition": null
+    },
+    {
+      "id": "verification",
+      "title": "Independent validation and residual risk",
+      "stage": "All stages",
+      "draftLocator": "203(b)(6), (c) and implementation",
+      "proposed": "Applicable safety and enforcement duties retained; conforming rules required.",
+      "evidenceFinding": "Quality, surface counts, penetration assays and outbreak evidence answer distinct questions. None supplies comparative Arkansas illness risk.",
+      "reviewQuestion": "Qualified specialist review of the complete handling pathway, counterevidence, sampling design and residual risk; establish acceptance criteria before any lawful implementation.",
+      "evidence": [
+        "SCI-008",
+        "SCI-009",
+        "SCI-016",
+        "SCI-018"
+      ],
+      "external": [
+        "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/small-entity-compliance-guide-prevention-salmonella-enteritidis-shell-eggs-during-production"
+      ],
+      "status": "unresolved_independent_review",
+      "reviewer": null,
+      "disposition": null
+    }
+  ]
+}

@@ -330,11 +330,12 @@
       "limitation": "Guidance not an experimental comparison; year not verified precisely, use access date in public citation.",
       "reviewLevel": "agency_guidance_rechecked",
       "direction": "safety",
-      "reviewDate": "2026-12-06",
+      "reviewDate": "2026-12-07",
       "expertReviewed": false,
       "fullTextVerified": false,
       "additionalSources": [
-        "https://www.fda.gov/Food/ResourcesForYou/Consumers/ucm077342.htm"
+        "https://www.fda.gov/Food/ResourcesForYou/Consumers/ucm077342.htm",
+        "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/small-entity-compliance-guide-safe-handling-statements-labeling-shell-eggs-and-refrigeration-shell"
       ]
     },
     {
@@ -345,13 +346,15 @@
       "url": "https://www.cdc.gov/healthy-pets/about/backyard-poultry.html",
       "design": "CDC backyard poultry hygiene and egg collection",
       "finding": "CDC recommends clean nests, frequent collection, disposal of cracked eggs, prompt refrigeration and thorough cooking. Backyard guidance cautions against washing warm newly laid eggs with colder water.",
-      "limitation": "Household backyard guidance is not authorization to sell unwashed eggs or a validated commercial cleaning protocol.",
+      "limitation": "Household backyard guidance is not authorization to sell unwashed eggs or a validated commercial cleaning protocol. September 24, 2026 CDC backyard poultry advisory reopened: household advice is not a validated commercial protocol; contact with poultry or its environment is a separate exposure route.",
       "reviewLevel": "agency_guidance_full_page_reviewed",
       "direction": "safety",
-      "reviewDate": "2026-12-06",
+      "reviewDate": "2026-12-07",
       "expertReviewed": false,
       "fullTextVerified": false,
-      "additionalSources": []
+      "additionalSources": [
+        "https://www.cdc.gov/salmonella/outbreaks/saintpaul-04-26/index.html"
+      ]
     },
     {
       "id": "SCI-014",
@@ -464,16 +467,17 @@
       "title": "Salmonella outbreak linked to shell eggs — July 2026",
       "type": "outbreak_record",
       "url": "https://www.cdc.gov/salmonella/outbreaks/shell-eggs-07-26/index.html",
-      "design": "Official CDC outbreak investigation and recall notice.",
-      "finding": "CDC documented an outbreak linked to shell eggs and a July 22 recall.",
-      "limitation": "Not a washed/unwashed comparison; no denominator or Arkansas small-farm risk estimate.",
-      "reviewLevel": "agency_indexed_record",
+      "design": "FDA final outbreak update September 3, 2026; epidemiology, traceback and whole-genome sequencing; CDC record retained.",
+      "finding": "FDA reported 134 cases in 18 states, 34 hospitalizations and no deaths. Three FDA environmental samples matched the outbreak strain. Arkansas appears in both case-state and product-distribution lists. Investigation closed September 3; July 22 recall.",
+      "limitation": "No washing-status comparison, denominator, Arkansas-specific small-flock estimate or attribution of illness to a washing protocol. Reported cases are not all infections; do not infer risk per dozen or use as proof for either sales model.",
+      "reviewLevel": "agency_final_update_rechecked",
       "direction": "safety",
-      "reviewDate": "2026-12-06",
+      "reviewDate": "2026-12-07",
       "expertReviewed": false,
       "fullTextVerified": false,
       "additionalSources": [
-        "https://www.cdc.gov/salmonella/outbreaks/shell-eggs-07-26/investigation.html"
+        "https://www.cdc.gov/salmonella/outbreaks/shell-eggs-07-26/investigation.html",
+        "https://www.fda.gov/food/outbreaks-foodborne-illness/outbreak-investigation-salmonella-eggs-july-2026"
       ]
     },
     {

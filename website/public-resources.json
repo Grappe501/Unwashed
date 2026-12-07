@@ -385,7 +385,7 @@
         ],
         [
           "Food-safety assessment questions and limits of inference",
-          "The central unanswered question is the comparative risk of a specified regulated direct-household pathway, not whether an individual laboratory study shows a favorable biological property. A defensible review would first describe the proposed producer population, acceptance criteria, transport conditions and household use. It would then examine contamination and exposure pathways, including contamination before laying and after laying, and the evidence for the proposed controls. The review should identify where primary data are missing and where an extrapolation is required.\n\nThe proposal does not waive applicable refrigeration or federal safe-handling instructions. The current consumer reference remains official FDA guidance: prompt refrigeration at 40°F or below, best quality within three weeks, and suitable cooking or pasteurized eggs for raw or undercooked preparations. The 45°F ambient retail requirement serves a different regulatory function and does not replace household advice. Experimental storage periods, spoilage outcomes and cuticle measurements cannot support a new consumer expiration date.\n\nReviewers should examine the cleanliness criterion, exclusion of damaged or inedible eggs, screening methods, suitability of packaging, temperature management, traceability and incident response. A qualified food-safety specialist must determine whether proposed controls are adequate, whether additional conditions are needed and how any unresolved risk should be communicated. The project makes no finding that washed or unwashed eggs are categorically safer, no Arkansas-specific comparative illness estimate, and no recommendation to conduct unvalidated handling or sales.",
+          "The central unanswered question is the comparative risk of a specified regulated direct-household pathway, not whether an individual laboratory study shows a favorable biological property. A defensible review would first describe the proposed producer population, acceptance criteria, transport conditions and household use. It would then examine contamination and exposure pathways, including contamination before laying and after laying, and the evidence for the proposed controls. The review should identify where primary data are missing and where an extrapolation is required.\n\nThe proposal does not waive applicable refrigeration or federal safe-handling instructions. The current consumer reference remains official FDA guidance: prompt refrigeration at 40°F or below, best quality within three weeks, and suitable cooking or pasteurized eggs for raw or undercooked preparations. The 45°F ambient retail requirement serves a different regulatory function and does not replace household advice. Experimental storage periods, spoilage outcomes and cuticle measurements cannot support a new consumer expiration date.\n\nReviewers should examine the cleanliness criterion, exclusion of damaged or inedible eggs, screening methods, suitability of packaging, temperature management, traceability and incident response. A qualified food-safety specialist must determine whether proposed controls are adequate, whether additional conditions are needed and how any unresolved risk should be communicated. The project makes no finding that washed or unwashed eggs are categorically safer, no Arkansas-specific comparative illness estimate, and no recommendation to conduct unvalidated handling or sales.\n\nA qualitative safeguard crosswalk now separates flock environment, collection and screening, washing tradeoffs, packaging, cold chain, consumer disclosure, traceability and independent validation. Cleanliness and intact shells cannot establish internal pathogen absence. Refrigeration controls growth rather than eliminating contamination, and labels inform behavior rather than directly preventing contamination. Reused carton sanitation and cooling before packing need specialist and agency review; visual acceptance and removal of old carton markings alone are insufficient evidence of sanitary performance. FDA and CDC guidance supports household safe handling, but does not validate a commercial pathway.\n\nFDA's final September 3, 2026 outbreak update describes 134 reported cases across 18 states and 34 hospitalizations; three environmental samples matched the outbreak strain. Arkansas was among the case and distribution states. This provides an example of the importance of traceback and environmental evidence, not comparative washed-versus-unwashed risk. A batch trace exercise and pathway-specific specialist review are proposed, not completed. No quantitative risk estimate, approved handling procedure or independent expert disposition is established.",
           [
             8,
             9,
@@ -393,7 +393,11 @@
             12,
             13,
             18,
-            22
+            22,
+            33,
+            34,
+            35,
+            36
           ]
         ]
       ],
@@ -525,6 +529,22 @@
         [
           "SCI-024 · Publisher DOI",
           "https://doi.org/10.3390/foods15162850"
+        ],
+        [
+          "SCI-018 · FDA final outbreak update, September 3 2026",
+          "https://www.fda.gov/food/outbreaks-foodborne-illness/outbreak-investigation-salmonella-eggs-july-2026"
+        ],
+        [
+          "SCI-013 · CDC backyard poultry advisory, September 24 2026",
+          "https://www.cdc.gov/salmonella/outbreaks/saintpaul-04-26/index.html"
+        ],
+        [
+          "FDA Part 118 small entity compliance guidance",
+          "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/small-entity-compliance-guide-prevention-salmonella-enteritidis-shell-eggs-during-production"
+        ],
+        [
+          "FDA retail refrigeration and labeling compliance guidance",
+          "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/small-entity-compliance-guide-safe-handling-statements-labeling-shell-eggs-and-refrigeration-shell"
         ]
       ],
       "related": [
@@ -535,9 +555,13 @@
         [
           "/research/claims/",
           "Claim register"
+        ],
+        [
+          "/safety/appraisal/",
+          "Proposed safeguards and residual-risk appraisal"
         ]
       ],
-      "version": "0.8",
+      "version": "0.9",
       "reviewStatus": "Expanded research synthesis; independent review outstanding"
     },
     {
