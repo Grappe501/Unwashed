@@ -1,0 +1,90 @@
+name: UE-067 immutable photo preview audit
+on:
+  push:
+    branches: [audit/ue-067-photo-preview]
+    paths: ['.github/workflows/ue-067-photo-preview.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify-preview:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install -r website/requirements-pdf.txt
+      - name: Verify immutable preview bytes, metadata, routes and controls
+        shell: bash
+        run: |
+          mkdir -p audit-output
+          cat > /tmp/ue067.py <<'PY'
+          import hashlib, io, json, urllib.request, urllib.error
+          from pathlib import Path
+          from PIL import Image
+          from concurrent.futures import ThreadPoolExecutor
+          ROOT='https://6b16dcf5a2497cfa60b3e1e7--unwashed-eggs.netlify.app'
+          SHA='952db330f4044ed145b10faa08656b6f13d49091'
+          checks=[]
+          def ck(name,pass_,detail=None):
+              checks.append(dict(name=name,passed=bool(pass_),detail=detail))
+          def get(path):
+              req=urllib.request.Request(ROOT+path,headers={'User-Agent':'UE067-release-audit/1.0'})
+              try:
+                  with urllib.request.urlopen(req,timeout=25) as r:
+                      return r.status,dict((k.lower(),v) for k,v in r.headers.items()),r.read()
+              except urllib.error.HTTPError as e:
+                  return e.code,{},b''
+          def digest(b):return hashlib.sha256(b).hexdigest()
+          status,h,body=get('/route-manifest.json')
+          routes=json.loads(body)
+          ck('exact revision and route count',status==200 and routes['revision']==SHA and len(routes['routes'])==705,{'revision':routes['revision'],'count':len(routes['routes'])})
+          status,h,body=get('/photos/owner-manifest.json')
+          owner=json.loads(body)
+          original=json.loads(Path('website/owner-photography/manifest.json').read_text())
+          records=owner['published']
+          ck('all 13 owner photographs published and mapped',status==200 and len(records)==13 and {r['id'] for r in records}=={r['id'] for r in original['assets']} and not owner['referenceOnly'])
+          for r in records:
+              status,h,b=get('/photos/'+r['id']+'.jpg')
+              with Image.open(io.BytesIO(b)) as im:
+                  ck('owner photo '+r['id'],status==200 and digest(b)==r['sha256'] and len(b)==r['bytes'] and im.size==(r['width'],r['height']) and not im.getexif() and 'exif' not in im.info and 'icc_profile' not in im.info,{'dimensions':im.size,'bytes':len(b),'sha256':digest(b)})
+          for n in range(1,13):
+              for suffix,dim in [('',(1200,630)),('-square',(1080,1080))]:
+                  p=f'/downloads/share-post-{n}{suffix}.png'
+                  status,h,b=get(p)
+                  with Image.open(io.BytesIO(b)) as im:
+                      ck('social image '+p,status==200 and im.format=='PNG' and im.size==dim,{'dimensions':im.size,'bytes':len(b)})
+          status,h,b=get('/downloads/publication-manifest.json')
+          pub=json.loads(b)
+          accepted=json.loads(Path('website/audit/UE-060_CANDIDATE.json').read_text())['publication']['documents']
+          ck('publication inventory',status==200 and pub['edition']=='1.6' and len(pub['documents'])==7)
+          for r in accepted:
+              status,h,b=get('/downloads/'+r['file'])
+              ck('preserved PDF '+r['file'],status==200 and digest(b)==r['sha256'] and len(b)==r['bytes'],digest(b))
+          placements={'/':'owner-golden','/citizens/':'owner-carton','/arkansas/':'owner-flock','/safety/science/':'owner-bowl','/safety/handling/':'owner-gathered','/economics/':'owner-harvest','/economics/hand-washing/':'owner-washed','/safety/bloom/':'owner-washed-close','/arkansas/production/':'owner-trays'}
+          for p,photo in placements.items():
+              status,h,b=get(p);s=b.decode()
+              ck('photo placement '+p,status==200 and '/photos/'+photo+'.jpg' in s)
+              ck('security '+p,'noindex' in h.get('x-robots-tag','') and 'nofollow' in h.get('x-robots-tag','') and "form-action 'none'" in h.get('content-security-policy','') and "connect-src 'self'" in h.get('content-security-policy','') and h.get('x-frame-options')=='DENY')
+          for n in range(1,13):
+              p=f'/citizens/share/post-{n}/'
+              status,h,b=get(p);s=b.decode()
+              ck('sharing controls '+p,status==200 and 'class="primary share-post" data-published="true"' in s and 'class="secondary share-image"' in s and s.count('data-platform="')==6 and f'share-post-{n}-square.png' in s and 'property="og:image"' in s and f'https://unwashed-eggs.netlify.app{p}' in s)
+          for p in ['/citizens/support/','/citizens/support/thanks/','/citizens/privacy/','/legislators/review/assignment/privacy/']:
+              status,_,_=get(p);ck('retired route '+p,status==404,status)
+          for r in original['assets']:
+              status,_,_=get('/owner-photography/'+r['file']);ck('source original not published '+r['id'],status==404,status)
+          report={'target':ROOT,'revision':SHA,'total':len(checks),'passed':sum(c['passed'] for c in checks),'checks':checks,'scope':'HTTP byte and metadata verification; not human visual or third-party social acceptance'}
+          Path('audit-output/ue067-preview.json').write_text(json.dumps(report,indent=2))
+          print(json.dumps(report,indent=2))
+          if report['passed']!=report['total']:raise SystemExit(1)
+          PY
+          python /tmp/ue067.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: ue067-photo-preview
+          path: audit-output/ue067-preview.json
+          if-no-files-found: warn
