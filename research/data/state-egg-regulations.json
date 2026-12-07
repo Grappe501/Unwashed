@@ -4,7 +4,7 @@
   "disclaimer": "Preliminary research only; not legal advice. No complete legal review. Federal obligations apply independently. Washing categories describe scoped evidence, not blanket statewide permission. Null means unknown.",
   "stats": {
     "states": 50,
-    "screened": 42,
+    "screened": 50,
     "classified": 8,
     "complete": 0
   },
@@ -114,16 +114,18 @@
     {
       "code": "CT",
       "name": "Connecticut",
-      "researchStatus": "not_started",
+      "researchStatus": "screened",
       "washingModel": "unresolved",
-      "sourceType": null,
+      "sourceType": "agency_guidance",
       "threshold": null,
-      "channelScope": null,
+      "channelScope": "Egg grading plant receiving Connecticut producer eggs",
       "refrigeration": null,
       "labeling": null,
-      "sources": [],
-      "notes": "No evidence reviewed. Unknown is not prohibited or permitted.",
-      "reviewDate": null,
+      "sources": [
+        "https://portal.ct.gov/doag/licensing/licenses/egg-grading-plant-registration"
+      ],
+      "notes": "Registration and voluntary small plant inspection program located; direct sales and washing not established.",
+      "reviewDate": "2026-12-06",
       "legalReviewComplete": false
     },
     {
@@ -283,16 +285,18 @@
     {
       "code": "KY",
       "name": "Kentucky",
-      "researchStatus": "not_started",
+      "researchStatus": "screened",
       "washingModel": "unresolved",
-      "sourceType": null,
-      "threshold": null,
-      "channelScope": null,
+      "sourceType": "statute",
+      "threshold": "≤60 dozen/calendar week",
+      "channelScope": "Direct consumer only for license exemption",
       "refrigeration": null,
       "labeling": null,
-      "sources": [],
-      "notes": "No evidence reviewed. Unknown is not prohibited or permitted.",
-      "reviewDate": null,
+      "sources": [
+        "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=12596"
+      ],
+      "notes": "KRS 260.550(1)(e), visually checked p1. License exception is not a washing exemption; other requirements remain.",
+      "reviewDate": "2026-12-06",
       "legalReviewComplete": false
     },
     {
@@ -352,16 +356,18 @@
     {
       "code": "MA",
       "name": "Massachusetts",
-      "researchStatus": "not_started",
+      "researchStatus": "screened",
       "washingModel": "unresolved",
-      "sourceType": null,
+      "sourceType": "statute",
       "threshold": null,
-      "channelScope": null,
+      "channelScope": "Retail and wholesale",
       "refrigeration": null,
       "labeling": null,
-      "sources": [],
-      "notes": "No evidence reviewed. Unknown is not prohibited or permitted.",
-      "reviewDate": null,
+      "sources": [
+        "https://malegislature.gov/Laws/GeneralLaws/PartI/TitleXV/Chapter94/Section90A"
+      ],
+      "notes": "Grade-related marketing restrictions screened; small-producer cleaning and exemption not established.",
+      "reviewDate": "2026-12-06",
       "legalReviewComplete": false
     },
     {
@@ -507,31 +513,36 @@
     {
       "code": "NJ",
       "name": "New Jersey",
-      "researchStatus": "not_started",
+      "researchStatus": "screened",
       "washingModel": "unresolved",
-      "sourceType": null,
+      "sourceType": "rule_reproduction",
       "threshold": null,
-      "channelScope": null,
+      "channelScope": "Consumers, institutions and retailers",
       "refrigeration": null,
       "labeling": null,
-      "sources": [],
-      "notes": "No evidence reviewed. Unknown is not prohibited or permitted.",
-      "reviewDate": null,
+      "sources": [
+        "https://www.law.cornell.edu/regulations/new-jersey/N-J-A-C-2-71-1-23"
+      ],
+      "notes": "Consumer grade requirement and restricted egg exceptions by federal reference; no washing conclusion.",
+      "reviewDate": "2026-12-06",
       "legalReviewComplete": false
     },
     {
       "code": "NM",
       "name": "New Mexico",
-      "researchStatus": "not_started",
+      "researchStatus": "screened",
       "washingModel": "unresolved",
-      "sourceType": null,
-      "threshold": null,
-      "channelScope": null,
+      "sourceType": "statute_and_agency",
+      "threshold": "<3,000 birds",
+      "channelScope": "Own production, sold ungraded",
       "refrigeration": null,
-      "labeling": null,
-      "sources": [],
-      "notes": "No evidence reviewed. Unknown is not prohibited or permitted.",
-      "reviewDate": null,
+      "labeling": "Ungraded",
+      "sources": [
+        "https://law.justia.com/codes/new-mexico/chapter-25/article-6/section-25-6-6/",
+        "https://nmdeptag.nmsu.edu/licensing-and-registrations/egg-licensing.html"
+      ],
+      "notes": "Grading act exemption and advance department notification; cleaning and channel details pending.",
+      "reviewDate": "2026-12-06",
       "legalReviewComplete": false
     },
     {
@@ -571,16 +582,18 @@
     {
       "code": "ND",
       "name": "North Dakota",
-      "researchStatus": "not_started",
+      "researchStatus": "screened",
       "washingModel": "unresolved",
-      "sourceType": null,
+      "sourceType": "statute",
       "threshold": null,
-      "channelScope": null,
+      "channelScope": "End consumer",
       "refrigeration": null,
-      "labeling": null,
-      "sources": [],
-      "notes": "No evidence reviewed. Unknown is not prohibited or permitted.",
-      "reviewDate": null,
+      "labeling": "Scoped candling/labeling exemption",
+      "sources": [
+        "https://ndlegis.gov/prod/cencode/t04-1c19.pdf"
+      ],
+      "notes": "§4.1-19-06(1), visually checked p1; end consumer exemption from specified requirements; commissioner rule authority remains; washing unresolved.",
+      "reviewDate": "2026-12-06",
       "legalReviewComplete": false
     },
     {
@@ -656,16 +669,18 @@
     {
       "code": "RI",
       "name": "Rhode Island",
-      "researchStatus": "not_started",
+      "researchStatus": "screened",
       "washingModel": "unresolved",
-      "sourceType": null,
+      "sourceType": "official_rule",
       "threshold": null,
-      "channelScope": null,
+      "channelScope": "Egg sales subject to applicable grade/size rules",
       "refrigeration": null,
-      "labeling": null,
-      "sources": [],
-      "notes": "No evidence reviewed. Unknown is not prohibited or permitted.",
-      "reviewDate": null,
+      "labeling": "Grade and size",
+      "sources": [
+        "https://rules.sos.ri.gov/regulations/part/250-40-20-7"
+      ],
+      "notes": "Rule 7.5 screened; producer exemptions and washing not established.",
+      "reviewDate": "2026-12-06",
       "legalReviewComplete": false
     },
     {
@@ -779,16 +794,18 @@
     {
       "code": "VA",
       "name": "Virginia",
-      "researchStatus": "not_started",
+      "researchStatus": "screened",
       "washingModel": "unresolved",
-      "sourceType": null,
-      "threshold": null,
-      "channelScope": null,
+      "sourceType": "statute",
+      "threshold": "≤150 dozen own eggs/week; purchased eggs ≤60 dozen/week",
+      "channelScope": "Scoped producer exemption subject to edible quality and truthful representation",
       "refrigeration": null,
       "labeling": null,
-      "sources": [],
-      "notes": "No evidence reviewed. Unknown is not prohibited or permitted.",
-      "reviewDate": null,
+      "sources": [
+        "https://law.lis.virginia.gov/vacode/title3.2/subtitleIV/chapter53/section3.2-5305/"
+      ],
+      "notes": "Statutory exemption; cleaning and applicable agency guidance still require crosswalk.",
+      "reviewDate": "2026-12-06",
       "legalReviewComplete": false
     },
     {
