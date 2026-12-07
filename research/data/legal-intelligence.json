@@ -17,7 +17,9 @@
     "url": "https://codeofarrules.arkansas.gov/Rules/Rule?chapterID=3&levelType=section&partID=211&sectionID=23265&subChapterID=9&subPartID=3794&titleID=2",
     "lastUpdated": "2026-11-30",
     "summary": "Official §157-101(a) adds retailer origin invoice to four statutory conditions; (c) retains other Part 157 obligations.",
-    "limits": "Official database updates weekly and may not reflect recent rulemaking. Agency interpretation still needed."
+    "limits": "Official database updates weekly and may not reflect recent rulemaking. Agency interpretation still needed.",
+    "pdfUrl": "https://webftp.blr.arkansas.gov/Home/FTPDocument?path=CAR%2FParts%2F2CARpt157.pdf",
+    "pdfReview": "Official Part 157 PDF dated March 22, 2026; pages 1–2 visually rechecked December 6, 2026. Online rule remains the primary current-version reference."
   },
   "state": [
     {
@@ -257,7 +259,7 @@
           "nonVoting": 3,
           "present": 2,
           "excused": 0,
-          "url": "https://arkleg.state.ar.us/Bills/Votes?chamber=House&ddBienniumSession=2023%2F2023R&id=HB1788&rcs=900"
+          "url": "https://www.arkleg.state.ar.us/Bills/Votes?chamber=House&ddBienniumSession=2023%2F2023R&id=HB1788&rcs=900"
         },
         {
           "chamber": "Senate",
@@ -267,7 +269,7 @@
           "nonVoting": 1,
           "present": 0,
           "excused": 2,
-          "url": "https://arkleg.state.ar.us/Bills/Votes?chamber=Senate&ddBienniumSession=2023%2F2023R&id=HB1788&rcs=1081"
+          "url": "https://www.arkleg.state.ar.us/Bills/Votes?chamber=Senate&ddBienniumSession=2023%2F2023R&id=HB1788&rcs=1081"
         }
       ]
     },
