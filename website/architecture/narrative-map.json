@@ -4064,7 +4064,7 @@
       "title": "Flock environment and internal contamination",
       "question": "Determine whether proportionate flock-health, sanitation, pest-control and outbreak-response safeguards are needed. Do not import Part 118 duties wholesale without scope review.",
       "kind": "narrative",
-      "editorialStatus": "review_required"
+      "editorialStatus": "prepared_pending_acceptance"
     },
     {
       "id": "appraisal_collection",
@@ -4073,7 +4073,7 @@
       "title": "Collection and screening",
       "question": "Define acceptance and rejection criteria, method validation and disposition of rejected eggs. No unvalidated cleaning instructions.",
       "kind": "narrative",
-      "editorialStatus": "review_required"
+      "editorialStatus": "prepared_pending_acceptance"
     },
     {
       "id": "appraisal_washing",
@@ -4082,7 +4082,7 @@
       "title": "Washing and cuticle tradeoffs",
       "question": "Compare actual handling systems, including surface and internal viable pathogen endpoints. No universal safety superiority, no approved dry-cleaning protocol.",
       "kind": "narrative",
-      "editorialStatus": "review_required"
+      "editorialStatus": "prepared_pending_acceptance"
     },
     {
       "id": "appraisal_packaging",
@@ -4091,7 +4091,7 @@
       "title": "Packaging and cross-contamination",
       "question": "Determine whether reused cartons require exclusion or validated sanitation, and ensure batch and label legibility.",
       "kind": "narrative",
-      "editorialStatus": "review_required"
+      "editorialStatus": "prepared_pending_acceptance"
     },
     {
       "id": "appraisal_temperature",
@@ -4100,7 +4100,7 @@
       "title": "Cold chain and cooling",
       "question": "Define monitoring, excursions, cooling before packing, thermometer accuracy and corrective action with regulators; no unsupported time-temperature limits.",
       "kind": "narrative",
-      "editorialStatus": "review_required"
+      "editorialStatus": "prepared_pending_acceptance"
     },
     {
       "id": "appraisal_consumer",
@@ -4109,7 +4109,7 @@
       "title": "Household disclosure and use",
       "question": "Test legibility and comprehension, especially for vulnerable consumers; preserve federal label requirements. No recommendation to consume raw unpasteurized eggs.",
       "kind": "narrative",
-      "editorialStatus": "review_required"
+      "editorialStatus": "prepared_pending_acceptance"
     },
     {
       "id": "appraisal_traceability",
@@ -4118,7 +4118,7 @@
       "title": "Batch identity and recall readiness",
       "question": "Test a hypothetical offline batch trace without personal information. Determine batch specificity, notification, retention and stop-sale authority; no real recall exercise performed.",
       "kind": "narrative",
-      "editorialStatus": "review_required"
+      "editorialStatus": "prepared_pending_acceptance"
     },
     {
       "id": "appraisal_verification",
@@ -4127,7 +4127,7 @@
       "title": "Independent validation and residual risk",
       "question": "Qualified specialist review of the complete handling pathway, counterevidence, sampling design and residual risk; establish acceptance criteria before any lawful implementation.",
       "kind": "narrative",
-      "editorialStatus": "review_required"
+      "editorialStatus": "prepared_pending_acceptance"
     },
     {
       "id": "discovery_method",
@@ -11934,6 +11934,396 @@
       "from": "science_international",
       "to": "study_sci-006",
       "phrase": "Swedish washing study",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "appraisal_flock",
+      "to": "p_safety_text",
+      "phrase": "exact cleanliness provision",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "appraisal_flock",
+      "to": "study_sci-012",
+      "phrase": "FDA consumer guidance",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "appraisal_flock",
+      "to": "study_sci-013",
+      "phrase": "CDC backyard poultry guidance",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "appraisal_flock",
+      "to": "fed_118-1",
+      "phrase": "federal production-rule record",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "appraisal_flock",
+      "to": "study_sci-018",
+      "phrase": "archived shell-egg outbreak investigation",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "appraisal_flock",
+      "to": "study_sci-019",
+      "phrase": "shell penetration study",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "appraisal_flock",
+      "to": "ar_214",
+      "phrase": "enforcement authority record",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "appraisal_flock",
+      "to": "claim_cl-09",
+      "phrase": "clean-shell contamination claim",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "appraisal_collection",
+      "to": "p_safety_text",
+      "phrase": "exact screening language",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "appraisal_collection",
+      "to": "study_sci-013",
+      "phrase": "CDC collection guidance",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "appraisal_collection",
+      "to": "study_sci-019",
+      "phrase": "experimental shell penetration evidence",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "appraisal_collection",
+      "to": "study_sci-012",
+      "phrase": "FDA consumer advice",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "appraisal_collection",
+      "to": "ar_206",
+      "phrase": "existing quality standards record",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "appraisal_collection",
+      "to": "p_limits_text",
+      "phrase": "transaction limitations record",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "appraisal_collection",
+      "to": "claim_cl-01",
+      "phrase": "natural barrier claim",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "appraisal_washing",
+      "to": "p_definitions_text",
+      "phrase": "exact definitions provision",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "appraisal_washing",
+      "to": "p_rules_text",
+      "phrase": "proposed rulemaking language",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "appraisal_washing",
+      "to": "study_sci-008",
+      "phrase": "Gole penetration experiment",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "appraisal_washing",
+      "to": "study_sci-009",
+      "phrase": "commercial washing challenge",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "appraisal_washing",
+      "to": "study_sci-016",
+      "phrase": "2025 controlled treatment experiment",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "appraisal_washing",
+      "to": "study_sci-017",
+      "phrase": "Salmonella Infantis study record",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "appraisal_washing",
+      "to": "claim_cl-05",
+      "phrase": "commercial contamination-reduction assessment",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "appraisal_washing",
+      "to": "claim_cl-02",
+      "phrase": "protocol-dependent cuticle assessment",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "appraisal_washing",
+      "to": "p_safety_text",
+      "phrase": "exact cleanliness provision",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "appraisal_washing",
+      "to": "claim_cl-06",
+      "phrase": "comparative illness-risk assessment",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "appraisal_packaging",
+      "to": "p_packaging_text",
+      "phrase": "exact packaging provision",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "appraisal_packaging",
+      "to": "study_sci-012",
+      "phrase": "FDA egg safety guidance",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "appraisal_packaging",
+      "to": "study_sci-018",
+      "phrase": "archived outbreak investigation",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "appraisal_packaging",
+      "to": "ar_212",
+      "phrase": "existing retail packaging record",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "appraisal_packaging",
+      "to": "p_records_text",
+      "phrase": "exact recordkeeping provision",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "appraisal_packaging",
+      "to": "fed_101-17",
+      "phrase": "federal safe-handling record",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "appraisal_packaging",
+      "to": "p_rules_text",
+      "phrase": "proposed rulemaking provision",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "appraisal_temperature",
+      "to": "p_refrigeration_text",
+      "phrase": "exact refrigeration provision",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "appraisal_temperature",
+      "to": "fed_115-50",
+      "phrase": "federal retail refrigeration record",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "appraisal_temperature",
+      "to": "study_sci-004",
+      "phrase": "extended-storage quality experiment",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "appraisal_temperature",
+      "to": "study_sci-024",
+      "phrase": "temperature and quality study",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "appraisal_temperature",
+      "to": "study_sci-011",
+      "phrase": "EFSA storage-risk assessment",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "appraisal_temperature",
+      "to": "fed_118-1",
+      "phrase": "federal production-rule scope record",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "appraisal_temperature",
+      "to": "ar_210",
+      "phrase": "existing refrigeration and labeling provision",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "appraisal_temperature",
+      "to": "study_sci-012",
+      "phrase": "FDA household safety guidance",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "appraisal_temperature",
+      "to": "claim_cl-07",
+      "phrase": "unrefrigerated safety claim",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "appraisal_consumer",
+      "to": "p_packaging_text",
+      "phrase": "exact packaging and disclosure provision",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "appraisal_consumer",
+      "to": "study_sci-012",
+      "phrase": "FDA consumer guidance",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "appraisal_consumer",
+      "to": "fed_101-17",
+      "phrase": "federal safe-handling labeling record",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "appraisal_consumer",
+      "to": "study_sci-013",
+      "phrase": "CDC backyard poultry guidance",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "appraisal_consumer",
+      "to": "claim_cl-07",
+      "phrase": "ambient-storage safety claim",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "appraisal_consumer",
+      "to": "p_refrigeration_text",
+      "phrase": "exact refrigeration language",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "appraisal_consumer",
+      "to": "claim_cl-06",
+      "phrase": "unresolved comparative-risk assessment",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "appraisal_traceability",
+      "to": "p_records_text",
+      "phrase": "exact recordkeeping provision",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "appraisal_traceability",
+      "to": "study_sci-018",
+      "phrase": "archived outbreak investigation",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "appraisal_traceability",
+      "to": "ar_211",
+      "phrase": "existing invoice record",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "appraisal_traceability",
+      "to": "p_limits_text",
+      "phrase": "transaction limitations provision",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "appraisal_traceability",
+      "to": "ar_214",
+      "phrase": "existing enforcement authority record",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "appraisal_traceability",
+      "to": "ar_216",
+      "phrase": "audit provision",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "appraisal_traceability",
+      "to": "p_packaging_text",
+      "phrase": "exact packaging provision",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "appraisal_verification",
+      "to": "p_rules_text",
+      "phrase": "rulemaking provision",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "appraisal_verification",
+      "to": "study_sci-008",
+      "phrase": "experimental Salmonella penetration study",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "appraisal_verification",
+      "to": "study_sci-009",
+      "phrase": "commercial washing challenge",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "appraisal_verification",
+      "to": "study_sci-016",
+      "phrase": "controlled washing and UV experiment",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "appraisal_verification",
+      "to": "study_sci-018",
+      "phrase": "outbreak investigation record",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "appraisal_verification",
+      "to": "claim_cl-06",
+      "phrase": "comparative illness-risk claim",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "appraisal_verification",
+      "to": "p_safety_text",
+      "phrase": "exact safety provision",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "appraisal_verification",
+      "to": "p_refrigeration_text",
+      "phrase": "exact refrigeration provision",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "appraisal_verification",
+      "to": "fed_118-1",
+      "phrase": "federal production rule record",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "appraisal_verification",
+      "to": "study_sci-012",
+      "phrase": "FDA consumer safety record",
       "kind": "optional_contextual_link"
     }
   ],

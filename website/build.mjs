@@ -22,6 +22,7 @@ import {publicResources} from './public-resources.mjs';
 import {legalIntelligence} from './legal-intelligence.mjs';
 import {scienceCenter} from './science-center.mjs';
 import {scientificAnalyses} from './scientific-analyses.mjs';
+import {safetyAppraisalAnalyses} from './safety-appraisal-analyses.mjs';
 import {geography} from './geography.mjs';
 import {economicsCenter} from './economics-center.mjs';
 import {mediaCenter} from './media-center.mjs';
@@ -359,7 +360,7 @@ page('/arkansas/production/','Egg production','5,000 FT / USDA ANNUAL REPORT',ba
 publicResources({page,h,link,cards,esc,out});
 execFileSync('python3',['website/share-graphics.py',out],{stdio:'inherit'});
 legalIntelligence({page,h,link,cards,esc,out,billVisuals,reading,implementationAnalyses,legalAnalyses});
-scienceCenter({page,h,link,cards,esc,sci,out,reading,scientificAnalyses});
+scienceCenter({page,h,link,cards,esc,sci,out,reading,scientificAnalyses,safetyAppraisalAnalyses});
 geography({page,h,link,cards,esc,states,out});
 economicsCenter({page,h,link,cards,esc,out});
 mediaCenter({page,h,link,cards,esc,out,sci,states});
@@ -475,9 +476,13 @@ const verifyDeepAnalyses=analyses=>Object.entries(analyses).map(([route,story])=
  assert.ok(start>=0&&end>start);
  const exactPage=routes.get('/bill/'+provision+'/text/');
  assert.ok(exactPage.includes('>'+esc(law.slice(start,end).trim())+'</pre>'),'Exact provision changed '+provision);
- } else { assert.ok(route==='/bill/redline/'||route==='/bill/redline/retail/'||Object.hasOwn(legalAnalyses,route)||Object.hasOwn(scientificAnalyses,route),'Unclassified analytical route '+route); }
+ } else { assert.ok(route==='/bill/redline/'||route==='/bill/redline/retail/'||Object.hasOwn(legalAnalyses,route)||Object.hasOwn(scientificAnalyses,route)||Object.hasOwn(safetyAppraisalAnalyses,route),'Unclassified analytical route '+route); }
  return {route,sections:story.length,words:prose.replace(/\[([^\]]+)\]\([^)]+\)/g,(_,label)=>label).trim().split(/\s+/).length,links:expected.length};
 });
+const safetyAppraisalAudit=verifyDeepAnalyses(safetyAppraisalAnalyses);
+assert.deepEqual(safetyAppraisalAudit.map(x=>x.route).sort(),plan500.passes[5].nodes.map(n=>n.route).sort());
+assert.ok(safetyAppraisalAudit.every(x=>x.words>=500));
+fs.writeFileSync(path.join(out,'downloads','safety-appraisal-analysis-inventory.json'),JSON.stringify({scope:'UE-078.06 prepared; independent review and comparative illness risk unresolved; browser acceptance pending.',articles:safetyAppraisalAudit},null,2)+'\n');
 const scientificAudit=verifyDeepAnalyses(scientificAnalyses);
 assert.deepEqual(scientificAudit.map(x=>x.route).sort(),plan500.passes[4].nodes.map(n=>n.route).sort());
 assert.ok(scientificAudit.every(x=>x.words>=500));

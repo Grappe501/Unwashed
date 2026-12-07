@@ -1,7 +1,7 @@
 import {scienceDashboard} from './premium-dashboards.mjs';
 import fs from 'node:fs';
 import assert from 'node:assert/strict';
-export function scienceCenter({page,h,link,cards,esc,sci,out,reading,scientificAnalyses}){
+export function scienceCenter({page,h,link,cards,esc,sci,out,reading,scientificAnalyses,safetyAppraisalAnalyses}){
  const d=JSON.parse(fs.readFileSync('website/science-topics.json','utf8'));
  const back=(u,t)=>'<div class="breadcrumbs">'+link(u,'← '+t)+'</div>';
  const get=id=>{const e=sci.evidence.find(e=>e.id===id);assert.ok(e,'Missing scientific record '+id);return e};
@@ -21,7 +21,7 @@ export function scienceCenter({page,h,link,cards,esc,sci,out,reading,scientificA
  assert.equal(appraisal.independentReviewComplete,false);assert.equal(appraisal.comparativeIllnessRisk,'unresolved');assert.equal(new Set(appraisal.items.map(x=>x.id)).size,8);assert.ok(appraisal.items.every(x=>x.status==='unresolved_independent_review'&&x.evidence.every(id=>get(id))));
  const box=(t,p)=>'<article><h2>'+esc(t)+'</h2><p>'+esc(p)+'</p></article>';
  page(base,'Food-safety safeguard appraisal','5,000 FT / SPECIALIST WORKLIST',back('/safety/','Food safety')+h('Food-safety safeguard appraisal',appraisal.scope)+cards(appraisal.items.map(x=>[base+x.id+'/','REVIEW OUTSTANDING',x.title,x.stage]))+link('/legislators/review/assignment/cl-06/','Comparative illness-risk review assignment','secondary')+link('/downloads/safety-appraisal.json','Download structured appraisal','secondary'));
- for(const x of appraisal.items)page(base+x.id+'/',x.title,'500 FT / SAFEGUARD REVIEW',back(base,'Safeguard appraisal')+h(x.title,x.stage+' · Proposed '+x.draftLocator+' · Independent review outstanding')+box('Proposed control',x.proposed)+box('Evidence and remaining risk',x.evidenceFinding)+box('Question for specialist',x.reviewQuestion)+'<h2>Scientific evidence records</h2>'+evidenceCards(x.evidence)+x.external.map(u=>link(u,'Official source · '+new URL(u).hostname,'secondary')).join('')+link('/legislators/review/assignment/cl-06/','Independent review assignment','secondary'));
+ for(const x of appraisal.items)page(base+x.id+'/',x.title,'500 FT / SAFEGUARD REVIEW',back(base,'Safeguard appraisal')+h(x.title,x.stage+' · Proposed '+x.draftLocator+' · Independent review outstanding')+reading(safetyAppraisalAnalyses[base+x.id+'/'],'provision-reading')+box('Proposed control',x.proposed)+box('Evidence and remaining risk',x.evidenceFinding)+box('Question for specialist',x.reviewQuestion)+'<h2>Scientific evidence records</h2>'+evidenceCards(x.evidence)+x.external.map(u=>link(u,'Official source · '+new URL(u).hostname,'secondary')).join('')+link('/legislators/review/assignment/cl-06/','Independent review assignment','secondary'));
  const groups=[['bloom','washing','quality','spoilage','salmonella'],['temperature','backyard','commercial','international','research']];
  const faqRoute=i=>'/safety/science/faq/'+(i?'page-2/':'');
  groups.forEach((ids,i)=>page(faqRoute(i),'Scientific FAQ','5,000 FT / QUESTIONS',back('/safety/science/','Scientific intelligence')+h('Evidence-based FAQ','Questions '+(i*5+1)+'–'+(i*5+5)+' of 10')+cards(ids.map(id=>{const f=d.faq.find(f=>f.id===id);return ['/safety/science/faq/'+id+'/','QUESTION',f.q,'Read the answer and evidence.']}))+'<div class="actions">'+link(faqRoute(1-i),i?'Previous questions':'More questions','secondary')+'</div>'));

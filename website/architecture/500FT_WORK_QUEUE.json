@@ -354,51 +354,63 @@
           "id": "appraisal_flock",
           "route": "/safety/appraisal/flock/",
           "title": "Flock environment and internal contamination",
-          "question": "Determine whether proportionate flock-health, sanitation, pest-control and outbreak-response safeguards are needed. Do not import Part 118 duties wholesale without scope review."
+          "question": "Determine whether proportionate flock-health, sanitation, pest-control and outbreak-response safeguards are needed. Do not import Part 118 duties wholesale without scope review.",
+          "status": "prepared_pending_acceptance"
         },
         {
           "id": "appraisal_collection",
           "route": "/safety/appraisal/collection/",
           "title": "Collection and screening",
-          "question": "Define acceptance and rejection criteria, method validation and disposition of rejected eggs. No unvalidated cleaning instructions."
+          "question": "Define acceptance and rejection criteria, method validation and disposition of rejected eggs. No unvalidated cleaning instructions.",
+          "status": "prepared_pending_acceptance"
         },
         {
           "id": "appraisal_washing",
           "route": "/safety/appraisal/washing/",
           "title": "Washing and cuticle tradeoffs",
-          "question": "Compare actual handling systems, including surface and internal viable pathogen endpoints. No universal safety superiority, no approved dry-cleaning protocol."
+          "question": "Compare actual handling systems, including surface and internal viable pathogen endpoints. No universal safety superiority, no approved dry-cleaning protocol.",
+          "status": "prepared_pending_acceptance"
         },
         {
           "id": "appraisal_packaging",
           "route": "/safety/appraisal/packaging/",
           "title": "Packaging and cross-contamination",
-          "question": "Determine whether reused cartons require exclusion or validated sanitation, and ensure batch and label legibility."
+          "question": "Determine whether reused cartons require exclusion or validated sanitation, and ensure batch and label legibility.",
+          "status": "prepared_pending_acceptance"
         },
         {
           "id": "appraisal_temperature",
           "route": "/safety/appraisal/temperature/",
           "title": "Cold chain and cooling",
-          "question": "Define monitoring, excursions, cooling before packing, thermometer accuracy and corrective action with regulators; no unsupported time-temperature limits."
+          "question": "Define monitoring, excursions, cooling before packing, thermometer accuracy and corrective action with regulators; no unsupported time-temperature limits.",
+          "status": "prepared_pending_acceptance"
         },
         {
           "id": "appraisal_consumer",
           "route": "/safety/appraisal/consumer/",
           "title": "Household disclosure and use",
-          "question": "Test legibility and comprehension, especially for vulnerable consumers; preserve federal label requirements. No recommendation to consume raw unpasteurized eggs."
+          "question": "Test legibility and comprehension, especially for vulnerable consumers; preserve federal label requirements. No recommendation to consume raw unpasteurized eggs.",
+          "status": "prepared_pending_acceptance"
         },
         {
           "id": "appraisal_traceability",
           "route": "/safety/appraisal/traceability/",
           "title": "Batch identity and recall readiness",
-          "question": "Test a hypothetical offline batch trace without personal information. Determine batch specificity, notification, retention and stop-sale authority; no real recall exercise performed."
+          "question": "Test a hypothetical offline batch trace without personal information. Determine batch specificity, notification, retention and stop-sale authority; no real recall exercise performed.",
+          "status": "prepared_pending_acceptance"
         },
         {
           "id": "appraisal_verification",
           "route": "/safety/appraisal/verification/",
           "title": "Independent validation and residual risk",
-          "question": "Qualified specialist review of the complete handling pathway, counterevidence, sampling design and residual risk; establish acceptance criteria before any lawful implementation."
+          "question": "Qualified specialist review of the complete handling pathway, counterevidence, sampling design and residual risk; establish acceptance criteria before any lawful implementation.",
+          "status": "prepared_pending_acceptance"
         }
-      ]
+      ],
+      "status": "prepared_pending_critical_browser_acceptance",
+      "preparedArticles": 8,
+      "sourceModule": "website/safety-appraisal-analyses.mjs",
+      "sourceVerification": "2026-12-07 FDA production, household and retail labeling/refrigeration guidance; CDC backyard poultry guidance; Gole et al. PLOS ONE 2014 and Yu et al. Foods 2025 reopened. Other studies and outbreak findings retain archived source appraisal levels. Independent review and comparative illness risk unresolved."
     },
     {
       "id": "UE-078.07",
