@@ -94,9 +94,31 @@
     ]
   },
   "live": {
-    "status": "pending_exact_candidate",
-    "expectedChecks": 43,
-    "revision": "05103b6ffe8495b50ff9499058b0d50c61698cda"
+    "status": "passed",
+    "runId": 47826857990,
+    "jobId": 146655310798,
+    "revision": "05103b6ffe8495b50ff9499058b0d50c61698cda",
+    "checksPassed": 43,
+    "checksTotal": 43,
+    "publicationHashesMatched": 7,
+    "externalRequests": 0,
+    "nonReadRequests": 0,
+    "runtimeErrors": 0,
+    "loadMs": [
+      137,
+      139,
+      132,
+      164,
+      120,
+      278,
+      421,
+      283,
+      126,
+      174,
+      123,
+      133,
+      108
+    ]
   },
   "sourceTransport": {
     "status": "success",
@@ -142,8 +164,8 @@
   "editorialFindings": [
     {
       "id": "snapshot_date",
-      "status": "outstanding",
-      "detail": "Publication manifest and cover show December 6 although selected research updated December 7. Correct in a subsequent product revision and revalidate."
+      "status": "outstanding_on_frozen_revision",
+      "detail": "Publication manifest and cover show December 6 although selected research updated December 7. Correct in a subsequent product revision and revalidate. UE-057 source correction committed separately; this historical candidate retains its original PDFs."
     }
   ]
 }

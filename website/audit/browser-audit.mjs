@@ -424,6 +424,18 @@ try{
  await mp.goto(origin+'/legislators/');
  report.checks.push({name:'UE-053 compact dashboard keeps takeaway hidden and destinations visible',pass:!(await mp.locator('.mobile-research-brief').isVisible())&&await mp.locator('.premium-index a:visible').count()===5});
  await mobile.close();
+ const meta=await browser.newContext({viewport:{width:390,height:844}});
+ const pp=await meta.newPage();
+ const canonical=JSON.parse(fs.readFileSync('website/public-resources.json','utf8'));
+ const pm=await (await meta.request.get(origin+'/downloads/publication-manifest.json')).json();
+ report.checks.push({name:'UE-057 publication manifest matches compilation date and language',pass:pm.asOf===canonical.asOf&&pm.edition==='1.6'&&pm.documentLanguage==='en-US'&&pm.documents.length===7});
+ await pp.goto(origin+'/legislators/packet/');
+ report.checks.push({name:'UE-057 collection shows compilation date and retains HTML alternatives',pass:(await pp.locator('.publication-snapshot').innerText()).includes(canonical.asOf)&&await pp.locator('main a[href$="/read/"]').count()===5});
+ await pp.goto(origin+'/citizens/media/fact-sheet/');
+ const mm=await (await meta.request.get(origin+'/downloads/media-manifest.json')).json();
+ report.checks.push({name:'UE-057 fact sheet and media compilation dates align, original census year preserved',pass:mm.asOf===canonical.asOf&&(await pp.locator('main').innerText()).includes('Research snapshot '+canonical.asOf)&&(await pp.locator('main').innerText()).includes('2022')});
+ report.checks.push({name:'UE-057 full fact sheet HTML alternative matches four canonical media records',pass:await pp.locator('.reading-room article').count()===4&&await pp.locator('.reading-room article .sources').count()===4&&mm.records.length===4&&mm.records.every(x=>x.title)&&(await pp.locator('main').innerText()).includes('Full HTML alternative to the PDF')});
+ await meta.close();
 }catch(e){report.critical.push({reason:'Browser or interaction test: '+e.message});}
 finally{
  if(browser)await browser.close();

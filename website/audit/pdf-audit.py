@@ -7,7 +7,10 @@ audit=Path("audit-output/publications")
 audit.mkdir(parents=True,exist_ok=True)
 manifest=json.loads((out/"publication-manifest.json").read_text())
 data=json.loads(Path("website/public-resources.json").read_text())
-assert manifest["edition"]=="1.5"
+assert manifest["edition"]=="1.6"
+assert manifest["asOf"]==data["asOf"]
+assert manifest["documentLanguage"]=="en-US"
+assert re.fullmatch(r"\d{4}-\d{2}-\d{2}",data["asOf"])
 assert len(manifest["documents"])==7
 assert len({r["file"] for r in manifest["documents"]})==7
 def norm(s):
@@ -29,6 +32,9 @@ for r in manifest["documents"]:
     text=norm(content)
     assert "Discussion draft" in text or "Discussion draft" in r["title"]
     assert "Review outstanding" in text
+    assert "Research snapshot "+data["asOf"] in text,(f.name,"Compilation date not visible")
+    if r["file"]=="legislative-research-packet.pdf":
+        assert text.count("Research snapshot "+data["asOf"])>=len(data["papers"])+1,(f.name,"Cover/paper snapshot mismatch")
     if r["file"].startswith("research-paper-"):
         pid=r["file"][len("research-paper-"):-4]
         papers=[p for p in data["papers"] if p["id"]==pid]
@@ -40,6 +46,9 @@ for r in manifest["documents"]:
     mark_info=root.get('/MarkInfo')
     marked=bool(mark_info and mark_info.get_object().get('/Marked',False))
     accessibility={'hasStructureTree':'/StructTreeRoot' in root,'marked':marked,'documentLanguage':str(root.get('/Lang','')) or None,'hasExtractableText':bool(text),'certifiedAccessible':False}
+    assert accessibility['documentLanguage']==manifest['documentLanguage'],(f.name,'PDF language missing or incorrect')
+    assert reader.metadata and reader.metadata.title==r['title'],(f.name,'Document title missing or incorrect')
+    assert data['asOf'] in (reader.metadata.keywords or ''),(f.name,'Metadata snapshot mismatch')
     outlines=[x for x in reader.outline if not isinstance(x,list)]
     page_ids={pg.indirect_reference.idnum:i for i,pg in enumerate(reader.pages)}
     urls=set()
@@ -92,5 +101,5 @@ for r in manifest["documents"]:
     (audit/(f.stem+".txt")).write_text(content)
     subprocess.run(["pdftoppm","-png","-r","100",str(f),str(audit/f.stem)],check=True)
     records.append({"file":f.name,"pages":pages,"bytes":f.stat().st_size,"sha256":r["sha256"],"pageWordCounts":body_counts,"sparsePagesForVisualReview":sparse,"completeParagraphsChecked":sum(len([t for t in re.split(r"\n\n+",section[1]) if t.strip()]) for paper in papers for section in paper["sections"]),"sourceUrlsVerified":len(expected_urls),"linkAnnotations":links,"paperBookmarks":len(outlines),"sectionBookmarks":sum(len(paper["sections"])+1 for paper in papers),"accessibilityStructure":accessibility})
-(audit/"report.json").write_text(json.dumps({"commit":os.environ.get("GITHUB_SHA","local"),"documents":records},indent=2)+"\n")
+(audit/"report.json").write_text(json.dumps({"commit":os.environ.get("GITHUB_SHA","local"),"asOf":data["asOf"],"edition":manifest["edition"],"documents":records},indent=2)+"\n")
 print(json.dumps(records,indent=2))

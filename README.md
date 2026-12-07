@@ -45,3 +45,6 @@ See `website/audit/UE-048_RELEASE_RUNBOOK.md` and `UE-048_GOVERNANCE.json`. The 
 
 ## Current engineering candidate (UE-056)
 Frozen UE-055 revision `05103b6ffe8495b50ff9499058b0d50c61698cda`; exact CI and source transport passed. See `website/audit/UE-056_CANDIDATE.json`, `UE-056_GOVERNANCE.json` and `UE-056_RELEASE_ACCEPTANCE.md`. Live proof pending; production HOLD. Historical UE-047/048 records preserved.
+
+## UE-057 publication remediation
+UE-056 frozen product passed all 43 live checks including seven exact publication hashes. Edition 1.6 source changes align the December 7 compilation date across working papers and media, add English-language PDF metadata and verify HTML alternatives. A new exact revision requires its own validation and live proof. No PDF/UA or human approval claimed; HOLD.

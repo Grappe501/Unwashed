@@ -4,6 +4,8 @@ import hashlib
 import json
 import re
 from pathlib import Path
+from functools import partial
+from reportlab.pdfgen.canvas import Canvas
 from xml.sax.saxutils import escape, quoteattr
 
 from reportlab.lib import colors
@@ -18,7 +20,7 @@ INK=colors.HexColor("#24392d")
 MUTED=colors.HexColor("#536253")
 RUST=colors.HexColor("#884b35")
 LINE=colors.HexColor("#cbb17d")
-EDITION="1.5"
+EDITION="1.6"
 TITLE="Arkansas Unwashed Egg Consumer Choice Act"
 NOTICE="Discussion draft - not filed or enacted. Current law remains in effect. Independent legal and food-safety review outstanding."
 
@@ -148,7 +150,7 @@ def build_pdf(dest,title,story,asof,subject):
     doc=ResearchDocument(str(dest),pagesize=letter,rightMargin=48,leftMargin=48,topMargin=60,bottomMargin=55,
                           title=title,author="Arkansas Unwashed Eggs - independent research",
                           subject=subject,keywords="discussion draft, research, "+asof,invariant=1)
-    doc.build(story,onFirstPage=header,onLaterPages=header)
+    doc.build(story,onFirstPage=header,onLaterPages=header,canvasmaker=partial(Canvas,lang="en-US"))
     return {"file":dest.name,"title":title,"sha256":hashlib.sha256(dest.read_bytes()).hexdigest(),"bytes":dest.stat().st_size}
 def main():
     ap=argparse.ArgumentParser()
@@ -158,7 +160,7 @@ def main():
     source=Path("website/public-resources.json")
     data=json.loads(source.read_text(encoding="utf-8"))
     inputs={k:json.loads(Path("research/data/"+f).read_text(encoding="utf-8")) for k,f in {"economics":"agricultural-economics.json","science":"scientific-evidence.json","states":"state-egg-regulations.json","legal":"legal-intelligence.json"}.items()}
-    manifest={"edition":EDITION,"asOf":data["asOf"],"status":"discussion_draft_review_outstanding","documents":[]}
+    manifest={"edition":EDITION,"asOf":data["asOf"],"snapshotKind":"Compilation date; original source dates and review limitations retained","documentLanguage":"en-US","status":"discussion_draft_review_outstanding","documents":[]}
     for paper in data["papers"]:
         name="research-paper-"+paper["id"]+".pdf"
         rec=build_pdf(downloads/name,paper["title"],paper_story(paper,data,inputs),data["asOf"],"Working paper v"+paper["version"])

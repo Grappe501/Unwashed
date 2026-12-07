@@ -16,6 +16,8 @@ console.log(JSON.stringify(assess(candidate,policy),null,2));
 
 const next=JSON.parse(fs.readFileSync(new URL('./UE-056_CANDIDATE.json',import.meta.url)));
 const nextPolicy=JSON.parse(fs.readFileSync(new URL('./UE-056_GOVERNANCE.json',import.meta.url)));
-test('new candidate has exact source transport but pending live proof and remains held',()=>{const q=assess(next,nextPolicy);assert.equal(q.engineeringEvidenceRecorded,false);assert.equal(q.sourceTransportExact,true);assert.equal(q.productionAuthorized,false);assert.equal(q.outstanding.length,8);});
+test('UE-056 candidate has exact live and source evidence but remains held',()=>{const q=assess(next,nextPolicy);assert.equal(q.engineeringEvidenceRecorded,true);assert.equal(q.sourceTransportExact,true);assert.equal(q.productionAuthorized,false);assert.equal(q.outstanding.length,8);});
 test('prior 35-check live result cannot satisfy new 43-check expectation',()=>{const c=structuredClone(next);c.live={status:'passed',revision:c.revision,checksPassed:35,checksTotal:35,publicationHashesMatched:7,externalRequests:0,nonReadRequests:0,runtimeErrors:0};assert.equal(assess(c,nextPolicy).engineeringEvidenceRecorded,false);});
 test('new revision cannot reuse historical governance policy',()=>assert.throws(()=>assess(next,policy)));
+
+test('missing current live evidence cannot pass engineering acceptance',()=>{const c=structuredClone(next);c.live={status:'pending_exact_candidate',revision:c.revision};assert.equal(assess(c,nextPolicy).engineeringEvidenceRecorded,false);});

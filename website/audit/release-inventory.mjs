@@ -55,5 +55,5 @@ const budgets={maxHtml:200000,css:100000,searchIndex:5000000};
 for(const [k,max] of Object.entries(budgets))if(bytes[k]>max)issue('/','Static uncompressed size budget exceeded: '+k);
 const report={commit:process.env.GITHUB_SHA||'local',scope:'All generated HTML files, local targets, fragment existence, static link reachability and search inventory. External URLs inventoried, not fetched. Size budgets are not network performance metrics.',counts:{...counts,reachable:reachable.size,searchRecords:index.length,uniqueExternal:external.size},bytes,budgets,errors,observations,external:[...external].sort(),externalUses:Object.fromEntries([...externalUses].sort(([a],[b])=>a.localeCompare(b)).map(([url,uses])=>[url,[...uses].sort()]))};
 fs.writeFileSync(path.join(out,'release-inventory.json'),JSON.stringify(report,null,2)+'\n');
-console.log(JSON.stringify({...report,external:undefined},null,2));
+console.log(JSON.stringify({...report,external:undefined,externalUses:undefined},null,2));
 if(errors.length)process.exitCode=1;
