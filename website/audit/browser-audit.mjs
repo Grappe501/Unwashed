@@ -113,6 +113,21 @@ try{
  report.checks.push({name:'Batch worksheet recalculates and resets',pass:true});
  await page.goto(origin+'/economics/intelligence/measurement/consumer/');
  report.checks.push({name:'Consumer research does not collect responses',pass:await page.locator('main form').count()===0});
+ await page.goto(origin+'/citizens/media/');
+ report.checks.push({name:'Media index links four graphics',pass:await page.locator('.media-index a.media-tile').count()===4});
+ await page.goto(origin+'/citizens/media/farms/');
+ await page.waitForFunction(()=>document.querySelector('.fact-graphic')?.naturalWidth===1080);
+ const downloadPromise=page.waitForEvent('download',{timeout:10000});
+ await page.locator('.png-export').click();
+ const download=await downloadPromise;
+ const png=fs.readFileSync(await download.path());
+ report.checks.push({name:'Factual graphic exports valid 1080-square PNG',pass:download.suggestedFilename()==='arkansas-fact-farms.png'&&png.subarray(0,8).equals(Buffer.from([137,80,78,71,13,10,26,10]))&&png.readUInt32BE(16)===1080&&png.readUInt32BE(20)===1080});
+ await page.goto(origin+'/citizens/media/fact-sheet/');
+ report.checks.push({name:'Printable fact sheet has four sections and USDA source',pass:await page.locator('.reading-room article').count()===4&&await page.locator('main a[href*="st05_2_019_019.pdf"]').count()===1});
+ await page.goto(origin+'/citizens/share/page-2/');
+ report.checks.push({name:'Second page contains new factual resource links',pass:await page.locator('main a[href="/citizens/share/post-6/"]').count()===1});
+ await page.goto(origin+'/citizens/share/post-6/');
+ report.checks.push({name:'New factual resource retains preview sharing gate',pass:await page.locator('.share-post:disabled').count()===1});
  await page.close();
 }catch(e){report.critical.push({reason:'Browser or interaction test: '+e.message});}
 finally{
