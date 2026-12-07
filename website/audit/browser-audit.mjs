@@ -94,7 +94,7 @@ try{
  await sharing.addInitScript(()=>{window.shareCalls=[];window.open=(...args)=>{window.shareCalls.push({kind:'open',args});return null;};Object.defineProperty(navigator,'clipboard',{configurable:true,value:{writeText:async text=>window.shareCalls.push({kind:'copy',text})}});Object.defineProperty(navigator,'share',{configurable:true,value:async data=>window.shareCalls.push({kind:'native',data})});});
  const sharePage=await sharing.newPage(),shareRequests=[];
  sharePage.on('request',q=>{if(!q.url().startsWith(origin+'/')&&!/^(data:|blob:)/.test(q.url()))shareRequests.push(q.url());});
- for(let i=1;i<=6;i++){
+ for(let i=1;i<=12;i++){
   await sharePage.goto(origin+'/citizens/share/post-'+i+'/');
   const expected='https://unwashed-eggs.netlify.app/citizens/share/post-'+i+'/';
   await sharePage.locator('.copy-post').click();await sharePage.locator('.copy-link').click();await sharePage.locator('.share-post').click();
@@ -187,6 +187,13 @@ try{
  await page.waitForFunction(()=>document.querySelectorAll('.scenario-assumptions').length===3);
  await page.locator('.scenario-assumptions summary').first().click();
  report.checks.push({name:'Scenario assumptions accessible on demand',pass:await page.locator('.scenario-assumptions[open]').count()===1&&(await page.locator('.scenario-assumptions[open]').innerText()).includes('annual transition')});
+ await page.goto(origin+'/');
+ await page.goto(origin+'/economics/hand-washing/');
+ await page.locator('#labor-eggs').fill('100');
+ await page.locator('#labor-seconds').fill('60');
+ await page.locator('#labor-days').fill('300');
+ await page.locator('#labor-wage').fill('15');
+ report.checks.push({name:'UE-066 hand-washing labor calculator',pass:(await page.locator('#labor-results').innerText()).includes('1.67 hours')&&(await page.locator('#labor-results').innerText()).includes('500.00')&&(await page.locator('#labor-results').innerText()).includes('$7,500.00')});
  await page.goto(origin+'/');
  const photoRecords=await page.evaluate(async()=>{await Promise.all([...document.images].map(i=>i.decode().catch(()=>{})));return [...document.images].map(i=>({path:new URL(i.src).pathname,sameOrigin:new URL(i.src).origin===location.origin,loaded:i.naturalWidth>0}));});
  report.checks.push({name:'Homepage photographs loaded entirely from local repository assets under CSP',pass:photoRecords.length>0&&photoRecords.every(i=>i.sameOrigin&&i.loaded&&i.path.startsWith('/photos/'))});
