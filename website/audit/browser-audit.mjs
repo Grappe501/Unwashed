@@ -43,7 +43,7 @@ try{
     if(route==='/economics/calculator/')await page.waitForFunction(()=>document.querySelectorAll('#results strong').length===6);
     if(route.startsWith('/economics/intelligence/')&&['scenarios','sensitivity'].some(x=>route.includes(x)))await page.waitForFunction(()=>document.querySelector('#advanced-results')?.children.length>0);
     await page.evaluate(async()=>{await Promise.race([Promise.all([...document.images].map(img=>img.decode().catch(()=>{}))),new Promise(r=>setTimeout(r,2200))]);});
-    const geometry=await page.evaluate(()=>({documentWidth:document.documentElement.scrollWidth,viewportWidth:innerWidth,documentHeight:document.documentElement.scrollHeight,viewportHeight:innerHeight,images:[...document.images].map(i=>({src:i.getAttribute('src'),status:i.naturalWidth>0?'loaded':i.complete?'failed':'pending'})),heading:document.querySelector('h1')?.textContent||null}));
+    const geometry=await page.evaluate(()=>({documentWidth:document.documentElement.scrollWidth,viewportWidth:innerWidth,overflowingElements:[...document.querySelectorAll('body *')].map(el=>({tag:el.tagName,cls:typeof el.className==='string'?el.className:'svg',right:Math.round(el.getBoundingClientRect().right),left:Math.round(el.getBoundingClientRect().left)})).filter(el=>el.right>innerWidth+2||el.left<-2).slice(0,30),documentHeight:document.documentElement.scrollHeight,viewportHeight:innerHeight,images:[...document.images].map(i=>({src:i.getAttribute('src'),status:i.naturalWidth>0?'loaded':i.complete?'failed':'pending'})),heading:document.querySelector('h1')?.textContent||null}));
     await page.addScriptTag({path:require.resolve('axe-core/axe.min.js')});
     const violations=await page.evaluate(async()=>{const r=await window.axe.run(document,{runOnly:{type:'tag',values:['wcag2a','wcag2aa','wcag21aa']}});return r.violations.map(v=>({id:v.id,impact:v.impact,nodes:v.nodes.length,description:v.description}));});
     const timing=await page.evaluate(()=>{const t=performance.getEntriesByType('navigation')[0];return {domContentLoadedMs:Math.round(t?.domContentLoadedEventEnd||0),transferBytes:t?.transferSize||0};});
@@ -66,6 +66,22 @@ try{
  report.checks.push({name:'UE-077 all 42 narratives covered by full browser geometry and accessibility scan at four widths',pass:narrativeInventory.narratives.length===42&&narrativeInventory.narratives.every(n=>viewports.every(v=>report.pages.some(p=>p.route===n.route&&p.viewport.width===v.width&&p.viewport.height===v.height)))});
  report.checks.push({name:'UE-077 no unresolved mapped route mismatches',pass:narrativeInventory.missingMappedRoutes.length===0,details:narrativeInventory.missingMappedRoutes});
  const page=await browser.newPage({viewport:{width:1366,height:768}});
+ // UE-077.1: all legal-text regions must accept keyboard focus, and a scrollable draft must scroll with keys.
+ for(const width of [1440,390,320]){
+  await page.setViewportSize({width,height:width===1440?900:568});
+  for(const route of ['/bill/redline/direct/','/bill/redline/minimum/','/bill/redline/retail/','/bill/full-text/','/bill/eligibility/text/']){
+   await page.goto(origin+route);
+   const legal=page.locator('pre.legal');const count=await legal.count();
+   const regions=await legal.evaluateAll(es=>es.map(el=>({focusable:el.tabIndex===0,role:el.getAttribute('role'),label:el.getAttribute('aria-label'),scrollable:el.scrollHeight>el.clientHeight+2})));
+   let keyboard=true;for(let i=0;i<count;i++){
+    const region=legal.nth(i);await region.focus();keyboard=keyboard&&await region.evaluate(el=>document.activeElement===el);
+    if(regions[i].scrollable){await region.evaluate(el=>{el.scrollTop=0;});await region.press('End');await page.waitForFunction(el=>el.scrollTop>0,await region.elementHandle(),{timeout:3000}).catch(()=>{keyboard=false;});}
+   }
+   report.checks.push({name:'UE-077.1 keyboard-accessible exact text '+route+' '+width,pass:count>0&&keyboard&&regions.every(r=>r.focusable&&r.role==='region'&&r.label?.length>0),regions});
+  }
+ }
+ await page.setViewportSize({width:1366,height:768});
+
  await page.goto(origin+'/search/?q=refrigeration');
  await page.waitForFunction(()=>document.querySelectorAll('#search-results li').length>0);
  const results=await page.locator('#search-results li').count();
