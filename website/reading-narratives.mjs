@@ -69,19 +69,34 @@ export const overviewStory=[
     "The [lawmakers' research center](/legislators/) brings those questions and sources together. The [citizen learning center](/citizens/) explains what they mean for families. Read the [actual draft language](/bill/full-text/) at any time. Current law still applies."
   ]
 ];
+// UE-075: complete primary narratives, editorial Grade 9–10 target.
 export const billStory=[
- ['Why a separate direct-sales pathway?',
- 'The legal issue is not simply whether eggs are washed. The current statutory language discussed in the project’s [legal crosswalk](/legislators/legal/) describes an exemption involving a retailer purchasing eggs directly from a qualifying producer, including a washed-and-clean condition. The preferred working draft would retain that existing text and add a distinct provision for the producer selling directly to a household.',
- 'The practical distinction matters. The producer would be selling eggs from their own flock, not buying eggs for resale. A household would be purchasing for its own consumption, rather than for a restaurant or shop. The draft’s [eligibility, definitions and sales limits](/bill/topics/access/) explain which transactions would be covered and which would remain outside the new route.'],
- ['How would a household make an informed choice?',
- 'A carton sold through the proposed route would need to identify unwashed eggs before purchase and indicate ungraded eggs when applicable. Producer identification, quantity, packing date and applicable safe-handling statements would also be required. These [packaging and disclosure rules](/bill/packaging/) are intended to make the terms of the sale clear, not to imply a particular grade or health benefit.',
- 'The draft would also require [clean, intact shells and defect screening](/bill/safety/), [refrigeration at 45°F or below from packing through transfer](/bill/refrigeration/) subject to applicable law, and [batch-level records](/bill/records/). FDA household guidance remains distinct: refrigerate eggs at 40°F or below. The project’s [food-safety research](/safety/) explains why these safeguards remain important regardless of washing status.'],
- ['How could this affect small farms?',
- 'For a qualifying producer, a compliant unwashed pathway could change the steps needed to prepare eggs for direct household sales. It would not remove the work of gathering, screening, sorting, packaging, keeping eggs cold or maintaining required records. The [labor and cost model](/economics/hand-washing/) illustrates how washing time can accumulate, while the [broader economic analysis](/economics/calculator/) distinguishes hypothetical changes in cash costs from the value of owner time.',
- 'The [grading provisions](/bill/grading/) address possible conflicts between existing grade and descriptive terminology requirements and the proposed truthful unwashed or ungraded labels. They retain prohibitions on misleading labels and inedible eggs. A change in permitted sales practices is not a guarantee that a producer will earn more or that consumers will pay less.'],
- ['What would happen before any change took effect?',
- 'The proposal directs the Arkansas Board of Animal Health to adopt conforming rules, with coordination on guidance and implementation. It retains lawful enforcement, disease-control and stop-sale authority. The [implementation and effective-date provisions](/bill/topics/implementation/) explain why a statutory change, rules and practical instructions need to fit together. January 1, 2028 is a provisional operative date in the working draft, not a confirmed start date.',
- 'There are [three separate policy approaches](/bill/options/). Option B is the most developed working draft; Option A is a shorter alternative affecting the existing pathway; Option C is a possible retail extension, not filing-ready text. The [complete discussion draft](/bill/full-text/) preserves all three and the unresolved decisions. None has been filed or enacted, and independent legal and safety review remains outstanding.']
+  [
+    "A separate route, not a repeal of egg law",
+    "The preferred draft of the Arkansas Unwashed Egg Consumer Choice Act would add a new way for qualifying farmers to sell their own eggs to household customers. It would leave the existing retailer-purchase provision in place. This matters because that provision requires eggs to be washed and clean; it does not, by itself, establish a blanket ban on every type of direct farm sale.",
+    "The draft would clarify a particular kind of transaction. A farmer sells eggs from the farmer’s own flock, and an individual buys them for personal or household use. The [eligibility and sales-channel explanation](/bill/topics/access/) covers who could use this route, what counts as a direct sale and which transactions are excluded."
+  ],
+  [
+    "Which farms and sales would qualify?",
+    "Under the preferred draft, a producer must own fewer than 700 hens. Hens owned across production locations count toward that limit, and a commonly controlled flock cannot be divided to evade it. The eggs must come from the producer’s own Arkansas flock. The proposed route covers sales at the farm, farm stands, farmers’ markets and direct delivery within Arkansas. It excludes sales for resale, restaurant and institutional food service, interstate sales and eggs from another producer.",
+    "These boundaries are important. A household purchasing two dozen eggs at a market is a different transaction from a grocery store buying eggs to resell. The [producer eligibility provision](/bill/eligibility/) explains the threshold and the remaining questions about how it would be applied."
+  ],
+  [
+    "Choice comes with responsibilities",
+    "A farmer could choose to wash eggs or sell qualifying eggs unwashed. Under either choice, eggs sold through the new route would have to meet the [proposed food-safety safeguards](/bill/topics/standards/). Shells must be clean and intact, eggs must be screened for damage and inedibility, and containers must be clean and suitable.",
+    "A carton would identify unwashed eggs before purchase and say ungraded when applicable. The producer’s identity, quantity, packing date and required handling information would help customers understand what they are buying. Read the [packaging and disclosure provisions](/bill/packaging/) for the details. Ungraded is not a claim of superior quality or safety.",
+    "Eggs would be kept at an ambient temperature of 45°F or below from packing through transfer to the customer, subject to applicable law. At home, FDA guidance recommends 40°F or below. These are separate requirements and recommendations. The draft also calls for batch records retained for two years so affected eggs can be identified during an investigation. It does not itself require household buyer identities."
+  ],
+  [
+    "What could change for farmers and customers?",
+    "The ability to offer qualifying unwashed eggs could change the steps a farmer uses to prepare a carton. It would not remove the need to collect, inspect, sort, pack, refrigerate or track eggs. The [farm economics research](/economics/) distinguishes possible changes in labor from actual cash savings. No statewide savings or consumer price effect has been measured.",
+    "A customer would have an additional choice under the proposed route, not a guarantee that one washing method is safer than another. The [food-safety evidence](/safety/) explains why a clean shell alone cannot establish safety."
+  ],
+  [
+    "How would the proposal become workable law?",
+    "The [implementation and oversight provisions](/bill/topics/implementation/) call for conforming rules and guidance for producers and consumers. Existing lawful enforcement and disease-control measures would remain available. The proposed January 1, 2028 operative date is provisional and needs legal review.",
+    "There are [three alternative approaches](/bill/options/), not three parts of a single proposed act. Option B is the preferred working draft. Option A would change the existing retailer-purchase provision; Option C explores a later retail extension and is not drafted for filing. The [complete working draft](/bill/full-text/) includes the exact wording and unresolved decisions. Check the [legislative status record](/bill/status/) for the dated filing research. No bill number or sponsor has been confirmed, the proposal is not enacted, and independent legal and food-safety review remains outstanding."
+  ]
 ];
 export const topicStories={
  access:[
@@ -126,30 +141,167 @@ export const sectionContext={
  'effective-date':['Why the operative date is not a promise','Even if the proposal were enacted, the operative date would need to allow for applicable legal and administrative requirements. The working date is explicitly provisional. The [rulemaking process](/bill/rules/) and [legislative status record](/bill/status/) help distinguish a discussion draft from a change that producers could lawfully rely on.']
 };
 export const hubStories={
- '/research/':[
-  ['How to read the evidence','The research library brings together statutory analysis, agricultural data and scientific evidence relevant to the proposal. A state regulatory classification applies only to the pathway examined. [The state comparison](/research/states/map/) does not establish that every classified state permits direct sales of unwashed eggs.',
-   'Scientific studies also answer different questions. Shell quality, spoilage and pathogen outcomes are not interchangeable. Explore [the claim assessments](/research/claims/) to see supported, qualified or unresolved conclusions, or read the [working research papers](/legislators/papers/). Independent review remains outstanding.']
- ],
- '/safety/':[
-  ['What should a household understand about an egg?','The shell and its [natural cuticle](/safety/bloom/) form part of the egg’s physical barrier, but visible cleanliness is not proof of pathogen absence. Washing effects vary with the process and the egg. This is why the project separates shell quality, spoilage and microbial risk in its [scientific evidence center](/safety/science/).',
-   'The working draft would retain refrigeration, inspection and labeling requirements. [Retail and household refrigeration](/safety/storage/) are different contexts: the proposed sales route uses a 45°F ambient ceiling from packing through transfer, and FDA home guidance recommends 40°F or below. Read about [safe handling](/safety/handling/) and the [proposed safeguards](/bill/topics/standards/) before drawing conclusions about either washed or unwashed eggs.']
- ],
- '/economics/':[
-  ['What does it take to prepare a carton?','A small farm may collect, inspect, sort, wash, package, chill and distribute eggs. One producer reports needing 30–60 seconds for each hand-washed egg. At 200 eggs, that is 100–200 minutes of washing alone. The [hand-washing labor model](/economics/hand-washing/) lets you change these assumptions.',
-   'Possible reductions in washing labor are not the same as measured cash savings. Refrigeration, sorting, labels, rejected eggs and recordkeeping can still create costs. The [farm economics calculator](/economics/calculator/) separates modeled owner time and incremental expenses. [Consumer demand](/economics/demand/) and statewide effects have not been established.']
- ],
- '/arkansas/':[
-  ['What the agricultural census tells us','Arkansas has a substantial small-flock farm inventory: the 2022 census counted 4,092 farms reporting 1–399 laying hens. Those farms are not necessarily commercial egg sellers, and the next size band crosses the draft’s threshold. Read the [small-flock data](/arkansas/flocks/) before interpreting it as a beneficiary count.',
-   'The [local markets research](/arkansas/markets/) measures qualifying direct food sales across food products, not eggs alone. [Statewide egg production](/arkansas/production/) includes hatching and table eggs. Each statistic answers a different question about the agricultural economy.']
- ],
- '/legislators/':[
-  ['What the proposal would change','The preferred draft adds a direct-household pathway to the Arkansas Egg Marketing Act while preserving the existing retailer-purchase text. The [statutory crosswalk](/legislators/legal/) identifies provisions requiring reconciliation. The [alternative approaches](/bill/options/) differ in the sales channels affected and their drafting maturity.',
-   'The [working papers](/legislators/papers/) develop the legal, scientific, economic, national and implementation research. Read the [full draft](/bill/full-text/) alongside the [research review worklist](/legislators/review/) and publication limitations. The project is a discussion-draft resource, not independent legal or food-safety approval.']
- ],
- '/citizens/':[
-  ['What would this mean for my household?','If the preferred draft became law, qualifying producers could sell their own clean, labeled washed or unwashed eggs directly to household consumers in Arkansas, subject to proposed safeguards. [Who qualifies and where sales could occur](/bill/topics/access/) explains the boundaries. The proposal does not authorize a general retail or restaurant pathway.',
-   'The [carton disclosures](/bill/packaging/) are intended to give the buyer information before purchase. Clean eggs can still carry Salmonella, and [safe handling and refrigeration](/safety/handling/) remain important. Read the [plain-language bill explanation](/bill/) or explore [the science and economics learning articles](/citizens/learn/) in any order.']
- ],
+ "/research/":[
+  [
+    "Research should answer questions, not merely support a position",
+    "This library brings together scientific evidence, agricultural data and legal sources so readers can evaluate the proposed law. Its purpose is to examine whether the draft addresses a real problem, whether its safeguards are appropriate and what uncertainties remain. A study that supports one part of the proposal does not necessarily support every provision.",
+    "The project currently contains 24 scientific evidence records and 13 claim assessments. These include agency guidance, research papers and records with limited access to full methods. They are an organized evidence inventory, not a systematic review or an independent assessment of the safety of the proposed Arkansas sales route."
+  ],
+  [
+    "What can a scientific study establish?",
+    "Research on eggs can measure shell structure, weight loss, internal quality, spoilage, bacterial presence or other outcomes. These measurements answer different questions. For example, an egg that retains good physical quality during storage is not necessarily free of harmful bacteria. The [scientific studies](/research/studies/) show the study designs, reported findings and limitations.",
+    "Some experiments report changes in the cuticle after washing, while another evaluated washing method found no irreversible damage. Proper commercial washing can also reduce bacterial contamination. The results depend on the procedures and conditions studied. The [claim assessments](/research/claims/) identify which conclusions are supported, qualified or unresolved, rather than treating every favorable finding as proof."
+  ],
+  [
+    "Why compare sales routes rather than just states?",
+    "The rules in another state may depend on flock size, the buyer, the place of sale, grading or packaging requirements. A state may allow one kind of transaction while restricting another. A processor purchasing eggs is not the same as a household buying a carton at a farm stand.",
+    "The [state comparison research](/research/states/) screens all 50 states. Eighteen have a scoped washing classification and 32 remain unresolved. None has completed independent legal review. These figures describe research progress, not a count of states that authorize the proposed Arkansas route. An unresolved classification does not mean a state prohibits or allows a particular transaction."
+  ],
+  [
+    "How does the law fit with the evidence?",
+    "A proposed amendment must be read alongside the statute it changes, the related state rules and any applicable federal requirements. The [legal source library](/research/legal/) provides access to the legal research, while the [legislative crosswalk](/legislators/legal/) identifies provisions that could interact with the draft. Some consolidated statutory text and agency interpretations still need independent verification.",
+    "The legal question is separate from the scientific question. A sales practice allowed elsewhere is not proof of safety under Arkansas conditions. Similarly, an experiment conducted under controlled conditions does not automatically establish the correct legal standard."
+  ],
+  [
+    "Follow the evidence to its source",
+    "The [research relationship explorer](/research/discovery/) connects claims, studies and unresolved questions. These connections help readers trace an argument back to its evidence and identify contrary findings. The [working research papers](/legislators/papers/) provide longer analyses of the same issues. Readers can examine the underlying records at any time. The project is a discussion-draft research resource; independent review remains outstanding."
+  ]
+],
+ "/safety/":[
+  [
+    "Clean eggs and safe eggs are related, but not identical",
+    "Food safety begins before a carton reaches a customer. Conditions in the flock, collection, handling, storage and preparation can affect risk. A shell that looks clean and intact may still carry Salmonella. Neither an unwashed egg nor a washed egg should be treated as guaranteed free of harmful bacteria.",
+    "The proposed law would create a choice about washing under specified conditions, not a choice about whether food-safety rules apply. Its [safeguard provisions](/bill/topics/standards/) include cleanliness, screening, labeling, refrigeration and records. The question for review is whether those controls are appropriate for the proposed route."
+  ],
+  [
+    "What does the natural coating do?",
+    "An eggshell has a thin outer layer called the cuticle, often called the bloom. It contributes to the shell’s natural barrier by covering parts of its surface and helping protect pores. Coverage can vary between eggs. This barrier is one factor in egg protection, not a guarantee that bacteria cannot enter or be present.",
+    "The [natural cuticle research](/safety/bloom/) explains how scientists study shell structure and protection. Some washing experiments find reduced cuticle coverage, while other evaluated methods do not show irreversible damage. These findings depend on the conditions used. A claim about shell structure alone cannot tell us the actual risk of illness for a household."
+  ],
+  [
+    "Why washing method matters",
+    "Commercial processing can include several steps, and properly controlled washing can reduce bacteria on the shell. Results obtained with one process cannot be assumed for a different wash method or a small farm with different equipment. Unwashed eggs also need careful collection and handling.",
+    "The [scientific evidence center](/safety/science/) examines both favorable and unfavorable findings, including studies of bacterial adherence, contamination and storage. Measurements of bacteria on a shell, detection inside an egg and actual human illness are different outcomes. There is no established comparative illness-risk estimate for the proposed Arkansas direct-sales route."
+  ],
+  [
+    "Keep the cold chain in perspective",
+    "Refrigeration helps maintain egg quality and is an important part of safe handling. The preferred draft proposes an ambient maximum of 45°F from packing through transfer to the consumer, consistent with applicable law. FDA household guidance recommends storing eggs at 40°F or below. The [refrigeration and storage research](/safety/storage/) explains why those two numbers refer to different contexts.",
+    "Long storage experiments sometimes report physical quality or spoilage results over many weeks. They should not be used to set household storage limits. The absence of visible spoilage is not proof that an egg is free of pathogens."
+  ],
+  [
+    "What would the farmer and household need to do?",
+    "Under the draft, a producer would screen eggs, reject eggs that fail the proposed requirements, use suitable containers, identify washing status and maintain applicable refrigeration and handling information. At home, follow FDA guidance: refrigerate eggs at 40°F or below, cook eggs thoroughly and use pasteurized eggs for dishes in which eggs remain raw. The [safe-handling explanation](/safety/handling/) separates the draft requirements from consumer advice.",
+    "The [safeguard appraisal](/safety/appraisal/) identifies the purpose of proposed controls, the remaining risks and the questions that an independent specialist should examine. It does not establish that the proposed safeguards are sufficient or that washed and unwashed eggs have equal safety. Current law and food-safety guidance remain in effect."
+  ]
+],
+ "/economics/":[
+  [
+    "What does it take to put eggs in a carton?",
+    "A small farm has work to do long before the first egg is sold. Feed, flock care, housing, nest management and collection all take resources. Eggs then need to be inspected, sorted, packed, stored and delivered or sold. The time needed for each task depends on the farm and the equipment it uses.",
+    "The proposed law could change whether a qualifying farmer chooses to wash eggs for direct household sales. That choice may change some production steps. It would not make the other tasks disappear, and it could introduce or change costs for screening, labels, refrigeration and records."
+  ],
+  [
+    "The time involved in hand-washing",
+    "One producer reports that washing an egg by hand takes 30 to 60 seconds. At 200 eggs a day, washing alone would take 100 to 200 minutes. At 100 eggs a day, it would take 50 to 100 minutes. Those are calculations based on the producer’s estimate, not a measurement of the average Arkansas farm.",
+    "The [hand-washing labor example](/economics/hand-washing/) lets readers change the number of eggs, seconds per egg, working days and labor value. A farmer who uses a washing machine may have a very different result. A farm that already sells legally through a different route may also have different circumstances."
+  ],
+  [
+    "Time saved is not always money saved",
+    "If a farm pays someone by the hour, a reduction in paid work might lower expenses. If the owner does the work, the value may instead come from having more time for other farm tasks. That value is real to the owner but should not automatically be counted as a reduction in cash expenses.",
+    "The [production cost research](/economics/costs/) considers washing labor, water, supplies and equipment alongside possible additional costs and rejected eggs. A useful economic estimate compares the same farm under two clearly described sets of assumptions. It does not count all washing time as guaranteed savings."
+  ],
+  [
+    "Would people buy these eggs?",
+    "Consumer choice matters only if customers want the product under the actual sale conditions and price. The project has not measured statewide demand for unwashed eggs or shown that buyers would pay more. A preference expressed in a conversation may not translate into a purchase.",
+    "The [consumer demand research](/economics/demand/) describes a proposed measurement approach, not collected survey responses. It asks about actual buying patterns, preferences, prices and concerns. The website is not collecting those responses."
+  ],
+  [
+    "From an example to a statewide estimate",
+    "Arkansas has thousands of farms with small flocks, but an inventory count is not a count of egg sellers. We would need information on participating farms, sales volume, current washing practices, prices and added compliance costs to estimate the statewide effect. The [Arkansas farm data](/arkansas/) explain the limits of the available numbers.",
+    "The [economic research center](/economics/intelligence/) separates published data, illustrative budgets, scenarios and future measurement tasks. The [farm economics calculator](/economics/calculator/) is an optional tool for exploring assumptions. It can show an adverse result as well as a favorable one depending on the inputs. No statewide savings, consumer price reduction or official fiscal impact has been established."
+  ]
+],
+ "/arkansas/":[
+  [
+    "What does Arkansas’s egg economy look like?",
+    "Arkansas agriculture includes both large poultry operations and farms with much smaller flocks. Understanding the difference matters because the preferred working draft addresses qualifying own-flock sales to households rather than the entire commercial egg industry. Statewide egg production and the number of small farms answer different questions.",
+    "The 2022 Census of Agriculture reported 4,525 Arkansas farms with laying hens. Of these, 4,092 reported between 1 and 399 layers. A farm can have laying hens without selling eggs. The [small-flock inventory research](/arkansas/flocks/) explains why these counts should not be described as the number of businesses that would use the proposed law."
+  ],
+  [
+    "Why the flock-size bands matter",
+    "The census records 3,734 farms with 1 to 49 layers, 265 with 50 to 99 and 93 with 100 to 399. Together, those bands account for 4,092 farms. The next published band covers 400 to 3,199 layers, which crosses the proposed fewer-than-700-hens limit.",
+    "The draft counts hens under its own definition, while these census tables report laying hens. The two measures are not identical. The available data do not establish an exact count of farms that would legally qualify, much less an exact number that would choose to sell eggs under the new route."
+  ],
+  [
+    "What can we learn about local communities?",
+    "The [agricultural atlas](/arkansas/atlas/) brings together the published inventories for Arkansas’s 75 counties. It shows how flock sizes and farm counts vary across the state. The county records provide a local view of the agricultural economy, but they do not identify individual sellers or determine whether a particular farm meets the draft requirements.",
+    "The [county inventory explorer](/arkansas/counties/) provides the underlying county records and flock-size bands. Some data may be withheld to protect confidentiality. Withheld figures should not be treated as zero. The records reflect the census year rather than a live count of flocks."
+  ],
+  [
+    "What do local food sales tell us?",
+    "In 2022, the census reported 1,436 Arkansas farms selling food directly to consumers, with about $8.54 million in sales. Another reported channel covers sales to local retailers, institutions and food hubs: 513 farms and about $43.71 million. These figures cover qualifying food products, not just eggs, and farms may appear in more than one channel.",
+    "The [local food markets research](/arkansas/markets/) shows what the figures establish and how they compare with earlier census data. They help describe local food commerce but cannot establish unwashed egg demand or forecast sales under the proposed law."
+  ],
+  [
+    "Keep statewide production in context",
+    "The USDA annual estimate for 2025 was about 4.0 billion eggs in Arkansas, including hatching and table eggs. That total describes the scale of statewide production, not the volume available through small direct-sales farms. Read the [statewide egg production analysis](/arkansas/production/) to see the source and scope.",
+    "The purpose of combining these records is to understand the agricultural setting, not to claim a predetermined economic effect. The [farm economics research](/economics/) explains what additional measurements would be needed. Current data cannot establish how many farmers would participate, how many eggs they would sell or what the proposal would change in a particular county."
+  ]
+],
+ "/legislators/":[
+  [
+    "The policy question",
+    "The preferred working draft proposes a separate own-flock, direct-household sales provision in the Arkansas Egg Marketing Act of 1969. It retains the existing retailer-purchase text rather than replacing the washing condition in that pathway. The policy question is whether this distinct route can provide a clear choice for qualifying producers and customers while retaining appropriate safeguards.",
+    "The [complete working draft](/bill/full-text/) provides the exact proposed language, alternatives and unresolved drafting decisions. This is a discussion draft, not filed legislation. No bill number or sponsor has been confirmed. The document visuals are unofficial presentations of the working text."
+  ],
+  [
+    "How the legal framework fits together",
+    "The [statutory and regulatory crosswalk](/legislators/legal/) identifies the provisions that need to be read alongside the proposed amendment. The existing washing condition is part of a retailer-purchase provision, and the official state egg-marketing rule contains related requirements. The project does not establish that current law prohibits every direct sale or that a producer has a blanket exemption from other applicable laws.",
+    "The preferred draft addresses truthful washing and grading labels, cleanliness, packaging, refrigeration, records, limits on covered transactions and implementation. Counsel must determine how the proposed language fits with existing grading, permit, invoice, packaging and enforcement provisions, as well as applicable federal requirements. The [legislative history](/bill/history/) documents relevant past acts and votes; a historical vote should not be read as a position on this proposal."
+  ],
+  [
+    "Compare approaches before selecting language",
+    "The [alternative policy approaches](/bill/options/) differ in scope and drafting maturity. Option B adds a direct-household route. Option A amends the existing retailer-purchase provision and could reach a broader distribution setting. Option C considers a retail extension and lacks completed legislative language. They are not cumulative amendments.",
+    "Each approach has different legal, operational and safety questions. A narrow route may limit the transactions affected, but that does not establish that its safeguards are sufficient. A broader approach may require additional reconciliation of retail obligations. These matters should be evaluated on the actual language and evidence, rather than the label attached to an option."
+  ],
+  [
+    "Examine the evidence and the costs together",
+    "The [working research papers](/legislators/papers/) cover five related subjects: statutory design, scientific evidence, small-farm economics, comparative state regulation and implementation. The papers distinguish experimental results from practical outcomes, farm inventories from seller counts, and modeled economic scenarios from measured savings.",
+    "The [research collection](/legislators/packet/) brings the papers together for more detailed examination. It preserves the source links and publication limitations. The scientific review does not establish comparative illness risk under the proposed route, and the economic work does not establish statewide savings or an official fiscal estimate."
+  ],
+  [
+    "What needs independent examination before reliance?",
+    "The proposed rulemaking responsibilities, conformity with federal law, inspection and permit questions, the scope of covered producers, record duration and the operative date all require review. The [independent review center](/legislators/review/) identifies prepared assignments and outstanding questions. No independent specialist is recorded as having completed a review.",
+    "The project’s dated [legislative status record](/bill/status/) is not a live filing feed. It does not establish enactment or sponsor support. The research is intended to support examination of the proposal, including potential revisions or rejection of its assumptions. Current law remains in effect."
+  ]
+],
+ "/citizens/":[
+  [
+    "What would change when I buy eggs?",
+    "Imagine buying eggs at an Arkansas farmers’ market. You want to know where the eggs came from, whether they have been washed and how they have been handled. The preferred working draft would create a separate legal route for qualifying farmers to sell washed or unwashed eggs directly to households, under specified conditions.",
+    "The draft does not authorize a general sale of unwashed eggs through grocery stores or restaurants. A farm would need to meet the proposed eligibility rules, sell eggs from its own Arkansas flock and follow the required safeguards. The [plain-language explanation of the bill](/bill/) explains the proposed change and the boundaries."
+  ],
+  [
+    "What should I know before I choose?",
+    "The carton would tell you if the eggs are unwashed and whether they are ungraded when applicable. It would also provide information such as the producer’s name and address, the quantity, packing date and required safe-handling statements. The purpose of these disclosures is to help you understand the product before buying it.",
+    "The word unwashed is not a health claim. The word ungraded does not tell you that an egg is unsafe or superior. A clean-looking egg can still contain Salmonella. Our [food-safety research](/safety/) explains the importance of handling and refrigeration regardless of washing status."
+  ],
+  [
+    "How could this matter to a local farmer?",
+    "A farmer who washes eggs by hand can spend a significant part of the day preparing them for sale. One producer reports taking 30 to 60 seconds per egg. For 200 eggs, that would be 100 to 200 minutes of washing. It is an illustration, not an estimate of all farmers’ work.",
+    "The proposed route would not eliminate gathering, screening, sorting, packing, cold storage or records. The [farm economics explanation](/economics/) looks at the costs and responsibilities that could change. No study in this project establishes that the proposal will make eggs cheaper or that every farm will save money."
+  ],
+  [
+    "How can I understand the facts?",
+    "The [citizen learning articles](/citizens/learn/) explain the law, egg science, handling, agricultural data, economics and how to evaluate evidence. You can read any subject directly without completing other pages first. The [qualified fact sheet](/citizens/facts/) gives concise statements with limitations.",
+    "When you see a claim about another state or a study that reports a long storage period, ask what type of sale or scientific outcome the source actually examined. The [media evidence library](/citizens/media/) connects graphics and writing resources to their supporting evidence. A graphic alone should not replace the source or its limitations."
+  ],
+  [
+    "Where can I check what is happening?",
+    "The proposal has not been filed or enacted. Current Arkansas law remains in effect. No official bill number or sponsor is confirmed, and the draft still needs independent legal and food-safety review. The [legislative status record](/bill/status/) describes the dated filing research, not a live tracking service.",
+    "The [civic information resources](/citizens/participation/) provide access to official legislative records and information about the process. Anyone can read the [complete working draft](/bill/full-text/) and form their own view. This site does not collect supporter registrations, survey answers or personal information through these learning pages."
+  ]
+],
  '/safety/science/':[
   ['What does the science actually answer?','Research on shell barriers, washing, storage and spoilage examines different outcomes. A finding about quality or the natural cuticle does not establish an illness outcome or prove a universal safety advantage. Read [the natural cuticle explanation](/safety/bloom/) and the [evidence claim register](/research/claims/) for the limits of the project’s interpretation.',
    'Household food-safety guidance is separate from experimental storage findings. The [refrigeration explanation](/safety/storage/) distinguishes those contexts; the [specialist appraisal worklist](/safety/appraisal/) records questions that still need independent review.']
