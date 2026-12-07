@@ -1,7 +1,7 @@
 {
-  "schemaVersion": "1.0.0",
+  "schemaVersion": "1.1.0",
   "asOf": "2026-12-06",
-  "disclaimer": "Rapid evidence scan, not systematic review or expert risk assessment. Publication years for agency guidance may be provisional. No storage experiment duration is consumer advice.",
+  "disclaimer": "Rapid evidence scan, not systematic review or expert risk assessment. Full text flag indicates selected methods/results reviewed, not independent review or exhaustive appraisal. No experimental duration is consumer advice.",
   "evidence": [
     {
       "id": "SCI-001",
@@ -79,9 +79,9 @@
       "type": "controlled_spoilage",
       "url": "https://www.sciencedirect.com/science/article/pii/S105661712600067X",
       "design": "Four handling treatments, 4°C/22°C, six eggs per treatment-temperature sampling point",
-      "finding": "USDA abstract reports no observed spoiled eggs in refrigerated groups; handling affected microbial composition at ambient temperature.",
-      "limitation": "USDA record acceptance 2026-04-20, publication date blank; publisher listing indicates article exists, direct full-text inaccessible. USDA abstract lists final sampling week 26; publisher excerpt week 27. Reconcile before granular reporting. Spoilage not equivalent to Salmonella absence.",
-      "reviewLevel": "agency_abstract_and_indexed_extract",
+      "finding": "USDA abstract reports no observed spoilage in refrigerated groups and onset of room-temperature spoilage at about eight weeks. Microbial communities differed by treatment.",
+      "limitation": "Agency record accepted April 20, 2026; publication date unavailable. Agency sampling ends week 26, whereas publisher listing references week 27; unresolved. Spoilage endpoints do not measure pathogen absence.",
+      "reviewLevel": "agency_abstract_reopened",
       "direction": "temperature",
       "reviewDate": "2026-12-06",
       "expertReviewed": false,
@@ -113,14 +113,37 @@
       "type": "controlled_adherence",
       "url": "https://pubmed.ncbi.nlm.nih.gov/39458336/",
       "design": "White Lohmann eggs across three hen age groups; graded washed vs ungraded",
-      "finding": "Commercial washing and hen age did not significantly change measured bacterial adherence.",
-      "limitation": "Adherence is not penetration or illness; graded/ungraded comparison and selected breed limit generalization.",
-      "reviewLevel": "abstract",
-      "direction": "counterevidence",
+      "finding": "Confocal Salmonella adherence did not differ significantly; culture-based counts were significantly lower on unwashed than washed shells. Complete experimental cuticle removal increased adherence in several assays.",
+      "limitation": "Assay-dependent results; comparison involved graded/ungraded white eggs from one strain. Adherence is not penetration or illness.",
+      "reviewLevel": "full_text_methods_results_reviewed",
+      "direction": "mixed",
       "reviewDate": "2026-12-06",
       "expertReviewed": false,
-      "fullTextVerified": false,
-      "additionalSources": []
+      "fullTextVerified": true,
+      "additionalSources": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC11509795/"
+      ],
+      "metrics": [
+        {
+          "endpoint": "Surface contact angle",
+          "unit": "degrees",
+          "groups": [
+            {
+              "label": "Ungraded",
+              "value": 97.11
+            },
+            {
+              "label": "Graded",
+              "value": 92.51
+            },
+            {
+              "label": "Experimental cuticle removal",
+              "value": 43.02
+            }
+          ],
+          "note": "Reported means; wettability, not safety risk."
+        }
+      ]
     },
     {
       "id": "SCI-008",
@@ -191,11 +214,11 @@
       "year": 2025,
       "title": "What You Need to Know About Egg Safety",
       "type": "consumer_guidance",
-      "url": "https://www.fda.gov/Food/ResourcesForYou/Consumers/ucm077342.htm",
+      "url": "https://www.fda.gov/food/buy-store-serve-safe-food/what-you-need-know-about-egg-safety",
       "design": "FDA consumer advice",
       "finding": "Even clean intact eggs can contain Salmonella; refrigerate at ≤40°F, use within three weeks for best quality, cook thoroughly or use pasteurized eggs for raw preparations.",
       "limitation": "Guidance not an experimental comparison; year not verified precisely, use access date in public citation.",
-      "reviewLevel": "agency_guidance",
+      "reviewLevel": "agency_guidance_rechecked",
       "direction": "safety",
       "reviewDate": "2026-12-06",
       "expertReviewed": false,
@@ -209,9 +232,9 @@
       "type": "producer_guidance",
       "url": "https://www.cdc.gov/healthy-pets/about/backyard-poultry.html",
       "design": "CDC backyard poultry hygiene and egg collection",
-      "finding": "Regular nest cleaning, frequent collection, reject cracked eggs, refrigerate and cook safely.",
-      "limitation": "Guidance not proof of equivalence or endorsement of proposed legislation; publication year provisional.",
-      "reviewLevel": "agency_guidance",
+      "finding": "CDC recommends clean nests, frequent collection, disposal of cracked eggs, prompt refrigeration and thorough cooking. Backyard guidance cautions against washing warm newly laid eggs with colder water.",
+      "limitation": "Household backyard guidance is not authorization to sell unwashed eggs or a validated commercial cleaning protocol.",
+      "reviewLevel": "agency_guidance_full_page_reviewed",
       "direction": "safety",
       "reviewDate": "2026-12-06",
       "expertReviewed": false,
@@ -233,6 +256,93 @@
       "expertReviewed": false,
       "fullTextVerified": false,
       "additionalSources": []
+    },
+    {
+      "id": "SCI-015",
+      "year": 2022,
+      "title": "Effects of genotype and age on eggshell cuticle coverage and color profile in modern laying hen strains",
+      "type": "controlled_cuticle",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8814822/",
+      "design": "4,320 brown eggs; three genotypes and three age groups; cuticle staining and visual scoring.",
+      "finding": "Impaired coverage was observed in 23%, 34% and 37% of eggs across increasing age groups. Genotype had a substantial effect.",
+      "limitation": "Commercial flocks; staining scores rather than pathogen or human illness endpoints.",
+      "reviewLevel": "full_text_methods_results_reviewed",
+      "direction": "mechanism",
+      "reviewDate": "2026-12-06",
+      "expertReviewed": false,
+      "fullTextVerified": true,
+      "additionalSources": [],
+      "metrics": [
+        {
+          "endpoint": "Impaired cuticle coverage",
+          "unit": "percent",
+          "groups": [
+            {
+              "label": "20–30 weeks",
+              "value": 23
+            },
+            {
+              "label": "40–50 weeks",
+              "value": 34
+            },
+            {
+              "label": "60–70 weeks",
+              "value": 37
+            }
+          ],
+          "note": "Study age-group percentages; not contamination rates."
+        }
+      ]
+    },
+    {
+      "id": "SCI-016",
+      "year": 2025,
+      "title": "Evaluation of Washing with Sodium Hypochlorite, Ultraviolet Irradiation, and Storage Temperature on Shell Egg Quality During Storage",
+      "type": "controlled_quality",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40646910/",
+      "design": "Four-week comparison of unwashed and two evaluated sanitation treatments at varying temperatures.",
+      "finding": "Sanitation treatments reduced surface bacterial counts by 1.23 and 1.48 log10 CFU/mL relative to unwashed controls. Warmer and longer storage adversely affected quality.",
+      "limitation": "Specific experimental treatments; not a validated small-farm protocol or comparative illness estimate.",
+      "reviewLevel": "abstract_reopened",
+      "direction": "counterevidence",
+      "reviewDate": "2026-12-06",
+      "expertReviewed": false,
+      "fullTextVerified": false,
+      "additionalSources": []
+    },
+    {
+      "id": "SCI-017",
+      "year": 2013,
+      "title": "Effects of egg shell quality and washing on Salmonella Infantis penetration",
+      "type": "challenge_study",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/23727650/",
+      "design": "Experimental shell quality, washing and Salmonella penetration comparison.",
+      "finding": "Indexed abstract describes both surface removal and subsequent penetration risk.",
+      "limitation": "Direct page blocked; indexed abstract only. Experimental challenge cannot establish illness incidence.",
+      "reviewLevel": "indexed_abstract",
+      "direction": "mixed",
+      "reviewDate": "2026-12-06",
+      "expertReviewed": false,
+      "fullTextVerified": false,
+      "additionalSources": []
+    },
+    {
+      "id": "SCI-018",
+      "year": 2026,
+      "title": "Salmonella outbreak linked to shell eggs — July 2026",
+      "type": "outbreak_record",
+      "url": "https://www.cdc.gov/salmonella/outbreaks/shell-eggs-07-26/index.html",
+      "design": "Official CDC outbreak investigation and recall notice.",
+      "finding": "CDC documented an outbreak linked to shell eggs and a July 22 recall.",
+      "limitation": "Not a washed/unwashed comparison; no denominator or Arkansas small-farm risk estimate.",
+      "reviewLevel": "agency_indexed_record",
+      "direction": "safety",
+      "reviewDate": "2026-12-06",
+      "expertReviewed": false,
+      "fullTextVerified": false,
+      "additionalSources": [
+        "https://www.cdc.gov/salmonella/outbreaks/shell-eggs-07-26/investigation.html"
+      ]
     }
   ],
   "claims": [
@@ -286,7 +396,9 @@
       "status": "supported_with_qualification",
       "evidence": [
         "SCI-009",
-        "SCI-010"
+        "SCI-010",
+        "SCI-016",
+        "SCI-017"
       ],
       "publicUse": "Do not generalize to unvalidated wash procedures."
     },
@@ -299,7 +411,9 @@
         "SCI-008",
         "SCI-009",
         "SCI-011",
-        "SCI-012"
+        "SCI-012",
+        "SCI-017",
+        "SCI-018"
       ],
       "publicUse": "No comparative illness-risk estimate available; expert review needed."
     },
@@ -340,6 +454,26 @@
       "status": "unresolved",
       "evidence": [],
       "publicUse": "Demand hypothesis; voluntary surveys needed."
+    },
+    {
+      "id": "CL-11",
+      "claim": "Natural cuticle coverage varies by hen genotype and age.",
+      "status": "supported_with_qualification",
+      "evidence": [
+        "SCI-015",
+        "SCI-007"
+      ],
+      "publicUse": "Describe variability without equating coverage scores with illness risk."
+    },
+    {
+      "id": "CL-12",
+      "claim": "The 2026 spoilage experiment establishes safe storage for six months.",
+      "status": "not_supported",
+      "evidence": [
+        "SCI-005",
+        "SCI-012"
+      ],
+      "publicUse": "No experimental duration should replace consumer guidance."
     }
   ]
 }
