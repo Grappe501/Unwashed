@@ -243,7 +243,9 @@
             3,
             4,
             5,
-            17
+            17,
+            28,
+            29
           ]
         ],
         [
@@ -409,7 +411,7 @@
           "https://pmc.ncbi.nlm.nih.gov/articles/PMC8814822/"
         ],
         [
-          "SCI-003 · Jones et al. 2018 full text (university-hosted copy)",
+          "SCI-003 · Jones et al. 2018 full text (university-hosted copy; host unverified in transport audit)",
           "https://avys.omu.edu.tr/storage/app/public/msarica/110428/Impact%20of%20egg%20handling%20and%20conditions%20during%20extended%20storage%20on%20egg%20quality%2C%20Poultry%20Sci%2C%202018.pdf"
         ],
         [
@@ -451,6 +453,14 @@
         [
           "SCI-009 · Commercial washing challenge abstract",
           "https://www.sciencedirect.com/science/article/pii/S0362028X22033944"
+        ],
+        [
+          "SCI-003 · USDA ARS official study summary (not full text)",
+          "https://www.ars.usda.gov/research/publications/publication/?seqNo115=345597"
+        ],
+        [
+          "SCI-003 · Publisher DOI record",
+          "https://doi.org/10.3382/ps/pex351"
         ]
       ],
       "related": [
@@ -463,7 +473,7 @@
           "Claim register"
         ]
       ],
-      "version": "0.6",
+      "version": "0.7",
       "reviewStatus": "Expanded research synthesis; independent review outstanding"
     },
     {

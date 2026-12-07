@@ -5,6 +5,7 @@ const root=path.resolve('dist'),out=path.resolve('audit-output');
 fs.mkdirSync(out,{recursive:true});
 const {routes}=JSON.parse(fs.readFileSync(path.join(root,'route-manifest.json'),'utf8'));
 const unique=new Set(routes),html=new Map(),graph=new Map(),external=new Set(),errors=[],observations=[];
+const externalUses=new Map();
 const counts={routes:routes.length,links:0,assets:0,fragments:0,externalLinks:0};
 const bytes={html:0,maxHtml:0,css:fs.statSync(path.join(root,'style.css')).size,searchIndex:fs.statSync(path.join(root,'search-index.json')).size};
 const decode=s=>s.replace(/&amp;/g,'&').replace(/&#39;/g,"'").replace(/&quot;/g,'"');
@@ -31,7 +32,7 @@ for(const [route,body] of html){
   let u;try{u=new URL(value,'https://audit.invalid'+route)}catch{issue(route,'Malformed URL '+value);continue;}
   if(!['https:','http:','mailto:'].includes(u.protocol)){issue(route,'Unexpected URL scheme '+u.protocol);continue;}
   if(u.origin!=='https://audit.invalid'){
-   if(attribute==='href'){external.add(u.href);counts.externalLinks++;}else if(u.protocol==='http:')issue(route,'Insecure external asset');
+   if(attribute==='href'){external.add(u.href);counts.externalLinks++;if(!externalUses.has(u.href))externalUses.set(u.href,new Set());externalUses.get(u.href).add(route);}else if(u.protocol==='http:')issue(route,'Insecure external asset');
    continue;
   }
   const p=decodeURIComponent(u.pathname),target=unique.has(p)?p:unique.has(p+'/')?p+'/':null;
@@ -52,7 +53,7 @@ const index=JSON.parse(fs.readFileSync(path.join(root,'search-index.json'),'utf8
 if(index.length!==routes.filter(r=>!excluded.has(r)).length||index.some(r=>!unique.has(r.route)||excluded.has(r.route))||new Set(index.map(r=>r.route)).size!==index.length)issue('/search/','Index coverage or excluded routes incorrect');
 const budgets={maxHtml:200000,css:100000,searchIndex:5000000};
 for(const [k,max] of Object.entries(budgets))if(bytes[k]>max)issue('/','Static uncompressed size budget exceeded: '+k);
-const report={commit:process.env.GITHUB_SHA||'local',scope:'All generated HTML files, local targets, fragment existence, static link reachability and search inventory. External URLs inventoried, not fetched. Size budgets are not network performance metrics.',counts:{...counts,reachable:reachable.size,searchRecords:index.length,uniqueExternal:external.size},bytes,budgets,errors,observations,external:[...external].sort()};
+const report={commit:process.env.GITHUB_SHA||'local',scope:'All generated HTML files, local targets, fragment existence, static link reachability and search inventory. External URLs inventoried, not fetched. Size budgets are not network performance metrics.',counts:{...counts,reachable:reachable.size,searchRecords:index.length,uniqueExternal:external.size},bytes,budgets,errors,observations,external:[...external].sort(),externalUses:Object.fromEntries([...externalUses].sort(([a],[b])=>a.localeCompare(b)).map(([url,uses])=>[url,[...uses].sort()]))};
 fs.writeFileSync(path.join(out,'release-inventory.json'),JSON.stringify(report,null,2)+'\n');
 console.log(JSON.stringify({...report,external:undefined},null,2));
 if(errors.length)process.exitCode=1;

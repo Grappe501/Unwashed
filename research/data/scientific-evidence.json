@@ -43,7 +43,7 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/29253282/",
       "design": "Jones et al. 2018; 5,400 commercial white eggs collected across three days from one flock. Four handling/storage combinations; quality measurements over 15 weeks.",
       "finding": "Refrigeration dominated physical-quality preservation. At week 15, refrigerated washed, washed/oiled and unwashed groups averaged Haugh scores of 64.5, 67.3 and 63.3. Refrigerated washed and unwashed groups had similar weight loss.",
-      "limitation": "Single commercial flock; cuticle integrity not measured. Ambient group was unwashed only, so washing and temperature effects cannot be fully separated. Physical quality is not pathogen safety. Selected methods/results extracted from university-hosted full text; screenshot service could not render PDF.",
+      "limitation": "Single commercial flock; cuticle integrity not measured. Ambient group was unwashed only, so washing and temperature effects cannot be fully separated. Physical quality is not pathogen safety. Selected methods/results extracted from university-hosted full text; screenshot service could not render PDF. Transport audit on 2026-12-06 could not resolve university PDF host. USDA ARS official summary reopened and confirms study identity and physical-quality conclusions; it does not replace the complete methods/results source. Publisher DOI is 10.3382/ps/pex351.",
       "reviewLevel": "full_text_methods_results_reviewed",
       "direction": "mixed",
       "reviewDate": "2026-12-06",
@@ -51,7 +51,8 @@
       "fullTextVerified": true,
       "additionalSources": [
         "https://www.ars.usda.gov/research/publications/publication/?seqNo115=345597",
-        "https://avys.omu.edu.tr/storage/app/public/msarica/110428/Impact%20of%20egg%20handling%20and%20conditions%20during%20extended%20storage%20on%20egg%20quality%2C%20Poultry%20Sci%2C%202018.pdf"
+        "https://avys.omu.edu.tr/storage/app/public/msarica/110428/Impact%20of%20egg%20handling%20and%20conditions%20during%20extended%20storage%20on%20egg%20quality%2C%20Poultry%20Sci%2C%202018.pdf",
+        "https://doi.org/10.3382/ps/pex351"
       ],
       "metrics": [
         {

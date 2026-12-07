@@ -843,14 +843,14 @@
       "researchStatus": "screened",
       "washingModel": "unresolved",
       "sourceType": "agency_guidance",
-      "threshold": null,
+      "threshold": "150 dozen or less per week of own production (agency small-producer description)",
       "channelScope": "Small egg producer route",
       "refrigeration": "Above freezing to 45°F ambient; state guidance describes transport exception, federal scope unresolved",
       "labeling": "Ungraded, pack date, producer identity",
       "sources": [
         "https://agriculture.wv.gov/divisions/regulatory-and-environmental-affairs/food-products-aquaculture/"
       ],
-      "notes": "State agency labeling and refrigeration conditions reviewed; cleaning scope unresolved.",
+      "notes": "State agency labeling and refrigeration conditions reviewed; cleaning scope unresolved. Agency page reopened on 2026-12-06 despite earlier HTTP 503. Its small-producer description confirms a 150-dozen-or-less own-production weekly threshold and fee exemption; this is not a complete permit exemption or washing classification. Controlling rule and federal overlap remain unresolved.",
       "reviewDate": "2026-12-06",
       "legalReviewComplete": false
     },
