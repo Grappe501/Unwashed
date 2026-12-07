@@ -427,11 +427,13 @@
         ],
         [
           "Arizona: explicit product category",
-          "Arizona’s nest-run provisions are useful because they explicitly recognize a nonwashed product within a defined sales pathway. The reviewed statute limits qualifying own production to 750 dozen annually and includes sales to consumers or retailers, subject to the statutory requirements. The register records notice, labeling and invoices; the full refrigeration and registration crosswalk is not yet complete.\n\nThe transferable design question is whether an explicitly defined category and traceable sales conditions clarify what a small producer may do. The volume limit cannot be compared directly with Arkansas’s hen threshold without assumptions about annual laying rate, losses and actual sales. Arizona’s broader channels also differ from the draft’s direct-household restriction.",
+          "Arizona’s nest-run provisions are useful because they explicitly recognize a nonwashed product within a defined sales pathway. The reviewed statute limits qualifying own production to 750 dozen annually and includes sales to consumers or retailers, subject to the statutory requirements. The register records notice, labeling and invoices; the full refrigeration and registration crosswalk is not yet complete.\n\nThe transferable design question is whether an explicitly defined category and traceable sales conditions clarify what a small producer may do. The volume limit cannot be compared directly with Arkansas’s hen threshold without assumptions about annual laying rate, losses and actual sales. Arizona’s broader channels also differ from the draft’s direct-household restriction.\n\nSection 3-701 separately defines the 30-dozen case and the unwashed nest-run category. Section 3-715 also restricts mixing graded and nest-run sales from the same daily production and requires advance written notice. The invoice details appear in §3-718. These are scoped statutory conditions, not general permission.",
           [
             1,
             12,
-            14
+            14,
+            15,
+            16
           ]
         ],
         [
@@ -481,8 +483,8 @@
       ],
       "sources": [
         [
-          "Arizona · statute_and_agency (scoped record)",
-          "https://www.azleg.gov/viewdocument/?docName=https%3A%2F%2Fwww.azleg.gov%2Fars%2F3%2F00715.htm"
+          "Arizona · ARS §3-715 sales of nest-run eggs",
+          "https://www.azleg.gov/ars/3/00715.htm"
         ],
         [
           "Vermont · agency (scoped record)",
@@ -535,6 +537,14 @@
         [
           "50-state research register",
           "https://github.com/Grappe501/Unwashed/blob/d7e704fc49268e5fd961de0bdeab79306e2d3c22/research/data/state-egg-regulations.json"
+        ],
+        [
+          "Arizona · ARS §3-701 definitions of case and nest-run eggs",
+          "https://www.azleg.gov/ars/3/00701.htm"
+        ],
+        [
+          "Arizona · ARS §3-718 invoice requirements",
+          "https://www.azleg.gov/ars/3/00718.htm"
         ]
       ],
       "related": [
@@ -547,7 +557,7 @@
           "Policy alternatives"
         ]
       ],
-      "version": "0.3",
+      "version": "0.4",
       "reviewStatus": "Research synthesis; independent review outstanding"
     },
     {
