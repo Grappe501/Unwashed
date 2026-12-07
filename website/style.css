@@ -207,3 +207,6 @@ main{min-height:0;flex:1 0 auto;width:100%}
 .section-citations a{text-underline-offset:3px}
 @media(max-width:680px){.reading-room article{padding:13px}.reading-room article>p{font-size:15px;line-height:1.55}.reading-room h2{font-size:20px}.section-citations{font-size:12px}}
 @media print{.reading-room{max-width:none}.reading-room article{padding:0;margin:0 0 12pt;break-inside:auto}.reading-room article>p{font-size:11pt;line-height:1.5}.reading-room h2{font-size:15pt;break-after:avoid}.section-citations{font-size:9pt}.reading-room a{overflow-wrap:anywhere}}
+
+/* UE-016 scientific measurements */
+.science-metrics{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:7px;margin:10px 0}.science-metrics div{display:flex;flex-direction:column;padding:10px;border:1px solid var(--line);background:#e8ead8;border-radius:5px}.science-metrics strong{font:700 22px Georgia,serif}.science-metrics span{font-size:12px}.shell-diagram{max-width:390px;margin:8px 0}.shell-diagram svg{display:block;width:100%;height:auto}.shell-diagram figcaption{font-size:11px;color:var(--muted)}@media(max-width:680px){.science-metrics div{padding:6px}.science-metrics strong{font-size:16px}.science-metrics span{font-size:11px}.shell-diagram{max-width:290px}}
