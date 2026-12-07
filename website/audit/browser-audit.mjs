@@ -184,7 +184,7 @@ try{
  report.checks.push({name:'Map interpretation accessible by keyboard',pass:await page.locator('.map-key[open]').count()===1});
  await page.goto(origin+'/legislators/legal/rule/');
  report.checks.push({name:'Official alternate rule PDF available',pass:await page.locator('main a[href*="2CARpt157.pdf"]').count()===1});
- for(const [route,expected] of [['/research/',5],['/arkansas/',4],['/safety/science/',4],['/legislators/',5],['/citizens/',5]]){
+ for(const [route,expected] of [['/research/',5],['/arkansas/',4],['/safety/science/',5],['/legislators/',5],['/citizens/',5]]){
   await page.goto(origin+route);
   report.checks.push({name:'Premium dashboard destinations and heading: '+route,pass:await page.locator('main.premium-dashboard h1').count()===1&&await page.locator('.premium-index a.premium-destination').count()===expected});
  }
@@ -390,6 +390,25 @@ try{
   report.checks.push({name:'UE-051 complete HTML reading alternative '+id,pass:await rp.locator('.reading-room article').count()===9&&await rp.locator('.reading-room .section-citations').count()===9&&await rp.locator('#paper-references').count()===1});
  }
  await reflow.close();
+ const mobile=await browser.newContext({viewport:{width:390,height:844}});
+ const mp=await mobile.newPage();
+ const dashboardRoutes=['/research/','/legislators/','/safety/science/','/arkansas/','/citizens/'];
+ for(const route of dashboardRoutes){
+  await mp.goto(origin+route);
+  report.checks.push({name:'UE-053 tall mobile editorial note and numbered navigation '+route,pass:await mp.locator('.mobile-research-brief').isVisible()&&await mp.locator('.premium-index img').count()===0&&await mp.locator('.premium-index .premium-number').count()===await mp.locator('.premium-index a').count()});
+ }
+ await mp.goto(origin+'/');
+ report.checks.push({name:'UE-053 tall mobile homepage evidence snapshot',pass:await mp.locator('.home-evidence').isVisible()&&await mp.locator('.home-evidence-grid a:visible').count()===4});
+ await mp.goto(origin+'/legislators/');
+ report.checks.push({name:'UE-053 direct counsel worklist and research packet access',pass:await mp.locator('.premium-index a[href="/legislators/legal/findings/"]').count()===1&&await mp.locator('.premium-metrics a[href="/legislators/packet/"]').count()===1});
+ await mp.goto(origin+'/safety/science/');
+ report.checks.push({name:'UE-053 direct safeguard appraisal access',pass:await mp.locator('.premium-index a[href="/safety/appraisal/"]').count()===1});
+ await mp.setViewportSize({width:320,height:568});
+ await mp.goto(origin+'/');
+ report.checks.push({name:'UE-053 compact homepage keeps evidence snapshot hidden',pass:!(await mp.locator('.home-evidence').isVisible())});
+ await mp.goto(origin+'/legislators/');
+ report.checks.push({name:'UE-053 compact dashboard keeps takeaway hidden and destinations visible',pass:!(await mp.locator('.mobile-research-brief').isVisible())&&await mp.locator('.premium-index a:visible').count()===5});
+ await mobile.close();
 }catch(e){report.critical.push({reason:'Browser or interaction test: '+e.message});}
 finally{
  if(browser)await browser.close();

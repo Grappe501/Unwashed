@@ -29,6 +29,7 @@ const checks=[
  check('publication_inventory',pdf.documents.length===7,'Seven publications, extraction and hash validation'),
  check('keyboard_and_strict_csp',browser.checks.filter(c=>c.name.startsWith('UE-045 ')).length===7&&browser.checks.filter(c=>c.name.startsWith('UE-045 ')).every(c=>c.pass),'Seven local keyboard, no-JS and strict-CSP checks'),
  check('expanded_accessibility',browser.checks.filter(c=>c.name.startsWith('UE-051 ')).length===12&&browser.checks.filter(c=>c.name.startsWith('UE-051 ')).every(c=>c.pass),'Five reflow proxies, two keyboard navigation checks, five HTML alternatives'),
+ check('editorial_dashboard_acceptance',browser.checks.filter(c=>c.name.startsWith('UE-053 ')).length===10&&browser.checks.filter(c=>c.name.startsWith('UE-053 ')).every(c=>c.pass),'Ten editorial navigation and tall/compact mobile checks; existing screen-fit gates retained'),
  check('pdf_accessibility_observed',pdf.documents.every(d=>d.accessibilityStructure?.hasExtractableText===true&&d.accessibilityStructure?.certifiedAccessible===false),'Structural diagnostics, not accessibility certification')
 ];
 const outstanding=[
