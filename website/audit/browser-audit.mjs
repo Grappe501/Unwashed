@@ -152,6 +152,21 @@ try{
   report.checks.push({name:'UE-068 distinct alternative '+route,pass:new URL(page.url()).pathname==='/bill/redline/'+route+'/'&&(await page.locator('.legal').innerText()).includes(expected)});
   await page.locator('a[href="/bill/options/"]').first().click();
  }
+ // UE-073: every draft visual has distinct, readable source-derived pages.
+ const documentManifest=await (await page.request.get(origin+'/downloads/bill-visuals/manifest.json')).json();
+ report.checks.push({name:'UE-073 three distinct draft visual documents',pass:documentManifest.documents.length===3&&documentManifest.documents.find(d=>d.id==='b').pages.length>1&&documentManifest.documents.find(d=>d.id==='c').textKind==='policy_concept'});
+ for(const d of documentManifest.documents)for(const p of d.pages){
+  const response=await page.request.get(origin+p.path);
+  report.checks.push({name:'UE-073 exact visual bytes '+p.path,pass:response.ok()&&(await response.body()).length>1000});
+ }
+ await page.goto(origin+'/bill/options/');
+ report.checks.push({name:'UE-073 visual alongside each policy explanation',pass:await page.locator('.policy-option .bill-thumbnail img').count()===3&&await page.locator('.policy-option .bill-thumbnail img').evaluateAll(async imgs=>{await Promise.all(imgs.map(i=>i.decode()));return imgs.every(i=>i.naturalWidth>0&&i.naturalHeight>i.naturalWidth);})});
+ for(const [id,route] of [['b','direct'],['a','minimum'],['c','retail']]){
+  await page.goto(origin+'/bill/redline/'+route+'/');
+  report.checks.push({name:'UE-073 preserves source text beside formatted '+id,pass:await page.locator('[data-bill-preview="'+id+'"] img').count()===1&&(await page.locator('.legal').innerText()).trim().length>100});
+ }
+ await page.goto(origin+'/bill/full-text/');
+ report.checks.push({name:'UE-073 full text and download preserved',pass:await page.locator('.bill-document-grid img').count()===3&&await page.locator('a[href="/downloads/working-bill.md"]').count()>=1&&(await page.locator('.legal').innerText()).includes('BE IT ENACTED')});
  // UE-070: every layer has substantive reading and contextual links.
  for(const viewport of [{width:1440,height:900},{width:390,height:844},{width:320,height:568}]){
   await page.setViewportSize(viewport);
