@@ -11,6 +11,7 @@ on:
       - 'research/data/scientific-evidence.json'
       - 'research/data/agricultural-economics.json'
       - 'website/public-resources.json'
+      - 'website/economics-center.mjs'
       - 'website/photo-assets.json'
       - '.github/workflows/audit-external-sources.yml'
   workflow_dispatch:

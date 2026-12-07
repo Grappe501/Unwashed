@@ -595,12 +595,14 @@
         ],
         [
           "Market context and scale",
-          "The 2022 census records 1,436 farms with $8.537 million in direct-to-consumer food sales and 513 farms with $43.712 million in sales to local retailers, institutions and food hubs. The figures span qualifying food products and the farm populations may overlap. They indicate that local channels exist, but do not measure the volume or price of unwashed eggs.\n\nThe 2025 USDA annual production estimate is approximately 4.005 billion eggs including table and hatching eggs. That large aggregate is not a suitable denominator for direct household sales or proof of potential demand. The 2017 small-flock count was 3,879 compared with 4,092 in 2022, about 5.5% growth. This is a historical inventory comparison, not a forecast.\n\nFrom the 2017 and 2022 census snapshots, direct consumer food sales declined about 7.4% in nominal dollars, while sales to local retailers, institutions and food hubs increased about 91.4%. These are all-food categories, not an egg-price series or a measure of demand for the proposed product. Inflation, changes in reported farm composition and overlap between channels limit interpretation.",
+          "The 2022 census records 1,436 farms with $8.537 million in direct-to-consumer food sales and 513 farms with $43.712 million in sales to local retailers, institutions and food hubs. The figures span qualifying food products and the farm populations may overlap. They indicate that local channels exist, but do not measure the volume or price of unwashed eggs.\n\nThe 2025 USDA annual production estimate is approximately 4.005 billion eggs including table and hatching eggs. That large aggregate is not a suitable denominator for direct household sales or proof of potential demand. The 2017 small-flock count was 3,879 compared with 4,092 in 2022, about 5.5% growth. This is a historical inventory comparison, not a forecast.\n\nFrom the 2017 and 2022 census snapshots, direct consumer food sales declined about 7.4% in nominal dollars, while sales to local retailers, institutions and food hubs increased about 91.4%. These are all-food categories, not an egg-price series or a measure of demand for the proposed product. Inflation, changes in reported farm composition and overlap between channels limit interpretation.\n\nThe April 30, 2026 USDA Poultry Production and Value summary reports Arkansas production of 3.979 billion eggs and $840.713 million in nominal production value in 2024, rising to 4.0048 billion eggs and $1.058107 billion in 2025. Both estimates use the same report vintage and annual December–November period. Physical volume grew approximately 0.65%, while nominal value increased 25.9%. Dividing reported value by the published dozens yields about $2.54 and $3.17 per dozen, respectively. These ratios combine hatching and market eggs; they are neither quoted retail prices nor measured small-producer profits, demand or policy effects. No proportion of this industry value is assigned to proposed eligible sales.",
           [
             1,
             2,
             3,
-            5
+            5,
+            11,
+            12
           ]
         ],
         [
@@ -657,12 +659,14 @@
         ],
         [
           "Measurement design and fiscal uncertainty",
-          "An economic evaluation needs two distinct records: a baseline of ordinary lawful operations and a hypothetical alternative accounting for the proposed requirements. For baseline observations, the existing protocol records batch quantities, active and cleanup time, supplies, water, energy and avoidable future equipment costs. It separates rejected or unsold eggs from sales. Sunk equipment should not be treated as recoverable cash savings. Observations and hypothetical inputs must be labeled separately.\n\nA consumer research instrument should describe washed and unwashed alternatives without implying superior safety or quality. The protocol includes equal-price preference questions, neutral response choices and comparable product characteristics. It is not active, and no responses have been collected. Even a future convenience sample would not establish statewide demand without a defensible sampling and inference design. Privacy, consent, access, retention and deletion review precede any collection.\n\nThe fiscal worksheet separates one-time rulemaking, guidance, training and administrative work from ongoing inspection, records review, inquiries and incident response. It requests hours, loaded labor rates, nonlabor costs and verified offsets from responsible agencies. Unknown entries remain unknown rather than zero. No agency estimate has been supplied. A decision record should explicitly differentiate private incremental cash effects, owner-time effects, public administrative costs and consumer preferences rather than combine them into a single speculative net benefit.",
+          "An economic evaluation needs two distinct records: a baseline of ordinary lawful operations and a hypothetical alternative accounting for the proposed requirements. For baseline observations, the existing protocol records batch quantities, active and cleanup time, supplies, water, energy and avoidable future equipment costs. It separates rejected or unsold eggs from sales. Sunk equipment should not be treated as recoverable cash savings. Observations and hypothetical inputs must be labeled separately.\n\nA consumer research instrument should describe washed and unwashed alternatives without implying superior safety or quality. The protocol includes equal-price preference questions, neutral response choices and comparable product characteristics. It is not active, and no responses have been collected. Even a future convenience sample would not establish statewide demand without a defensible sampling and inference design. Privacy, consent, access, retention and deletion review precede any collection.\n\nThe fiscal worksheet separates one-time rulemaking, guidance, training and administrative work from ongoing inspection, records review, inquiries and incident response. It requests hours, loaded labor rates, nonlabor costs and verified offsets from responsible agencies. Unknown entries remain unknown rather than zero. No agency estimate has been supplied. A decision record should explicitly differentiate private incremental cash effects, owner-time effects, public administrative costs and consumer preferences rather than combine them into a single speculative net benefit.\n\nA fiscal worklist identifies three one-time activities and five recurring activities, all with unknown incremental workloads and costs. The planning identity is incremental hours multiplied by loaded hourly cost, plus other incremental costs, less verified offsets. One-time and annual totals remain separately unknown until applicable inputs have evidence. The official Arkansas Bureau of Legislative Research identifies fiscal impact statement preparation in Research Services and budget, personnel and economic research in Fiscal Services. These functions are potential sources of legislative review, not evidence that an estimate or request exists for this proposal.",
           [
             4,
             5,
             8,
-            9
+            9,
+            13,
+            14
           ]
         ]
       ],
@@ -706,6 +710,22 @@
         [
           "EC-05 · Missouri Extension G741, September 2025, Tables 1–4",
           "https://extension.missouri.edu/publications/g741"
+        ],
+        [
+          "EC-06 · USDA Poultry Production and Value, April 30 2026, p12",
+          "https://www.nass.usda.gov/Publications/Todays_Reports/reports/plva0426.pdf#page=12"
+        ],
+        [
+          "EC-07 · USDA annual publication archive",
+          "https://esmis.nal.usda.gov/publication/poultry-production-and-value"
+        ],
+        [
+          "EC-08 · Arkansas BLR Research Services",
+          "https://www.arkleg.state.ar.us/bureau/Research"
+        ],
+        [
+          "EC-09 · Arkansas BLR Fiscal Services",
+          "https://arkleg.state.ar.us/bureau/fiscal"
         ]
       ],
       "related": [
@@ -720,9 +740,17 @@
         [
           "/economics/intelligence/evidence/",
           "Economic evidence and limits"
+        ],
+        [
+          "/economics/intelligence/evidence/production-value/",
+          "USDA production and value"
+        ],
+        [
+          "/economics/intelligence/fiscal/",
+          "Fiscal evidence framework"
         ]
       ],
-      "version": "0.7",
+      "version": "0.8",
       "reviewStatus": "Expanded research synthesis; independent review outstanding"
     },
     {
@@ -1112,12 +1140,14 @@
         ],
         [
           "Implementation questions and fiscal planning",
-          "Before implementation, request specialist review of screening and rejection criteria, cold-chain requirements, market equipment, packing-date disclosure, and the response to contamination. Obtain written agency interpretation of ordinary farm packing and candling permit requirements. Consider how a producer would learn the rules, document compliance, ask questions and respond to a stop-sale order.\n\nThe implementation budget should address rulemaking, communications, training, inspections, inquiries and food-safety response. The absence of an appropriation does not establish zero fiscal effect. Neither the project nor this paper claims agency approval, an official cost estimate or an established Arkansas-specific risk estimate.",
+          "Before implementation, request specialist review of screening and rejection criteria, cold-chain requirements, market equipment, packing-date disclosure, and the response to contamination. Obtain written agency interpretation of ordinary farm packing and candling permit requirements. Consider how a producer would learn the rules, document compliance, ask questions and respond to a stop-sale order.\n\nThe implementation budget should address rulemaking, communications, training, inspections, inquiries and food-safety response. The absence of an appropriation does not establish zero fiscal effect. Neither the project nor this paper claims agency approval, an official cost estimate or an established Arkansas-specific risk estimate.\n\nThe public fiscal worklist now separates rulemaking, guidance and initial training from recurring permit administration, inspection, inquiries, incident response and maintenance. Agency responsibility, incremental hours, compensation, nonlabor costs and verified offsets remain unmeasured. The Bureau of Legislative Research describes fiscal impact statement preparation and fiscal and personnel research as services to legislators. An appropriate future request would identify the exact proposal version and ask for agency-supported cost and workload assumptions. No request has been sent and no official estimate or approval obtained.",
           [
             3,
             4,
             5,
-            6
+            6,
+            8,
+            9
           ]
         ],
         [
@@ -1191,6 +1221,14 @@
         [
           "UE-018 implementation and economic measurement protocol",
           "https://github.com/Grappe501/Unwashed/blob/7c6422ace0ca28c167e4a20d396d1fbef558d372/research/UE-018_ECONOMIC_MEASUREMENT.md"
+        ],
+        [
+          "Arkansas BLR Research Services · role description",
+          "https://www.arkleg.state.ar.us/bureau/Research"
+        ],
+        [
+          "Arkansas BLR Fiscal Services · role description",
+          "https://arkleg.state.ar.us/bureau/fiscal"
         ]
       ],
       "related": [
@@ -1201,9 +1239,13 @@
         [
           "/bill/full-text/",
           "Complete draft"
+        ],
+        [
+          "/economics/intelligence/fiscal/worklist/",
+          "Fiscal worklist"
         ]
       ],
-      "version": "0.5",
+      "version": "0.6",
       "reviewStatus": "Expanded research synthesis; independent review outstanding"
     }
   ],

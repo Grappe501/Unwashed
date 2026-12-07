@@ -46,3 +46,28 @@ export function inventoryThresholdBounds(inventory,cutoff){
  }
  return {minimum,maximum};
 }
+
+// USDA estimates from the same publication vintage; ratio is not a quoted price.
+export function productionValueComparison(rows){
+ if(!Array.isArray(rows)||rows.length!==2||rows.some(x=>!Number.isSafeInteger(x.year)||!Number.isSafeInteger(x.eggs)||x.eggs<=0||!Number.isSafeInteger(x.dozens)||x.dozens<=0||!Number.isSafeInteger(x.valueUSD)||x.valueUSD<0)||rows[0].year>=rows[1].year||rows[0].valueUSD===0)throw new RangeError('Invalid production observations');
+ const [a,b]=rows;
+ return {rows:rows.map(x=>({...x,valuePerDozen:x.valueUSD/x.dozens})),volumeChangePct:100*(b.eggs/a.eggs-1),valueChangePct:100*(b.valueUSD/a.valueUSD-1),ratioChangePct:100*((b.valueUSD/b.dozens)/(a.valueUSD/a.dozens)-1)};
+}
+// Unknown inputs stay null. Only verified inputs may contribute to a complete estimate.
+// Separate one-time and annual periods; no automated statewide projection.
+export function fiscalCompleteness(tasks){
+ if(!Array.isArray(tasks)||!tasks.length||new Set(tasks.map(t=>t.id)).size!==tasks.length)throw new RangeError('Invalid fiscal worklist');
+ const periods={one_time:{items:0,complete:0,netUSD:null},annual:{items:0,complete:0,netUSD:null}},sums={one_time:0,annual:0};
+ for(const t of tasks){
+  if(!Object.hasOwn(periods,t.period))throw new RangeError('Invalid fiscal period');
+  const values=[t.incrementalHours,t.loadedHourlyCostUSD,t.otherCostUSD,t.verifiedOffsetsUSD];
+  if(values.some(v=>v!==null&&(!Number.isFinite(v)||v<0)))throw new RangeError('Invalid fiscal input');
+  const p=periods[t.period];p.items++;
+  if(values.every(v=>v!==null)&&typeof t.source==='string'&&t.source.trim()&&t.status==='verified_inputs'){
+   const net=values[0]*values[1]+values[2]-values[3];if(!Number.isFinite(net))throw new RangeError('Invalid cost total');
+   p.complete++;sums[t.period]+=net;
+  }
+ }
+ for(const [k,p] of Object.entries(periods))if(p.items>0&&p.complete===p.items)p.netUSD=sums[k];
+ return periods;
+}

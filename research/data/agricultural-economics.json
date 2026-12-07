@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0.0",
-  "asOf": "2026-12-06",
+  "asOf": "2026-12-07",
   "sources": [
     {
       "id": "EC-01",
@@ -31,6 +31,30 @@
       "url": "https://extension.missouri.edu/publications/g741",
       "locator": "September 2025, Tables 1–4",
       "review": "HTML reviewed 2026-12-06; planning assumptions, not observed costs"
+    },
+    {
+      "id": "EC-06",
+      "url": "https://www.nass.usda.gov/Publications/Todays_Reports/reports/plva0426.pdf#page=12",
+      "locator": "April 30, 2026 Poultry – Production and Value 2025 Summary, printed page 12; all eggs",
+      "review": "Original page visually verified 2026-12-07; official annual estimates, includes hatching and market eggs"
+    },
+    {
+      "id": "EC-07",
+      "url": "https://esmis.nal.usda.gov/publication/poultry-production-and-value",
+      "locator": "April 30, 2026 release index",
+      "review": "Official USDA publication archive HTML rechecked 2026-12-07"
+    },
+    {
+      "id": "EC-08",
+      "url": "https://www.arkleg.state.ar.us/bureau/Research",
+      "locator": "Policy Analysis and Research Section description",
+      "review": "Official BLR role description reopened 2026-12-07; no proposal-specific estimate"
+    },
+    {
+      "id": "EC-09",
+      "url": "https://arkleg.state.ar.us/bureau/fiscal",
+      "locator": "Legislative Fiscal Service Division and Legislative Economist",
+      "review": "Official BLR role description reopened 2026-12-07; no proposal-specific estimate"
     }
   ],
   "inventory": {
@@ -182,6 +206,158 @@
       "600-hen washer investment includes candling; not necessarily avoidable.",
       "Source Table 4 displays 31.20 labor hours for the small case, whereas Table 2 and annual labor cost imply 312; unresolved transcription or source inconsistency. Narrative 37 weeks × 5.25 eggs also differs from stated 187 eggs per hen. Retain published budget results, do not silently reconcile assumptions.",
       "No premium or change in price attributable to washing status is measured. Neither enterprise budget establishes actual farm profits."
+    ]
+  },
+  "productionValue": {
+    "source": "EC-06",
+    "releaseDate": "2026-04-30",
+    "scope": "Official USDA annual estimates, nominal production value, includes hatching and market (table) eggs; December 1 previous year to November 30. Not retail prices, small-farm sales, profit, or measured policy impact.",
+    "arkansas": [
+      {
+        "year": 2024,
+        "eggs": 3979000000,
+        "dozens": 331583400,
+        "valueUSD": 840713000
+      },
+      {
+        "year": 2025,
+        "eggs": 4004800000,
+        "dozens": 333733600,
+        "valueUSD": 1058107000
+      }
+    ],
+    "unitedStates": [
+      {
+        "year": 2024,
+        "eggs": 109129400000,
+        "dozens": 9094116300,
+        "valueUSD": 21160650000
+      },
+      {
+        "year": 2025,
+        "eggs": 105246500000,
+        "dozens": 8770543300,
+        "valueUSD": 31500605000
+      }
+    ],
+    "limitations": [
+      "Use published dozen quantities, not reconstructed rounded egg counts. Estimates from different releases may be revised; both years taken from the same April 2026 edition.",
+      "Aggregate value/dozen is an arithmetic ratio across hatching and market eggs, not a quoted farmgate or retail price.",
+      "Do not multiply aggregate production or value by assumed policy uptake, or infer demand, cost savings or price premium."
+    ]
+  },
+  "fiscalAppraisal": {
+    "status": "no_official_estimate",
+    "scope": "Planning worklist for draft v0.1, not an official fiscal impact statement. Agency assignments, marginal workloads, rates, fees and offsets unknown. Null is unknown, not zero. No personal information or submitted data.",
+    "sources": [
+      "EC-08",
+      "EC-09"
+    ],
+    "tasks": [
+      {
+        "id": "rulemaking",
+        "title": "Rulemaking and legal coordination",
+        "period": "one_time",
+        "inputs": "Agency counsel and program staff hours; publication and rulemaking expenses",
+        "question": "Identify actual rule amendments and responsible authorities.",
+        "incrementalHours": null,
+        "loadedHourlyCostUSD": null,
+        "otherCostUSD": null,
+        "verifiedOffsetsUSD": null,
+        "source": null,
+        "status": "unmeasured"
+      },
+      {
+        "id": "guidance",
+        "title": "Producer and consumer guidance",
+        "period": "one_time",
+        "inputs": "Writing, design, translation, accessibility and distribution",
+        "question": "Confirm existing resources and avoid assuming new outreach programs.",
+        "incrementalHours": null,
+        "loadedHourlyCostUSD": null,
+        "otherCostUSD": null,
+        "verifiedOffsetsUSD": null,
+        "source": null,
+        "status": "unmeasured"
+      },
+      {
+        "id": "training",
+        "title": "Staff and inspector training",
+        "period": "one_time",
+        "inputs": "Preparation and training hours; travel and materials",
+        "question": "Identify staff affected, whether existing training covers duties.",
+        "incrementalHours": null,
+        "loadedHourlyCostUSD": null,
+        "otherCostUSD": null,
+        "verifiedOffsetsUSD": null,
+        "source": null,
+        "status": "unmeasured"
+      },
+      {
+        "id": "permits",
+        "title": "Permit and registration administration",
+        "period": "annual",
+        "inputs": "Incremental applications, handling time, lawful fee change",
+        "question": "Resolve permit applicability and count actual qualifying transactions.",
+        "incrementalHours": null,
+        "loadedHourlyCostUSD": null,
+        "otherCostUSD": null,
+        "verifiedOffsetsUSD": null,
+        "source": null,
+        "status": "unmeasured"
+      },
+      {
+        "id": "inspection",
+        "title": "Inspection and record review",
+        "period": "annual",
+        "inputs": "Incremental visits, staff hours, travel, supplies",
+        "question": "Determine frequency, existing duties and whether there is any net new workload.",
+        "incrementalHours": null,
+        "loadedHourlyCostUSD": null,
+        "otherCostUSD": null,
+        "verifiedOffsetsUSD": null,
+        "source": null,
+        "status": "unmeasured"
+      },
+      {
+        "id": "inquiries",
+        "title": "Inquiries and complaint handling",
+        "period": "annual",
+        "inputs": "Incremental contacts, handling time and loaded labor cost",
+        "question": "Distinguish baseline workload from incremental effect.",
+        "incrementalHours": null,
+        "loadedHourlyCostUSD": null,
+        "otherCostUSD": null,
+        "verifiedOffsetsUSD": null,
+        "source": null,
+        "status": "unmeasured"
+      },
+      {
+        "id": "incident",
+        "title": "Incident response and traceback",
+        "period": "annual",
+        "inputs": "Incremental investigation, testing and response resources",
+        "question": "Do not estimate outbreak frequency or savings without evidence.",
+        "incrementalHours": null,
+        "loadedHourlyCostUSD": null,
+        "otherCostUSD": null,
+        "verifiedOffsetsUSD": null,
+        "source": null,
+        "status": "unmeasured"
+      },
+      {
+        "id": "updates",
+        "title": "Recurring guidance and records support",
+        "period": "annual",
+        "inputs": "Maintenance, training refresh, accessibility and document updates",
+        "question": "Determine responsibilities and use existing infrastructure where feasible.",
+        "incrementalHours": null,
+        "loadedHourlyCostUSD": null,
+        "otherCostUSD": null,
+        "verifiedOffsetsUSD": null,
+        "source": null,
+        "status": "unmeasured"
+      }
     ]
   }
 }

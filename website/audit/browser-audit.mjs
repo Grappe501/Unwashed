@@ -349,6 +349,12 @@ try{
  report.checks.push({name:'UE-054 Virginia dry cleaning recognized as older guidance only',pass:(await page.locator('main').innerText()).includes('not binding permission')&&(await page.locator('main').innerText()).includes('light sanding')});
  await page.goto(origin+'/research/states/ut/');
  report.checks.push({name:'UE-054 Utah remains unresolved despite newer reproduction',pass:(await page.locator('main').innerText()).includes('Retain unresolved pending official text')});
+ await page.goto(origin+'/economics/intelligence/evidence/production-value/');
+ report.checks.push({name:'UE-055 production value is aggregate, not retail price',pass:(await page.locator('main').innerText()).includes('25.9%')&&(await page.locator('main').innerText()).includes('$3.17')&&(await page.locator('main').innerText()).includes('Not retail prices')});
+ await page.goto(origin+'/economics/intelligence/fiscal/');
+ report.checks.push({name:'UE-055 fiscal costs remain unknown',pass:(await page.locator('main').innerText()).includes('0 of 3')&&(await page.locator('main').innerText()).includes('0 of 5')&&(await page.locator('main').innerText()).includes('No official agency estimate obtained')});
+ await page.goto(origin+'/economics/intelligence/fiscal/worklist/');
+ report.checks.push({name:'UE-055 eight unmeasured fiscal tasks and no collection',pass:await page.locator('main article').count()===8&&await page.locator('main form').count()===0});
  await page.close();
  // Separate strict-CSP contexts; no axe injection or external navigation.
  const secure=await browser.newContext({viewport:{width:320,height:568},reducedMotion:'reduce'});
