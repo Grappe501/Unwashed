@@ -689,7 +689,7 @@
       "title": "Rulemaking and enforcement",
       "question": "Why is § 20-58-203(c) included and how could it affect people?",
       "kind": "narrative",
-      "editorialStatus": "review_required"
+      "editorialStatus": "prepared_pending_engineering_and_counsel_review"
     },
     {
       "id": "p_rules_compare",
@@ -698,7 +698,7 @@
       "title": "Rulemaking and enforcement — current law and proposal",
       "question": "What precisely changes and what still requires review?",
       "kind": "narrative",
-      "editorialStatus": "review_required"
+      "editorialStatus": "prepared_pending_engineering_and_counsel_review"
     },
     {
       "id": "p_rules_text",
@@ -716,7 +716,7 @@
       "title": "Implementation",
       "question": "Why is Section 2 included and how could it affect people?",
       "kind": "narrative",
-      "editorialStatus": "review_required"
+      "editorialStatus": "prepared_pending_engineering_and_counsel_review"
     },
     {
       "id": "p_implementation_compare",
@@ -725,7 +725,7 @@
       "title": "Implementation — current law and proposal",
       "question": "What precisely changes and what still requires review?",
       "kind": "narrative",
-      "editorialStatus": "review_required"
+      "editorialStatus": "prepared_pending_engineering_and_counsel_review"
     },
     {
       "id": "p_implementation_text",
@@ -743,7 +743,7 @@
       "title": "Effective date",
       "question": "Why is Section 3 included and how could it affect people?",
       "kind": "narrative",
-      "editorialStatus": "review_required"
+      "editorialStatus": "prepared_pending_engineering_and_counsel_review"
     },
     {
       "id": "p_effective_date_compare",
@@ -752,7 +752,7 @@
       "title": "Effective date — current law and proposal",
       "question": "What precisely changes and what still requires review?",
       "kind": "narrative",
-      "editorialStatus": "review_required"
+      "editorialStatus": "prepared_pending_engineering_and_counsel_review"
     },
     {
       "id": "p_effective_date_text",
@@ -779,7 +779,7 @@
       "title": "Statutory structure comparison",
       "question": "What would this alternative change, and what language actually exists?",
       "kind": "narrative",
-      "editorialStatus": "review_required"
+      "editorialStatus": "prepared_pending_engineering_and_counsel_review"
     },
     {
       "id": "option_a",
@@ -806,7 +806,7 @@
       "title": "Option C — retail concept, not bill text",
       "question": "What would this alternative change, and what language actually exists?",
       "kind": "narrative",
-      "editorialStatus": "review_required"
+      "editorialStatus": "prepared_pending_engineering_and_counsel_review"
     },
     {
       "id": "study_sci-001",
@@ -10784,6 +10784,447 @@
       "from": "p_grading_compare",
       "to": "finding_permit",
       "phrase": "permit finding",
+      "kind": "optional_contextual_link",
+      "implementation": "prepared_pending_acceptance"
+    },
+    {
+      "from": "p_rules",
+      "to": "p_rules_text",
+      "phrase": "exact rulemaking provision",
+      "kind": "optional_contextual_link",
+      "implementation": "prepared_pending_acceptance"
+    },
+    {
+      "from": "p_rules",
+      "to": "ar_214",
+      "phrase": "existing enforcement record",
+      "kind": "optional_contextual_link",
+      "implementation": "prepared_pending_acceptance"
+    },
+    {
+      "from": "p_rules",
+      "to": "rule",
+      "phrase": "Arkansas Egg Marketing Rule",
+      "kind": "optional_contextual_link",
+      "implementation": "prepared_pending_acceptance"
+    },
+    {
+      "from": "p_rules",
+      "to": "p_refrigeration_text",
+      "phrase": "refrigeration clause",
+      "kind": "optional_contextual_link",
+      "implementation": "prepared_pending_acceptance"
+    },
+    {
+      "from": "p_rules",
+      "to": "p_safety_text",
+      "phrase": "inspection clause",
+      "kind": "optional_contextual_link",
+      "implementation": "prepared_pending_acceptance"
+    },
+    {
+      "from": "p_rules",
+      "to": "ar_209",
+      "phrase": "permit record",
+      "kind": "optional_contextual_link",
+      "implementation": "prepared_pending_acceptance"
+    },
+    {
+      "from": "p_rules",
+      "to": "fed_118-1",
+      "phrase": "federal production scope record",
+      "kind": "optional_contextual_link",
+      "implementation": "prepared_pending_acceptance"
+    },
+    {
+      "from": "p_rules",
+      "to": "option_b",
+      "phrase": "preferred draft",
+      "kind": "optional_contextual_link",
+      "implementation": "prepared_pending_acceptance"
+    },
+    {
+      "from": "p_rules_compare",
+      "to": "ar_214",
+      "phrase": "enforcement statute record",
+      "kind": "optional_contextual_link",
+      "implementation": "prepared_pending_acceptance"
+    },
+    {
+      "from": "p_rules_compare",
+      "to": "p_rules_text",
+      "phrase": "proposed subsection",
+      "kind": "optional_contextual_link",
+      "implementation": "prepared_pending_acceptance"
+    },
+    {
+      "from": "p_rules_compare",
+      "to": "rule",
+      "phrase": "existing egg marketing rule",
+      "kind": "optional_contextual_link",
+      "implementation": "prepared_pending_acceptance"
+    },
+    {
+      "from": "p_rules_compare",
+      "to": "fed_118-1",
+      "phrase": "federal production scope record",
+      "kind": "optional_contextual_link",
+      "implementation": "prepared_pending_acceptance"
+    },
+    {
+      "from": "p_rules_compare",
+      "to": "fed_115-50",
+      "phrase": "federal refrigeration record",
+      "kind": "optional_contextual_link",
+      "implementation": "prepared_pending_acceptance"
+    },
+    {
+      "from": "p_rules_compare",
+      "to": "p_safety_text",
+      "phrase": "inspection wording",
+      "kind": "optional_contextual_link",
+      "implementation": "prepared_pending_acceptance"
+    },
+    {
+      "from": "p_rules_compare",
+      "to": "p_grading_text",
+      "phrase": "grading clause",
+      "kind": "optional_contextual_link",
+      "implementation": "prepared_pending_acceptance"
+    },
+    {
+      "from": "p_rules_compare",
+      "to": "p_records_text",
+      "phrase": "records clause",
+      "kind": "optional_contextual_link",
+      "implementation": "prepared_pending_acceptance"
+    },
+    {
+      "from": "p_rules_compare",
+      "to": "draft",
+      "phrase": "complete working draft",
+      "kind": "optional_contextual_link",
+      "implementation": "prepared_pending_acceptance"
+    },
+    {
+      "from": "p_implementation",
+      "to": "p_implementation_text",
+      "phrase": "exact implementation provision",
+      "kind": "optional_contextual_link",
+      "implementation": "prepared_pending_acceptance"
+    },
+    {
+      "from": "p_implementation",
+      "to": "p_rules_text",
+      "phrase": "rulemaking clause",
+      "kind": "optional_contextual_link",
+      "implementation": "prepared_pending_acceptance"
+    },
+    {
+      "from": "p_implementation",
+      "to": "p_eligibility_text",
+      "phrase": "eligibility provision",
+      "kind": "optional_contextual_link",
+      "implementation": "prepared_pending_acceptance"
+    },
+    {
+      "from": "p_implementation",
+      "to": "ar_209",
+      "phrase": "permit record",
+      "kind": "optional_contextual_link",
+      "implementation": "prepared_pending_acceptance"
+    },
+    {
+      "from": "p_implementation",
+      "to": "p_packaging_text",
+      "phrase": "packaging provision",
+      "kind": "optional_contextual_link",
+      "implementation": "prepared_pending_acceptance"
+    },
+    {
+      "from": "p_implementation",
+      "to": "p_effective_date_text",
+      "phrase": "effective-date provision",
+      "kind": "optional_contextual_link",
+      "implementation": "prepared_pending_acceptance"
+    },
+    {
+      "from": "p_implementation",
+      "to": "ar_214",
+      "phrase": "enforcement record",
+      "kind": "optional_contextual_link",
+      "implementation": "prepared_pending_acceptance"
+    },
+    {
+      "from": "p_implementation_compare",
+      "to": "rule",
+      "phrase": "existing marketing rule",
+      "kind": "optional_contextual_link",
+      "implementation": "prepared_pending_acceptance"
+    },
+    {
+      "from": "p_implementation_compare",
+      "to": "ar_214",
+      "phrase": "enforcement record",
+      "kind": "optional_contextual_link",
+      "implementation": "prepared_pending_acceptance"
+    },
+    {
+      "from": "p_implementation_compare",
+      "to": "p_implementation_text",
+      "phrase": "implementation instruction",
+      "kind": "optional_contextual_link",
+      "implementation": "prepared_pending_acceptance"
+    },
+    {
+      "from": "p_implementation_compare",
+      "to": "p_effective_date_text",
+      "phrase": "effective-date wording",
+      "kind": "optional_contextual_link",
+      "implementation": "prepared_pending_acceptance"
+    },
+    {
+      "from": "p_implementation_compare",
+      "to": "p_records_text",
+      "phrase": "records provision",
+      "kind": "optional_contextual_link",
+      "implementation": "prepared_pending_acceptance"
+    },
+    {
+      "from": "p_implementation_compare",
+      "to": "ar_209",
+      "phrase": "permit record",
+      "kind": "optional_contextual_link",
+      "implementation": "prepared_pending_acceptance"
+    },
+    {
+      "from": "p_implementation_compare",
+      "to": "draft",
+      "phrase": "complete draft",
+      "kind": "optional_contextual_link",
+      "implementation": "prepared_pending_acceptance"
+    },
+    {
+      "from": "p_implementation_compare",
+      "to": "fed_118-1",
+      "phrase": "federal production scope record",
+      "kind": "optional_contextual_link",
+      "implementation": "prepared_pending_acceptance"
+    },
+    {
+      "from": "p_effective_date",
+      "to": "p_effective_date_text",
+      "phrase": "exact Section 3 wording",
+      "kind": "optional_contextual_link",
+      "implementation": "prepared_pending_acceptance"
+    },
+    {
+      "from": "p_effective_date",
+      "to": "draft",
+      "phrase": "complete discussion draft",
+      "kind": "optional_contextual_link",
+      "implementation": "prepared_pending_acceptance"
+    },
+    {
+      "from": "p_effective_date",
+      "to": "p_implementation_text",
+      "phrase": "implementation provision",
+      "kind": "optional_contextual_link",
+      "implementation": "prepared_pending_acceptance"
+    },
+    {
+      "from": "p_effective_date",
+      "to": "p_rules_text",
+      "phrase": "rulemaking provision",
+      "kind": "optional_contextual_link",
+      "implementation": "prepared_pending_acceptance"
+    },
+    {
+      "from": "p_effective_date",
+      "to": "p_eligibility_text",
+      "phrase": "eligibility provision",
+      "kind": "optional_contextual_link",
+      "implementation": "prepared_pending_acceptance"
+    },
+    {
+      "from": "p_effective_date",
+      "to": "rule",
+      "phrase": "existing rule record",
+      "kind": "optional_contextual_link",
+      "implementation": "prepared_pending_acceptance"
+    },
+    {
+      "from": "p_effective_date_compare",
+      "to": "ar_203",
+      "phrase": "existing applicability provision",
+      "kind": "optional_contextual_link",
+      "implementation": "prepared_pending_acceptance"
+    },
+    {
+      "from": "p_effective_date_compare",
+      "to": "p_effective_date_text",
+      "phrase": "proposed date clause",
+      "kind": "optional_contextual_link",
+      "implementation": "prepared_pending_acceptance"
+    },
+    {
+      "from": "p_effective_date_compare",
+      "to": "p_implementation_text",
+      "phrase": "implementation provision",
+      "kind": "optional_contextual_link",
+      "implementation": "prepared_pending_acceptance"
+    },
+    {
+      "from": "p_effective_date_compare",
+      "to": "rule",
+      "phrase": "official marketing rule",
+      "kind": "optional_contextual_link",
+      "implementation": "prepared_pending_acceptance"
+    },
+    {
+      "from": "p_effective_date_compare",
+      "to": "p_packaging_text",
+      "phrase": "packaging wording",
+      "kind": "optional_contextual_link",
+      "implementation": "prepared_pending_acceptance"
+    },
+    {
+      "from": "p_effective_date_compare",
+      "to": "p_records_text",
+      "phrase": "records wording",
+      "kind": "optional_contextual_link",
+      "implementation": "prepared_pending_acceptance"
+    },
+    {
+      "from": "p_effective_date_compare",
+      "to": "option_b",
+      "phrase": "preferred draft",
+      "kind": "optional_contextual_link",
+      "implementation": "prepared_pending_acceptance"
+    },
+    {
+      "from": "p_effective_date_compare",
+      "to": "p_rules_text",
+      "phrase": "rulemaking clause",
+      "kind": "optional_contextual_link",
+      "implementation": "prepared_pending_acceptance"
+    },
+    {
+      "from": "option_redline",
+      "to": "ar_203",
+      "phrase": "existing applicability record",
+      "kind": "optional_contextual_link",
+      "implementation": "prepared_pending_acceptance"
+    },
+    {
+      "from": "option_redline",
+      "to": "option_a",
+      "phrase": "exact alternative excerpt",
+      "kind": "optional_contextual_link",
+      "implementation": "prepared_pending_acceptance"
+    },
+    {
+      "from": "option_redline",
+      "to": "option_b",
+      "phrase": "preferred working text",
+      "kind": "optional_contextual_link",
+      "implementation": "prepared_pending_acceptance"
+    },
+    {
+      "from": "option_redline",
+      "to": "ar_211",
+      "phrase": "invoice record",
+      "kind": "optional_contextual_link",
+      "implementation": "prepared_pending_acceptance"
+    },
+    {
+      "from": "option_redline",
+      "to": "ar_212",
+      "phrase": "retail requirements record",
+      "kind": "optional_contextual_link",
+      "implementation": "prepared_pending_acceptance"
+    },
+    {
+      "from": "option_redline",
+      "to": "p_limits_text",
+      "phrase": "excluded transactions wording",
+      "kind": "optional_contextual_link",
+      "implementation": "prepared_pending_acceptance"
+    },
+    {
+      "from": "option_redline",
+      "to": "ar_206",
+      "phrase": "fitness standards record",
+      "kind": "optional_contextual_link",
+      "implementation": "prepared_pending_acceptance"
+    },
+    {
+      "from": "option_redline",
+      "to": "ar_214",
+      "phrase": "enforcement record",
+      "kind": "optional_contextual_link",
+      "implementation": "prepared_pending_acceptance"
+    },
+    {
+      "from": "option_c",
+      "to": "draft",
+      "phrase": "complete discussion draft",
+      "kind": "optional_contextual_link",
+      "implementation": "prepared_pending_acceptance"
+    },
+    {
+      "from": "option_c",
+      "to": "option_b",
+      "phrase": "preferred household draft",
+      "kind": "optional_contextual_link",
+      "implementation": "prepared_pending_acceptance"
+    },
+    {
+      "from": "option_c",
+      "to": "ar_207",
+      "phrase": "prohibited acts record",
+      "kind": "optional_contextual_link",
+      "implementation": "prepared_pending_acceptance"
+    },
+    {
+      "from": "option_c",
+      "to": "ar_206",
+      "phrase": "quality standards record",
+      "kind": "optional_contextual_link",
+      "implementation": "prepared_pending_acceptance"
+    },
+    {
+      "from": "option_c",
+      "to": "ar_211",
+      "phrase": "invoice record",
+      "kind": "optional_contextual_link",
+      "implementation": "prepared_pending_acceptance"
+    },
+    {
+      "from": "option_c",
+      "to": "ar_212",
+      "phrase": "retail requirements record",
+      "kind": "optional_contextual_link",
+      "implementation": "prepared_pending_acceptance"
+    },
+    {
+      "from": "option_c",
+      "to": "ar_210",
+      "phrase": "state refrigeration record",
+      "kind": "optional_contextual_link",
+      "implementation": "prepared_pending_acceptance"
+    },
+    {
+      "from": "option_c",
+      "to": "fed_115-50",
+      "phrase": "federal refrigeration record",
+      "kind": "optional_contextual_link",
+      "implementation": "prepared_pending_acceptance"
+    },
+    {
+      "from": "option_c",
+      "to": "ar_209",
+      "phrase": "permit record",
       "kind": "optional_contextual_link",
       "implementation": "prepared_pending_acceptance"
     }

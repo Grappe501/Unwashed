@@ -3,6 +3,7 @@ import {execFileSync} from 'node:child_process';
 import {createHash} from 'node:crypto';
 import path from 'node:path';
 import assert from 'node:assert/strict';
+import {implementationAnalyses} from './implementation-analyses.mjs';
 import {safeguardAnalyses} from './safeguard-analyses.mjs';
 import {transactionAnalyses} from './transaction-analyses.mjs';
 import {resourceSubjectStories} from './resource-subjects.mjs';
@@ -279,8 +280,8 @@ for(const s of data.sections){
   ['What still needs to be resolved?',s.open+' Independent legal and food-safety review remains outstanding.'+related],
   ['Read the actual language','The relevant provision is '+s.reference+'. You can [read the exact proposed statutory text]('+route+'text/) directly, or examine the [complete working draft](/bill/full-text/).']
  ];
- page(route,s.title,'500 FT / PROVISION EXPLANATION',sub+h(s.title,s.summary)+reading(transactionAnalyses[route]||safeguardAnalyses[route]||sectionStory,'provision-reading')+'<section class="narrative-reading source-reading">'+sources+'</section>');
- page(route+'comparison/',s.title+' — comparison','500 FT / LEGAL COMPARISON',sub+h(s.title,'How the existing framework differs from the proposed provision.')+reading(transactionAnalyses[route+'comparison/']||safeguardAnalyses[route+'comparison/']||[
+ page(route,s.title,'500 FT / PROVISION EXPLANATION',sub+h(s.title,s.summary)+reading(transactionAnalyses[route]||safeguardAnalyses[route]||implementationAnalyses[route]||sectionStory,'provision-reading')+'<section class="narrative-reading source-reading">'+sources+'</section>');
+ page(route+'comparison/',s.title+' — comparison','500 FT / LEGAL COMPARISON',sub+h(s.title,'How the existing framework differs from the proposed provision.')+reading(transactionAnalyses[route+'comparison/']||safeguardAnalyses[route+'comparison/']||implementationAnalyses[route+'comparison/']||[
   ['The existing framework',s.current],
   ['What the proposed text would change',s.change],
   ctx,
@@ -355,7 +356,7 @@ page('/arkansas/markets/','Local markets','5,000 FT / USDA DIRECT FOOD SALES',ba
 page('/arkansas/production/','Egg production','5,000 FT / USDA ANNUAL REPORT',back('/arkansas/','Arkansas')+h('Statewide egg production','2025 total includes hatching and table eggs.')+ownerEditorial('owner-trays','Eggs in production trays','Photograph cropped for composition; not a representative measure of statewide production.')+box('Total production',fmt(econ.annualProduction.year2025.totalEggs)+' eggs')+link(econ.sources[2].url,'USDA annual report','secondary')+link('/economics/intelligence/evidence/production-value/','Compare annual production value','primary'));
 publicResources({page,h,link,cards,esc,out});
 execFileSync('python3',['website/share-graphics.py',out],{stdio:'inherit'});
-legalIntelligence({page,h,link,cards,esc,out,billVisuals});
+legalIntelligence({page,h,link,cards,esc,out,billVisuals,reading,implementationAnalyses});
 scienceCenter({page,h,link,cards,esc,sci,out});
 geography({page,h,link,cards,esc,states,out});
 economicsCenter({page,h,link,cards,esc,out});
@@ -467,12 +468,18 @@ const verifyDeepAnalyses=analyses=>Object.entries(analyses).map(([route,story])=
   assert.ok(dest&&routes.has(target)&&narrativeGraph.edges.some(e=>e.from===node.id&&e.to===dest.id&&e.phrase===phrase),'Missing analysis edge '+route+' '+target);
  }
  const provision=route.split('/')[2],s=data.sections.find(s=>s.id===provision);
+ if(s){
  const start=law.indexOf(s.from),end=law.indexOf(s.to,start+s.from.length);
  assert.ok(start>=0&&end>start);
  const exactPage=routes.get('/bill/'+provision+'/text/');
  assert.ok(exactPage.includes('>'+esc(law.slice(start,end).trim())+'</pre>'),'Exact provision changed '+provision);
+ } else { assert.ok(route==='/bill/redline/'||route==='/bill/redline/retail/','Unclassified analytical route '+route); }
  return {route,sections:story.length,words:prose.replace(/\[([^\]]+)\]\([^)]+\)/g,(_,label)=>label).trim().split(/\s+/).length,links:expected.length};
 });
+const implementationAudit=verifyDeepAnalyses(implementationAnalyses);
+assert.deepEqual(implementationAudit.map(x=>x.route).sort(),plan500.passes[2].nodes.map(n=>n.route).sort());
+assert.ok(implementationAudit.every(x=>x.words>=550));
+fs.writeFileSync(path.join(out,'downloads','implementation-analysis-inventory.json'),JSON.stringify({scope:'UE-078.03 prepared; acceptance pending.',articles:implementationAudit},null,2)+'\n');
 const transactionAudit=verifyDeepAnalyses(transactionAnalyses);
 const safeguardAudit=verifyDeepAnalyses(safeguardAnalyses);
 assert.equal(safeguardAudit.length,10);

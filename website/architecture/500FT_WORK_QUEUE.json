@@ -15,7 +15,7 @@
       "Owner review and independent specialist review remain separate"
     ],
     "suggestedWords": "500–900 for technical analyses; county profiles 250–450 where evidence supports it; existing complete papers retain full text and add analytical orientation only",
-    "releaseGate": "Finish UE-077 acceptance before starting 500-ft writing; no merge without explicit authorization."
+    "releaseGate": "Owner authorized isolated preparation on child development branch while engineering acceptance is outstanding. No integration until critical browser and full applicable acceptance gates pass; no main merge without explicit authorization."
   },
   "passes": [
     {
@@ -164,51 +164,63 @@
           "id": "p_rules",
           "route": "/bill/rules/",
           "title": "Rulemaking and enforcement",
-          "question": "Why is § 20-58-203(c) included and how could it affect people?"
+          "question": "Why is § 20-58-203(c) included and how could it affect people?",
+          "status": "prepared_pending_acceptance"
         },
         {
           "id": "p_rules_compare",
           "route": "/bill/rules/comparison/",
           "title": "Rulemaking and enforcement — current law and proposal",
-          "question": "What precisely changes and what still requires review?"
+          "question": "What precisely changes and what still requires review?",
+          "status": "prepared_pending_acceptance"
         },
         {
           "id": "p_implementation",
           "route": "/bill/implementation/",
           "title": "Implementation",
-          "question": "Why is Section 2 included and how could it affect people?"
+          "question": "Why is Section 2 included and how could it affect people?",
+          "status": "prepared_pending_acceptance"
         },
         {
           "id": "p_implementation_compare",
           "route": "/bill/implementation/comparison/",
           "title": "Implementation — current law and proposal",
-          "question": "What precisely changes and what still requires review?"
+          "question": "What precisely changes and what still requires review?",
+          "status": "prepared_pending_acceptance"
         },
         {
           "id": "p_effective_date",
           "route": "/bill/effective-date/",
           "title": "Effective date",
-          "question": "Why is Section 3 included and how could it affect people?"
+          "question": "Why is Section 3 included and how could it affect people?",
+          "status": "prepared_pending_acceptance"
         },
         {
           "id": "p_effective_date_compare",
           "route": "/bill/effective-date/comparison/",
           "title": "Effective date — current law and proposal",
-          "question": "What precisely changes and what still requires review?"
+          "question": "What precisely changes and what still requires review?",
+          "status": "prepared_pending_acceptance"
         },
         {
           "id": "option_redline",
           "route": "/bill/redline/",
           "title": "Statutory structure comparison",
-          "question": "What would this alternative change, and what language actually exists?"
+          "question": "What would this alternative change, and what language actually exists?",
+          "status": "prepared_pending_acceptance"
         },
         {
           "id": "option_c",
           "route": "/bill/redline/retail/",
           "title": "Option C — retail concept, not bill text",
-          "question": "What would this alternative change, and what language actually exists?"
+          "question": "What would this alternative change, and what language actually exists?",
+          "status": "prepared_pending_acceptance"
         }
-      ]
+      ],
+      "status": "prepared_pending_critical_browser_acceptance",
+      "preparedArticles": 8,
+      "sourceModule": "website/implementation-analyses.mjs",
+      "sourceVerification": "Prior official-source research: Arkansas 2 CAR Part 157, 2025 Act 703 legislative history, Arkansas Register, historical AG effective-date opinion; authoritative consolidated-code and independent counsel review outstanding."
     },
     {
       "id": "UE-078.04",
