@@ -57,7 +57,7 @@
       "title": "The proposed law",
       "question": "What would the draft do in daily life?",
       "kind": "narrative",
-      "editorialStatus": "written_owner_review_pending",
+      "editorialStatus": "owner_advanced_to_subject_review",
       "readabilityTarget": "Grades 9–10 editorial target; human acceptance pending"
     },
     {
@@ -67,7 +67,7 @@
       "title": "Evidence and research",
       "question": "What do the studies and source records establish?",
       "kind": "narrative",
-      "editorialStatus": "written_owner_review_pending",
+      "editorialStatus": "owner_advanced_to_subject_review",
       "readabilityTarget": "Grades 9–10 editorial target; human acceptance pending"
     },
     {
@@ -77,7 +77,7 @@
       "title": "Food safety",
       "question": "How are households protected?",
       "kind": "narrative",
-      "editorialStatus": "written_owner_review_pending",
+      "editorialStatus": "owner_advanced_to_subject_review",
       "readabilityTarget": "Grades 9–10 editorial target; human acceptance pending"
     },
     {
@@ -87,7 +87,7 @@
       "title": "Farm economics",
       "question": "What does it take to prepare eggs for sale?",
       "kind": "narrative",
-      "editorialStatus": "written_owner_review_pending",
+      "editorialStatus": "owner_advanced_to_subject_review",
       "readabilityTarget": "Grades 9–10 editorial target; human acceptance pending"
     },
     {
@@ -97,7 +97,7 @@
       "title": "Arkansas agriculture",
       "question": "What does local agricultural data tell us?",
       "kind": "narrative",
-      "editorialStatus": "written_owner_review_pending",
+      "editorialStatus": "owner_advanced_to_subject_review",
       "readabilityTarget": "Grades 9–10 editorial target; human acceptance pending"
     },
     {
@@ -107,7 +107,7 @@
       "title": "Legislative research",
       "question": "What must policymakers examine?",
       "kind": "narrative",
-      "editorialStatus": "written_owner_review_pending",
+      "editorialStatus": "owner_advanced_to_subject_review",
       "readabilityTarget": "Grades 9–10 editorial target; human acceptance pending"
     },
     {
@@ -117,7 +117,7 @@
       "title": "Citizen education",
       "question": "What would this mean to a household?",
       "kind": "narrative",
-      "editorialStatus": "written_owner_review_pending",
+      "editorialStatus": "owner_advanced_to_subject_review",
       "readabilityTarget": "Grades 9–10 editorial target; human acceptance pending"
     },
     {
@@ -127,7 +127,8 @@
       "title": "Eligibility and sales channels",
       "question": "Who could sell, to whom, and where?",
       "kind": "narrative",
-      "editorialStatus": "review_required"
+      "editorialStatus": "written_owner_review_pending",
+      "readabilityTarget": "Grades 11–12 editorial target"
     },
     {
       "id": "standards",
@@ -136,7 +137,8 @@
       "title": "Proposed safeguards",
       "question": "What would the handling and disclosure conditions require?",
       "kind": "narrative",
-      "editorialStatus": "review_required"
+      "editorialStatus": "written_owner_review_pending",
+      "readabilityTarget": "Grades 11–12 editorial target"
     },
     {
       "id": "implementation",
@@ -145,7 +147,8 @@
       "title": "Implementation and oversight",
       "question": "What would have to happen before implementation?",
       "kind": "narrative",
-      "editorialStatus": "review_required"
+      "editorialStatus": "written_owner_review_pending",
+      "readabilityTarget": "Grades 11–12 editorial target"
     },
     {
       "id": "options",
@@ -154,7 +157,8 @@
       "title": "Alternative policy approaches",
       "question": "How do the three distinct approaches differ?",
       "kind": "narrative",
-      "editorialStatus": "review_required"
+      "editorialStatus": "written_owner_review_pending",
+      "readabilityTarget": "Grades 11–12 editorial target"
     },
     {
       "id": "status",
@@ -163,7 +167,8 @@
       "title": "Legislative status",
       "question": "Is the proposal filed or enacted?",
       "kind": "narrative",
-      "editorialStatus": "review_required"
+      "editorialStatus": "written_owner_review_pending",
+      "readabilityTarget": "Grades 11–12 editorial target"
     },
     {
       "id": "studies",
@@ -343,7 +348,8 @@
       "title": "Legal crosswalk",
       "question": "Which statutory and regulatory provisions interact with the draft?",
       "kind": "narrative",
-      "editorialStatus": "review_required"
+      "editorialStatus": "written_owner_review_pending",
+      "readabilityTarget": "Grades 11–12 editorial target"
     },
     {
       "id": "history",
@@ -352,7 +358,8 @@
       "title": "Legislative history",
       "question": "How did the existing framework evolve?",
       "kind": "narrative",
-      "editorialStatus": "review_required"
+      "editorialStatus": "written_owner_review_pending",
+      "readabilityTarget": "Grades 11–12 editorial target"
     },
     {
       "id": "papers",
@@ -3998,15 +4005,18 @@
       "question": "How can this optional tool support a reader's question?",
       "kind": "utility",
       "editorialStatus": "review_required"
+    },
+    {
+      "id": "status_method",
+      "level": 5,
+      "route": "/bill/status/method/",
+      "title": "Official filing review method",
+      "question": "What exactly was searched, and what remains outside the search?",
+      "kind": "source_record",
+      "editorialStatus": "review_required"
     }
   ],
   "edges": [
-    {
-      "from": "access",
-      "to": "p_eligibility",
-      "phrase": "Who qualifies?",
-      "kind": "optional_contextual_link"
-    },
     {
       "from": "p_eligibility",
       "to": "p_eligibility_compare",
@@ -4023,12 +4033,6 @@
       "from": "p_eligibility_compare",
       "to": "p_eligibility_text",
       "phrase": "actual statutory language",
-      "kind": "optional_contextual_link"
-    },
-    {
-      "from": "access",
-      "to": "p_definitions",
-      "phrase": "Definitions and scope",
       "kind": "optional_contextual_link"
     },
     {
@@ -4050,12 +4054,6 @@
       "kind": "optional_contextual_link"
     },
     {
-      "from": "standards",
-      "to": "p_safety",
-      "phrase": "Cleanliness and inspection",
-      "kind": "optional_contextual_link"
-    },
-    {
       "from": "p_safety",
       "to": "p_safety_compare",
       "phrase": "compare existing law and proposed text",
@@ -4071,12 +4069,6 @@
       "from": "p_safety_compare",
       "to": "p_safety_text",
       "phrase": "actual statutory language",
-      "kind": "optional_contextual_link"
-    },
-    {
-      "from": "standards",
-      "to": "p_packaging",
-      "phrase": "Packaging and disclosure",
       "kind": "optional_contextual_link"
     },
     {
@@ -4098,12 +4090,6 @@
       "kind": "optional_contextual_link"
     },
     {
-      "from": "standards",
-      "to": "p_refrigeration",
-      "phrase": "Refrigeration",
-      "kind": "optional_contextual_link"
-    },
-    {
       "from": "p_refrigeration",
       "to": "p_refrigeration_compare",
       "phrase": "compare existing law and proposed text",
@@ -4119,12 +4105,6 @@
       "from": "p_refrigeration_compare",
       "to": "p_refrigeration_text",
       "phrase": "actual statutory language",
-      "kind": "optional_contextual_link"
-    },
-    {
-      "from": "standards",
-      "to": "p_records",
-      "phrase": "Traceability",
       "kind": "optional_contextual_link"
     },
     {
@@ -4146,12 +4126,6 @@
       "kind": "optional_contextual_link"
     },
     {
-      "from": "standards",
-      "to": "p_grading",
-      "phrase": "Grading and truthful labels",
-      "kind": "optional_contextual_link"
-    },
-    {
       "from": "p_grading",
       "to": "p_grading_compare",
       "phrase": "compare existing law and proposed text",
@@ -4167,12 +4141,6 @@
       "from": "p_grading_compare",
       "to": "p_grading_text",
       "phrase": "actual statutory language",
-      "kind": "optional_contextual_link"
-    },
-    {
-      "from": "access",
-      "to": "p_limits",
-      "phrase": "What is excluded?",
       "kind": "optional_contextual_link"
     },
     {
@@ -4194,12 +4162,6 @@
       "kind": "optional_contextual_link"
     },
     {
-      "from": "implementation",
-      "to": "p_rules",
-      "phrase": "Rulemaking and enforcement",
-      "kind": "optional_contextual_link"
-    },
-    {
       "from": "p_rules",
       "to": "p_rules_compare",
       "phrase": "compare existing law and proposed text",
@@ -4215,12 +4177,6 @@
       "from": "p_rules_compare",
       "to": "p_rules_text",
       "phrase": "actual statutory language",
-      "kind": "optional_contextual_link"
-    },
-    {
-      "from": "implementation",
-      "to": "p_implementation",
-      "phrase": "Implementation",
       "kind": "optional_contextual_link"
     },
     {
@@ -4242,12 +4198,6 @@
       "kind": "optional_contextual_link"
     },
     {
-      "from": "implementation",
-      "to": "p_effective_date",
-      "phrase": "Effective date",
-      "kind": "optional_contextual_link"
-    },
-    {
       "from": "p_effective_date",
       "to": "p_effective_date_compare",
       "phrase": "compare existing law and proposed text",
@@ -4263,30 +4213,6 @@
       "from": "p_effective_date_compare",
       "to": "p_effective_date_text",
       "phrase": "actual statutory language",
-      "kind": "optional_contextual_link"
-    },
-    {
-      "from": "options",
-      "to": "option_redline",
-      "phrase": "Statutory structure comparison",
-      "kind": "optional_contextual_link"
-    },
-    {
-      "from": "options",
-      "to": "option_a",
-      "phrase": "Option A — amendment excerpt",
-      "kind": "optional_contextual_link"
-    },
-    {
-      "from": "options",
-      "to": "option_b",
-      "phrase": "Option B — preferred draft",
-      "kind": "optional_contextual_link"
-    },
-    {
-      "from": "options",
-      "to": "option_c",
-      "phrase": "Option C — retail concept, not bill text",
       "kind": "optional_contextual_link"
     },
     {
@@ -5358,18 +5284,6 @@
       "kind": "optional_contextual_link"
     },
     {
-      "from": "legal",
-      "to": "ar_statutes",
-      "phrase": "Arkansas statutory crosswalk",
-      "kind": "optional_contextual_link"
-    },
-    {
-      "from": "legal",
-      "to": "federal",
-      "phrase": "federal regulatory crosswalk",
-      "kind": "optional_contextual_link"
-    },
-    {
       "from": "ar_statutes",
       "to": "ar_201",
       "phrase": "§ 20-58-201",
@@ -5496,18 +5410,6 @@
       "kind": "optional_contextual_link"
     },
     {
-      "from": "legal",
-      "to": "rule",
-      "phrase": "official administrative rule",
-      "kind": "optional_contextual_link"
-    },
-    {
-      "from": "legal",
-      "to": "findings",
-      "phrase": "outstanding statutory conflicts",
-      "kind": "optional_contextual_link"
-    },
-    {
       "from": "findings",
       "to": "finding_retailer",
       "phrase": "Retailer pathway versus household route",
@@ -5541,42 +5443,6 @@
       "from": "findings",
       "to": "finding_food-freedom",
       "phrase": "Food Freedom Act is separate",
-      "kind": "optional_contextual_link"
-    },
-    {
-      "from": "history",
-      "to": "history_1969-220",
-      "phrase": "Act 220",
-      "kind": "optional_contextual_link"
-    },
-    {
-      "from": "history",
-      "to": "history_1997-700",
-      "phrase": "Act 700 / HB1598",
-      "kind": "optional_contextual_link"
-    },
-    {
-      "from": "history",
-      "to": "history_2023-467",
-      "phrase": "Act 467 / SB338",
-      "kind": "optional_contextual_link"
-    },
-    {
-      "from": "history",
-      "to": "history_2023-598",
-      "phrase": "Act 598 / HB1788",
-      "kind": "optional_contextual_link"
-    },
-    {
-      "from": "history",
-      "to": "history_2025-285",
-      "phrase": "Act 285 / HB1279",
-      "kind": "optional_contextual_link"
-    },
-    {
-      "from": "history",
-      "to": "history_2025-703",
-      "phrase": "Act 703 / SB550",
       "kind": "optional_contextual_link"
     },
     {
@@ -6948,18 +6814,6 @@
       "kind": "optional_contextual_link"
     },
     {
-      "from": "access",
-      "to": "flocks",
-      "phrase": "small-flock inventories",
-      "kind": "optional_contextual_link"
-    },
-    {
-      "from": "standards",
-      "to": "science",
-      "phrase": "science behind safeguards",
-      "kind": "optional_contextual_link"
-    },
-    {
       "from": "p_safety",
       "to": "bloom",
       "phrase": "natural cuticle",
@@ -7002,12 +6856,6 @@
       "kind": "optional_contextual_link"
     },
     {
-      "from": "implementation",
-      "to": "econ_fiscal",
-      "phrase": "agency implementation costs",
-      "kind": "optional_contextual_link"
-    },
-    {
       "from": "washing",
       "to": "costs",
       "phrase": "other operating costs",
@@ -7041,12 +6889,6 @@
       "from": "review",
       "to": "findings",
       "phrase": "counsel questions",
-      "kind": "optional_contextual_link"
-    },
-    {
-      "from": "options",
-      "to": "draft",
-      "phrase": "complete original working draft",
       "kind": "optional_contextual_link"
     },
     {
@@ -7536,6 +7378,468 @@
       "from": "citizens",
       "to": "draft",
       "phrase": "complete working draft",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "access",
+      "to": "ar_203",
+      "phrase": "existing applicability provision",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "access",
+      "to": "p_eligibility",
+      "phrase": "eligibility provision",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "access",
+      "to": "p_definitions",
+      "phrase": "definitions and scope",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "access",
+      "to": "flocks",
+      "phrase": "small-flock census data",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "access",
+      "to": "p_limits",
+      "phrase": "excluded transactions",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "access",
+      "to": "option_c",
+      "phrase": "separate retail concept",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "access",
+      "to": "standards",
+      "phrase": "proposed safeguards",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "access",
+      "to": "finding_permit",
+      "phrase": "permit applicability",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "access",
+      "to": "p_eligibility_text",
+      "phrase": "exact eligibility language",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "access",
+      "to": "draft",
+      "phrase": "complete working draft",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "standards",
+      "to": "safety",
+      "phrase": "food-safety research",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "standards",
+      "to": "p_safety",
+      "phrase": "cleanliness and inspection provision",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "standards",
+      "to": "bloom",
+      "phrase": "natural cuticle research",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "standards",
+      "to": "p_packaging",
+      "phrase": "packaging and disclosure provision",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "standards",
+      "to": "p_grading",
+      "phrase": "grading provision",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "standards",
+      "to": "p_refrigeration",
+      "phrase": "refrigeration provision",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "standards",
+      "to": "storage",
+      "phrase": "storage research",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "standards",
+      "to": "p_records",
+      "phrase": "traceability provision",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "standards",
+      "to": "appraisal",
+      "phrase": "safeguard appraisal",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "standards",
+      "to": "draft",
+      "phrase": "exact draft",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "implementation",
+      "to": "p_rules",
+      "phrase": "rulemaking provision",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "implementation",
+      "to": "rule",
+      "phrase": "existing egg-marketing rule",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "implementation",
+      "to": "legal",
+      "phrase": "legal crosswalk",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "implementation",
+      "to": "p_implementation",
+      "phrase": "implementation section",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "implementation",
+      "to": "econ_fiscal",
+      "phrase": "fiscal research",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "implementation",
+      "to": "p_effective_date",
+      "phrase": "effective-date provision",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "implementation",
+      "to": "review",
+      "phrase": "independent review center",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "implementation",
+      "to": "status",
+      "phrase": "legislative status record",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "implementation",
+      "to": "draft",
+      "phrase": "complete working draft",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "options",
+      "to": "option_b",
+      "phrase": "preferred Option B draft",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "options",
+      "to": "standards",
+      "phrase": "safeguards explanation",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "options",
+      "to": "option_a",
+      "phrase": "minimum amendment excerpt",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "options",
+      "to": "option_c",
+      "phrase": "retail extension concept",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "options",
+      "to": "option_redline",
+      "phrase": "structural statutory comparison",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "options",
+      "to": "legal",
+      "phrase": "legal crosswalk",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "options",
+      "to": "review",
+      "phrase": "independent review worklist",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "options",
+      "to": "draft",
+      "phrase": "complete source draft",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "status",
+      "to": "draft",
+      "phrase": "complete draft",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "status",
+      "to": "history",
+      "phrase": "legislative history",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "status",
+      "to": "p_effective_date",
+      "phrase": "provisional operative date",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "status",
+      "to": "review",
+      "phrase": "independent review process",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "legal",
+      "to": "ar_statutes",
+      "phrase": "Arkansas statutory crosswalk",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "legal",
+      "to": "ar_203",
+      "phrase": "applicability provision",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "legal",
+      "to": "rule",
+      "phrase": "Arkansas egg-marketing rule",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "legal",
+      "to": "finding_retailer",
+      "phrase": "retailer versus household finding",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "legal",
+      "to": "finding_grading",
+      "phrase": "grading finding",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "legal",
+      "to": "finding_permit",
+      "phrase": "permit and enforcement finding",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "legal",
+      "to": "finding_repackaging",
+      "phrase": "repackaging finding",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "legal",
+      "to": "federal",
+      "phrase": "federal regulatory crosswalk",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "legal",
+      "to": "finding_federal",
+      "phrase": "federal compatibility finding",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "legal",
+      "to": "finding_food-freedom",
+      "phrase": "Food Freedom Act question",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "legal",
+      "to": "findings",
+      "phrase": "selected legal findings",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "legal",
+      "to": "history",
+      "phrase": "legislative history",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "legal",
+      "to": "draft",
+      "phrase": "complete working draft",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "history",
+      "to": "history_1969-220",
+      "phrase": "1969 Act 220 record",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "history",
+      "to": "history_1997-700",
+      "phrase": "1997 Act 700 record",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "history",
+      "to": "history_2023-467",
+      "phrase": "Act 467, SB338",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "history",
+      "to": "history_2023-598",
+      "phrase": "Act 598, HB1788",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "history",
+      "to": "ar_203",
+      "phrase": "applicability crosswalk",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "history",
+      "to": "history_2025-285",
+      "phrase": "Act 285, HB1279",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "history",
+      "to": "finding_repackaging",
+      "phrase": "repackaging reconciliation question",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "history",
+      "to": "history_2025-703",
+      "phrase": "Act 703, SB550",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "history",
+      "to": "options",
+      "phrase": "policy alternatives",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "history",
+      "to": "legal",
+      "phrase": "legal crosswalk",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "history",
+      "to": "status",
+      "phrase": "legislative status record",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "status",
+      "to": "status_method",
+      "phrase": "filing-method record",
       "kind": "optional_contextual_link",
       "implementation": "authored_pending_browser_acceptance"
     }
