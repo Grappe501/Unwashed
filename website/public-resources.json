@@ -248,7 +248,7 @@
         ],
         [
           "Washing evidence and counterevidence",
-          "The 2011 Swedish study found no irreversible cuticle damage under the evaluated commercial process. The 2024 full text reports assay-dependent results: fluorescence-based Salmonella adherence did not differ significantly, while culture-based counts were lower on unwashed than washed shells. These results do not establish that all washing methods are harmless, but they contradict an unconditional assertion that washing destroys the protective barrier.\n\nAn experimental Salmonella challenge study found greater penetration of washed eggs for some strains. Its exposure conditions cannot be converted directly into consumer illness rates. Conversely, the 2004 commercial washing study documented a substantial reduction in shell Salmonella under its optimal protocol, and commercial processing observations also reported reduced surface contamination. The relevant comparison is between defined processes and realistic contamination conditions, not between idealized versions of washed and unwashed eggs.\n\nThe full-text Gole challenge study illustrates why detection methods matter. At 20°C, direct culture reported penetration in 18% of washed and 16% of unwashed eggs, whereas enrichment PCR detected internal positives in 74% and 36%, respectively. The authors caution that PCR detection does not establish organism viability. The two assays must not be averaged or treated as separate independent experiments. A separate study from the same research group adds evidence on experimental penetration, but is not a replication of the proposed Arkansas pathway.\n\nDe Reu and colleagues reported a relationship between lower cuticle deposition and penetration across tested bacterial strains. Bain and colleagues reported less susceptibility to bacterial penetration with stronger natural cuticle deposition in genetically distinct lines. Both records are currently abstract-level appraisals. Neither establishes that every washing process increases consumer risk.",
+          "The 2011 Swedish study found no irreversible cuticle damage under the evaluated commercial process. The 2024 full text reports assay-dependent results: fluorescence-based Salmonella adherence did not differ significantly, while culture-based counts were lower on unwashed than washed shells. These results do not establish that all washing methods are harmless, but they contradict an unconditional assertion that washing destroys the protective barrier.\n\nAn experimental Salmonella challenge study found greater penetration of washed eggs for some strains. Its exposure conditions cannot be converted directly into consumer illness rates. Conversely, the 2004 commercial washing study documented a substantial reduction in shell Salmonella under its optimal protocol, and commercial processing observations also reported reduced surface contamination. The relevant comparison is between defined processes and realistic contamination conditions, not between idealized versions of washed and unwashed eggs.\n\nThe full-text Gole challenge study illustrates why detection methods matter. At 20°C, direct culture reported penetration in 18% of washed and 16% of unwashed eggs, whereas enrichment PCR detected internal positives in 74% and 36%, respectively. The authors caution that PCR detection does not establish organism viability. The two assays must not be averaged or treated as separate independent experiments. A separate study from the same research group adds evidence on experimental penetration, but is not a replication of the proposed Arkansas pathway.\n\nDe Reu and colleagues reported a relationship between lower cuticle deposition and penetration across tested bacterial strains. Bain and colleagues reported less susceptibility to bacterial penetration with stronger natural cuticle deposition in genetically distinct lines. Both records are currently abstract-level appraisals. Neither establishes that every washing process increases consumer risk.\n\nA 2025 controlled study of 600 selected clean eggs from one flock provides a particularly informative contrast. Under its commercial treatments, general aerobic surface counts declined relative to unwashed controls by 1.23 log10 CFU/mL for hypochlorite washing and 1.48 for washing followed by UV-C. Unwashed groups retained greater shell strength after two weeks, and internal aerobic counts remained low across treatments. These findings are compatible rather than contradictory: physical shell integrity and microbial surface reduction are different endpoints. The study did not establish comparative illness rates or validate a small-farm protocol.",
           [
             6,
             7,
@@ -258,7 +258,8 @@
             18,
             19,
             20,
-            21
+            21,
+            23
           ]
         ],
         [
@@ -302,13 +303,17 @@
         ],
         [
           "Interpreting experimental evidence and uncertainty",
-          "A useful evidence hierarchy for this question is organized by outcome, not by whether a result favors a particular regulatory choice. Physical quality studies estimate changes in albumen or yolk characteristics, weight, shell properties and similar measurements. Microbial surface and penetration studies examine organism recovery or detection under specified conditions. Outbreak investigations and risk assessments address different links between contamination, exposure and illness. The studies cannot be combined into a single measure of safety without a defensible model connecting those outcomes.\n\nIn the Jones comparison, the refrigerated washed and unwashed arms had nearly identical cumulative weight loss at week fifteen, whereas washed and oiled eggs had markedly lower loss. The unwashed ambient arm lost much more weight. The absence of a washed ambient comparator prevents a complete factorial wash-temperature interpretation. The study does not measure pathogen risk or prove that a fifteen-week storage period is safe.\n\nIn the Gole challenge study, direct culture and enrichment PCR provide different estimates. A positive molecular result may reflect material from organisms that are not viable. It is therefore incorrect to convert the higher PCR proportion into a proportion of consumers likely to become ill. Culture also has limitations; its result is conditional on the methods and detection conditions. Record the assay, organism, sample denominator, storage temperature and experimental setting together. The two results are measurements within one study, not independent replications.",
+          "A useful evidence hierarchy for this question is organized by outcome, not by whether a result favors a particular regulatory choice. Physical quality studies estimate changes in albumen or yolk characteristics, weight, shell properties and similar measurements. Microbial surface and penetration studies examine organism recovery or detection under specified conditions. Outbreak investigations and risk assessments address different links between contamination, exposure and illness. The studies cannot be combined into a single measure of safety without a defensible model connecting those outcomes.\n\nIn the Jones comparison, the refrigerated washed and unwashed arms had nearly identical cumulative weight loss at week fifteen, whereas washed and oiled eggs had markedly lower loss. The unwashed ambient arm lost much more weight. The absence of a washed ambient comparator prevents a complete factorial wash-temperature interpretation. The study does not measure pathogen risk or prove that a fifteen-week storage period is safe.\n\nIn the Gole challenge study, direct culture and enrichment PCR provide different estimates. A positive molecular result may reflect material from organisms that are not viable. It is therefore incorrect to convert the higher PCR proportion into a proportion of consumers likely to become ill. Culture also has limitations; its result is conditional on the methods and detection conditions. Record the assay, organism, sample denominator, storage temperature and experimental setting together. The two results are measurements within one study, not independent replications.\n\nCommercial-processing studies provide additional counterevidence. The 2004 refrigerated-storage study identified enteric bacteria more frequently on unwashed samples, and a 2008 processing study reported fewer recoveries following full processing. The 2004 USDA conference abstract and the 2005 commercial-processing journal record describe the same 990-egg sampling inventory. Related publications must not be treated as independent replications without checking sample provenance. Neither commercial observations nor laboratory challenge experiments directly establish Arkansas household illness risk. The 2004 commercial-washing challenge abstract reports a surface Salmonella reduction exceeding five log units under selected optimum conditions, which should not be generalized to unvalidated procedures.",
           [
             3,
             8,
             17,
             18,
-            22
+            22,
+            24,
+            25,
+            26,
+            27
           ]
         ],
         [
@@ -426,6 +431,26 @@
         [
           "UE-024 quantitative appraisal record",
           "https://github.com/Grappe501/Unwashed/blob/f339916bddd02ecb5e04ea10adb7c006ad33b161/research/UE-024_SCIENTIFIC_APPRAISAL.md"
+        ],
+        [
+          "SCI-016 · Yu et al. 2025 selected methods and results",
+          "https://www.mdpi.com/2304-8158/14/13/2156"
+        ],
+        [
+          "SCI-022 · Commercial washed and unwashed eggs",
+          "https://pubmed.ncbi.nlm.nih.gov/15553650/"
+        ],
+        [
+          "SCI-023 · Commercial processing bacterial isolates",
+          "https://pubmed.ncbi.nlm.nih.gov/18493013/"
+        ],
+        [
+          "SCI-010 · Related USDA commercial processing conference abstract",
+          "https://www.ars.usda.gov/research/publications/publication/?seqNo115=162127"
+        ],
+        [
+          "SCI-009 · Commercial washing challenge abstract",
+          "https://www.sciencedirect.com/science/article/pii/S0362028X22033944"
         ]
       ],
       "related": [
@@ -438,7 +463,7 @@
           "Claim register"
         ]
       ],
-      "version": "0.5",
+      "version": "0.6",
       "reviewStatus": "Expanded research synthesis; independent review outstanding"
     },
     {

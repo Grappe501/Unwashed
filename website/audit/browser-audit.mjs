@@ -162,7 +162,7 @@ try{
  await page.goto(origin+'/arkansas/');
  report.checks.push({name:'Agriculture dashboard shows reconciled counts and three flock bands',pass:(await page.locator('.intel-strip').innerText()).includes('4,092')&&(await page.locator('.intel-strip').innerText()).includes('4,525')&&await page.locator('.intel-bar').count()===3});
  await page.goto(origin+'/research/');
- report.checks.push({name:'Research dashboard metrics match current evidence inventory',pass:(await page.locator('.intel-strip').innerText()).includes('21')&&(await page.locator('.intel-strip').innerText()).includes('13')});
+ report.checks.push({name:'Research dashboard metrics match current evidence inventory',pass:(await page.locator('.intel-strip').innerText()).includes('23')&&(await page.locator('.intel-strip').innerText()).includes('13')});
  await page.goto(origin+'/bill/status/method/');
  report.checks.push({name:'Filing methodology remains accessible',pass:(await page.locator('main').innerText()).includes('Title-level screening')});
  await page.goto(origin+'/economics/intelligence/scenarios/');
@@ -197,7 +197,7 @@ try{
   report.checks.push({name:'Premium dashboard destinations and heading: '+route,pass:await page.locator('main.premium-dashboard h1').count()===1&&await page.locator('.premium-index a.premium-destination').count()===expected});
  }
  await page.goto(origin+'/safety/science/');
- report.checks.push({name:'Expanded science dashboard reflects 21 records, 13 claims, four selected full-text reviews',pass:await page.locator('.premium-metrics strong').allTextContents().then(a=>a.join(',')==='21,13,4,0')});
+ report.checks.push({name:'Expanded science dashboard reflects 23 records, 13 claims, five selected full-text reviews',pass:await page.locator('.premium-metrics strong').allTextContents().then(a=>a.join(',')==='23,13,5,0')});
  await page.goto(origin+'/research/studies/sci-003/');
  report.checks.push({name:'Storage quality record includes all four weight loss measurements',pass:await page.locator('main').innerText().then(t=>['1.51','0.33','1.59','15.72'].every(n=>t.includes(n)))});
  await page.goto(origin+'/research/studies/sci-008/');
@@ -288,6 +288,10 @@ try{
   await page.goto(origin+'/research/states/'+code+'/');
   report.checks.push({name:'UE-033 state scope retained: '+code,pass:(await page.locator('main').innerText()).includes(phrase)});
  }
+ await page.goto(origin+'/research/studies/sci-016/');
+ report.checks.push({name:'2025 study keeps surface count reductions separate from pathogen risk',pass:await page.locator('main').innerText().then(t=>['600','1.23','1.48','not pathogen-specific','Selected full-text methods and results reviewed'].every(x=>t.includes(x)))});
+ await page.goto(origin+'/research/studies/sci-023/');
+ report.checks.push({name:'Processing evidence preserves sampling-overlap and illness-risk caveats',pass:await page.locator('main').innerText().then(t=>t.includes('sampling overlap')&&t.includes('does not establish comparative illness rates'))});
  await page.close();
 }catch(e){report.critical.push({reason:'Browser or interaction test: '+e.message});}
 finally{

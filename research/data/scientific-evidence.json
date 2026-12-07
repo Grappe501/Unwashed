@@ -246,15 +246,17 @@
       "title": "An assessment of the microbiological risks involved with egg washing under commercial conditions",
       "type": "challenge_study",
       "url": "https://pubmed.ncbi.nlm.nih.gov/14717344/",
-      "design": "Controlled commercial spray washing; shell contamination endpoint",
-      "finding": "Optimal evaluated washing reduced shell Salmonella by more than five log units; no Salmonella isolated from contents under optimal protocol.",
-      "limitation": "Not a small-farm trial, not an illness endpoint; suboptimal methods cannot be assumed equivalent.",
-      "reviewLevel": "abstract",
+      "design": "Commercial spray-wash challenge study, 2004; abstract-level review of surface Salmonella recovery and internal contamination under differing processing conditions.",
+      "finding": "Under the evaluated optimum conditions, the authors reported a shell-surface Salmonella reduction exceeding five log units and no recovery from tested egg contents. Results depend on the processing conditions.",
+      "limitation": "Challenge experiment and selected optimum protocol; absence of recovery is not proof of zero risk. No full-text methods appraisal or Arkansas small-producer validation.",
+      "reviewLevel": "abstract_reopened",
       "direction": "counterevidence",
       "reviewDate": "2026-12-06",
       "expertReviewed": false,
       "fullTextVerified": false,
-      "additionalSources": []
+      "additionalSources": [
+        "https://www.sciencedirect.com/science/article/pii/S0362028X22033944"
+      ]
     },
     {
       "id": "SCI-010",
@@ -262,15 +264,17 @@
       "title": "Impact of commercial processing on the microbiology of shell eggs",
       "type": "processing_observation",
       "url": "https://pubmed.ncbi.nlm.nih.gov/16300075/",
-      "design": "Microbial populations at 12 points in commercial processing",
-      "finding": "Commercial processing reduced shell surface microbial contamination.",
-      "limitation": "Commercial setting; not direct comparative illness risk for small farms.",
-      "reviewLevel": "abstract",
+      "design": "Musgrove et al. (2005), commercial processing observation: three facilities, three visits each, 990 eggs, 5,220 microbiological samples at 12 processing positions; published abstract and related 2004 USDA conference abstract.",
+      "finding": "The associated USDA abstract reports lower microbial counts at packing than at accumulation and less frequent Salmonella recovery during and after processing. Commercial processing is a multi-stage intervention, not simply wet washing in isolation.",
+      "limitation": "Facility-level observation, multiple processing stages, not a randomized comparison of Arkansas direct household eggs. The 2004 conference abstract and 2005 journal paper describe the same sampling inventory and must not be counted as independent replications.",
+      "reviewLevel": "abstract_and_related_agency_abstract",
       "direction": "counterevidence",
       "reviewDate": "2026-12-06",
       "expertReviewed": false,
       "fullTextVerified": false,
-      "additionalSources": []
+      "additionalSources": [
+        "https://www.ars.usda.gov/research/publications/publication/?seqNo115=162127"
+      ]
     },
     {
       "id": "SCI-011",
@@ -381,15 +385,35 @@
       "title": "Evaluation of Washing with Sodium Hypochlorite, Ultraviolet Irradiation, and Storage Temperature on Shell Egg Quality During Storage",
       "type": "controlled_quality",
       "url": "https://pubmed.ncbi.nlm.nih.gov/40646910/",
-      "design": "Four-week comparison of unwashed and two evaluated sanitation treatments at varying temperatures.",
-      "finding": "Sanitation treatments reduced surface bacterial counts by 1.23 and 1.48 log10 CFU/mL relative to unwashed controls. Warmer and longer storage adversely affected quality.",
-      "limitation": "Specific experimental treatments; not a validated small-farm protocol or comparative illness estimate.",
-      "reviewLevel": "abstract_reopened",
+      "design": "Yu, Chen and Tan (2025), Foods 14:2156. Six treatment-temperature groups from 600 visibly clean eggs of one flock; unwashed control, commercial hypochlorite washing, or washing plus UV-C; 7°C or 25°C for four weeks. Selected sections 2 and 3.1–3.2 reviewed.",
+      "finding": "Compared with unwashed controls, surface total aerobic counts fell by 1.23 log10 CFU/mL after washing and 1.48 after combined treatment. Unwashed groups retained greater shell strength after two weeks, while internal aerobic counts stayed below 10 CFU/g across treatments during the experiment. Microscopy showed treatment-associated cuticle erosion.",
+      "limitation": "Single flock, selected intact clean eggs, specific commercial process and four-week experiment. Total aerobic counts are not pathogen-specific tests; low internal counts do not establish pathogen absence or equivalent consumer illness risk. Experimental temperatures are not consumer storage advice. No Arkansas direct-sales validation.",
+      "reviewLevel": "full_text_methods_results_reviewed",
       "direction": "counterevidence",
       "reviewDate": "2026-12-06",
       "expertReviewed": false,
-      "fullTextVerified": false,
-      "additionalSources": []
+      "fullTextVerified": true,
+      "additionalSources": [
+        "https://www.mdpi.com/2304-8158/14/13/2156",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC12248953/"
+      ],
+      "metrics": [
+        {
+          "endpoint": "Reduction in eggshell total aerobic plate count versus unwashed control",
+          "unit": "log10 CFU/mL",
+          "groups": [
+            {
+              "label": "Hypochlorite washing",
+              "value": 1.23
+            },
+            {
+              "label": "Washing plus UV-C",
+              "value": 1.48
+            }
+          ],
+          "note": "Reported in section 3.1, Table 1. General aerobic counts, not Salmonella-specific reduction or illness risk."
+        }
+      ]
     },
     {
       "id": "SCI-017",
@@ -506,6 +530,42 @@
       "fullTextVerified": false,
       "additionalSources": [],
       "metrics": []
+    },
+    {
+      "id": "SCI-022",
+      "year": 2004,
+      "title": "Identification of Enterobacteriaceae from washed and unwashed commercial shell eggs",
+      "type": "comparative_storage_study",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15553650/",
+      "design": "Commercial washed versus unwashed eggs, three replicates, refrigerated at 4°C. Journal abstract plus related 2005 USDA trade-publication summary; isolates identified biochemically.",
+      "finding": "The refrigerated washed samples yielded fewer recoverable enteric bacteria than unwashed samples; several genera, including Salmonella, were identified in the unwashed samples.",
+      "limitation": "Abstract-level appraisal; commercial plant setting, surface recovery and isolate identification, not a measure of consumer illness. Related storage publications may use overlapping samples; do not pool as independent trials without verification.",
+      "reviewLevel": "abstract_and_related_agency_summary",
+      "direction": "counterevidence",
+      "reviewDate": "2026-12-06",
+      "expertReviewed": false,
+      "fullTextVerified": false,
+      "additionalSources": [
+        "https://www.ars.usda.gov/research/publications/publication/?seqNo115=180036"
+      ],
+      "metrics": []
+    },
+    {
+      "id": "SCI-023",
+      "year": 2008,
+      "title": "Enterobacteriaceae and related organisms isolated from shell eggs collected during commercial processing",
+      "type": "commercial_processing_observation",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/18493013/",
+      "design": "Journal abstract describes sampling eggs along 12 processing positions during repeated visits to three US commercial plants, with bacterial identification.",
+      "finding": "The authors reported that identified enteric genera and species were recovered less often after full commercial processing than from unwashed eggs.",
+      "limitation": "Abstract only; possible sampling overlap with other Musgrove commercial-processing papers must be resolved before synthesis. Multi-stage processing cannot isolate washing effects. Organism recovery does not establish comparative illness rates.",
+      "reviewLevel": "abstract_reviewed",
+      "direction": "counterevidence",
+      "reviewDate": "2026-12-06",
+      "expertReviewed": false,
+      "fullTextVerified": false,
+      "additionalSources": [],
+      "metrics": []
     }
   ],
   "claims": [
@@ -530,7 +590,8 @@
         "SCI-006",
         "SCI-007",
         "SCI-008",
-        "SCI-021"
+        "SCI-021",
+        "SCI-016"
       ],
       "publicUse": "Present both results."
     },
@@ -553,7 +614,8 @@
         "SCI-002",
         "SCI-003",
         "SCI-004",
-        "SCI-005"
+        "SCI-005",
+        "SCI-016"
       ],
       "publicUse": "Separate research temperature from consumer guidance."
     },
@@ -565,7 +627,9 @@
         "SCI-009",
         "SCI-010",
         "SCI-016",
-        "SCI-017"
+        "SCI-017",
+        "SCI-022",
+        "SCI-023"
       ],
       "publicUse": "Do not generalize to unvalidated wash procedures."
     },
@@ -582,7 +646,10 @@
         "SCI-017",
         "SCI-018",
         "SCI-019",
-        "SCI-021"
+        "SCI-021",
+        "SCI-016",
+        "SCI-022",
+        "SCI-023"
       ],
       "publicUse": "No comparative illness-risk estimate available; expert review needed."
     },
