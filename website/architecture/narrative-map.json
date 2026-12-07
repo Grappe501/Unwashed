@@ -187,7 +187,7 @@
       "title": "Evidence claims",
       "question": "Which assertions are supported or unresolved?",
       "kind": "narrative",
-      "editorialStatus": "written_owner_review_pending",
+      "editorialStatus": "owner_advanced_to_next_pass",
       "readabilityTarget": "Grades 11–12 editorial target"
     },
     {
@@ -197,7 +197,7 @@
       "title": "State comparisons",
       "question": "What comparable sales pathways exist?",
       "kind": "narrative",
-      "editorialStatus": "written_owner_review_pending",
+      "editorialStatus": "owner_advanced_to_next_pass",
       "readabilityTarget": "Grades 11–12 editorial target"
     },
     {
@@ -207,7 +207,7 @@
       "title": "Legal source library",
       "question": "Which legal documents underpin the research?",
       "kind": "narrative",
-      "editorialStatus": "written_owner_review_pending",
+      "editorialStatus": "owner_advanced_to_next_pass",
       "readabilityTarget": "Grades 11–12 editorial target"
     },
     {
@@ -217,7 +217,7 @@
       "title": "Research relationships",
       "question": "How do evidence and unresolved questions connect?",
       "kind": "narrative",
-      "editorialStatus": "written_owner_review_pending",
+      "editorialStatus": "owner_advanced_to_next_pass",
       "readabilityTarget": "Grades 11–12 editorial target"
     },
     {
@@ -277,7 +277,8 @@
       "title": "Hand-washing labor",
       "question": "How does washing time accumulate under explicit assumptions?",
       "kind": "narrative",
-      "editorialStatus": "review_required"
+      "editorialStatus": "written_owner_review_pending",
+      "readabilityTarget": "Grades 11–12 editorial target"
     },
     {
       "id": "costs",
@@ -286,7 +287,8 @@
       "title": "Production costs",
       "question": "Which costs could change and which remain?",
       "kind": "narrative",
-      "editorialStatus": "review_required"
+      "editorialStatus": "written_owner_review_pending",
+      "readabilityTarget": "Grades 11–12 editorial target"
     },
     {
       "id": "demand",
@@ -295,7 +297,8 @@
       "title": "Consumer demand",
       "question": "What must be measured before forecasting demand?",
       "kind": "narrative",
-      "editorialStatus": "review_required"
+      "editorialStatus": "written_owner_review_pending",
+      "readabilityTarget": "Grades 11–12 editorial target"
     },
     {
       "id": "econ_intel",
@@ -304,7 +307,8 @@
       "title": "Economic research",
       "question": "How do measured data and hypothetical scenarios differ?",
       "kind": "narrative",
-      "editorialStatus": "review_required"
+      "editorialStatus": "written_owner_review_pending",
+      "readabilityTarget": "Grades 11–12 editorial target"
     },
     {
       "id": "flocks",
@@ -396,7 +400,7 @@
       "title": "Independent review",
       "question": "What must qualified reviewers independently examine?",
       "kind": "narrative",
-      "editorialStatus": "written_owner_review_pending",
+      "editorialStatus": "owner_advanced_to_next_pass",
       "readabilityTarget": "Grades 11–12 editorial target"
     },
     {
@@ -4268,6 +4272,24 @@
       "question": "What independent review tasks and acceptance criteria apply?",
       "kind": "narrative",
       "editorialStatus": "review_required"
+    },
+    {
+      "id": "econ_measure_producer",
+      "level": 5,
+      "route": "/economics/intelligence/measurement/producer/",
+      "title": "Producer observation worksheet",
+      "question": "What lawful batch data should be measured?",
+      "kind": "source_record",
+      "editorialStatus": "review_required"
+    },
+    {
+      "id": "econ_measure_consumer",
+      "level": 5,
+      "route": "/economics/intelligence/measurement/consumer/",
+      "title": "Neutral consumer research instrument",
+      "question": "How can hypothetical preferences be examined without bias?",
+      "kind": "source_record",
+      "editorialStatus": "review_required"
     }
   ],
   "edges": [
@@ -6702,42 +6724,6 @@
       "kind": "optional_contextual_link"
     },
     {
-      "from": "econ_intel",
-      "to": "econ_threshold",
-      "phrase": "Inventory threshold bounds",
-      "kind": "optional_contextual_link"
-    },
-    {
-      "from": "econ_intel",
-      "to": "econ_markets",
-      "phrase": "Historical food sales",
-      "kind": "optional_contextual_link"
-    },
-    {
-      "from": "econ_intel",
-      "to": "econ_budget",
-      "phrase": "Regional enterprise budget",
-      "kind": "optional_contextual_link"
-    },
-    {
-      "from": "econ_intel",
-      "to": "econ_production",
-      "phrase": "Egg production value",
-      "kind": "optional_contextual_link"
-    },
-    {
-      "from": "econ_intel",
-      "to": "econ_measurement",
-      "phrase": "Empirical measurement protocol",
-      "kind": "optional_contextual_link"
-    },
-    {
-      "from": "econ_intel",
-      "to": "econ_fiscal",
-      "phrase": "Fiscal impact and uncertainties",
-      "kind": "optional_contextual_link"
-    },
-    {
       "from": "learn",
       "to": "learn_law",
       "phrase": "law",
@@ -6771,24 +6757,6 @@
       "from": "learn",
       "to": "learn_evidence",
       "phrase": "evidence",
-      "kind": "optional_contextual_link"
-    },
-    {
-      "from": "econ_intel",
-      "to": "scenarios",
-      "phrase": "Scenario comparison",
-      "kind": "optional_contextual_link"
-    },
-    {
-      "from": "econ_intel",
-      "to": "sensitivity",
-      "phrase": "Sensitivity analysis",
-      "kind": "optional_contextual_link"
-    },
-    {
-      "from": "washing",
-      "to": "batch",
-      "phrase": "Batch worksheet",
       "kind": "optional_contextual_link"
     },
     {
@@ -6843,12 +6811,6 @@
       "from": "p_rules",
       "to": "rule",
       "phrase": "existing rule",
-      "kind": "optional_contextual_link"
-    },
-    {
-      "from": "washing",
-      "to": "costs",
-      "phrase": "other operating costs",
       "kind": "optional_contextual_link"
     },
     {
@@ -8623,6 +8585,230 @@
       "from": "review",
       "to": "appraisal",
       "phrase": "safeguard appraisal",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "washing",
+      "to": "access",
+      "phrase": "direct household sales pathway",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "washing",
+      "to": "standards",
+      "phrase": "proposed safety controls",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "washing",
+      "to": "costs",
+      "phrase": "production cost explanation",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "washing",
+      "to": "batch",
+      "phrase": "batch cost worksheet",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "washing",
+      "to": "calculator",
+      "phrase": "farm economics calculator",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "washing",
+      "to": "econ_measure_producer",
+      "phrase": "producer measurement protocol",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "costs",
+      "to": "standards",
+      "phrase": "proposed sale conditions",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "costs",
+      "to": "econ_budget",
+      "phrase": "regional budget comparison",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "costs",
+      "to": "washing",
+      "phrase": "hand-washing example",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "costs",
+      "to": "batch",
+      "phrase": "batch worksheet",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "costs",
+      "to": "calculator",
+      "phrase": "incremental farm calculator",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "costs",
+      "to": "scenarios",
+      "phrase": "scenario comparison",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "costs",
+      "to": "sensitivity",
+      "phrase": "sensitivity analysis",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "costs",
+      "to": "econ_measurement",
+      "phrase": "economic measurement protocol",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "demand",
+      "to": "claim_cl-10",
+      "phrase": "consumer demand claim assessment",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "demand",
+      "to": "science",
+      "phrase": "scientific synthesis",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "demand",
+      "to": "econ_measure_consumer",
+      "phrase": "consumer research instrument",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "demand",
+      "to": "econ_measure_producer",
+      "phrase": "producer measurement instrument",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "demand",
+      "to": "markets",
+      "phrase": "local food-market data",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "demand",
+      "to": "flocks",
+      "phrase": "small-flock inventory",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "demand",
+      "to": "econ_measurement",
+      "phrase": "research measurement center",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "demand",
+      "to": "calculator",
+      "phrase": "farm scenario model",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "econ_intel",
+      "to": "econ_threshold",
+      "phrase": "inventory threshold arithmetic",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "econ_intel",
+      "to": "econ_markets",
+      "phrase": "historical food-sales comparison",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "econ_intel",
+      "to": "econ_production",
+      "phrase": "annual production and value records",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "econ_intel",
+      "to": "econ_budget",
+      "phrase": "Missouri enterprise budget",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "econ_intel",
+      "to": "scenarios",
+      "phrase": "scenario comparison",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "econ_intel",
+      "to": "sensitivity",
+      "phrase": "sensitivity tool",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "econ_intel",
+      "to": "batch",
+      "phrase": "batch worksheet",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "econ_intel",
+      "to": "econ_fiscal",
+      "phrase": "fiscal appraisal",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "econ_intel",
+      "to": "econ_measurement",
+      "phrase": "research instruments",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "econ_intel",
+      "to": "review_group_economics",
+      "phrase": "independent economic review workstream",
       "kind": "optional_contextual_link",
       "implementation": "authored_pending_browser_acceptance"
     }
