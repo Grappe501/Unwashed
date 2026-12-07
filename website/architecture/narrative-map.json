@@ -127,7 +127,7 @@
       "title": "Eligibility and sales channels",
       "question": "Who could sell, to whom, and where?",
       "kind": "narrative",
-      "editorialStatus": "written_owner_review_pending",
+      "editorialStatus": "owner_advanced_to_next_pass",
       "readabilityTarget": "Grades 11–12 editorial target"
     },
     {
@@ -137,7 +137,7 @@
       "title": "Proposed safeguards",
       "question": "What would the handling and disclosure conditions require?",
       "kind": "narrative",
-      "editorialStatus": "written_owner_review_pending",
+      "editorialStatus": "owner_advanced_to_next_pass",
       "readabilityTarget": "Grades 11–12 editorial target"
     },
     {
@@ -147,7 +147,7 @@
       "title": "Implementation and oversight",
       "question": "What would have to happen before implementation?",
       "kind": "narrative",
-      "editorialStatus": "written_owner_review_pending",
+      "editorialStatus": "owner_advanced_to_next_pass",
       "readabilityTarget": "Grades 11–12 editorial target"
     },
     {
@@ -157,7 +157,7 @@
       "title": "Alternative policy approaches",
       "question": "How do the three distinct approaches differ?",
       "kind": "narrative",
-      "editorialStatus": "written_owner_review_pending",
+      "editorialStatus": "owner_advanced_to_next_pass",
       "readabilityTarget": "Grades 11–12 editorial target"
     },
     {
@@ -167,7 +167,7 @@
       "title": "Legislative status",
       "question": "Is the proposal filed or enacted?",
       "kind": "narrative",
-      "editorialStatus": "written_owner_review_pending",
+      "editorialStatus": "owner_advanced_to_next_pass",
       "readabilityTarget": "Grades 11–12 editorial target"
     },
     {
@@ -177,7 +177,8 @@
       "title": "Scientific studies",
       "question": "What evidence supports or qualifies each conclusion?",
       "kind": "narrative",
-      "editorialStatus": "review_required"
+      "editorialStatus": "written_owner_review_pending",
+      "readabilityTarget": "Grades 11–12 editorial target"
     },
     {
       "id": "claims",
@@ -222,7 +223,8 @@
       "title": "Natural cuticle",
       "question": "What does the shell barrier do and not do?",
       "kind": "narrative",
-      "editorialStatus": "review_required"
+      "editorialStatus": "written_owner_review_pending",
+      "readabilityTarget": "Grades 11–12 editorial target"
     },
     {
       "id": "storage",
@@ -231,7 +233,8 @@
       "title": "Refrigeration and storage",
       "question": "What differs between home and sales requirements?",
       "kind": "narrative",
-      "editorialStatus": "review_required"
+      "editorialStatus": "written_owner_review_pending",
+      "readabilityTarget": "Grades 11–12 editorial target"
     },
     {
       "id": "handling",
@@ -240,7 +243,8 @@
       "title": "Safe handling",
       "question": "What safeguards matter from collection through purchase?",
       "kind": "narrative",
-      "editorialStatus": "review_required"
+      "editorialStatus": "written_owner_review_pending",
+      "readabilityTarget": "Grades 11–12 editorial target"
     },
     {
       "id": "science",
@@ -249,7 +253,8 @@
       "title": "Scientific synthesis",
       "question": "How do microbiological, quality and storage outcomes differ?",
       "kind": "narrative",
-      "editorialStatus": "review_required"
+      "editorialStatus": "written_owner_review_pending",
+      "readabilityTarget": "Grades 11–12 editorial target"
     },
     {
       "id": "appraisal",
@@ -258,7 +263,8 @@
       "title": "Safeguard appraisal",
       "question": "Which controls address which risks and what remains uncertain?",
       "kind": "narrative",
-      "editorialStatus": "review_required"
+      "editorialStatus": "written_owner_review_pending",
+      "readabilityTarget": "Grades 11–12 editorial target"
     },
     {
       "id": "washing",
@@ -348,7 +354,7 @@
       "title": "Legal crosswalk",
       "question": "Which statutory and regulatory provisions interact with the draft?",
       "kind": "narrative",
-      "editorialStatus": "written_owner_review_pending",
+      "editorialStatus": "owner_advanced_to_next_pass",
       "readabilityTarget": "Grades 11–12 editorial target"
     },
     {
@@ -358,7 +364,7 @@
       "title": "Legislative history",
       "question": "How did the existing framework evolve?",
       "kind": "narrative",
-      "editorialStatus": "written_owner_review_pending",
+      "editorialStatus": "owner_advanced_to_next_pass",
       "readabilityTarget": "Grades 11–12 editorial target"
     },
     {
@@ -4014,6 +4020,78 @@
       "question": "What exactly was searched, and what remains outside the search?",
       "kind": "source_record",
       "editorialStatus": "review_required"
+    },
+    {
+      "id": "appraisal_flock",
+      "level": 500,
+      "route": "/safety/appraisal/flock/",
+      "title": "Flock environment and internal contamination",
+      "question": "Determine whether proportionate flock-health, sanitation, pest-control and outbreak-response safeguards are needed. Do not import Part 118 duties wholesale without scope review.",
+      "kind": "narrative",
+      "editorialStatus": "review_required"
+    },
+    {
+      "id": "appraisal_collection",
+      "level": 500,
+      "route": "/safety/appraisal/collection/",
+      "title": "Collection and screening",
+      "question": "Define acceptance and rejection criteria, method validation and disposition of rejected eggs. No unvalidated cleaning instructions.",
+      "kind": "narrative",
+      "editorialStatus": "review_required"
+    },
+    {
+      "id": "appraisal_washing",
+      "level": 500,
+      "route": "/safety/appraisal/washing/",
+      "title": "Washing and cuticle tradeoffs",
+      "question": "Compare actual handling systems, including surface and internal viable pathogen endpoints. No universal safety superiority, no approved dry-cleaning protocol.",
+      "kind": "narrative",
+      "editorialStatus": "review_required"
+    },
+    {
+      "id": "appraisal_packaging",
+      "level": 500,
+      "route": "/safety/appraisal/packaging/",
+      "title": "Packaging and cross-contamination",
+      "question": "Determine whether reused cartons require exclusion or validated sanitation, and ensure batch and label legibility.",
+      "kind": "narrative",
+      "editorialStatus": "review_required"
+    },
+    {
+      "id": "appraisal_temperature",
+      "level": 500,
+      "route": "/safety/appraisal/temperature/",
+      "title": "Cold chain and cooling",
+      "question": "Define monitoring, excursions, cooling before packing, thermometer accuracy and corrective action with regulators; no unsupported time-temperature limits.",
+      "kind": "narrative",
+      "editorialStatus": "review_required"
+    },
+    {
+      "id": "appraisal_consumer",
+      "level": 500,
+      "route": "/safety/appraisal/consumer/",
+      "title": "Household disclosure and use",
+      "question": "Test legibility and comprehension, especially for vulnerable consumers; preserve federal label requirements. No recommendation to consume raw unpasteurized eggs.",
+      "kind": "narrative",
+      "editorialStatus": "review_required"
+    },
+    {
+      "id": "appraisal_traceability",
+      "level": 500,
+      "route": "/safety/appraisal/traceability/",
+      "title": "Batch identity and recall readiness",
+      "question": "Test a hypothetical offline batch trace without personal information. Determine batch specificity, notification, retention and stop-sale authority; no real recall exercise performed.",
+      "kind": "narrative",
+      "editorialStatus": "review_required"
+    },
+    {
+      "id": "appraisal_verification",
+      "level": 500,
+      "route": "/safety/appraisal/verification/",
+      "title": "Independent validation and residual risk",
+      "question": "Qualified specialist review of the complete handling pathway, counterevidence, sampling design and residual risk; establish acceptance criteria before any lawful implementation.",
+      "kind": "narrative",
+      "editorialStatus": "review_required"
     }
   ],
   "edges": [
@@ -4213,150 +4291,6 @@
       "from": "p_effective_date_compare",
       "to": "p_effective_date_text",
       "phrase": "actual statutory language",
-      "kind": "optional_contextual_link"
-    },
-    {
-      "from": "studies",
-      "to": "study_sci-001",
-      "phrase": "Properties, Genetics and Innate Immune Function of the Cuticle in Egg-Laying Species",
-      "kind": "optional_contextual_link"
-    },
-    {
-      "from": "studies",
-      "to": "study_sci-002",
-      "phrase": "Effects of egg washing and storage temperature on the quality of eggshell cuticle and eggs",
-      "kind": "optional_contextual_link"
-    },
-    {
-      "from": "studies",
-      "to": "study_sci-003",
-      "phrase": "Impact of egg handling and conditions during extended storage on egg quality",
-      "kind": "optional_contextual_link"
-    },
-    {
-      "from": "studies",
-      "to": "study_sci-004",
-      "phrase": "The impact of egg handling and storage temperature on shell eggs stored for 27 weeks: Egg quality",
-      "kind": "optional_contextual_link"
-    },
-    {
-      "from": "studies",
-      "to": "study_sci-005",
-      "phrase": "Impact of egg handling and storage temperature on the growth of spoilage organisms in shell eggs stored for 27 weeks",
-      "kind": "optional_contextual_link"
-    },
-    {
-      "from": "studies",
-      "to": "study_sci-006",
-      "phrase": "Effect of egg washing on the cuticle quality of brown and white table eggs",
-      "kind": "optional_contextual_link"
-    },
-    {
-      "from": "studies",
-      "to": "study_sci-007",
-      "phrase": "Effect of Egg Washing and Hen Age on Cuticle Quality and Bacterial Adherence in Table Eggs",
-      "kind": "optional_contextual_link"
-    },
-    {
-      "from": "studies",
-      "to": "study_sci-008",
-      "phrase": "Effect of egg washing and correlation between eggshell characteristics and egg penetration by various Salmonella Typhimurium strains",
-      "kind": "optional_contextual_link"
-    },
-    {
-      "from": "studies",
-      "to": "study_sci-009",
-      "phrase": "An assessment of the microbiological risks involved with egg washing under commercial conditions",
-      "kind": "optional_contextual_link"
-    },
-    {
-      "from": "studies",
-      "to": "study_sci-010",
-      "phrase": "Impact of commercial processing on the microbiology of shell eggs",
-      "kind": "optional_contextual_link"
-    },
-    {
-      "from": "studies",
-      "to": "study_sci-011",
-      "phrase": "Scientific Opinion on the public health risks of table eggs due to deterioration and development of pathogens",
-      "kind": "optional_contextual_link"
-    },
-    {
-      "from": "studies",
-      "to": "study_sci-012",
-      "phrase": "What You Need to Know About Egg Safety",
-      "kind": "optional_contextual_link"
-    },
-    {
-      "from": "studies",
-      "to": "study_sci-013",
-      "phrase": "Backyard Poultry",
-      "kind": "optional_contextual_link"
-    },
-    {
-      "from": "studies",
-      "to": "study_sci-014",
-      "phrase": "Commission Delegated Regulation (EU) 2023/2465",
-      "kind": "optional_contextual_link"
-    },
-    {
-      "from": "studies",
-      "to": "study_sci-015",
-      "phrase": "Effects of genotype and age on eggshell cuticle coverage and color profile in modern laying hen strains",
-      "kind": "optional_contextual_link"
-    },
-    {
-      "from": "studies",
-      "to": "study_sci-016",
-      "phrase": "Evaluation of Washing with Sodium Hypochlorite, Ultraviolet Irradiation, and Storage Temperature on Shell Egg Quality During Storage",
-      "kind": "optional_contextual_link"
-    },
-    {
-      "from": "studies",
-      "to": "study_sci-017",
-      "phrase": "Effects of egg shell quality and washing on Salmonella Infantis penetration",
-      "kind": "optional_contextual_link"
-    },
-    {
-      "from": "studies",
-      "to": "study_sci-018",
-      "phrase": "Salmonella outbreak linked to shell eggs — July 2026",
-      "kind": "optional_contextual_link"
-    },
-    {
-      "from": "studies",
-      "to": "study_sci-019",
-      "phrase": "Eggshell factors influencing eggshell penetration and whole egg contamination by different bacteria, including Salmonella enteritidis",
-      "kind": "optional_contextual_link"
-    },
-    {
-      "from": "studies",
-      "to": "study_sci-020",
-      "phrase": "Cuticle deposition improves the biosecurity of eggs through the laying cycle and can be measured on hatching eggs without compromising embryonic development",
-      "kind": "optional_contextual_link"
-    },
-    {
-      "from": "studies",
-      "to": "study_sci-021",
-      "phrase": "Effect of egg washing and correlation between cuticle and egg penetration by various Salmonella strains",
-      "kind": "optional_contextual_link"
-    },
-    {
-      "from": "studies",
-      "to": "study_sci-022",
-      "phrase": "Identification of Enterobacteriaceae from washed and unwashed commercial shell eggs",
-      "kind": "optional_contextual_link"
-    },
-    {
-      "from": "studies",
-      "to": "study_sci-023",
-      "phrase": "Enterobacteriaceae and related organisms isolated from shell eggs collected during commercial processing",
-      "kind": "optional_contextual_link"
-    },
-    {
-      "from": "studies",
-      "to": "study_sci-024",
-      "phrase": "A Comprehensive Study of Chicken Eggs Quality in Short- and Long-Term Storage Under Different Temperatures",
       "kind": "optional_contextual_link"
     },
     {
@@ -4738,12 +4672,6 @@
       "kind": "optional_contextual_link"
     },
     {
-      "from": "science",
-      "to": "science_anatomy",
-      "phrase": "Eggshell anatomy",
-      "kind": "optional_contextual_link"
-    },
-    {
       "from": "science_anatomy",
       "to": "study_sci-001",
       "phrase": "Properties, Genetics and Innate Immune Function of the Cuticle in Egg-Laying Species",
@@ -4771,12 +4699,6 @@
       "from": "science_anatomy",
       "to": "study_sci-020",
       "phrase": "Cuticle deposition improves the biosecurity of eggs through the laying cycle and can be measured on hatching eggs without compromising embryonic development",
-      "kind": "optional_contextual_link"
-    },
-    {
-      "from": "science",
-      "to": "science_methods",
-      "phrase": "Washing and measurement",
       "kind": "optional_contextual_link"
     },
     {
@@ -4846,12 +4768,6 @@
       "kind": "optional_contextual_link"
     },
     {
-      "from": "science",
-      "to": "science_storage",
-      "phrase": "Storage experiments",
-      "kind": "optional_contextual_link"
-    },
-    {
       "from": "science_storage",
       "to": "study_sci-002",
       "phrase": "Effects of egg washing and storage temperature on the quality of eggshell cuticle and eggs",
@@ -4891,12 +4807,6 @@
       "from": "science_storage",
       "to": "study_sci-024",
       "phrase": "A Comprehensive Study of Chicken Eggs Quality in Short- and Long-Term Storage Under Different Temperatures",
-      "kind": "optional_contextual_link"
-    },
-    {
-      "from": "science",
-      "to": "science_risk",
-      "phrase": "Microbiological risk",
       "kind": "optional_contextual_link"
     },
     {
@@ -4963,12 +4873,6 @@
       "from": "science_risk",
       "to": "study_sci-023",
       "phrase": "Enterobacteriaceae and related organisms isolated from shell eggs collected during commercial processing",
-      "kind": "optional_contextual_link"
-    },
-    {
-      "from": "science",
-      "to": "science_international",
-      "phrase": "International regulatory context",
       "kind": "optional_contextual_link"
     },
     {
@@ -7840,6 +7744,398 @@
       "from": "status",
       "to": "status_method",
       "phrase": "filing-method record",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "bloom",
+      "to": "study_sci-001",
+      "phrase": "review of cuticle structure and function",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "bloom",
+      "to": "study_sci-015",
+      "phrase": "study of hen genetics and age",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "bloom",
+      "to": "study_sci-002",
+      "phrase": "washing and storage experiment",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "bloom",
+      "to": "study_sci-006",
+      "phrase": "study of washed brown and white eggs",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "bloom",
+      "to": "study_sci-007",
+      "phrase": "bacterial adherence study",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "bloom",
+      "to": "science_methods",
+      "phrase": "washing and measurement research",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "bloom",
+      "to": "p_safety",
+      "phrase": "proposed cleanliness and inspection requirements",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "bloom",
+      "to": "claim_cl-01",
+      "phrase": "natural barrier claim assessment",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "bloom",
+      "to": "claim_cl-06",
+      "phrase": "comparative safety claim assessment",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "storage",
+      "to": "study_sci-012",
+      "phrase": "FDA consumer safety guidance",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "storage",
+      "to": "study_sci-003",
+      "phrase": "15-week handling experiment",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "storage",
+      "to": "study_sci-004",
+      "phrase": "27-week quality experiment",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "storage",
+      "to": "study_sci-005",
+      "phrase": "spoilage-organism study",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "storage",
+      "to": "study_sci-011",
+      "phrase": "European modeled risk assessment",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "storage",
+      "to": "p_refrigeration",
+      "phrase": "draft refrigeration provision",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "storage",
+      "to": "claim_cl-04",
+      "phrase": "quality and storage claim assessment",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "storage",
+      "to": "appraisal_temperature",
+      "phrase": "cold-chain safeguard appraisal",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "handling",
+      "to": "study_sci-012",
+      "phrase": "FDA consumer safety record",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "handling",
+      "to": "study_sci-013",
+      "phrase": "CDC backyard poultry guidance",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "handling",
+      "to": "p_safety",
+      "phrase": "proposed inspection requirements",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "handling",
+      "to": "study_sci-009",
+      "phrase": "commercial processing research",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "handling",
+      "to": "p_packaging",
+      "phrase": "proposed packaging requirements",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "handling",
+      "to": "appraisal_packaging",
+      "phrase": "packaging safeguard review",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "handling",
+      "to": "p_records",
+      "phrase": "traceability provision",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "handling",
+      "to": "appraisal",
+      "phrase": "safeguard appraisal",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "science",
+      "to": "science_anatomy",
+      "phrase": "eggshell anatomy research",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "science",
+      "to": "science_risk",
+      "phrase": "microbiological risk research",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "science",
+      "to": "science_methods",
+      "phrase": "washing and measurement topic",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "science",
+      "to": "study_sci-008",
+      "phrase": "Salmonella penetration study",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "science",
+      "to": "science_storage",
+      "phrase": "storage experiment topic",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "science",
+      "to": "study_sci-012",
+      "phrase": "FDA consumer guidance",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "science",
+      "to": "science_international",
+      "phrase": "international regulatory topic",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "science",
+      "to": "studies",
+      "phrase": "scientific evidence library",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "science",
+      "to": "claims",
+      "phrase": "claim assessments",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "science",
+      "to": "claim_cl-06",
+      "phrase": "comparative illness-risk claim",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "studies",
+      "to": "science",
+      "phrase": "scientific synthesis",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "studies",
+      "to": "study_sci-001",
+      "phrase": "natural barrier review",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "studies",
+      "to": "study_sci-004",
+      "phrase": "controlled storage experiment",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "studies",
+      "to": "study_sci-009",
+      "phrase": "commercial washing challenge study",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "studies",
+      "to": "study_sci-007",
+      "phrase": "cuticle and bacterial adherence experiment",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "studies",
+      "to": "study_sci-010",
+      "phrase": "commercial processing record",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "studies",
+      "to": "study_sci-012",
+      "phrase": "FDA consumer safety guidance",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "studies",
+      "to": "study_sci-018",
+      "phrase": "2026 shell-egg outbreak record",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "studies",
+      "to": "claims",
+      "phrase": "claim assessments",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "studies",
+      "to": "review",
+      "phrase": "independent review center",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "appraisal",
+      "to": "appraisal_flock",
+      "phrase": "flock environment review",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "appraisal",
+      "to": "appraisal_collection",
+      "phrase": "collection and screening review",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "appraisal",
+      "to": "appraisal_washing",
+      "phrase": "washing tradeoffs review",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "appraisal",
+      "to": "appraisal_packaging",
+      "phrase": "packaging review",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "appraisal",
+      "to": "appraisal_temperature",
+      "phrase": "cold-chain review",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "appraisal",
+      "to": "appraisal_consumer",
+      "phrase": "household disclosure review",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "appraisal",
+      "to": "appraisal_traceability",
+      "phrase": "batch identity review",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "appraisal",
+      "to": "study_sci-018",
+      "phrase": "2026 outbreak evidence",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "appraisal",
+      "to": "appraisal_verification",
+      "phrase": "verification and residual-risk review",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "appraisal",
+      "to": "review",
+      "phrase": "independent review center",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "appraisal",
+      "to": "draft",
+      "phrase": "complete working draft",
       "kind": "optional_contextual_link",
       "implementation": "authored_pending_browser_acceptance"
     }
