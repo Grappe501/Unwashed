@@ -194,3 +194,7 @@ The [machine-readable graph](./narrative-map.json) contains 440 individually nam
 4. Verify contextual links, reading depth, mobile readability, source fidelity, all legal-status disclosures, and existing publication hashes. Do not merge until release acceptance.
 
 The current graph explicitly names the principal narrative and record nodes; additional generated research, review, atlas and utility routes must be reconciled against the final route manifest before declaring full coverage. No existing research, legislation, or accepted PDF publication is rewritten by this architecture document.
+
+## UE-077 — Narrative acceptance and next elevation
+
+The six UE-076 subject modules contain all 33 planned 5,000-ft articles. The 42-article rendered reconciliation inventory checks exact contextual link phrases, destination routes and graph edges. The complete route comparison records graph mismatches and unmapped generated routes separately from the writing inventory. The [500-foot implementation plan](./500FT_IMPLEMENTATION_PLAN.md) and [machine-readable work queue](./500FT_WORK_QUEUE.json) allocate all 162 mapped detailed-analysis subjects once across 15 passes. Human readability, visual and independent specialist acceptance remain separate gates. No 500-ft expansion or production merge is authorized by this audit alone.
