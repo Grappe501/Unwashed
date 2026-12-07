@@ -170,6 +170,23 @@ try{
  await page.goto(origin+'/economics/calculator/');
  await page.waitForFunction(()=>document.querySelectorAll('#results strong').length===6);
  report.checks.push({name:'Same-origin content security policy preserves calculator',pass:true});
+ await page.setViewportSize({width:390,height:844});
+ await page.goto(origin+'/');
+ await page.keyboard.press('Tab');
+ await page.keyboard.press('Tab');
+ await page.keyboard.press('Tab');
+ const menu=page.locator('.mobile-navigation summary');
+ report.checks.push({name:'Mobile menu reachable in natural keyboard tab order',pass:await menu.evaluate(e=>e===document.activeElement)});
+ await page.keyboard.press('Enter');
+ report.checks.push({name:'Mobile menu opens by keyboard',pass:await page.locator('.mobile-navigation[open]').count()===1});
+ await page.keyboard.press('Tab');
+ report.checks.push({name:'Keyboard enters expanded mobile navigation',pass:await page.locator('.mobile-navigation nav').evaluate(e=>e.contains(document.activeElement))});
+ await page.goto(origin+'/research/states/map/');
+ await page.locator('.map-key summary').focus();
+ await page.keyboard.press('Space');
+ report.checks.push({name:'Map interpretation accessible by keyboard',pass:await page.locator('.map-key[open]').count()===1});
+ await page.goto(origin+'/legislators/legal/rule/');
+ report.checks.push({name:'Official alternate rule PDF available',pass:await page.locator('main a[href*="2CARpt157.pdf"]').count()===1});
  await page.close();
 }catch(e){report.critical.push({reason:'Browser or interaction test: '+e.message});}
 finally{
