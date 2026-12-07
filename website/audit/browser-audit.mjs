@@ -40,12 +40,13 @@ try{
     await page.addScriptTag({path:require.resolve('axe-core/axe.min.js')});
     const violations=await page.evaluate(async()=>{const r=await window.axe.run(document,{runOnly:{type:'tag',values:['wcag2a','wcag2aa','wcag21aa']}});return r.violations.map(v=>({id:v.id,impact:v.impact,nodes:v.nodes.length,description:v.description}));});
     const timing=await page.evaluate(()=>{const t=performance.getEntriesByType('navigation')[0];return {domContentLoadedMs:Math.round(t?.domContentLoadedEventEnd||0),transferBytes:t?.transferSize||0};});
-    const record={route,viewport,timing,...geometry,horizontalOverflow:Math.max(0,geometry.documentWidth-viewport.width),verticalOverflow:Math.max(0,geometry.documentHeight-viewport.height),violations,errors};
+    const layout=await page.evaluate(()=>({main:[...document.querySelectorAll('main')].map(e=>({height:Math.round(e.getBoundingClientRect().height),display:getComputedStyle(e).display,flex:getComputedStyle(e).flex})),children:[...document.querySelectorAll('main > *')].map(e=>({tag:e.tagName,cls:e.className,top:Math.round(e.getBoundingClientRect().top),height:Math.round(e.getBoundingClientRect().height),display:getComputedStyle(e).display,gridRows:getComputedStyle(e).gridTemplateRows})),largest:[...document.querySelectorAll('main *')].map(e=>({tag:e.tagName,cls:typeof e.className==='string'?e.className:'svg',height:Math.round(e.getBoundingClientRect().height),bottom:Math.round(e.getBoundingClientRect().bottom)})).sort((a,b)=>b.height-a.height).slice(0,6)}));
+    const record={route,viewport,timing,layout,...geometry,horizontalOverflow:Math.max(0,geometry.documentWidth-viewport.width),verticalOverflow:Math.max(0,geometry.documentHeight-viewport.height),violations,errors};
     report.pages.push(record);
     if(!geometry.heading||errors.length||record.horizontalOverflow>2||violations.some(v=>v.impact==='critical'||v.impact==='serious'))report.critical.push({route,viewport,reason:'Missing heading, runtime error, horizontal overflow or serious automated accessibility finding',errors,overflow:record.horizontalOverflow});
-    if(route==='/'&&record.verticalOverflow>12)report.critical.push({route,viewport,reason:'Homepage screen-fit regression',overflow:record.verticalOverflow});
+    if((route==='/'||(['/research/','/safety/science/','/arkansas/'].includes(route)&&viewport.width>=1000))&&record.verticalOverflow>12)report.critical.push({route,viewport,reason:'Priority dashboard screen-fit regression',overflow:record.verticalOverflow});
     if(record.verticalOverflow>12||violations.length||geometry.images.some(i=>i.status!=='loaded'))report.observations.push({route,viewport,verticalOverflow:record.verticalOverflow,violations,images:geometry.images.filter(i=>i.status!=='loaded')});
-    if(['/','/bill/','/bill/topics/standards/','/legislators/','/legislators/papers/legal/','/citizens/','/citizens/support/','/economics/calculator/','/search/'].includes(route))await page.screenshot({path:path.join(out,viewport.width+'x'+viewport.height+'-'+(route==='/'?'home':route.replaceAll('/','-').replace(/^-|-$/g,''))+'.png'),timeout:10000});
+    if(record.verticalOverflow>12||['/research/','/safety/science/','/arkansas/','/research/states/map/','/citizens/media/','/economics/intelligence/scenarios/','/economics/intelligence/sensitivity/','/','/bill/','/bill/topics/standards/','/legislators/','/legislators/papers/legal/','/citizens/','/citizens/support/','/economics/calculator/','/search/'].includes(route))await page.screenshot({path:path.join(out,viewport.width+'x'+viewport.height+'-'+(route==='/'?'home':route.replaceAll('/','-').replace(/^-|-$/g,''))+'.png'),timeout:10000});
    }catch(e){report.critical.push({route,viewport,reason:e.message});}
    finally{page.off('pageerror',onError);}
   }
@@ -159,6 +160,6 @@ finally{
  if(browser)await browser.close();
  await new Promise(resolve=>server.close(resolve));
  fs.writeFileSync(path.join(out,'report.json'),JSON.stringify(report,null,2)+'\n');
- console.log(JSON.stringify({pages:report.pages.length,checks:report.checks,critical:report.critical,observations:report.observations.length},null,2));
+ console.log(JSON.stringify({pages:report.pages.length,checks:report.checks,critical:report.critical,observations:report.observations.length,layoutSummary:report.pages.filter(p=>p.verticalOverflow>12).map(p=>({route:p.route,viewport:p.viewport,overflow:p.verticalOverflow,largest:p.layout.largest.slice(0,2)}))},null,2));
  if(report.critical.length||report.checks.some(x=>!x.pass))process.exitCode=1;
 }
