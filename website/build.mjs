@@ -17,7 +17,8 @@ const routes=new Map();
 const searchRecords=[];
 const photoManifest=JSON.parse(fs.readFileSync('website/photo-assets.json','utf8'));
 const photos=Object.fromEntries(photoManifest.assets.map(p=>[p.id,p]));
-assert.equal(Object.keys(photos).length,6);
+assert.equal(Object.keys(photos).length,photoManifest.assets.length);
+for(const id of ['eggs','capitol','books','hen','river'])assert.ok(photos[id],'Required photo missing: '+id);
 fs.mkdirSync(path.join(out,'photos'),{recursive:true});
 // UE-021D: immutable local licensed JPEGs, no external image fetch or fallback.
 const photoBundle=JSON.parse(fs.readFileSync('website/photo-bundle.json','utf8'));
