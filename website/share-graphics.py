@@ -1,6 +1,6 @@
 """UE-066: original owner photography as feed-native social creative.
 
-No generated people, stock photos, or unverified safety/economic claims.
+No human faces, stock photos, or unverified safety/economic claims.
 Every piece has square and wide variants. Text is kept outside the main
 photographic focal point where feasible. All original image rights retained.
 """
