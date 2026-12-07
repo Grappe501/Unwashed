@@ -251,18 +251,18 @@ export const hubStories={
  "/legislators/":[
   [
     "The policy question",
-    "The preferred working draft proposes a separate own-flock, direct-household sales provision in the Arkansas Egg Marketing Act of 1969. It retains the existing retailer-purchase text rather than replacing the washing condition in that pathway. The policy question is whether this distinct route can provide a clear choice for qualifying producers and customers while retaining appropriate safeguards.",
+    "The preferred working draft would add a separate sales route to the Arkansas Egg Marketing Act of 1969. Farmers would sell eggs from their own flocks directly to households. It retains the existing retailer-purchase text rather than replacing the washing condition in that pathway. The policy question is whether this distinct route can provide a clear choice for qualifying producers and customers while retaining appropriate safeguards.",
     "The [complete working draft](/bill/full-text/) provides the exact proposed language, alternatives and unresolved drafting decisions. This is a discussion draft, not filed legislation. No bill number or sponsor has been confirmed. The document visuals are unofficial presentations of the working text."
   ],
   [
     "How the legal framework fits together",
     "The [statutory and regulatory crosswalk](/legislators/legal/) identifies the provisions that need to be read alongside the proposed amendment. The existing washing condition is part of a retailer-purchase provision, and the official state egg-marketing rule contains related requirements. The project does not establish that current law prohibits every direct sale or that a producer has a blanket exemption from other applicable laws.",
-    "The preferred draft addresses truthful washing and grading labels, cleanliness, packaging, refrigeration, records, limits on covered transactions and implementation. Counsel must determine how the proposed language fits with existing grading, permit, invoice, packaging and enforcement provisions, as well as applicable federal requirements. The [legislative history](/bill/history/) documents relevant past acts and votes; a historical vote should not be read as a position on this proposal."
+    "The preferred draft addresses truthful washing and grading labels, cleanliness, packaging, refrigeration, records, limits on covered transactions and implementation. Legal counsel must check how the draft fits with current rules for grades, permits, invoices, cartons and enforcement. Federal requirements also need review. The [legislative history](/bill/history/) documents relevant past acts and votes; a historical vote should not be read as a position on this proposal."
   ],
   [
     "Compare approaches before selecting language",
     "The [alternative policy approaches](/bill/options/) differ in scope and drafting maturity. Option B adds a direct-household route. Option A amends the existing retailer-purchase provision and could reach a broader distribution setting. Option C considers a retail extension and lacks completed legislative language. They are not cumulative amendments.",
-    "Each approach has different legal, operational and safety questions. A narrow route may limit the transactions affected, but that does not establish that its safeguards are sufficient. A broader approach may require additional reconciliation of retail obligations. These matters should be evaluated on the actual language and evidence, rather than the label attached to an option."
+    "Each approach has different legal, operational and safety questions. A narrow route may limit the transactions affected, but that does not establish that its safeguards are sufficient. A broader approach may require additional reconciliation of retail obligations. Review each option using its actual wording and evidence, not its label."
   ],
   [
     "Examine the evidence and the costs together",
