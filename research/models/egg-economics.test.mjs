@@ -1,0 +1,10 @@
+import assert from "node:assert/strict";
+import {calculate} from "./egg-economics.mjs";
+const close=(a,b)=>assert.ok(Math.abs(a-b)<1e-8);
+const b=calculate();close(b.soldDozens,1558.3333333333333);close(b.shiftedDozens,779.1666666666666);close(b.laborHours,12.98611111111111);close(b.netCash,38.95833333333333);close(b.combinedValue,233.75);
+assert.equal(calculate({unwashedShare:0}).combinedValue,0);
+assert.equal(calculate({hens:0,annualTransitionCost:50}).netCash,-50);
+assert.ok(calculate({netMinutesSavedPerDozen:-2}).laborHours<0);
+assert.ok(calculate({priceDifferencePerDozen:-1}).netCash<0);
+for(const x of [{hens:700},{hens:1.5},{soldShare:2},{eggsPerHen:NaN},{annualTransitionCost:-1}])assert.throws(()=>calculate(x),RangeError);
+console.log("UE-006 incremental model checks passed");
