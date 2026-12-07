@@ -37,8 +37,8 @@
       "title": "Arkansas eggs: the big picture",
       "question": "What is the proposal, why might it matter, and what remains unchanged?",
       "kind": "narrative",
-      "editorialStatus": "written_owner_review_pending",
-      "readabilityTarget": "Grade 8; human acceptance pending"
+      "editorialStatus": "owner_approved_prose",
+      "readabilityTarget": "Grade 8 editorial target; technical acceptance separate"
     },
     {
       "id": "overview",
@@ -47,8 +47,8 @@
       "title": "The issue in context",
       "question": "How do local farms, household choices, law and safety connect?",
       "kind": "narrative",
-      "editorialStatus": "written_owner_review_pending",
-      "readabilityTarget": "Grade 8; human acceptance pending"
+      "editorialStatus": "owner_approved_prose",
+      "readabilityTarget": "Grade 8 editorial target; technical acceptance separate"
     },
     {
       "id": "bill",
@@ -57,7 +57,8 @@
       "title": "The proposed law",
       "question": "What would the draft do in daily life?",
       "kind": "narrative",
-      "editorialStatus": "review_required"
+      "editorialStatus": "written_owner_review_pending",
+      "readabilityTarget": "Grades 9–10 editorial target; human acceptance pending"
     },
     {
       "id": "research",
@@ -66,7 +67,8 @@
       "title": "Evidence and research",
       "question": "What do the studies and source records establish?",
       "kind": "narrative",
-      "editorialStatus": "review_required"
+      "editorialStatus": "written_owner_review_pending",
+      "readabilityTarget": "Grades 9–10 editorial target; human acceptance pending"
     },
     {
       "id": "safety",
@@ -75,7 +77,8 @@
       "title": "Food safety",
       "question": "How are households protected?",
       "kind": "narrative",
-      "editorialStatus": "review_required"
+      "editorialStatus": "written_owner_review_pending",
+      "readabilityTarget": "Grades 9–10 editorial target; human acceptance pending"
     },
     {
       "id": "economics",
@@ -84,7 +87,8 @@
       "title": "Farm economics",
       "question": "What does it take to prepare eggs for sale?",
       "kind": "narrative",
-      "editorialStatus": "review_required"
+      "editorialStatus": "written_owner_review_pending",
+      "readabilityTarget": "Grades 9–10 editorial target; human acceptance pending"
     },
     {
       "id": "arkansas",
@@ -93,7 +97,8 @@
       "title": "Arkansas agriculture",
       "question": "What does local agricultural data tell us?",
       "kind": "narrative",
-      "editorialStatus": "review_required"
+      "editorialStatus": "written_owner_review_pending",
+      "readabilityTarget": "Grades 9–10 editorial target; human acceptance pending"
     },
     {
       "id": "legislators",
@@ -102,7 +107,8 @@
       "title": "Legislative research",
       "question": "What must policymakers examine?",
       "kind": "narrative",
-      "editorialStatus": "review_required"
+      "editorialStatus": "written_owner_review_pending",
+      "readabilityTarget": "Grades 9–10 editorial target; human acceptance pending"
     },
     {
       "id": "citizens",
@@ -111,7 +117,8 @@
       "title": "Citizen education",
       "question": "What would this mean to a household?",
       "kind": "narrative",
-      "editorialStatus": "review_required"
+      "editorialStatus": "written_owner_review_pending",
+      "readabilityTarget": "Grades 9–10 editorial target; human acceptance pending"
     },
     {
       "id": "access",
@@ -3995,204 +4002,6 @@
   ],
   "edges": [
     {
-      "from": "bill",
-      "to": "access",
-      "phrase": "eligibility and sales channels",
-      "kind": "optional_contextual_link"
-    },
-    {
-      "from": "bill",
-      "to": "standards",
-      "phrase": "proposed safeguards",
-      "kind": "optional_contextual_link"
-    },
-    {
-      "from": "bill",
-      "to": "implementation",
-      "phrase": "implementation and oversight",
-      "kind": "optional_contextual_link"
-    },
-    {
-      "from": "bill",
-      "to": "options",
-      "phrase": "alternative policy approaches",
-      "kind": "optional_contextual_link"
-    },
-    {
-      "from": "bill",
-      "to": "status",
-      "phrase": "legislative status",
-      "kind": "optional_contextual_link"
-    },
-    {
-      "from": "research",
-      "to": "studies",
-      "phrase": "scientific studies",
-      "kind": "optional_contextual_link"
-    },
-    {
-      "from": "research",
-      "to": "claims",
-      "phrase": "evidence claims",
-      "kind": "optional_contextual_link"
-    },
-    {
-      "from": "research",
-      "to": "states",
-      "phrase": "state comparisons",
-      "kind": "optional_contextual_link"
-    },
-    {
-      "from": "research",
-      "to": "legal_sources",
-      "phrase": "legal source library",
-      "kind": "optional_contextual_link"
-    },
-    {
-      "from": "research",
-      "to": "discovery",
-      "phrase": "research relationships",
-      "kind": "optional_contextual_link"
-    },
-    {
-      "from": "safety",
-      "to": "bloom",
-      "phrase": "natural cuticle",
-      "kind": "optional_contextual_link"
-    },
-    {
-      "from": "safety",
-      "to": "storage",
-      "phrase": "refrigeration and storage",
-      "kind": "optional_contextual_link"
-    },
-    {
-      "from": "safety",
-      "to": "handling",
-      "phrase": "safe handling",
-      "kind": "optional_contextual_link"
-    },
-    {
-      "from": "safety",
-      "to": "science",
-      "phrase": "scientific synthesis",
-      "kind": "optional_contextual_link"
-    },
-    {
-      "from": "safety",
-      "to": "appraisal",
-      "phrase": "safeguard appraisal",
-      "kind": "optional_contextual_link"
-    },
-    {
-      "from": "economics",
-      "to": "washing",
-      "phrase": "hand-washing labor",
-      "kind": "optional_contextual_link"
-    },
-    {
-      "from": "economics",
-      "to": "costs",
-      "phrase": "production costs",
-      "kind": "optional_contextual_link"
-    },
-    {
-      "from": "economics",
-      "to": "demand",
-      "phrase": "consumer demand",
-      "kind": "optional_contextual_link"
-    },
-    {
-      "from": "economics",
-      "to": "econ_intel",
-      "phrase": "economic research",
-      "kind": "optional_contextual_link"
-    },
-    {
-      "from": "arkansas",
-      "to": "flocks",
-      "phrase": "small-flock inventory",
-      "kind": "optional_contextual_link"
-    },
-    {
-      "from": "arkansas",
-      "to": "markets",
-      "phrase": "local markets",
-      "kind": "optional_contextual_link"
-    },
-    {
-      "from": "arkansas",
-      "to": "production",
-      "phrase": "egg production",
-      "kind": "optional_contextual_link"
-    },
-    {
-      "from": "arkansas",
-      "to": "atlas",
-      "phrase": "agricultural atlas",
-      "kind": "optional_contextual_link"
-    },
-    {
-      "from": "arkansas",
-      "to": "counties",
-      "phrase": "county agricultural data",
-      "kind": "optional_contextual_link"
-    },
-    {
-      "from": "legislators",
-      "to": "legal",
-      "phrase": "legal crosswalk",
-      "kind": "optional_contextual_link"
-    },
-    {
-      "from": "legislators",
-      "to": "history",
-      "phrase": "legislative history",
-      "kind": "optional_contextual_link"
-    },
-    {
-      "from": "legislators",
-      "to": "papers",
-      "phrase": "research papers",
-      "kind": "optional_contextual_link"
-    },
-    {
-      "from": "legislators",
-      "to": "packet",
-      "phrase": "research collection",
-      "kind": "optional_contextual_link"
-    },
-    {
-      "from": "legislators",
-      "to": "review",
-      "phrase": "independent review",
-      "kind": "optional_contextual_link"
-    },
-    {
-      "from": "citizens",
-      "to": "learn",
-      "phrase": "public learning",
-      "kind": "optional_contextual_link"
-    },
-    {
-      "from": "citizens",
-      "to": "facts",
-      "phrase": "qualified facts",
-      "kind": "optional_contextual_link"
-    },
-    {
-      "from": "citizens",
-      "to": "participation",
-      "phrase": "civic information",
-      "kind": "optional_contextual_link"
-    },
-    {
-      "from": "citizens",
-      "to": "media",
-      "phrase": "media evidence",
-      "kind": "optional_contextual_link"
-    },
-    {
       "from": "access",
       "to": "p_eligibility",
       "phrase": "Who qualifies?",
@@ -4454,12 +4263,6 @@
       "from": "p_effective_date_compare",
       "to": "p_effective_date_text",
       "phrase": "actual statutory language",
-      "kind": "optional_contextual_link"
-    },
-    {
-      "from": "bill",
-      "to": "draft",
-      "phrase": "complete working draft",
       "kind": "optional_contextual_link"
     },
     {
@@ -7109,12 +6912,6 @@
       "kind": "optional_contextual_link"
     },
     {
-      "from": "economics",
-      "to": "calculator",
-      "phrase": "Farm economics calculator",
-      "kind": "optional_contextual_link"
-    },
-    {
       "from": "econ_intel",
       "to": "scenarios",
       "phrase": "Scenario comparison",
@@ -7136,12 +6933,6 @@
       "from": "states",
       "to": "state_map",
       "phrase": "State map",
-      "kind": "optional_contextual_link"
-    },
-    {
-      "from": "citizens",
-      "to": "share",
-      "phrase": "Social sharing",
       "kind": "optional_contextual_link"
     },
     {
@@ -7247,21 +7038,9 @@
       "kind": "optional_contextual_link"
     },
     {
-      "from": "research",
-      "to": "papers",
-      "phrase": "complete working papers",
-      "kind": "optional_contextual_link"
-    },
-    {
       "from": "review",
       "to": "findings",
       "phrase": "counsel questions",
-      "kind": "optional_contextual_link"
-    },
-    {
-      "from": "citizens",
-      "to": "status",
-      "phrase": "actual legislative status",
       "kind": "optional_contextual_link"
     },
     {
@@ -7393,6 +7172,370 @@
       "from": "overview",
       "to": "draft",
       "phrase": "actual draft language",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "bill",
+      "to": "access",
+      "phrase": "eligibility and sales-channel explanation",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "bill",
+      "to": "p_eligibility",
+      "phrase": "producer eligibility provision",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "bill",
+      "to": "standards",
+      "phrase": "proposed food-safety safeguards",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "bill",
+      "to": "p_packaging",
+      "phrase": "packaging and disclosure provisions",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "bill",
+      "to": "economics",
+      "phrase": "farm economics research",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "bill",
+      "to": "safety",
+      "phrase": "food-safety evidence",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "bill",
+      "to": "implementation",
+      "phrase": "implementation and oversight provisions",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "bill",
+      "to": "options",
+      "phrase": "three alternative approaches",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "bill",
+      "to": "draft",
+      "phrase": "complete working draft",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "bill",
+      "to": "status",
+      "phrase": "legislative status record",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "research",
+      "to": "studies",
+      "phrase": "scientific studies",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "research",
+      "to": "claims",
+      "phrase": "claim assessments",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "research",
+      "to": "states",
+      "phrase": "state comparison research",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "research",
+      "to": "legal_sources",
+      "phrase": "legal source library",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "research",
+      "to": "legal",
+      "phrase": "legislative crosswalk",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "research",
+      "to": "discovery",
+      "phrase": "research relationship explorer",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "research",
+      "to": "papers",
+      "phrase": "working research papers",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "safety",
+      "to": "standards",
+      "phrase": "safeguard provisions",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "safety",
+      "to": "bloom",
+      "phrase": "natural cuticle research",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "safety",
+      "to": "science",
+      "phrase": "scientific evidence center",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "safety",
+      "to": "storage",
+      "phrase": "refrigeration and storage research",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "safety",
+      "to": "handling",
+      "phrase": "safe-handling explanation",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "safety",
+      "to": "appraisal",
+      "phrase": "safeguard appraisal",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "economics",
+      "to": "washing",
+      "phrase": "hand-washing labor example",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "economics",
+      "to": "costs",
+      "phrase": "production cost research",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "economics",
+      "to": "demand",
+      "phrase": "consumer demand research",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "economics",
+      "to": "arkansas",
+      "phrase": "Arkansas farm data",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "economics",
+      "to": "econ_intel",
+      "phrase": "economic research center",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "economics",
+      "to": "calculator",
+      "phrase": "farm economics calculator",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "arkansas",
+      "to": "flocks",
+      "phrase": "small-flock inventory research",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "arkansas",
+      "to": "atlas",
+      "phrase": "agricultural atlas",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "arkansas",
+      "to": "counties",
+      "phrase": "county inventory explorer",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "arkansas",
+      "to": "markets",
+      "phrase": "local food markets research",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "arkansas",
+      "to": "production",
+      "phrase": "statewide egg production analysis",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "arkansas",
+      "to": "economics",
+      "phrase": "farm economics research",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "legislators",
+      "to": "draft",
+      "phrase": "complete working draft",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "legislators",
+      "to": "legal",
+      "phrase": "statutory and regulatory crosswalk",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "legislators",
+      "to": "history",
+      "phrase": "legislative history",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "legislators",
+      "to": "options",
+      "phrase": "alternative policy approaches",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "legislators",
+      "to": "papers",
+      "phrase": "working research papers",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "legislators",
+      "to": "packet",
+      "phrase": "research collection",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "legislators",
+      "to": "review",
+      "phrase": "independent review center",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "legislators",
+      "to": "status",
+      "phrase": "legislative status record",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "citizens",
+      "to": "bill",
+      "phrase": "plain-language explanation of the bill",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "citizens",
+      "to": "safety",
+      "phrase": "food-safety research",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "citizens",
+      "to": "economics",
+      "phrase": "farm economics explanation",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "citizens",
+      "to": "learn",
+      "phrase": "citizen learning articles",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "citizens",
+      "to": "facts",
+      "phrase": "qualified fact sheet",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "citizens",
+      "to": "media",
+      "phrase": "media evidence library",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "citizens",
+      "to": "status",
+      "phrase": "legislative status record",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "citizens",
+      "to": "participation",
+      "phrase": "civic information resources",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "citizens",
+      "to": "draft",
+      "phrase": "complete working draft",
       "kind": "optional_contextual_link",
       "implementation": "authored_pending_browser_acceptance"
     }
