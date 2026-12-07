@@ -341,3 +341,46 @@ main.dashboard{margin:0 auto;min-height:0;align-self:center;display:block;flex:1
 .map-key{margin:7px 0}.map-key summary{cursor:pointer;font-weight:650;color:var(--green);padding:7px 0}.map-key summary:focus-visible{outline:2px solid var(--rust)}
 @media(min-width:1000px){.dashboard>.intel-chart+.cards{grid-template-columns:repeat(4,minmax(0,1fr))}}
 @media(max-width:360px) and (max-height:650px){.dashboard .scenario-grid article{padding:3px 5px}.dashboard .scenario-grid h2{font-size:14px}.dashboard .scenario-assumptions summary{font-size:10px;padding:1px 0}.dashboard .scenario-grid dt{font-size:10px}.dashboard .scenario-grid dd{font-size:12px}.dashboard .map-key{margin:3px 0}.dashboard .map-key summary{font-size:12px;padding:4px 0}.dashboard .advanced-model+ a.secondary{padding:5px 8px}.dashboard .advanced-model .calc-settings{margin:4px 0}}
+
+/* UE-023 editorial research environments. All primary navigation stays in the document flow. */
+.premium-dashboard{--panel-ink:#233b2c;--panel-paper:#fffaf0}
+.premium-heading{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,28%);gap:24px;align-items:stretch;border-bottom:1px solid var(--line);padding-bottom:12px}
+.premium-heading h1{font-size:clamp(32px,4vw,60px);line-height:1.02;margin:4px 0 10px;color:var(--panel-ink)}
+.premium-heading .lede{max-width:800px;font-size:16px;line-height:1.4;margin:0}
+.premium-heading img{display:block;width:100%;height:114px;object-fit:cover;border-radius:4px}
+.premium-dashboard .premium-metrics{max-width:none;grid-template-columns:repeat(auto-fit,minmax(0,1fr));gap:10px;margin:12px 0 16px}
+.premium-dashboard .premium-metrics a{background:var(--panel-paper);min-height:80px;padding:11px 16px;border-top:3px solid #778761}
+.premium-dashboard .premium-metrics strong{font-size:clamp(30px,3.3vw,48px);line-height:1}
+.premium-dashboard .premium-metrics span{font-size:13px}
+.premium-workspace{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.12fr);gap:16px;align-items:stretch}
+.premium-feature{min-width:0;background:linear-gradient(135deg,#e8ebd9,#f3ebd9);border:1px solid #b9bba2;border-radius:5px;padding:22px 25px;display:flex;flex-direction:column;align-items:start;gap:9px}
+.premium-feature h2{font-size:clamp(25px,2.7vw,38px);line-height:1.08;margin:0;color:var(--panel-ink);max-width:560px}
+.premium-feature p{font-size:14px;line-height:1.45;margin:0;color:#384638;max-width:530px}
+.premium-feature .primary{margin-top:auto}
+.premium-feature .intel-bar{width:100%;grid-template-columns:110px minmax(0,1fr) 60px;margin:4px 0;font-size:14px}
+.premium-feature .intel-track{height:18px}
+.premium-coverage{display:flex;flex-wrap:wrap;align-items:baseline;gap:9px;margin:5px 0}
+.premium-coverage strong{font:700 clamp(44px,5vw,72px)/1 Georgia,serif;color:var(--green)}
+.premium-coverage small{font-size:.48em;color:#536253}
+.premium-coverage span{font-size:14px;color:#384638}
+.premium-segment{width:100%;height:22px;border:1px solid #969e83;background:#d5d8c7;border-radius:3px;overflow:hidden}
+.premium-segment i{display:block;height:100%;background:#52734a}
+.premium-legend{width:100%;display:flex;justify-content:space-between;font-size:12px;font-weight:700;color:#384638}
+.premium-index{display:grid;grid-auto-rows:1fr;gap:7px;min-width:0}
+.premium-destination{display:grid;grid-template-columns:76px minmax(0,1fr) 24px;gap:12px;align-items:center;min-height:58px;border:1px solid var(--line);border-radius:4px;padding:7px 12px 7px 7px;background:var(--white);color:var(--ink);text-decoration:none}
+.premium-destination:hover{background:#eae7d8;border-color:#778761}
+.premium-destination img{width:76px;height:53px;border-radius:3px;object-fit:cover;display:block}
+.premium-number{font:700 26px Georgia,serif;color:var(--green);background:#e4e8d8;display:grid;place-items:center;min-height:48px;border-radius:3px}
+.premium-destination h2{font-size:22px;line-height:1.08;margin:0 0 3px}
+.premium-description{display:block;font-size:13px;color:var(--muted);line-height:1.3}
+.premium-arrow{font-size:20px;color:var(--green);text-align:center}
+.premium-science-layers{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:7px;width:100%;margin:5px 0}
+.premium-science-layers div{display:flex;flex-direction:column;gap:6px;background:#fffaf0;border:1px solid #b9bba2;border-radius:3px;padding:11px}
+.premium-science-layers b{font:700 25px Georgia,serif;color:var(--green)}
+.premium-science-layers span{font-size:12px;font-weight:650;line-height:1.25}
+.premium-paper-spines{display:flex;gap:6px;align-items:end;margin:6px 0;width:100%}
+.premium-paper-spines span{background:#fdf9ef;border:1px solid #b8ba9e;border-left:4px solid #52734a;border-radius:3px;flex:1;height:62px;display:grid;place-items:center;font:700 23px Georgia,serif;color:#254f38}
+@media(min-width:1000px) and (min-height:801px){.premium-workspace{min-height:365px}.premium-heading img{height:140px}.premium-feature{padding:28px}.premium-dashboard .premium-metrics a{min-height:94px}}
+@media(min-width:681px) and (max-height:800px){.premium-dashboard{padding-top:12px;padding-bottom:14px}.premium-heading{gap:15px;padding-bottom:8px}.premium-heading img{height:88px}.premium-heading h1{font-size:clamp(30px,3.7vw,49px);margin:3px 0 5px}.premium-heading .lede{font-size:14px}.premium-dashboard .premium-metrics{margin:8px 0 10px}.premium-dashboard .premium-metrics a{min-height:66px;padding:8px 12px}.premium-dashboard .premium-metrics strong{font-size:35px}.premium-workspace{gap:10px}.premium-feature{padding:15px 18px;gap:7px}.premium-feature h2{font-size:28px}.premium-feature p{font-size:13px}.premium-destination{min-height:52px;grid-template-columns:62px minmax(0,1fr) 20px;gap:9px;padding:5px 9px 5px 5px}.premium-destination img{width:62px;height:43px}.premium-destination h2{font-size:20px}.premium-description{font-size:12px}.premium-number{min-height:40px}.premium-index{gap:5px}.premium-paper-spines span{height:48px}}
+@media(max-width:680px){.premium-heading{grid-template-columns:minmax(0,1fr) 25%;gap:9px;padding-bottom:7px}.premium-heading h1{font-size:29px;margin:2px 0 5px}.premium-heading .lede{font-size:13px;line-height:1.3}.premium-heading img{height:100%;min-height:65px;max-height:115px}.premium-dashboard .premium-metrics{grid-template-columns:repeat(2,minmax(0,1fr));gap:5px;margin:8px 0}.premium-dashboard .premium-metrics a{min-height:0;padding:5px 8px;gap:2px}.premium-dashboard .premium-metrics strong{font-size:25px}.premium-dashboard .premium-metrics span{font-size:11px}.premium-workspace{grid-template-columns:1fr;gap:7px}.premium-feature{padding:10px 12px;gap:5px}.premium-feature h2{font-size:22px}.premium-feature p{font-size:12px;line-height:1.3}.premium-feature .primary{padding:7px 9px}.premium-coverage{margin:0;gap:6px}.premium-coverage strong{font-size:37px}.premium-coverage span{font-size:12px}.premium-segment{height:12px}.premium-legend{font-size:11px}.premium-feature .intel-bar{font-size:11px;grid-template-columns:80px minmax(0,1fr) 45px;gap:5px;margin:0}.premium-feature .intel-track{height:11px}.premium-index{grid-auto-rows:auto;gap:4px}.premium-destination{grid-template-columns:43px minmax(0,1fr) 16px;padding:4px 7px 4px 4px;min-height:44px;gap:7px}.premium-destination img{width:43px;height:35px}.premium-number{min-height:35px;font-size:19px}.premium-destination h2{font-size:17px;margin:0 0 2px}.premium-description{font-size:11px;line-height:1.2}.premium-arrow{font-size:16px}.premium-paper-spines{margin:2px 0}.premium-paper-spines span{height:30px;font-size:17px}.premium-science-layers{margin:2px 0;gap:4px}.premium-science-layers div{padding:5px;gap:2px}.premium-science-layers b{font-size:17px}.premium-science-layers span{font-size:10px}}
+@media(max-width:360px) and (max-height:650px){.premium-heading{grid-template-columns:1fr}.premium-heading img{display:none}.premium-heading h1{font-size:25px}.premium-heading .lede{font-size:12px}.premium-dashboard .premium-metrics{grid-template-columns:repeat(2,minmax(0,1fr));gap:4px;margin:5px 0}.premium-dashboard .premium-metrics strong{font-size:21px}.premium-dashboard .premium-metrics span{font-size:10px}.premium-dashboard .premium-metrics a{padding:4px 6px}.premium-feature{display:none}/* Every featured destination is duplicated in the visible metrics or index; limitations remain in heading. */.premium-index{gap:4px}.premium-destination{min-height:44px}.premium-destination h2{font-size:16px}.premium-description{font-size:10px}.premium-dashboard .breadcrumbs{margin:2px 0}}
