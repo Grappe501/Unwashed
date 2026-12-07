@@ -1,0 +1,334 @@
+{
+  "asOf": "2026-12-06",
+  "papers": [
+    {
+      "id": "legal",
+      "title": "Statutory design and regulatory compatibility",
+      "subtitle": "Legislative research paper 01",
+      "sections": [
+        [
+          "Executive finding",
+          "The working draft adds a direct-household pathway to §20-58-203 rather than removing the existing washed retail pathway. The primary legal issue is that the current statute and implementing rule require washing. A rule change alone cannot resolve the statutory requirement."
+        ],
+        [
+          "Scope and competing approaches",
+          "Option A modifies the existing exemption and may reach retail resale. Option B explicitly addresses the producer’s own flock and direct household channels. Option C would separately address retailer sales. Each option changes a different legal perimeter; the draft does not assume licensing or grading exemptions are interchangeable."
+        ],
+        [
+          "Crosswalk",
+          "Review §§202, 203, 206–212 and 214–216, including definitions, grading, descriptive terms, permits, invoices, packaging, inspections, fees and audits. Section 207’s narrow replacement-egg cleanliness language is useful context, not authorization for unwashed sales. The corresponding Part 157 rule must be conformed."
+        ],
+        [
+          "Federal constraints",
+          "21 CFR 115.50 governs applicable retail refrigeration and 21 CFR 101.17(h) addresses safe handling statements. The production-rule threshold under 21 CFR 118.1 is not a general exemption from retail law. A state amendment cannot waive applicable federal obligations."
+        ],
+        [
+          "Review questions",
+          "Legislative counsel should verify official consolidated text, scope of §209 permits, precise grading exceptions, own-flock aggregation, administrative authority and effective-date mechanics. Current law remains applicable until an enacted amendment becomes operative."
+        ],
+        [
+          "Implementation alternatives",
+          "Compare the existing framework, minimum amendment, explicit direct-household route and broader retail route on scope, compliance costs, traceability and administrative burden. None is counsel-approved."
+        ]
+      ],
+      "sources": [
+        [
+          "Current applicability statute (secondary reproduction)",
+          "https://law.justia.com/codes/arkansas/title-20/subtitle-4/chapter-58/subchapter-2/section-20-58-203/"
+        ],
+        [
+          "Official Egg Marketing Rule",
+          "https://codeofarrules.arkansas.gov/Rules/Rule?chapterID=3&levelType=section&partID=211&sectionID=23265&subChapterID=9&subPartID=3794&titleID=2"
+        ],
+        [
+          "Federal refrigeration",
+          "https://www.law.cornell.edu/cfr/text/21/115.50"
+        ],
+        [
+          "Federal labeling",
+          "https://www.law.cornell.edu/cfr/text/21/101.17"
+        ]
+      ],
+      "related": [
+        [
+          "/bill/",
+          "Bill explorer"
+        ],
+        [
+          "/research/legal/",
+          "Legal crosswalk"
+        ]
+      ]
+    },
+    {
+      "id": "science",
+      "title": "Cuticle integrity, shelf life and microbiological risk",
+      "subtitle": "Legislative research paper 02",
+      "sections": [
+        [
+          "Executive finding",
+          "The scientific evidence supports the cuticle’s barrier function and the importance of refrigeration. It does not establish that unwashed eggs are always longer-lasting, safer, or equally safe in Arkansas direct sales."
+        ],
+        [
+          "Quality endpoints",
+          "Liu et al. (2016) found refrigerated unwashed eggs performed best on several quality measures in a four-week study. Jones et al. (2018) found broadly comparable quality retention across refrigerated handling treatments. Haugh units, weight loss and yolk quality do not establish pathogen absence."
+        ],
+        [
+          "Counterevidence",
+          "The effects of washing depend on protocol. The 2011 Swedish study found no irreversible cuticle damage under its evaluated process. Controlled commercial washing can reduce shell contamination. Some laboratory challenge studies report greater penetration after washing for particular strains; none establishes population-level illness risk for the proposed pathway."
+        ],
+        [
+          "Cold chain and household guidance",
+          "Maintain applicable retail refrigeration; FDA advises home refrigeration at 40°F or below. Experimental storage periods should not be translated into consumer storage advice. A clean shell may still contain Salmonella."
+        ],
+        [
+          "Risk management",
+          "Evaluate nest hygiene, frequent collection, crack detection, rejection criteria, cross-contamination, traceability and handling instructions with an independent poultry microbiology specialist. No unvalidated sanitation protocol should be represented as safe."
+        ],
+        [
+          "Evidence limitations",
+          "Rapid evidence scan rather than systematic review. Several full texts were inaccessible. The 2026 spoilage study has a sampling-week discrepancy between available records. No Arkansas-specific comparative risk assessment has been completed."
+        ]
+      ],
+      "sources": [
+        [
+          "2016 quality study",
+          "https://pubmed.ncbi.nlm.nih.gov/27283684/"
+        ],
+        [
+          "2018 quality study",
+          "https://pubmed.ncbi.nlm.nih.gov/29253282/"
+        ],
+        [
+          "2011 cuticle study",
+          "https://pubmed.ncbi.nlm.nih.gov/22004811/"
+        ],
+        [
+          "FDA egg safety",
+          "https://www.fda.gov/food/buy-store-serve-safe-food/what-you-need-know-about-egg-safety"
+        ]
+      ],
+      "related": [
+        [
+          "/research/studies/",
+          "Scientific evidence library"
+        ],
+        [
+          "/research/claims/",
+          "Claim register"
+        ]
+      ]
+    },
+    {
+      "id": "economics",
+      "title": "Small-farm economics and measurement framework",
+      "subtitle": "Legislative research paper 03",
+      "sections": [
+        [
+          "Population baseline",
+          "The 2022 USDA census records 4,525 Arkansas farms with layers; 4,092 had 1–399 layers, holding 93,745 layers. This is an inventory count, not a count of eligible egg sellers. The 400–3,199 band crosses the existing 700-hen threshold, and some backyard flocks are omitted."
+        ],
+        [
+          "Market context",
+          "The census records 1,436 farms selling qualifying food directly to consumers and $8.537 million in sales. These figures span agricultural products, not eggs alone. They do not establish demand for unwashed eggs."
+        ],
+        [
+          "Incremental costs",
+          "Compare actual washing labor, supplies, water, heating and avoidable equipment expenses against added sorting, nest hygiene, rejection, labeling, recordkeeping and transition costs. Owner time value is distinct from cash savings. Retain applicable refrigeration costs."
+        ],
+        [
+          "Scenario analysis",
+          "The calculator uses flock size, production, sold share, shifted share, net labor minutes, cash costs and price difference. Defaults are hypothetical; a negative result is possible. It assumes no increase in sales or shelf life."
+        ],
+        [
+          "Public fiscal analysis",
+          "Agency rulemaking, guidance, inspector training, complaint investigation and records review could have costs. Request agency estimates; absence of a new appropriation does not imply zero fiscal effect."
+        ],
+        [
+          "Demand research",
+          "Use voluntary neutral questions, report denominators and recruitment method, suppress small cells and avoid claims of statewide representativeness. No responses have been collected."
+        ]
+      ],
+      "sources": [
+        [
+          "USDA 2022 Arkansas Table 30",
+          "https://www.nass.usda.gov/sites/default/files/publications/agcensus/2022/Full_Report/Volume_1,_Chapter_1_State_Level/Arkansas/st05_1_030_031.pdf"
+        ],
+        [
+          "USDA 2022 Arkansas Table 2",
+          "https://www.nass.usda.gov/sites/default/files/publications/agcensus/2022/Full_Report/Volume_1,_Chapter_1_State_Level/Arkansas/st05_1_002_002.pdf"
+        ]
+      ],
+      "related": [
+        [
+          "/economics/calculator/",
+          "Interactive scenario calculator"
+        ],
+        [
+          "/arkansas/flocks/",
+          "Census data"
+        ]
+      ]
+    },
+    {
+      "id": "precedents",
+      "title": "Comparative state regulatory models",
+      "subtitle": "Legislative research paper 04",
+      "sections": [
+        [
+          "Scope",
+          "The state register indexes all 50 states but has screened 22, with seven scoped washing classifications including Arkansas. Zero have completed legal review. An unresolved classification is neither permission nor prohibition."
+        ],
+        [
+          "Arizona",
+          "The nest-run pathway provides an explicit product category and limited annual volume; the statute permits qualifying own-production sales to retailers or consumers. Registration, labeling, invoices and other requirements need a complete crosswalk."
+        ],
+        [
+          "Vermont and North Carolina",
+          "Vermont agency guidance distinguishes cleanliness from wet washing. North Carolina Extension describes a cleanliness approach; its grading exemption has separate scope. Neither should be generalized to all channels."
+        ],
+        [
+          "Tennessee and regional context",
+          "Tennessee repealed its state Egg Law in 2020; Extension guidance discusses scoped federal exemptions. Its refrigeration interpretation requires reconciliation. Oklahoma’s 2026 ungraded direct-sale reform is a channel precedent, not proof of unwashed authorization."
+        ],
+        [
+          "Comparison method",
+          "Compare eligible producer, ownership, threshold, sales channel, product definition, cleaning, labeling, refrigeration, inspections and legal authority separately. A licensing exemption alone cannot establish washing permission."
+        ],
+        [
+          "Policy transfer limits",
+          "Different jurisdictions have different regulatory systems, enforcement and production conditions. Comparative precedent does not establish equivalent illness risk or determine Arkansas fiscal effects."
+        ]
+      ],
+      "sources": [
+        [
+          "Arizona nest-run statute",
+          "https://www.azleg.gov/viewdocument/?docName=https%3A%2F%2Fwww.azleg.gov%2Fars%2F3%2F00715.htm"
+        ],
+        [
+          "Vermont agency guidance",
+          "https://agriculture.vermont.gov/new-egg-labeling-guide-helps-producers-correctly-label-eggs"
+        ],
+        [
+          "Oklahoma SB2110 legislative record",
+          "https://www.oklegislature.gov/BillInfo.aspx?Bill=SB2110&Session=2600"
+        ],
+        [
+          "Tennessee Extension guidance",
+          "https://solutions.tennessee.edu/publication/PB1898/"
+        ]
+      ],
+      "related": [
+        [
+          "/research/states/",
+          "50-state database"
+        ],
+        [
+          "/bill/options/",
+          "Policy alternatives"
+        ]
+      ]
+    },
+    {
+      "id": "implementation",
+      "title": "Implementation, oversight and outstanding decisions",
+      "subtitle": "Legislative research paper 05",
+      "sections": [
+        [
+          "Proposed process",
+          "The current draft is not filed or enacted. A formal process would require legislative review, sponsorship and enactment before conforming rules and guidance. The January 2028 operative date is provisional."
+        ],
+        [
+          "Producer safeguards",
+          "The proposed direct household route limits sales to the producer’s own chicken eggs and fewer than 700 hens, with visible cleanliness, intact shells, appropriate packaging and disclosure. The choice to wash remains available."
+        ],
+        [
+          "Oversight",
+          "Preserve applicable federal requirements, agency inspections, stop-sale authority and disease-control measures. Clarify permits, batch records and standards for identifying unsuitable eggs."
+        ],
+        [
+          "Recordkeeping choices",
+          "Two-year batch retention is a provisional design choice. Review administrative needs, small-farm burden and alternatives. The draft does not require individual buyer identities solely under its proposed batch-record clause."
+        ],
+        [
+          "Questions for agency specialists",
+          "What inspection methods are necessary? Which dry-cleaning methods, if any, are appropriate? What equipment standards apply to market refrigeration? How should the state investigate contamination and handle a recall?"
+        ],
+        [
+          "Decision gates",
+          "Complete official legal crosswalk, independent specialist review, fiscal assessment, producer input and draft review before reliance. Public materials must continue distinguishing proposed provisions from current law."
+        ]
+      ],
+      "sources": [
+        [
+          "Official 2027 legislative session",
+          "https://arkleg.state.ar.us/Home?ddBienniumSession=2027%2F2027R"
+        ],
+        [
+          "Act 703 of 2025",
+          "https://www.arkleg.state.ar.us/Home/FTPDocument?path=/ACTS/2025R/Public/ACT703.pdf"
+        ],
+        [
+          "FDA guidance",
+          "https://www.fda.gov/food/buy-store-serve-safe-food/what-you-need-to-know-about-egg-safety"
+        ]
+      ],
+      "related": [
+        [
+          "/bill/topics/implementation/",
+          "Implementation provisions"
+        ],
+        [
+          "/bill/full-text/",
+          "Complete draft"
+        ]
+      ]
+    }
+  ],
+  "citizen": {
+    "facts": [
+      {
+        "title": "What is proposed?",
+        "text": "A discussion draft would allow qualifying Arkansas producers to sell clean, labeled unwashed eggs from their own flocks directly to household consumers. It is not enacted.",
+        "href": "/bill/"
+      },
+      {
+        "title": "What would stay?",
+        "text": "Applicable refrigeration, safe-handling disclosure and inspection and enforcement protections remain in the working draft.",
+        "href": "/safety/"
+      },
+      {
+        "title": "What does the evidence say?",
+        "text": "The cuticle is a natural barrier, but washing effects vary by process. Refrigeration matters, and clean eggs can still carry Salmonella.",
+        "href": "/research/claims/"
+      },
+      {
+        "title": "How many farms?",
+        "text": "The 2022 USDA census counts 4,092 Arkansas farms with 1–399 layers. That does not establish the number of egg sellers or demand.",
+        "href": "/arkansas/flocks/"
+      },
+      {
+        "title": "What is still unknown?",
+        "text": "Arkansas-specific comparative illness risk, actual producer costs, consumer demand and fiscal impact remain unresolved.",
+        "href": "/legislators/"
+      }
+    ],
+    "posts": [
+      {
+        "title": "Bill overview",
+        "text": "An Arkansas discussion draft would create a direct-to-household sales pathway for qualifying producers of clean, clearly labeled unwashed eggs. Current law remains in effect. Read the draft and legal comparisons:",
+        "path": "/bill/"
+      },
+      {
+        "title": "Science and food safety",
+        "text": "The natural egg cuticle contributes to a protective barrier, but clean eggs can still contain Salmonella. Explore the research on washing, refrigeration and quality, including contrary findings:",
+        "path": "/safety/"
+      },
+      {
+        "title": "Small-farm data",
+        "text": "The 2022 USDA Census of Agriculture recorded 4,092 Arkansas farms with 1–399 layers. That is a farm inventory count, not a count of egg sellers. See the original data and limitations:",
+        "path": "/arkansas/flocks/"
+      }
+    ]
+  }
+}
