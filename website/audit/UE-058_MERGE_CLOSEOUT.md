@@ -12,3 +12,6 @@ Owner direction 2026-12-07: close issues, then merge main. No new research expan
 
 ## Source audit coverage correction
 Original UE-058 push did not trigger external transport because media-center and publication renderer paths were omitted. Include these and the build entrypoint in workflow paths; the follow-up commit triggers exact transport and application evidence. No source URLs intentionally changed.
+
+## UE-059 closeout
+UE-058A exact application, source transport and Netlify deployment all passed. The two UE-057 defects are closed. New source audit identified original USDA NASS report link HTTP 404. Replaced active citations with verified official USDA NAL archive release; economic paper citation-only patch v0.8.1, same data. See UE-059_FINAL_CANDIDATE.md.

@@ -18,7 +18,7 @@ try{
  const manifest=await manifestResponse.json();
  check('Revision binding',manifestResponse.ok()&&(baseline?manifest.routes.length===668:manifest.revision===revision),{actualRevision:manifest.revision||null,routes:manifest.routes.length});
  // Exact CI reference for the frozen candidate; other revisions only verify their own manifest.
- const candidates=['UE-056_CANDIDATE.json','UE-047_CANDIDATE.json'].map(file=>JSON.parse(fs.readFileSync('website/audit/'+file,'utf8')));
+ const candidates=['UE-059_CANDIDATE.json','UE-056_CANDIDATE.json','UE-047_CANDIDATE.json'].map(file=>JSON.parse(fs.readFileSync('website/audit/'+file,'utf8')));
  const candidate=candidates.find(c=>c.revision===revision)||candidates[0];
  if(revision===candidate.revision&&origin!==candidate.immutableUrl)throw Error('Frozen candidate immutable URL mismatch');
  const expectedFiles=['research-paper-legal.pdf','research-paper-science.pdf','research-paper-economics.pdf','research-paper-precedents.pdf','research-paper-implementation.pdf','legislative-research-packet.pdf','public-fact-sheet.pdf'];
@@ -39,7 +39,7 @@ try{
   check('Deployed PDF '+file,res.ok()&&res.headers()['content-type']?.toLowerCase().includes('application/pdf')&&bytes.subarray(0,5).toString()==='%PDF-'&&d?.sha256===hash&&d?.bytes===bytes.length,{status:res.status(),bytes:bytes.length,sha256:hash});
  }
  const routes=['/','/research/','/safety/science/','/legislators/','/citizens/','/search/?q=refrigeration','/economics/calculator/','/research/discovery/explore/?record=CL-06','/economics/intelligence/evidence/budget/'];
- if(revision===candidates[0].revision)routes.push('/legislators/legal/findings/repackaging/','/safety/appraisal/washing/','/research/discovery/sources/','/economics/intelligence/evidence/production-value/');
+ if(revision===candidate.revision&&candidate.schemaVersion==='1.1')routes.push('/legislators/legal/findings/repackaging/','/safety/appraisal/washing/','/research/discovery/sources/','/economics/intelligence/evidence/production-value/');
  const policy={"default-src":["'self'"],"script-src":["'self'"],"connect-src":["'self'"],"font-src":["'self'"],"object-src":["'none'"],"base-uri":["'none'"],"frame-ancestors":["'none'"],"form-action":["'none'"],"img-src":["'self'","data:","blob:"],"style-src":["'self'","'unsafe-inline'"]};
  for(const route of routes){
   const p=await context.newPage();const requests=[];const started=Date.now();

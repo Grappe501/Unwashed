@@ -713,11 +713,11 @@
         ],
         [
           "EC-06 · USDA Poultry Production and Value, April 30 2026, p12",
-          "https://www.nass.usda.gov/Publications/Todays_Reports/reports/plva0426.pdf#page=12"
+          "https://esmis.nal.usda.gov/sites/default/release-files/795885/plva0426.pdf#page=12"
         ],
         [
           "EC-07 · USDA annual publication archive",
-          "https://esmis.nal.usda.gov/publication/poultry-production-and-value"
+          "https://esmis.nal.usda.gov/publication/poultry-production-and-value/2026-04-30"
         ],
         [
           "EC-08 · Arkansas BLR Research Services",
@@ -750,7 +750,7 @@
           "Fiscal evidence framework"
         ]
       ],
-      "version": "0.8",
+      "version": "0.8.1",
       "reviewStatus": "Expanded research synthesis; independent review outstanding"
     },
     {

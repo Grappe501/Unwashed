@@ -21,3 +21,7 @@ test('prior 35-check live result cannot satisfy new 43-check expectation',()=>{c
 test('new revision cannot reuse historical governance policy',()=>assert.throws(()=>assess(next,policy)));
 
 test('missing current live evidence cannot pass engineering acceptance',()=>{const c=structuredClone(next);c.live={status:'pending_exact_candidate',revision:c.revision};assert.equal(assess(c,nextPolicy).engineeringEvidenceRecorded,false);});
+
+const edition16=JSON.parse(fs.readFileSync(new URL('./UE-059_CANDIDATE.json',import.meta.url)));
+const edition16Policy=JSON.parse(fs.readFileSync(new URL('./UE-059_GOVERNANCE.json',import.meta.url)));
+test('Edition 1.6 candidate has exact CI source evidence but requires exact live proof',()=>{const r=assess(edition16,edition16Policy);assert.equal(r.sourceTransportExact,true);assert.equal(r.engineeringEvidenceRecorded,false);assert.equal(r.productionAuthorized,false);});

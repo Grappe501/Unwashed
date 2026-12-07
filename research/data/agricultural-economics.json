@@ -34,15 +34,15 @@
     },
     {
       "id": "EC-06",
-      "url": "https://www.nass.usda.gov/Publications/Todays_Reports/reports/plva0426.pdf#page=12",
+      "url": "https://esmis.nal.usda.gov/sites/default/release-files/795885/plva0426.pdf#page=12",
       "locator": "April 30, 2026 Poultry – Production and Value 2025 Summary, printed page 12; all eggs",
-      "review": "Original page visually verified 2026-12-07; official annual estimates, includes hatching and market eggs"
+      "review": "Original page visually verified 2026-12-07; official annual estimates, includes hatching and market eggs UE-059: original NASS Today's Reports URL returned HTTP 404 in exact 2026-12-07 audit; USDA NAL archive copy and printed page 12 reopened and visually checked; same figures."
     },
     {
       "id": "EC-07",
-      "url": "https://esmis.nal.usda.gov/publication/poultry-production-and-value",
+      "url": "https://esmis.nal.usda.gov/publication/poultry-production-and-value/2026-04-30",
       "locator": "April 30, 2026 release index",
-      "review": "Official USDA publication archive HTML rechecked 2026-12-07"
+      "review": "Official USDA publication archive HTML rechecked 2026-12-07 UE-059: exact April 30 2026 archive release page reopened."
     },
     {
       "id": "EC-08",
