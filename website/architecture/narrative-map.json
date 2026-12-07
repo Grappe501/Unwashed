@@ -1148,7 +1148,7 @@
       "title": "Eggshell anatomy",
       "question": "How do methods, results and conflicting evidence relate to this topic?",
       "kind": "narrative",
-      "editorialStatus": "review_required"
+      "editorialStatus": "prepared_pending_acceptance"
     },
     {
       "id": "science_methods",
@@ -1157,7 +1157,7 @@
       "title": "Washing and measurement",
       "question": "How do methods, results and conflicting evidence relate to this topic?",
       "kind": "narrative",
-      "editorialStatus": "review_required"
+      "editorialStatus": "prepared_pending_acceptance"
     },
     {
       "id": "science_storage",
@@ -1166,7 +1166,7 @@
       "title": "Storage experiments",
       "question": "How do methods, results and conflicting evidence relate to this topic?",
       "kind": "narrative",
-      "editorialStatus": "review_required"
+      "editorialStatus": "prepared_pending_acceptance"
     },
     {
       "id": "science_risk",
@@ -1175,7 +1175,7 @@
       "title": "Microbiological risk",
       "question": "How do methods, results and conflicting evidence relate to this topic?",
       "kind": "narrative",
-      "editorialStatus": "review_required"
+      "editorialStatus": "prepared_pending_acceptance"
     },
     {
       "id": "science_international",
@@ -1184,7 +1184,7 @@
       "title": "International regulatory context",
       "question": "How do methods, results and conflicting evidence relate to this topic?",
       "kind": "narrative",
-      "editorialStatus": "review_required"
+      "editorialStatus": "prepared_pending_acceptance"
     },
     {
       "id": "pathways",
@@ -11628,6 +11628,312 @@
       "from": "finding_food-freedom",
       "to": "fed_101-17",
       "phrase": "federal labeling record",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "science_anatomy",
+      "to": "study_sci-001",
+      "phrase": "cuticle review",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "science_anatomy",
+      "to": "study_sci-015",
+      "phrase": "genotype and age study",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "science_anatomy",
+      "to": "study_sci-007",
+      "phrase": "washing and hen-age experiment",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "science_anatomy",
+      "to": "study_sci-019",
+      "phrase": "multi-organism penetration experiment",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "science_anatomy",
+      "to": "study_sci-020",
+      "phrase": "genetic-line cuticle study",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "science_anatomy",
+      "to": "claim_cl-11",
+      "phrase": "natural variation claim record",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "science_anatomy",
+      "to": "study_sci-012",
+      "phrase": "FDA consumer guidance",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "science_anatomy",
+      "to": "claim_cl-01",
+      "phrase": "cuticle barrier claim assessment",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "science_methods",
+      "to": "study_sci-002",
+      "phrase": "four-week washing and storage study",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "science_methods",
+      "to": "study_sci-006",
+      "phrase": "Swedish washing study",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "science_methods",
+      "to": "study_sci-016",
+      "phrase": "2025 hypochlorite and UV study",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "science_methods",
+      "to": "study_sci-007",
+      "phrase": "2024 adherence study",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "science_methods",
+      "to": "study_sci-008",
+      "phrase": "2014 penetration challenge",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "science_methods",
+      "to": "study_sci-009",
+      "phrase": "commercial washing challenge",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "science_methods",
+      "to": "study_sci-010",
+      "phrase": "commercial processing observations",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "science_methods",
+      "to": "study_sci-023",
+      "phrase": "enteric organism processing study",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "science_methods",
+      "to": "study_sci-017",
+      "phrase": "Salmonella Infantis study",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "science_methods",
+      "to": "study_sci-021",
+      "phrase": "additional Salmonella challenge",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "science_methods",
+      "to": "claim_cl-02",
+      "phrase": "protocol-dependent cuticle claim",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "science_methods",
+      "to": "claim_cl-05",
+      "phrase": "commercial contamination-reduction claim",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "science_storage",
+      "to": "study_sci-003",
+      "phrase": "2018 extended storage study",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "science_storage",
+      "to": "study_sci-004",
+      "phrase": "27-week quality study",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "science_storage",
+      "to": "study_sci-004",
+      "phrase": "Garcia and colleagues quality experiment",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "science_storage",
+      "to": "study_sci-005",
+      "phrase": "spoilage experiment record",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "science_storage",
+      "to": "study_sci-024",
+      "phrase": "2026 temperature and quality study",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "science_storage",
+      "to": "study_sci-002",
+      "phrase": "washed and unwashed quality study",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "science_storage",
+      "to": "study_sci-016",
+      "phrase": "treatment-temperature experiment",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "science_storage",
+      "to": "claim_cl-03",
+      "phrase": "universal longevity claim",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "science_storage",
+      "to": "study_sci-011",
+      "phrase": "EFSA risk assessment",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "science_storage",
+      "to": "study_sci-012",
+      "phrase": "FDA egg safety guidance",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "science_risk",
+      "to": "study_sci-012",
+      "phrase": "FDA consumer safety guidance",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "science_risk",
+      "to": "study_sci-008",
+      "phrase": "experimental penetration study",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "science_risk",
+      "to": "study_sci-019",
+      "phrase": "multi-organism shell study",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "science_risk",
+      "to": "study_sci-021",
+      "phrase": "additional Salmonella strain study",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "science_risk",
+      "to": "claim_cl-13",
+      "phrase": "molecular detection claim assessment",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "science_risk",
+      "to": "study_sci-009",
+      "phrase": "commercial wash challenge",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "science_risk",
+      "to": "study_sci-022",
+      "phrase": "washed and unwashed enteric bacteria study",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "science_risk",
+      "to": "study_sci-017",
+      "phrase": "shell quality and Salmonella Infantis record",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "science_risk",
+      "to": "study_sci-018",
+      "phrase": "shell egg outbreak record",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "science_risk",
+      "to": "study_sci-011",
+      "phrase": "EFSA storage risk assessment",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "science_risk",
+      "to": "claim_cl-06",
+      "phrase": "comparative illness-risk claim",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "science_risk",
+      "to": "study_sci-013",
+      "phrase": "CDC backyard poultry guidance",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "science_international",
+      "to": "study_sci-014",
+      "phrase": "EU marketing regulation",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "science_international",
+      "to": "claim_cl-08",
+      "phrase": "international recognition claim",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "science_international",
+      "to": "study_sci-003",
+      "phrase": "USDA handling and storage study",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "science_international",
+      "to": "study_sci-011",
+      "phrase": "EFSA storage assessment",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "science_international",
+      "to": "fed_115-50",
+      "phrase": "FDA retail refrigeration record",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "science_international",
+      "to": "fed_101-17",
+      "phrase": "FDA safe-handling labeling record",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "science_international",
+      "to": "fed_118-1",
+      "phrase": "FDA production rule record",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "science_international",
+      "to": "study_sci-012",
+      "phrase": "FDA household guidance",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "science_international",
+      "to": "study_sci-006",
+      "phrase": "Swedish washing study",
       "kind": "optional_contextual_link"
     }
   ],

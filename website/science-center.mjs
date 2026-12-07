@@ -1,7 +1,7 @@
 import {scienceDashboard} from './premium-dashboards.mjs';
 import fs from 'node:fs';
 import assert from 'node:assert/strict';
-export function scienceCenter({page,h,link,cards,esc,sci,out}){
+export function scienceCenter({page,h,link,cards,esc,sci,out,reading,scientificAnalyses}){
  const d=JSON.parse(fs.readFileSync('website/science-topics.json','utf8'));
  const back=(u,t)=>'<div class="breadcrumbs">'+link(u,'← '+t)+'</div>';
  const get=id=>{const e=sci.evidence.find(e=>e.id===id);assert.ok(e,'Missing scientific record '+id);return e};
@@ -13,7 +13,7 @@ export function scienceCenter({page,h,link,cards,esc,sci,out}){
   const u='/safety/science/topics/'+t.id+'/';
   const chunks=Array.from({length:Math.ceil(t.evidence.length/4)},(_,i)=>t.evidence.slice(i*4,i*4+4));
   const route=i=>u+(i?'page-'+(i+1)+'/':'');
-  chunks.forEach((chunk,i)=>page(route(i),t.title,'500 FT / SCIENTIFIC TOPIC',back('/safety/science/topics/','Topics')+h(t.title,t.summary)+(t.id==='anatomy'&&i===0?'<figure class="shell-diagram"><svg viewBox="0 0 330 130" role="img" aria-label="Simplified shell cross section showing cuticle, mineral shell and membranes"><rect x="15" y="20" width="145" height="8" rx="3" fill="#71865f"/><rect x="15" y="30" width="145" height="50" fill="#d6b68b"/><rect x="15" y="82" width="145" height="8" fill="#c8b9a1"/><rect x="15" y="92" width="145" height="10" fill="#e9ded0"/><g stroke="#344f38" fill="none"><path d="M160 24H181"/><path d="M160 55H181"/><path d="M160 88H181"/></g><g fill="#263d32" font-size="12"><text x="185" y="28">Cuticle</text><text x="185" y="59">Mineral shell</text><text x="185" y="92">Membranes</text></g></svg><figcaption>Conceptual layers; not to scale.</figcaption></figure>':'')+evidenceCards(chunk)+'<div class="actions">'+(i?link(route(i-1),'Previous','secondary'):'')+(i+1<chunks.length?link(route(i+1),'Next records','primary'):'')+'</div>'));
+  chunks.forEach((chunk,i)=>page(route(i),t.title,'500 FT / SCIENTIFIC TOPIC',back('/safety/science/topics/','Topics') +h(t.title,t.summary)+(i===0?reading(scientificAnalyses[u],'provision-reading'):'')+(t.id==='anatomy'&&i===0?'<figure class="shell-diagram"><svg viewBox="0 0 330 130" role="img" aria-label="Simplified shell cross section showing cuticle, mineral shell and membranes"><rect x="15" y="20" width="145" height="8" rx="3" fill="#71865f"/><rect x="15" y="30" width="145" height="50" fill="#d6b68b"/><rect x="15" y="82" width="145" height="8" fill="#c8b9a1"/><rect x="15" y="92" width="145" height="10" fill="#e9ded0"/><g stroke="#344f38" fill="none"><path d="M160 24H181"/><path d="M160 55H181"/><path d="M160 88H181"/></g><g fill="#263d32" font-size="12"><text x="185" y="28">Cuticle</text><text x="185" y="59">Mineral shell</text><text x="185" y="92">Membranes</text></g></svg><figcaption>Conceptual layers; not to scale.</figcaption></figure>':'')+evidenceCards(chunk)+'<div class="actions">'+(i?link(route(i-1),'Previous','secondary'):'')+(i+1<chunks.length?link(route(i+1),'Next records','primary'):'')+'</div>'));
  }
  const appraisal=JSON.parse(fs.readFileSync('research/data/safety-appraisal.json','utf8'));
  const base='/safety/appraisal/';

@@ -307,33 +307,42 @@
           "id": "science_anatomy",
           "route": "/safety/science/topics/anatomy/",
           "title": "Eggshell anatomy",
-          "question": "How do methods, results and conflicting evidence relate to this topic?"
+          "question": "How do methods, results and conflicting evidence relate to this topic?",
+          "status": "prepared_pending_acceptance"
         },
         {
           "id": "science_methods",
           "route": "/safety/science/topics/methods/",
           "title": "Washing and measurement",
-          "question": "How do methods, results and conflicting evidence relate to this topic?"
+          "question": "How do methods, results and conflicting evidence relate to this topic?",
+          "status": "prepared_pending_acceptance"
         },
         {
           "id": "science_storage",
           "route": "/safety/science/topics/storage/",
           "title": "Storage experiments",
-          "question": "How do methods, results and conflicting evidence relate to this topic?"
+          "question": "How do methods, results and conflicting evidence relate to this topic?",
+          "status": "prepared_pending_acceptance"
         },
         {
           "id": "science_risk",
           "route": "/safety/science/topics/risk/",
           "title": "Microbiological risk",
-          "question": "How do methods, results and conflicting evidence relate to this topic?"
+          "question": "How do methods, results and conflicting evidence relate to this topic?",
+          "status": "prepared_pending_acceptance"
         },
         {
           "id": "science_international",
           "route": "/safety/science/topics/international/",
           "title": "International regulatory context",
-          "question": "How do methods, results and conflicting evidence relate to this topic?"
+          "question": "How do methods, results and conflicting evidence relate to this topic?",
+          "status": "prepared_pending_acceptance"
         }
-      ]
+      ],
+      "status": "prepared_pending_critical_browser_acceptance",
+      "preparedArticles": 5,
+      "sourceModule": "website/scientific-analyses.mjs",
+      "sourceVerification": "2026-12-07 reopened original SCI-007,008,004,016,006 abstract, SCI-003 USDA summary, SCI-014 EUR-Lex alternate official URL, SCI-011 EFSA summary and SCI-012 FDA guidance; SCI-015 PMC access challenge and SCI-003 full text not freshly reviewed; prior appraisal levels retained, independent review outstanding."
     },
     {
       "id": "UE-078.06",
