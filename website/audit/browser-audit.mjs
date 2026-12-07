@@ -44,7 +44,7 @@ try{
     const record={route,viewport,timing,layout,...geometry,horizontalOverflow:Math.max(0,geometry.documentWidth-viewport.width),verticalOverflow:Math.max(0,geometry.documentHeight-viewport.height),violations,errors};
     report.pages.push(record);
     if(!geometry.heading||errors.length||record.horizontalOverflow>2||violations.some(v=>v.impact==='critical'||v.impact==='serious'))report.critical.push({route,viewport,reason:'Missing heading, runtime error, horizontal overflow or serious automated accessibility finding',errors,overflow:record.horizontalOverflow});
-    if((route==='/'||(['/research/','/safety/science/','/arkansas/'].includes(route)&&viewport.width>=1000))&&record.verticalOverflow>12)report.critical.push({route,viewport,reason:'Priority dashboard screen-fit regression',overflow:record.verticalOverflow});
+    if((route==='/'||(['/research/','/safety/science/','/arkansas/','/legislators/'].includes(route)))&&record.verticalOverflow>12)report.critical.push({route,viewport,reason:'Priority dashboard screen-fit regression',overflow:record.verticalOverflow});
     if(record.verticalOverflow>12||violations.length||geometry.images.some(i=>i.status!=='loaded'))report.observations.push({route,viewport,verticalOverflow:record.verticalOverflow,violations,images:geometry.images.filter(i=>i.status!=='loaded')});
     if(record.verticalOverflow>12||['/research/','/safety/science/','/arkansas/','/research/states/map/','/citizens/media/','/economics/intelligence/scenarios/','/economics/intelligence/sensitivity/','/','/bill/','/bill/topics/standards/','/legislators/','/legislators/papers/legal/','/citizens/','/citizens/support/','/economics/calculator/','/search/'].includes(route))await page.screenshot({path:path.join(out,viewport.width+'x'+viewport.height+'-'+(route==='/'?'home':route.replaceAll('/','-').replace(/^-|-$/g,''))+'.png'),timeout:10000});
    }catch(e){report.critical.push({route,viewport,reason:e.message});}
@@ -187,6 +187,10 @@ try{
  report.checks.push({name:'Map interpretation accessible by keyboard',pass:await page.locator('.map-key[open]').count()===1});
  await page.goto(origin+'/legislators/legal/rule/');
  report.checks.push({name:'Official alternate rule PDF available',pass:await page.locator('main a[href*="2CARpt157.pdf"]').count()===1});
+ for(const [route,expected] of [['/research/',5],['/arkansas/',4],['/safety/science/',4],['/legislators/',5]]){
+  await page.goto(origin+route);
+  report.checks.push({name:'Premium dashboard destinations and heading: '+route,pass:await page.locator('main.premium-dashboard h1').count()===1&&await page.locator('.premium-index a.premium-destination').count()===expected});
+ }
  await page.close();
 }catch(e){report.critical.push({reason:'Browser or interaction test: '+e.message});}
 finally{
