@@ -148,7 +148,7 @@ try{
  const options=page.locator('.policy-option');
  report.checks.push({name:'UE-068 three understandable mobile alternatives',pass:await options.count()===3&&await options.locator('dd').count()===9&&await options.locator('dd').evaluateAll(es=>es.every(e=>getComputedStyle(e).display!=='none'&&e.getBoundingClientRect().height>0))&&await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2)});
  for(const [route,expected] of [['direct','fewer than seven hundred'],['minimum','Amend §20-58-203(1)'],['retail','not drafted for filing']]){
-  await page.locator('a[href="/bill/redline/'+route+'/"]').click();
+  await page.locator('.policy-option a[href="/bill/redline/'+route+'/"]').click();
   report.checks.push({name:'UE-068 distinct alternative '+route,pass:new URL(page.url()).pathname==='/bill/redline/'+route+'/'&&(await page.locator('.legal').innerText()).includes(expected)});
   await page.locator('a[href="/bill/options/"]').first().click();
  }
@@ -235,6 +235,26 @@ try{
   const tally=await page.locator('.evidence-bars progress').evaluateAll(es=>({sum:es.reduce((s,e)=>s+e.value,0),max:es.every(e=>e.max===Number(es[0].max))?Number(es[0].max):0}));
   report.checks.push({name:'UE-076.3 evidence count reconciliation '+route,pass:tally.sum===total&&tally.max===total});
  }
+ // UE-076.4 — articles, original photos, cost figures and contextual destinations.
+ for(const viewport of [{width:1440,height:900},{width:390,height:844},{width:320,height:568}]){
+  await page.setViewportSize(viewport);
+  for(const route of ['/economics/hand-washing/','/economics/costs/','/economics/demand/','/economics/intelligence/']){
+   await page.goto(origin+route);
+   const article=page.locator('.economics-subject-reading');
+   const metrics=await article.evaluate(el=>({words:el.innerText.trim().split(/\s+/).length,links:[...el.querySelectorAll('p a.reading-link')].map(a=>a.getAttribute('href')),visible:[...el.querySelectorAll('p')].every(p=>p.getBoundingClientRect().height>0),overflow:document.documentElement.scrollWidth>innerWidth+2}));
+   const header=page.locator('[data-header-photo] img').first();
+   report.checks.push({name:'UE-076.4 economics narrative '+route+' '+viewport.width,pass:metrics.words>=350&&metrics.links.length>=6&&metrics.visible&&!metrics.overflow&&await page.locator('.economics-subject-figure').isVisible()&&await header.evaluate(async im=>{await im.decode();return im.naturalWidth>0&&im.getBoundingClientRect().height>20;})});
+   if(viewport.width===1440)for(const href of new Set(metrics.links)){const response=await page.request.get(origin+href);report.checks.push({name:'UE-076.4 contextual link '+route+' → '+href,pass:response.ok()});}
+  }
+ }
+ await page.goto(origin+'/economics/hand-washing/');
+ report.checks.push({name:'UE-076.4 default gross range arithmetic',pass:(await page.locator('#labor-range-results').innerText()).includes('$9,125.00–$18,250.00')});
+ await page.locator('#labor-eggs').fill('100');await page.locator('#labor-days').fill('300');await page.locator('#labor-wage').fill('15');
+ report.checks.push({name:'UE-076.4 updated gross range arithmetic',pass:(await page.locator('#labor-range-results').innerText()).includes('$3,750.00–$7,500.00')});
+ await page.locator('#labor-seconds').fill('120');
+ report.checks.push({name:'UE-076.4 testimony range independent of selected seconds',pass:(await page.locator('#labor-results').innerText()).includes('3.33 hours')&&(await page.locator('#labor-range-results').innerText()).includes('$3,750.00–$7,500.00')});
+ await page.locator('#labor-days').fill('0');
+ report.checks.push({name:'UE-076.4 zero annual days yields zero annual gross value',pass:(await page.locator('#labor-range-results').innerText()).includes('$0.00–$0.00')});
  // UE-070: every layer has substantive reading and contextual links.
  for(const viewport of [{width:1440,height:900},{width:390,height:844},{width:320,height:568}]){
   await page.setViewportSize(viewport);
