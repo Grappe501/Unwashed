@@ -457,7 +457,8 @@
       "title": "Who qualifies?",
       "question": "Why is § 20-58-203(b)(1) included and how could it affect people?",
       "kind": "narrative",
-      "editorialStatus": "review_required"
+      "editorialStatus": "prepared_pending_engineering_and_counsel_review",
+      "readabilityTarget": "Undergraduate and graduate analytical depth"
     },
     {
       "id": "p_eligibility_compare",
@@ -466,7 +467,8 @@
       "title": "Who qualifies? — current law and proposal",
       "question": "What precisely changes and what still requires review?",
       "kind": "narrative",
-      "editorialStatus": "review_required"
+      "editorialStatus": "prepared_pending_engineering_and_counsel_review",
+      "readabilityTarget": "Undergraduate and graduate analytical depth"
     },
     {
       "id": "p_eligibility_text",
@@ -484,7 +486,8 @@
       "title": "Definitions and scope",
       "question": "Why is § 20-58-203(b)(2) included and how could it affect people?",
       "kind": "narrative",
-      "editorialStatus": "review_required"
+      "editorialStatus": "prepared_pending_engineering_and_counsel_review",
+      "readabilityTarget": "Undergraduate and graduate analytical depth"
     },
     {
       "id": "p_definitions_compare",
@@ -493,7 +496,8 @@
       "title": "Definitions and scope — current law and proposal",
       "question": "What precisely changes and what still requires review?",
       "kind": "narrative",
-      "editorialStatus": "review_required"
+      "editorialStatus": "prepared_pending_engineering_and_counsel_review",
+      "readabilityTarget": "Undergraduate and graduate analytical depth"
     },
     {
       "id": "p_definitions_text",
@@ -646,7 +650,8 @@
       "title": "What is excluded?",
       "question": "Why is § 20-58-203(b)(6) included and how could it affect people?",
       "kind": "narrative",
-      "editorialStatus": "review_required"
+      "editorialStatus": "prepared_pending_engineering_and_counsel_review",
+      "readabilityTarget": "Undergraduate and graduate analytical depth"
     },
     {
       "id": "p_limits_compare",
@@ -655,7 +660,8 @@
       "title": "What is excluded? — current law and proposal",
       "question": "What precisely changes and what still requires review?",
       "kind": "narrative",
-      "editorialStatus": "review_required"
+      "editorialStatus": "prepared_pending_engineering_and_counsel_review",
+      "readabilityTarget": "Undergraduate and graduate analytical depth"
     },
     {
       "id": "p_limits_text",
@@ -4566,42 +4572,6 @@
   ],
   "edges": [
     {
-      "from": "p_eligibility",
-      "to": "p_eligibility_compare",
-      "phrase": "compare existing law and proposed text",
-      "kind": "optional_contextual_link"
-    },
-    {
-      "from": "p_eligibility",
-      "to": "p_eligibility_text",
-      "phrase": "read the exact proposed wording",
-      "kind": "optional_contextual_link"
-    },
-    {
-      "from": "p_eligibility_compare",
-      "to": "p_eligibility_text",
-      "phrase": "actual statutory language",
-      "kind": "optional_contextual_link"
-    },
-    {
-      "from": "p_definitions",
-      "to": "p_definitions_compare",
-      "phrase": "compare existing law and proposed text",
-      "kind": "optional_contextual_link"
-    },
-    {
-      "from": "p_definitions",
-      "to": "p_definitions_text",
-      "phrase": "read the exact proposed wording",
-      "kind": "optional_contextual_link"
-    },
-    {
-      "from": "p_definitions_compare",
-      "to": "p_definitions_text",
-      "phrase": "actual statutory language",
-      "kind": "optional_contextual_link"
-    },
-    {
       "from": "p_safety",
       "to": "p_safety_compare",
       "phrase": "compare existing law and proposed text",
@@ -4688,24 +4658,6 @@
     {
       "from": "p_grading_compare",
       "to": "p_grading_text",
-      "phrase": "actual statutory language",
-      "kind": "optional_contextual_link"
-    },
-    {
-      "from": "p_limits",
-      "to": "p_limits_compare",
-      "phrase": "compare existing law and proposed text",
-      "kind": "optional_contextual_link"
-    },
-    {
-      "from": "p_limits",
-      "to": "p_limits_text",
-      "phrase": "read the exact proposed wording",
-      "kind": "optional_contextual_link"
-    },
-    {
-      "from": "p_limits_compare",
-      "to": "p_limits_text",
       "phrase": "actual statutory language",
       "kind": "optional_contextual_link"
     },
@@ -6549,18 +6501,6 @@
       "from": "p_records",
       "to": "p_packaging",
       "phrase": "packing-date disclosure",
-      "kind": "optional_contextual_link"
-    },
-    {
-      "from": "p_limits",
-      "to": "options",
-      "phrase": "other policy options",
-      "kind": "optional_contextual_link"
-    },
-    {
-      "from": "p_eligibility",
-      "to": "econ_threshold",
-      "phrase": "census threshold limitations",
       "kind": "optional_contextual_link"
     },
     {
@@ -9809,6 +9749,398 @@
       "phrase": "The original variety pack",
       "kind": "optional_directory_link",
       "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "p_eligibility",
+      "to": "p_eligibility_text",
+      "phrase": "verbatim eligibility clause",
+      "kind": "optional_contextual_link",
+      "implementation": "prepared_pending_acceptance"
+    },
+    {
+      "from": "p_eligibility",
+      "to": "p_definitions_text",
+      "phrase": "definitions clause",
+      "kind": "optional_contextual_link",
+      "implementation": "prepared_pending_acceptance"
+    },
+    {
+      "from": "p_eligibility",
+      "to": "p_limits_text",
+      "phrase": "excluded-transaction text",
+      "kind": "optional_contextual_link",
+      "implementation": "prepared_pending_acceptance"
+    },
+    {
+      "from": "p_eligibility",
+      "to": "p_definitions",
+      "phrase": "direct-sale definition",
+      "kind": "optional_contextual_link",
+      "implementation": "prepared_pending_acceptance"
+    },
+    {
+      "from": "p_eligibility",
+      "to": "ar_210",
+      "phrase": "refrigeration and delivery provisions",
+      "kind": "optional_contextual_link",
+      "implementation": "prepared_pending_acceptance"
+    },
+    {
+      "from": "p_eligibility",
+      "to": "econ_threshold",
+      "phrase": "USDA threshold analysis",
+      "kind": "optional_contextual_link",
+      "implementation": "prepared_pending_acceptance"
+    },
+    {
+      "from": "p_eligibility",
+      "to": "p_eligibility_compare",
+      "phrase": "current-law comparison",
+      "kind": "optional_contextual_link",
+      "implementation": "prepared_pending_acceptance"
+    },
+    {
+      "from": "p_eligibility_compare",
+      "to": "ar_203",
+      "phrase": "2025 reproduction of §20-58-203",
+      "kind": "optional_contextual_link",
+      "implementation": "prepared_pending_acceptance"
+    },
+    {
+      "from": "p_eligibility_compare",
+      "to": "p_eligibility_text",
+      "phrase": "exact proposed subsection (b)(1)",
+      "kind": "optional_contextual_link",
+      "implementation": "prepared_pending_acceptance"
+    },
+    {
+      "from": "p_eligibility_compare",
+      "to": "rule",
+      "phrase": "official administrative rule",
+      "kind": "optional_contextual_link",
+      "implementation": "prepared_pending_acceptance"
+    },
+    {
+      "from": "p_eligibility_compare",
+      "to": "finding_retailer",
+      "phrase": "retailer-versus-household finding",
+      "kind": "optional_contextual_link",
+      "implementation": "prepared_pending_acceptance"
+    },
+    {
+      "from": "p_eligibility_compare",
+      "to": "history_2023-467",
+      "phrase": "Act 467 record",
+      "kind": "optional_contextual_link",
+      "implementation": "prepared_pending_acceptance"
+    },
+    {
+      "from": "p_eligibility_compare",
+      "to": "history_2023-598",
+      "phrase": "Act 598 record",
+      "kind": "optional_contextual_link",
+      "implementation": "prepared_pending_acceptance"
+    },
+    {
+      "from": "p_eligibility_compare",
+      "to": "p_grading_text",
+      "phrase": "grading language",
+      "kind": "optional_contextual_link",
+      "implementation": "prepared_pending_acceptance"
+    },
+    {
+      "from": "p_eligibility_compare",
+      "to": "p_limits_text",
+      "phrase": "limits language",
+      "kind": "optional_contextual_link",
+      "implementation": "prepared_pending_acceptance"
+    },
+    {
+      "from": "p_eligibility_compare",
+      "to": "option_a",
+      "phrase": "minimum amendment alternative",
+      "kind": "optional_contextual_link",
+      "implementation": "prepared_pending_acceptance"
+    },
+    {
+      "from": "p_eligibility_compare",
+      "to": "option_b",
+      "phrase": "preferred Option B text",
+      "kind": "optional_contextual_link",
+      "implementation": "prepared_pending_acceptance"
+    },
+    {
+      "from": "p_definitions",
+      "to": "p_definitions_text",
+      "phrase": "verbatim definitions clause",
+      "kind": "optional_contextual_link",
+      "implementation": "prepared_pending_acceptance"
+    },
+    {
+      "from": "p_definitions",
+      "to": "study_sci-001",
+      "phrase": "cuticle evidence",
+      "kind": "optional_contextual_link",
+      "implementation": "prepared_pending_acceptance"
+    },
+    {
+      "from": "p_definitions",
+      "to": "study_sci-002",
+      "phrase": "washing evidence",
+      "kind": "optional_contextual_link",
+      "implementation": "prepared_pending_acceptance"
+    },
+    {
+      "from": "p_definitions",
+      "to": "p_limits_text",
+      "phrase": "limits clause",
+      "kind": "optional_contextual_link",
+      "implementation": "prepared_pending_acceptance"
+    },
+    {
+      "from": "p_definitions",
+      "to": "p_eligibility_text",
+      "phrase": "eligibility clause",
+      "kind": "optional_contextual_link",
+      "implementation": "prepared_pending_acceptance"
+    },
+    {
+      "from": "p_definitions",
+      "to": "ar_202",
+      "phrase": "state definitions crosswalk",
+      "kind": "optional_contextual_link",
+      "implementation": "prepared_pending_acceptance"
+    },
+    {
+      "from": "p_definitions",
+      "to": "p_records_text",
+      "phrase": "exact records language",
+      "kind": "optional_contextual_link",
+      "implementation": "prepared_pending_acceptance"
+    },
+    {
+      "from": "p_definitions",
+      "to": "p_definitions_compare",
+      "phrase": "statutory comparison",
+      "kind": "optional_contextual_link",
+      "implementation": "prepared_pending_acceptance"
+    },
+    {
+      "from": "p_definitions_compare",
+      "to": "ar_202",
+      "phrase": "state definitions provision",
+      "kind": "optional_contextual_link",
+      "implementation": "prepared_pending_acceptance"
+    },
+    {
+      "from": "p_definitions_compare",
+      "to": "p_definitions_text",
+      "phrase": "subsection-specific definitions",
+      "kind": "optional_contextual_link",
+      "implementation": "prepared_pending_acceptance"
+    },
+    {
+      "from": "p_definitions_compare",
+      "to": "p_limits_compare",
+      "phrase": "exclusions comparison",
+      "kind": "optional_contextual_link",
+      "implementation": "prepared_pending_acceptance"
+    },
+    {
+      "from": "p_definitions_compare",
+      "to": "rule",
+      "phrase": "retailer rule",
+      "kind": "optional_contextual_link",
+      "implementation": "prepared_pending_acceptance"
+    },
+    {
+      "from": "p_definitions_compare",
+      "to": "p_packaging_text",
+      "phrase": "packaging and disclosure text",
+      "kind": "optional_contextual_link",
+      "implementation": "prepared_pending_acceptance"
+    },
+    {
+      "from": "p_definitions_compare",
+      "to": "p_grading_text",
+      "phrase": "grading text",
+      "kind": "optional_contextual_link",
+      "implementation": "prepared_pending_acceptance"
+    },
+    {
+      "from": "p_definitions_compare",
+      "to": "ar_203",
+      "phrase": "applicability provision",
+      "kind": "optional_contextual_link",
+      "implementation": "prepared_pending_acceptance"
+    },
+    {
+      "from": "p_definitions_compare",
+      "to": "finding_permit",
+      "phrase": "permit review finding",
+      "kind": "optional_contextual_link",
+      "implementation": "prepared_pending_acceptance"
+    },
+    {
+      "from": "p_definitions_compare",
+      "to": "finding_retailer",
+      "phrase": "retailer-pathway finding",
+      "kind": "optional_contextual_link",
+      "implementation": "prepared_pending_acceptance"
+    },
+    {
+      "from": "p_limits",
+      "to": "p_limits_text",
+      "phrase": "exact subsection (b)(6)",
+      "kind": "optional_contextual_link",
+      "implementation": "prepared_pending_acceptance"
+    },
+    {
+      "from": "p_limits",
+      "to": "ar_203",
+      "phrase": "existing retailer-purchase provision",
+      "kind": "optional_contextual_link",
+      "implementation": "prepared_pending_acceptance"
+    },
+    {
+      "from": "p_limits",
+      "to": "rule",
+      "phrase": "official rule",
+      "kind": "optional_contextual_link",
+      "implementation": "prepared_pending_acceptance"
+    },
+    {
+      "from": "p_limits",
+      "to": "ar_202",
+      "phrase": "definitions provision",
+      "kind": "optional_contextual_link",
+      "implementation": "prepared_pending_acceptance"
+    },
+    {
+      "from": "p_limits",
+      "to": "p_grading_text",
+      "phrase": "grading clause",
+      "kind": "optional_contextual_link",
+      "implementation": "prepared_pending_acceptance"
+    },
+    {
+      "from": "p_limits",
+      "to": "ar_209",
+      "phrase": "permit provision",
+      "kind": "optional_contextual_link",
+      "implementation": "prepared_pending_acceptance"
+    },
+    {
+      "from": "p_limits",
+      "to": "federal",
+      "phrase": "federal crosswalk",
+      "kind": "optional_contextual_link",
+      "implementation": "prepared_pending_acceptance"
+    },
+    {
+      "from": "p_limits",
+      "to": "p_limits_compare",
+      "phrase": "current-law comparison",
+      "kind": "optional_contextual_link",
+      "implementation": "prepared_pending_acceptance"
+    },
+    {
+      "from": "p_limits_compare",
+      "to": "p_limits_text",
+      "phrase": "proposed exclusions",
+      "kind": "optional_contextual_link",
+      "implementation": "prepared_pending_acceptance"
+    },
+    {
+      "from": "p_limits_compare",
+      "to": "ar_203",
+      "phrase": "applicability section",
+      "kind": "optional_contextual_link",
+      "implementation": "prepared_pending_acceptance"
+    },
+    {
+      "from": "p_limits_compare",
+      "to": "rule",
+      "phrase": "retailer rule",
+      "kind": "optional_contextual_link",
+      "implementation": "prepared_pending_acceptance"
+    },
+    {
+      "from": "p_limits_compare",
+      "to": "ar_207",
+      "phrase": "prohibited-acts crosswalk",
+      "kind": "optional_contextual_link",
+      "implementation": "prepared_pending_acceptance"
+    },
+    {
+      "from": "p_limits_compare",
+      "to": "ar_211",
+      "phrase": "invoice requirements",
+      "kind": "optional_contextual_link",
+      "implementation": "prepared_pending_acceptance"
+    },
+    {
+      "from": "p_limits_compare",
+      "to": "option_c",
+      "phrase": "retail extension concept",
+      "kind": "optional_contextual_link",
+      "implementation": "prepared_pending_acceptance"
+    },
+    {
+      "from": "p_limits_compare",
+      "to": "ar_202",
+      "phrase": "definitions crosswalk",
+      "kind": "optional_contextual_link",
+      "implementation": "prepared_pending_acceptance"
+    },
+    {
+      "from": "p_limits_compare",
+      "to": "ar_210",
+      "phrase": "refrigeration crosswalk",
+      "kind": "optional_contextual_link",
+      "implementation": "prepared_pending_acceptance"
+    },
+    {
+      "from": "p_limits_compare",
+      "to": "ar_209",
+      "phrase": "egg handler permit provision",
+      "kind": "optional_contextual_link",
+      "implementation": "prepared_pending_acceptance"
+    },
+    {
+      "from": "p_limits_compare",
+      "to": "finding_permit",
+      "phrase": "permit and enforcement finding",
+      "kind": "optional_contextual_link",
+      "implementation": "prepared_pending_acceptance"
+    },
+    {
+      "from": "p_limits_compare",
+      "to": "finding_federal",
+      "phrase": "federal applicability finding",
+      "kind": "optional_contextual_link",
+      "implementation": "prepared_pending_acceptance"
+    },
+    {
+      "from": "p_limits_compare",
+      "to": "finding_food-freedom",
+      "phrase": "Food Freedom Act finding",
+      "kind": "optional_contextual_link",
+      "implementation": "prepared_pending_acceptance"
+    },
+    {
+      "from": "p_limits_compare",
+      "to": "draft",
+      "phrase": "complete working draft",
+      "kind": "optional_contextual_link",
+      "implementation": "prepared_pending_acceptance"
+    },
+    {
+      "from": "p_limits_compare",
+      "to": "review_group_legal",
+      "phrase": "independent legal review workstream",
+      "kind": "optional_contextual_link",
+      "implementation": "prepared_pending_acceptance"
     }
   ],
   "coveragePolicy": "All remaining generated routes must be classified by the build inventory before narrative conversion; utilities and record-pagination may remain non-narrative.",
