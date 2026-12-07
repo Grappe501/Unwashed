@@ -1,6 +1,6 @@
 "$schema" = "https://open-api.netlify.com/netlify.schema.json"
 [build]
-  command = "node website/build.mjs"
+  command = "python3 -m pip install --disable-pip-version-check --target .pdf-runtime -r website/requirements-pdf.txt && PYTHONPATH=.pdf-runtime node website/build.mjs"
   publish = "dist"
 [build.environment]
   NODE_VERSION = "22"
