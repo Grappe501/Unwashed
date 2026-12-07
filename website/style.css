@@ -512,3 +512,15 @@ main.dashboard{margin:0 auto;min-height:0;align-self:center;display:block;flex:1
  .research-pager a{padding:6px 8px}
  .pathway-count{margin:6px 0}
 }
+
+/* UE-045: keyboard and responsive economic evidence tables. */
+:where(summary,select,textarea,[tabindex="0"]):focus-visible{outline:3px solid #a04427;outline-offset:3px}
+main:focus-visible{outline:2px solid #a04427;outline-offset:-2px}
+.table-wrap{max-width:100%;min-width:0;overflow-x:auto;margin:10px 0;border:1px solid var(--line);border-radius:4px;background:#fffdf7}
+.table-wrap table{width:100%;border-collapse:collapse;text-align:left;font-size:14px}
+.table-wrap th,.table-wrap td{padding:9px 11px;vertical-align:top;border-bottom:1px solid var(--line)}
+.table-wrap thead th{background:#244b38;color:#fffdf7}
+.table-wrap tbody th{font-weight:650}
+.table-wrap tr:last-child>*{border-bottom:0}
+@media(max-width:680px){.table-wrap table{min-width:430px}.table-wrap th,.table-wrap td{padding:7px 8px}}
+@media(prefers-reduced-motion:reduce){html:focus-within{scroll-behavior:auto}*,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important}}

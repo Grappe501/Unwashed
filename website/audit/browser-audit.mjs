@@ -24,7 +24,7 @@ let browser;
 try{
  browser=await chromium.launch({headless:true});
  const viewports=[{width:1440,height:900},{width:1366,height:768},{width:390,height:844},{width:320,height:568}];
- const routes=['/','/bill/','/bill/topics/standards/','/research/','/research/discovery/','/research/discovery/explore/','/research/discovery/gaps/','/research/discovery/method/','/research/discovery/topics/science/','/research/discovery/topics/science/page-4/','/research/states/','/legislators/','/legislators/review/','/legislators/review/legal/','/legislators/review/states/','/legislators/review/assignment/ar-203/','/legislators/review/assignment/cl-06/','/legislators/review/method/','/legislators/papers/legal/','/citizens/','/citizens/learn/','/citizens/learn/law/','/citizens/learn/science/','/citizens/learn/handling/','/citizens/learn/farms/','/citizens/learn/economics/','/citizens/learn/evidence/','/citizens/participation/','/citizens/share/','/economics/calculator/','/search/','/bill/status/','/bill/redline/','/legislators/legal/','/legislators/legal/state/203/','/safety/','/safety/science/','/safety/science/faq/spoilage/','/research/studies/sci-007/','/research/states/map/','/arkansas/','/arkansas/counties/','/arkansas/counties/white/','/arkansas/atlas/','/arkansas/atlas/rankings/','/arkansas/atlas/compare/','/arkansas/atlas/history/','/arkansas/atlas/distribution/','/economics/intelligence/','/economics/intelligence/scenarios/','/economics/intelligence/sensitivity/','/citizens/media/','/citizens/media/farms/'];
+ const routes=['/','/bill/','/bill/topics/standards/','/research/','/research/discovery/','/research/discovery/explore/','/research/discovery/gaps/','/research/discovery/method/','/research/discovery/topics/science/','/research/discovery/topics/science/page-4/','/research/states/','/legislators/','/legislators/review/','/legislators/review/legal/','/legislators/review/states/','/legislators/review/assignment/ar-203/','/legislators/review/assignment/cl-06/','/legislators/review/method/','/legislators/papers/legal/','/citizens/','/citizens/learn/','/citizens/learn/law/','/citizens/learn/science/','/citizens/learn/handling/','/citizens/learn/farms/','/citizens/learn/economics/','/citizens/learn/evidence/','/citizens/participation/','/citizens/share/','/economics/calculator/','/search/','/bill/status/','/bill/redline/','/legislators/legal/','/legislators/legal/state/203/','/safety/','/safety/science/','/safety/science/faq/spoilage/','/research/studies/sci-007/','/research/states/map/','/arkansas/','/arkansas/counties/','/arkansas/counties/white/','/arkansas/atlas/','/arkansas/atlas/rankings/','/arkansas/atlas/compare/','/arkansas/atlas/history/','/arkansas/atlas/distribution/','/economics/intelligence/','/economics/intelligence/evidence/threshold/','/economics/intelligence/evidence/budget/','/economics/intelligence/evidence/markets/','/economics/intelligence/scenarios/','/economics/intelligence/sensitivity/','/citizens/media/','/citizens/media/farms/'];
  for(const viewport of viewports){
   const context=await browser.newContext({viewport,deviceScaleFactor:1,bypassCSP:true});
   const page=await context.newPage();
@@ -327,6 +327,33 @@ try{
  await page.goto(origin+'/economics/intelligence/evidence/markets/');
  report.checks.push({name:'Historical nominal markets retain non-egg scope',pass:(await page.locator('main').innerText()).includes('-7.4%')&&(await page.locator('main').innerText()).includes('91.4%')&&(await page.locator('main').innerText()).includes('not inflation-adjusted or egg-specific')});
  await page.close();
+ // Separate strict-CSP contexts; no axe injection or external navigation.
+ const secure=await browser.newContext({viewport:{width:320,height:568},reducedMotion:'reduce'});
+ const sp=await secure.newPage(),network=[],runtime=[];
+ sp.on('request',q=>{if(!q.url().startsWith(origin+'/')&&!q.url().startsWith('data:')&&!q.url().startsWith('blob:'))network.push(q.url());if(!['GET','HEAD'].includes(q.method()))network.push(q.method()+' '+q.url());});
+ sp.on('pageerror',e=>runtime.push(e.message));
+ await sp.goto(origin+'/');
+ await sp.keyboard.press('Tab');
+ report.checks.push({name:'UE-045 keyboard skip link is first focus',pass:await sp.locator('a.skip:focus').count()===1});
+ await sp.keyboard.press('Enter');
+ report.checks.push({name:'UE-045 skip link moves focus to main',pass:await sp.locator('main:focus').count()===1});
+ await sp.locator('.mobile-navigation summary').focus();await sp.keyboard.press('Enter');
+ report.checks.push({name:'UE-045 mobile menu opens by keyboard',pass:await sp.locator('.mobile-navigation[open]').count()===1});
+ await sp.locator('.mobile-navigation a[href="/research/"]').focus();await sp.keyboard.press('Enter');
+ report.checks.push({name:'UE-045 mobile keyboard reaches research',pass:new URL(sp.url()).pathname==='/research/'});
+ await sp.goto(origin+'/economics/intelligence/evidence/budget/');
+ await sp.locator('.table-wrap').focus();
+ report.checks.push({name:'UE-045 economic table scroll region keyboard focus',pass:await sp.locator('.table-wrap:focus[role=region]').count()===1&&await sp.locator('.table-wrap th[scope=col]').count()===3});
+ await sp.goto(origin+'/search/?q=refrigeration');await sp.locator('#search-results li').first().waitFor({state:'visible'});
+ await sp.goto(origin+'/economics/calculator/');await sp.locator('#results strong').first().waitFor({state:'visible'});
+ report.checks.push({name:'UE-045 strict CSP network and runtime smoke',pass:network.length===0&&runtime.length===0,network,runtime});
+ await secure.close();
+ const offline=await browser.newContext({viewport:{width:320,height:568},javaScriptEnabled:false});
+ const op=await offline.newPage();
+ await op.goto(origin+'/research/discovery/topics/science/');
+ await op.locator('.research-pager').first().getByRole('link',{name:'Page 2',exact:true}).click();
+ report.checks.push({name:'UE-045 static pathway works without JavaScript',pass:new URL(op.url()).pathname==='/research/discovery/topics/science/page-2/'&&(await op.locator('.pathway-count').innerText()).includes('4–6 of 10')});
+ await offline.close();
 }catch(e){report.critical.push({reason:'Browser or interaction test: '+e.message});}
 finally{
  if(browser)await browser.close();

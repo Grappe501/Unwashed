@@ -36,3 +36,6 @@ Owner decision: supporter registration is removed, not merely disabled. No signu
 
 ## Release readiness
 CI aggregates revision-matched static, browser and publication artifacts in `release-readiness.json`. It reports engineering gates only and always holds production pending independent review and explicit owner approval. See `website/audit/UE-037_MASTER_READINESS.md` for the baseline and roadmap.
+
+## Immutable preview smoke test
+`Audit immutable Netlify preview` checks a supplied immutable deployment URL and exact revision (from Netlify deploy metadata). It is read-only; the initial push checks the pinned UE-044 baseline only. Manual dispatch on the development branch for each candidate. No production approval inferred. See `website/audit/UE-045_HARDENING.md`.

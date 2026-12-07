@@ -16,7 +16,7 @@ for(const route of routes){
  if(!fs.existsSync(p)){issue(route,'Missing generated file');continue;}
  const body=fs.readFileSync(p,'utf8'),size=Buffer.byteLength(body);html.set(route,body);graph.set(route,new Set());bytes.html+=size;bytes.maxHtml=Math.max(bytes.maxHtml,size);
  if((body.match(/<h1(?:\s|>)/g)||[]).length!==1)issue(route,'Expected exactly one h1');
- if(!body.includes('id="main"')||!body.includes('name="robots" content="noindex,nofollow"'))issue(route,'Missing main or review indexing lock');
+ if(!body.includes('id="main" tabindex="-1"')||!body.includes('name="robots" content="noindex,nofollow"'))issue(route,'Missing main or review indexing lock');
  if(/data-netlify\s*=|<form[^>]+name="bill-support"|<form[^>]+method="POST"/i.test(body))issue(route,'Unexpected live submission markup');
  if(/<script[^>]+src="https?:\/\//i.test(body))issue(route,'External script');
  if(/<input\b[^>]*(?:autocomplete="(?:name|email|postal-code)"|type="email"|name="(?:email|zip|consent|adult)")/i.test(body))issue(route,'Unexpected personal-information intake control');
@@ -32,7 +32,7 @@ for(const [route,body] of html){
   let u;try{u=new URL(value,'https://audit.invalid'+route)}catch{issue(route,'Malformed URL '+value);continue;}
   if(!['https:','http:','mailto:'].includes(u.protocol)){issue(route,'Unexpected URL scheme '+u.protocol);continue;}
   if(u.origin!=='https://audit.invalid'){
-   if(attribute==='href'){external.add(u.href);counts.externalLinks++;if(!externalUses.has(u.href))externalUses.set(u.href,new Set());externalUses.get(u.href).add(route);}else if(u.protocol==='http:')issue(route,'Insecure external asset');
+   if(attribute==='href'){external.add(u.href);counts.externalLinks++;if(!externalUses.has(u.href))externalUses.set(u.href,new Set());externalUses.get(u.href).add(route);}else issue(route,'External asset prohibited: '+u.href);
    continue;
   }
   const p=decodeURIComponent(u.pathname),target=unique.has(p)?p:unique.has(p+'/')?p+'/':null;

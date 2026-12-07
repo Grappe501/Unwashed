@@ -26,7 +26,8 @@ const checks=[
  check('browser_critical',browser.critical.length===0,browser.critical),
  check('browser_interactions',browser.checks.length>0&&browser.checks.every(c=>c.pass),{passed:browser.checks.filter(c=>c.pass).length,total:browser.checks.length}),
  check('no_intake',browser.checks.filter(c=>c.name.startsWith('Removed route unavailable:')||c.name.startsWith('No signup link or form:')).length===7&&browser.checks.filter(c=>c.name.startsWith('Removed route unavailable:')||c.name.startsWith('No signup link or form:')).every(c=>c.pass),'Four retired routes and three navigation surfaces tested'),
- check('publication_inventory',pdf.documents.length===7,'Seven publications, extraction and hash validation')
+ check('publication_inventory',pdf.documents.length===7,'Seven publications, extraction and hash validation'),
+ check('keyboard_and_strict_csp',browser.checks.filter(c=>c.name.startsWith('UE-045 ')).length===7&&browser.checks.filter(c=>c.name.startsWith('UE-045 ')).every(c=>c.pass),'Seven local keyboard, no-JS and strict-CSP checks')
 ];
 const outstanding=[
  {id:'independent_legal',status:'outstanding',owner:'Qualified counsel',evidence:'Written disposition on applicable statutes, permits, draft language and federal overlap'},
