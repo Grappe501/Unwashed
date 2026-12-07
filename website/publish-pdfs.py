@@ -138,7 +138,7 @@ def paper_story(paper,data,inputs):
     entries=[source_entry(label,url,i) for i,(label,url) in enumerate(paper["sources"],1)]
     # Keep a meaningful final reference group together for longer bibliographies.
     # The group remains well below a full page; no body text or URLs are removed.
-    if paper["id"] in ("science","precedents") and len(entries)>20:
+    if paper["id"] in ("legal","science","precedents") and len(entries)>20:
         result.extend(KeepTogether([entry]) for entry in entries[:-10])
         result.append(KeepTogether([p("Source register - concluding references","small_heading"),*entries[-10:]]))
     else:
@@ -197,7 +197,7 @@ def main():
     for k,f in {"economics":"agricultural-economics.json","science":"scientific-evidence.json","states":"state-egg-regulations.json","legal":"legal-intelligence.json"}.items():
         path=Path("research/data")/f
         manifest["sourceHashes"][str(path)]=hashlib.sha256(path.read_bytes()).hexdigest()
-    manifest["design"]={"format":"US Letter","navigation":"PDF bookmarks and linked collection contents","sourceRegister":"compact numbered links; final ten science and precedents citations kept together; implementation conclusion on dedicated final section page; economics source register on dedicated reference page","analytics":"canonical dataset snapshots; no new research findings"}
+    manifest["design"]={"format":"US Letter","navigation":"PDF bookmarks and linked collection contents","sourceRegister":"compact numbered links; final ten legal, science and precedents citations kept together; implementation conclusion on dedicated final section page; economics source register on dedicated reference page","analytics":"canonical dataset snapshots; no new research findings"}
     (downloads/"publication-manifest.json").write_text(json.dumps(manifest,indent=2)+"\n",encoding="utf-8")
     print("Generated",len(manifest["documents"]),"versioned PDF editions.")
 if __name__=="__main__":main()

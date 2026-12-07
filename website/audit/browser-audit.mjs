@@ -326,6 +326,10 @@ try{
  report.checks.push({name:'Regional budget preserves illustrative scope and combined cleaning grading limitation',pass:(await page.locator('main').innerText()).includes('$11.50')&&(await page.locator('main').innerText()).includes('$5.69')&&(await page.locator('main').innerText()).includes('not measured Arkansas costs')&&(await page.locator('main').innerText()).includes('washing-only marginal time')});
  await page.goto(origin+'/economics/intelligence/evidence/markets/');
  report.checks.push({name:'Historical nominal markets retain non-egg scope',pass:(await page.locator('main').innerText()).includes('-7.4%')&&(await page.locator('main').innerText()).includes('91.4%')&&(await page.locator('main').innerText()).includes('not inflation-adjusted or egg-specific')});
+ await page.goto(origin+'/legislators/legal/findings/repackaging/');
+ report.checks.push({name:'UE-049 apparent statute-rule discrepancy remains unresolved',pass:(await page.locator('main').innerText()).includes('Apparent statute-rule discrepancy')&&(await page.locator('main').innerText()).includes('independent counsel review outstanding')});
+ await page.goto(origin+'/legislators/legal/federal/590-50/');
+ report.checks.push({name:'UE-049 USDA exemption preserves FDA labeling',pass:(await page.locator('main').innerText()).includes('FDA §101.17(h) labeling remains expressly required')&&await page.locator('main a[href*="govinfo.gov"]').count()===1});
  await page.close();
  // Separate strict-CSP contexts; no axe injection or external navigation.
  const secure=await browser.newContext({viewport:{width:320,height:568},reducedMotion:'reduce'});

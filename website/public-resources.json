@@ -103,7 +103,7 @@
         ],
         [
           "Rulemaking, federal overlay and unresolved legal dependencies",
-          "Proposed subsection (c) directs the Arkansas Board of Animal Health to adopt implementing rules and limits a wet-wash requirement imposed solely on qualifying unwashed eggs. It expressly preserves lawful disease-control and stop-sale actions. Sections 2 and 3 contemplate coordination with agriculture and health agencies and an operative date of January 1, 2028, which is a placeholder. Counsel should evaluate the effective-date mechanism, delegation language, administrative rule process and whether a delayed operative date is necessary.\n\nThe federal provisions in the register regulate different activities. Section 115.50 addresses retail refrigeration; section 101.17(h) addresses safe-handling labeling; section 118.1 concerns the scope of federal production and related holding or transportation requirements. The fewer-than-3,000 production threshold cannot be substituted for the Arkansas draft's fewer-than-700 threshold or used to waive all federal duties. USDA restricted-egg and temperature provisions require separate review. The current Arkansas rule and its official PDF are complementary sources; the online version remains the primary version check.\n\nA counsel-reviewed decision record should identify the exact version of each affected provision, the intended legal effect, any conflict with a definition or cross-reference, and the disposition of that conflict. Issues not resolved by the available text include permit applicability to farm packing, cooling before packing, record retention, label placement, mixed cartons and agency responsibilities. No finding of preemption, constitutionality, administrative approval or current exemption is made here.",
+          "Proposed subsection (c) directs the Arkansas Board of Animal Health to adopt implementing rules and limits a wet-wash requirement imposed solely on qualifying unwashed eggs. It expressly preserves lawful disease-control and stop-sale actions. Sections 2 and 3 contemplate coordination with agriculture and health agencies and an operative date of January 1, 2028, which is a placeholder. Counsel should evaluate the effective-date mechanism, delegation language, administrative rule process and whether a delayed operative date is necessary.\n\nThe federal provisions in the register regulate different activities. Section 115.50 addresses retail refrigeration; section 101.17(h) addresses safe-handling labeling; section 118.1 concerns the scope of federal production and related holding or transportation requirements. The fewer-than-3,000 production threshold cannot be substituted for the Arkansas draft's fewer-than-700 threshold or used to waive all federal duties. USDA restricted-egg and temperature provisions require separate review. The current Arkansas rule and its official PDF are complementary sources; the online version remains the primary version check.\n\nA counsel-reviewed decision record should identify the exact version of each affected provision, the intended legal effect, any conflict with a definition or cross-reference, and the disposition of that conflict. Issues not resolved by the available text include permit applicability to farm packing, cooling before packing, record retention, label placement, mixed cartons and agency responsibilities. No finding of preemption, constitutionality, administrative approval or current exemption is made here.\n\nSelected source reappraisal on December 7, 2026, identifies distinct regulatory layers. Approved Acts 467 and 598 retain washing in the retailer-purchase exception. Act 285 of 2025 permits narrow retailer replacement under matching and cleanliness conditions; online 2 CAR §157-103(c) still states a general container-transfer prohibition. This apparent statute-rule discrepancy requires agency reconciliation, not a finding that unwashed sales are authorized.\n\nCurrent eCFR §§115.50 and 101.17(h) expressly constrain less protective state or local retail refrigeration and labeling. Part 118 uses farm-specific laying-hen and channel criteria. The 2026 annual CFR USDA producer-packer exception in §590.50 expressly preserves FDA safe-handling labels; restricted-egg exemptions under §57.100 have separate conditions. Food Freedom Act secondary text does not establish a shell-egg exemption. These observations identify counsel questions, not transaction-specific permission or independent legal approval.",
           [
             2,
             3,
@@ -116,7 +116,16 @@
             17,
             18,
             19,
-            20
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29
           ]
         ]
       ],
@@ -200,6 +209,42 @@
         [
           "9 CFR 590.50 · USDA temperature and labeling",
           "https://www.law.cornell.edu/cfr/text/9/590.50"
+        ],
+        [
+          "Act 467 approved",
+          "https://www.arkleg.state.ar.us/Home/FTPDocument?path=%2FACTS%2F2023R%2FPublic%2FACT467.pdf"
+        ],
+        [
+          "Act 598 approved",
+          "https://www.arkleg.state.ar.us/Home/FTPDocument?path=%2FACTS%2F2023R%2FPublic%2FACT598.pdf"
+        ],
+        [
+          "Act 285 approved",
+          "https://www.arkleg.state.ar.us/Home/FTPDocument?path=%2FACTS%2F2025R%2FPublic%2FACT285.pdf"
+        ],
+        [
+          "eCFR 21 CFR 115.50",
+          "https://www.ecfr.gov/current/title-21/chapter-I/subchapter-B/part-115/section-115.50"
+        ],
+        [
+          "eCFR 21 CFR 101.17(h)",
+          "https://www.ecfr.gov/current/title-21/chapter-I/subchapter-B/part-101/subpart-A/section-101.17"
+        ],
+        [
+          "eCFR 21 CFR 118.1",
+          "https://www.ecfr.gov/current/title-21/chapter-I/subchapter-B/part-118/section-118.1"
+        ],
+        [
+          "2026 annual CFR 7 CFR 57.100",
+          "https://www.govinfo.gov/content/pkg/CFR-2026-title7-vol3/xhtml/CFR-2026-title7-vol3-subtitleB-chapI-subchapC.html"
+        ],
+        [
+          "2026 annual CFR 9 CFR 590.50 and 590.200",
+          "https://www.govinfo.gov/content/pkg/CFR-2026-title9-vol2/xhtml/CFR-2026-title9-vol2-chapIII-subchapI.html"
+        ],
+        [
+          "Food Freedom Act §20-57-503 secondary reproduction",
+          "https://law.justia.com/codes/arkansas/title-20/subtitle-4/chapter-57/subchapter-5/section-20-57-503/"
         ]
       ],
       "related": [
@@ -210,9 +255,13 @@
         [
           "/research/legal/",
           "Legal crosswalk"
+        ],
+        [
+          "/legislators/legal/findings/",
+          "Selected legal findings and counsel worklist"
         ]
       ],
-      "version": "0.3",
+      "version": "0.4",
       "reviewStatus": "Expanded research synthesis; independent review outstanding"
     },
     {
