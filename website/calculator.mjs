@@ -12,5 +12,5 @@ function render(){
  }catch(e){output.textContent='Check the scenario inputs.';}
 }
 form.addEventListener('input',render);form.addEventListener('submit',e=>e.preventDefault());form.addEventListener('reset',e=>{e.preventDefault();for(const input of form.querySelectorAll('input[type=number]'))input.value=input.defaultValue;render();});
-for(const group of form.querySelectorAll('details'))group.addEventListener('toggle',()=>{if(group.open)for(const other of form.querySelectorAll('details[open]'))if(other!==group)other.open=false;});
+for(const group of form.querySelectorAll('.calc-group'))group.addEventListener('toggle',()=>{if(group.open)for(const other of form.querySelectorAll('.calc-group[open]'))if(other!==group)other.open=false;});
 render();
