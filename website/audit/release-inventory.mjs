@@ -22,7 +22,7 @@ for(const route of routes){
  if(/<input\b[^>]*(?:autocomplete="(?:name|email|postal-code)"|type="email"|name="(?:email|zip|consent|adult)")/i.test(body))issue(route,'Unexpected personal-information intake control');
  if(/(?:href="\/citizens\/(?:support|privacy)\/|class="[^"]*support-form|Register (?:my )?support)/i.test(body))issue(route,'Retired signup interface referenced');
  if(/(?:registration-lab|offline-registry\.mjs|\/\.netlify\/functions\/[^"\s]*support)/i.test(body))issue(route,'Unexpected registration prototype or endpoint in generated HTML');
- const shareRoute=/^\/citizens\/share\/post-[1-6]\/$/.test(route);
+ const shareRoute=/^\/citizens\/share\/post-(?:[1-9]|1[0-2])\/$/.test(route);
  if(/data-published="true"/.test(body)&&!shareRoute)issue(route,'Unexpected sharing activation outside approved routes');
  if(shareRoute){
   if(!body.includes('class="primary share-post" data-published="true"')||!body.includes('class="secondary copy-post" data-published="true"')||(body.match(/data-platform="/g)||[]).length!==6||!body.includes('property="og:image"')||!body.includes('name="twitter:card"')||!body.includes('class="secondary share-image"')||!body.includes('-square.png'))issue(route,'Incomplete sharing resource');
