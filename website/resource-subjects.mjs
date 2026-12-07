@@ -3,7 +3,7 @@ export const resourceSubjectStories={
   "/legislators/papers/": [
     [
       "Five papers, five distinct questions",
-      "The working-paper library is designed for examination of a proposed change to Arkansas egg-marketing law. Each paper addresses a different part of the question: what the statute would change, what the scientific evidence establishes, how farm costs might change, what other regulatory systems show and how a new route could be implemented. These are analytical working papers, not official legislative reports, independently reviewed findings or a completed legal opinion.",
+      "The working-paper library is designed for examination of a proposed change to Arkansas egg-marketing law. Each paper examines a different question. They cover changes to the law, scientific evidence, potential farm costs, rules in other places and the steps needed to put a new route into effect. These are analytical working papers, not official legislative reports, independently reviewed findings or a completed legal opinion.",
       "Each paper can be read in full below, with its references, individual sections and downloadable publication. Reading the entire collection is not a prerequisite for examining one particular question."
     ],
     [
@@ -21,7 +21,7 @@ export const resourceSubjectStories={
     ],
     [
       "Implementation and examination",
-      "The [implementation paper](/legislators/papers/implementation/read/) examines rulemaking, agency coordination, traceability, safeguards and unresolved decisions. Its provisional operative date is not an official date. Each discipline contributes to a larger assessment, but agreement within one discipline cannot settle another. The [independent review center](/legislators/review/) records work still to be performed. Use the [complete research collection](/legislators/packet/) for edition information and downloads. No paper establishes enactment, specialist approval or an official fiscal estimate; current law remains in effect."
+      "The [implementation paper](/legislators/papers/implementation/read/) examines rulemaking, agency coordination, traceability, safeguards and unresolved decisions. Its provisional operative date is not an official date. Each field contributes to the larger assessment. A conclusion in one field cannot settle a question in another. The [independent review center](/legislators/review/) records work still to be performed. Use the [complete research collection](/legislators/packet/) for edition information and downloads. No paper establishes enactment, specialist approval or an official fiscal estimate; current law remains in effect."
     ]
   ],
   "/legislators/packet/": [
