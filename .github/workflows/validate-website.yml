@@ -20,6 +20,18 @@ jobs:
       - run: python3 -m pip install -r website/requirements-pdf.txt
       - run: node website/build.mjs
       - run: node website/audit/release-inventory.mjs
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq poppler-utils
+      - run: python3 website/audit/pdf-audit.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: publication-review
+          path: |
+            audit-output/publications/
+            dist/downloads/*.pdf
+            dist/downloads/publication-manifest.json
+          if-no-files-found: warn
+          retention-days: 14
       - uses: actions/upload-artifact@v4
         if: always()
         with:
