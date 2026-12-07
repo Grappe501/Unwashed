@@ -1,0 +1,71 @@
+import fs from 'node:fs';
+import path from 'node:path';
+import http from 'node:http';
+import {createRequire} from 'node:module';
+import {chromium} from 'playwright';
+const require=createRequire(import.meta.url);
+const root=path.resolve('dist'),out=path.resolve('audit-output');
+fs.mkdirSync(out,{recursive:true});
+const mime={'.html':'text/html; charset=utf-8','.css':'text/css; charset=utf-8','.mjs':'text/javascript; charset=utf-8','.json':'application/json; charset=utf-8','.jpg':'image/jpeg','.png':'image/png','.svg':'image/svg+xml','.md':'text/plain; charset=utf-8'};
+const server=http.createServer((req,res)=>{
+ try{
+  const url=new URL(req.url,'http://localhost'),p=path.resolve(root,'.'+decodeURIComponent(url.pathname));
+  if(p!==root&&!p.startsWith(root+path.sep)){res.writeHead(403);return res.end();}
+  const file=fs.existsSync(p)&&fs.statSync(p).isDirectory()?path.join(p,'index.html'):p;
+  if(!fs.existsSync(file)||!fs.statSync(file).isFile()){res.writeHead(404);return res.end('Not found');}
+  res.writeHead(200,{'Content-Type':mime[path.extname(file)]||'application/octet-stream'});fs.createReadStream(file).pipe(res);
+ }catch{res.writeHead(400);res.end('Bad request');}
+});
+await new Promise(resolve=>server.listen(0,'127.0.0.1',resolve));
+const origin='http://127.0.0.1:'+server.address().port;
+const report={commit:process.env.GITHUB_SHA||'local',date:new Date().toISOString(),scope:'Generated static site in Chromium; not a live production or human usability test',pages:[],checks:[],critical:[],observations:[]};
+let browser;
+try{
+ browser=await chromium.launch({headless:true});
+ const viewports=[{width:1440,height:900},{width:1366,height:768},{width:390,height:844},{width:320,height:568}];
+ const routes=['/','/bill/','/bill/topics/standards/','/research/','/research/states/','/legislators/','/legislators/papers/legal/','/citizens/','/citizens/share/','/citizens/support/','/economics/calculator/','/search/'];
+ for(const viewport of viewports){
+  const context=await browser.newContext({viewport,deviceScaleFactor:1});
+  const page=await context.newPage();
+  for(const route of routes){
+   const errors=[];const onError=e=>errors.push(e.message);page.on('pageerror',onError);
+   try{
+    const response=await page.goto(origin+route,{waitUntil:'domcontentloaded',timeout:15000});
+    if(!response||!response.ok())throw Error('HTTP '+response?.status());
+    await page.evaluate(async()=>{await Promise.race([Promise.all([...document.images].map(img=>img.decode().catch(()=>{}))),new Promise(r=>setTimeout(r,2200))]);});
+    const geometry=await page.evaluate(()=>({documentWidth:document.documentElement.scrollWidth,viewportWidth:innerWidth,documentHeight:document.documentElement.scrollHeight,viewportHeight:innerHeight,images:[...document.images].map(i=>({src:i.getAttribute('src'),status:i.naturalWidth>0?'loaded':i.complete?'failed':'pending'})),heading:document.querySelector('h1')?.textContent||null}));
+    await page.addScriptTag({path:require.resolve('axe-core/axe.min.js')});
+    const violations=await page.evaluate(async()=>{const r=await window.axe.run(document,{runOnly:{type:'tag',values:['wcag2a','wcag2aa','wcag21aa']}});return r.violations.map(v=>({id:v.id,impact:v.impact,nodes:v.nodes.length,description:v.description}));});
+    const record={route,viewport,...geometry,horizontalOverflow:Math.max(0,geometry.documentWidth-viewport.width),verticalOverflow:Math.max(0,geometry.documentHeight-viewport.height),violations,errors};
+    report.pages.push(record);
+    if(!geometry.heading||errors.length||record.horizontalOverflow>2)report.critical.push({route,viewport,reason:'Missing heading, runtime error or horizontal overflow',errors,overflow:record.horizontalOverflow});
+    if(record.verticalOverflow>12||violations.length||geometry.images.some(i=>i.status!=='loaded'))report.observations.push({route,viewport,verticalOverflow:record.verticalOverflow,violations,images:geometry.images.filter(i=>i.status!=='loaded')});
+    if(['/','/bill/','/legislators/','/citizens/','/search/'].includes(route))await page.screenshot({path:path.join(out,viewport.width+'x'+viewport.height+'-'+(route==='/'?'home':route.replaceAll('/','-').replace(/^-|-$/g,''))+'.png'),timeout:10000});
+   }catch(e){report.critical.push({route,viewport,reason:e.message});}
+   finally{page.off('pageerror',onError);}
+  }
+  await context.close();
+ }
+ const page=await browser.newPage({viewport:{width:1366,height:768}});
+ await page.goto(origin+'/search/?q=refrigeration');
+ await page.waitForFunction(()=>document.querySelectorAll('#search-results li').length>0);
+ const results=await page.locator('#search-results li').count();
+ report.checks.push({name:'Search returns bounded results',pass:results>0&&results<=8,results});
+ await page.locator('select[name=category]').selectOption('bill');
+ await page.waitForFunction(()=>[...document.querySelectorAll('#search-results a')].every(a=>a.pathname.startsWith('/bill/'))&&document.querySelectorAll('#search-results a').length>0);
+ report.checks.push({name:'Search category filter',pass:true});
+ await page.locator('input[name=q]').fill('zzzz-no-such-egg-research-zzzz');
+ await page.locator('#library-search button[type=submit]').click();
+ await page.waitForFunction(()=>document.querySelector('#search-status').textContent.includes('No matching'));
+ report.checks.push({name:'Search empty state',pass:true});
+ await page.goto(origin+'/citizens/support/');
+ report.checks.push({name:'Support collection disabled in QA build',pass:await page.locator('form[name=bill-support]').count()===0&&await page.locator('.support-form button:disabled').count()===1});
+ await page.close();
+}catch(e){report.critical.push({reason:'Browser or interaction test: '+e.message});}
+finally{
+ if(browser)await browser.close();
+ await new Promise(resolve=>server.close(resolve));
+ fs.writeFileSync(path.join(out,'report.json'),JSON.stringify(report,null,2)+'\n');
+ console.log(JSON.stringify({pages:report.pages.length,checks:report.checks,critical:report.critical,observations:report.observations.length},null,2));
+ if(report.critical.length||report.checks.some(x=>!x.pass))process.exitCode=1;
+}
