@@ -32,15 +32,18 @@ try{
    try{
     const response=await page.goto(origin+route,{waitUntil:'domcontentloaded',timeout:15000});
     if(!response||!response.ok())throw Error('HTTP '+response?.status());
+    if(route==='/search/')await page.waitForFunction(()=>document.querySelector('#search-status')?.textContent.includes('results'));
+    if(route==='/economics/calculator/')await page.waitForFunction(()=>document.querySelectorAll('#results strong').length===6);
     await page.evaluate(async()=>{await Promise.race([Promise.all([...document.images].map(img=>img.decode().catch(()=>{}))),new Promise(r=>setTimeout(r,2200))]);});
     const geometry=await page.evaluate(()=>({documentWidth:document.documentElement.scrollWidth,viewportWidth:innerWidth,documentHeight:document.documentElement.scrollHeight,viewportHeight:innerHeight,images:[...document.images].map(i=>({src:i.getAttribute('src'),status:i.naturalWidth>0?'loaded':i.complete?'failed':'pending'})),heading:document.querySelector('h1')?.textContent||null}));
     await page.addScriptTag({path:require.resolve('axe-core/axe.min.js')});
     const violations=await page.evaluate(async()=>{const r=await window.axe.run(document,{runOnly:{type:'tag',values:['wcag2a','wcag2aa','wcag21aa']}});return r.violations.map(v=>({id:v.id,impact:v.impact,nodes:v.nodes.length,description:v.description}));});
     const record={route,viewport,...geometry,horizontalOverflow:Math.max(0,geometry.documentWidth-viewport.width),verticalOverflow:Math.max(0,geometry.documentHeight-viewport.height),violations,errors};
     report.pages.push(record);
-    if(!geometry.heading||errors.length||record.horizontalOverflow>2)report.critical.push({route,viewport,reason:'Missing heading, runtime error or horizontal overflow',errors,overflow:record.horizontalOverflow});
+    if(!geometry.heading||errors.length||record.horizontalOverflow>2||violations.some(v=>v.impact==='critical'||v.impact==='serious'))report.critical.push({route,viewport,reason:'Missing heading, runtime error, horizontal overflow or serious automated accessibility finding',errors,overflow:record.horizontalOverflow});
+    if(route==='/'&&viewport.width>=390&&record.verticalOverflow>12)report.critical.push({route,viewport,reason:'Homepage screen-fit regression',overflow:record.verticalOverflow});
     if(record.verticalOverflow>12||violations.length||geometry.images.some(i=>i.status!=='loaded'))report.observations.push({route,viewport,verticalOverflow:record.verticalOverflow,violations,images:geometry.images.filter(i=>i.status!=='loaded')});
-    if(['/','/bill/','/legislators/','/citizens/','/search/'].includes(route))await page.screenshot({path:path.join(out,viewport.width+'x'+viewport.height+'-'+(route==='/'?'home':route.replaceAll('/','-').replace(/^-|-$/g,''))+'.png'),timeout:10000});
+    if(['/','/bill/','/bill/topics/standards/','/legislators/','/legislators/papers/legal/','/citizens/','/citizens/support/','/economics/calculator/','/search/'].includes(route))await page.screenshot({path:path.join(out,viewport.width+'x'+viewport.height+'-'+(route==='/'?'home':route.replaceAll('/','-').replace(/^-|-$/g,''))+'.png'),timeout:10000});
    }catch(e){report.critical.push({route,viewport,reason:e.message});}
    finally{page.off('pageerror',onError);}
   }
@@ -60,6 +63,23 @@ try{
  report.checks.push({name:'Search empty state',pass:true});
  await page.goto(origin+'/citizens/support/');
  report.checks.push({name:'Support collection disabled in QA build',pass:await page.locator('form[name=bill-support]').count()===0&&await page.locator('.support-form button:disabled').count()===1});
+ await page.goto(origin+'/economics/calculator/');
+ await page.waitForFunction(()=>document.querySelectorAll('#results strong').length===6);
+ const initial=await page.locator('#results').innerText();
+ await page.locator('.calc-group summary').first().click();
+ await page.locator('input[name=hens]').fill('200');
+ await page.waitForFunction(before=>document.querySelector('#results').innerText!==before,initial);
+ report.checks.push({name:'Calculator changes results after input',pass:true});
+ await page.locator('button[type=reset]').click();
+ await page.waitForFunction(before=>document.querySelector('#results').innerText===before,initial);
+ report.checks.push({name:'Calculator reset restores original result',pass:true});
+ await page.setViewportSize({width:390,height:844});
+ await page.goto(origin+'/');
+ await page.locator('.mobile-navigation summary').click();
+ await page.locator('.mobile-navigation a[href="/bill/"]').click();
+ report.checks.push({name:'Mobile navigation reaches bill',pass:new URL(page.url()).pathname==='/bill/'});
+ await page.goto(origin+'/citizens/share/post-1/');
+ report.checks.push({name:'Preview external sharing disabled',pass:await page.locator('.share-post:disabled').count()===1});
  await page.close();
 }catch(e){report.critical.push({reason:'Browser or interaction test: '+e.message});}
 finally{
