@@ -16,7 +16,7 @@
       "title": "Engineering stabilization and integration",
       "assignments": [],
       "exitGate": "Reproducible integrated candidate; static, exact text, frozen hashes, full/focused browser and exact-revision preview evidence; no promotion without gate.",
-      "status": "implementation_pending_acceptance"
+      "status": "browser_timeout_recovery_required"
     },
     {
       "id": "UE-080",
@@ -120,8 +120,11 @@
       "sha": "4eff02ca967d9565390c4ae920d7803c26f12708",
       "run": 47901040213,
       "static": "passed",
-      "browser": "pending"
-    }
+      "browser": "failed_timeout_exit_124",
+      "readiness": "skipped",
+      "browserArtifact": 16100506542
+    },
+    "browserRecoveryPlan": "website/architecture/UE-079_BROWSER_RECOVERY.md"
   },
   "researchPriority": "Complete 500-ft and 5-ft expansion before visual implementation; isolated preparation permitted, no promotion without engineering gate."
 }
