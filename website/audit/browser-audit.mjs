@@ -273,6 +273,26 @@ try{
  for(const href of countyDirectory){const response=await page.request.get(origin+href);report.checks.push({name:'UE-076.5 county direct access '+href,pass:response.ok()});}
  await page.goto(origin+'/arkansas/flocks/');
  report.checks.push({name:'UE-076.5 separate farm and layer denominators',pass:(await page.locator('.agriculture-subject-figure').innerText()).includes('90.43%')&&(await page.locator('.agriculture-subject-figure').innerText()).includes('0.65%')});
+ // UE-076.6: final resource subjects and direct access to complete records.
+ for(const viewport of [{width:1440,height:900},{width:390,height:844},{width:320,height:568}]){
+  await page.setViewportSize(viewport);
+  for(const route of ['/legislators/papers/','/legislators/packet/','/citizens/learn/','/citizens/facts/','/citizens/participation/','/citizens/media/']){
+   await page.goto(origin+route);
+   const article=page.locator('.resource-subject-reading');
+   const metrics=await article.evaluate(el=>({words:el.innerText.trim().split(/\s+/).length,links:[...el.querySelectorAll('p a.reading-link')].map(a=>a.getAttribute('href')),visible:[...el.querySelectorAll('p')].every(p=>p.getBoundingClientRect().height>0),overflow:document.documentElement.scrollWidth>innerWidth+2}));
+   const header=page.locator('[data-header-photo] img').first();
+   report.checks.push({name:'UE-076.6 resource narrative '+route+' '+viewport.width,pass:metrics.words>=350&&metrics.links.length>=6&&metrics.visible&&!metrics.overflow&&await page.locator('.resource-subject-figure').isVisible()&&await header.evaluate(async im=>{await im.decode();return im.naturalWidth>0&&im.getBoundingClientRect().height>20;})});
+   if(viewport.width===1440)for(const href of new Set(metrics.links)){const response=await page.request.get(origin+href);report.checks.push({name:'UE-076.6 contextual link '+route+' → '+href,pass:response.ok()});}
+  }
+ }
+ for(const id of ['legal','science','economics','precedents','implementation']){
+  await page.goto(origin+'/legislators/papers/'+id+'/');
+  report.checks.push({name:'UE-076.6 complete paper at primary route '+id,pass:await page.locator('.reading-room article').count()===9&&await page.locator('.reading-room .section-citations').count()===9&&await page.locator('#paper-references').count()===1&&await page.locator('.paper-contents').count()===1});
+ }
+ await page.goto(origin+'/citizens/media/');
+ report.checks.push({name:'UE-076.6 all prepared social resources directly reachable',pass:await page.locator('.resource-direct-library li a').count()===12});
+ const subjectInventory=await (await page.request.get(origin+'/downloads/subject-narrative-inventory.json')).json();
+ report.checks.push({name:'UE-076.6 reconciled 33 distinct authored subjects',pass:subjectInventory.subjects.length===33&&new Set(subjectInventory.subjects.map(s=>s.route)).size===33});
  // UE-070: every layer has substantive reading and contextual links.
  for(const viewport of [{width:1440,height:900},{width:390,height:844},{width:320,height:568}]){
   await page.setViewportSize(viewport);
@@ -443,7 +463,7 @@ try{
  report.checks.push({name:'Public learning index links all six modules',pass:await page.locator('.learning-grid a').count()===6});
  for(const id of ['law','science','handling','farms','economics','evidence']){
   await page.goto(origin+'/citizens/learn/'+id+'/');
-  report.checks.push({name:'Public module has three source-linked concepts and a local-only self-check: '+id,pass:await page.locator('.lesson-concepts article').count()===3&&await page.locator('.lesson-concepts article a').count()===3&&await page.locator('.lesson-check details').count()===1&&await page.locator('main form').count()===0});
+  report.checks.push({name:'Public module has three source-linked concepts and a local-only self-check: '+id,pass:await page.locator('.learning-reading h2').count()===3&&await page.locator('.learning-reading p a.reading-link').count()===3&&await page.locator('.lesson-check details').count()===1&&await page.locator('main form').count()===0});
  }
  await page.goto(origin+'/citizens/learn/science/');
  await page.locator('.lesson-check summary').focus();
