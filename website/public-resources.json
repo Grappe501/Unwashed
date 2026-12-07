@@ -180,23 +180,28 @@
         ],
         [
           "Quality endpoints and storage",
-          "The 2016 Liu study compared washed and unwashed eggs stored at 7°C and 25°C over four weeks. The refrigerated unwashed group performed best on several quality measures; reduced cuticle coverage was associated with washing. The study’s ranking describes those particular conditions, not a universal shelf-life advantage.\n\nThe 2018 Jones study compared handling treatments over 15 weeks, including refrigerated washed, unwashed and washed-and-oiled eggs. Refrigerated groups retained average Grade A Haugh-unit scores at the end of the experiment. The ambient unwashed group deteriorated much sooner. Haugh units measure albumen quality, not the presence or absence of pathogens. A grade-related quality score is also not a complete grading certification. The newer extended-storage studies reinforce the importance of temperature, but direct full-text access and the reported sampling duration require further verification.",
+          "The 2016 Liu study compared washed and unwashed eggs stored at 7°C and 25°C over four weeks. The refrigerated unwashed group performed best on several quality measures; reduced cuticle coverage was associated with washing. The study’s ranking describes those particular conditions, not a universal shelf-life advantage.\n\nThe 2018 Jones study compared handling treatments over 15 weeks, including refrigerated washed, unwashed and washed-and-oiled eggs. Refrigerated groups retained average Grade A Haugh-unit scores at the end of the experiment. The ambient unwashed group deteriorated much sooner. Haugh units measure albumen quality, not the presence or absence of pathogens. A grade-related quality score is also not a complete grading certification. The newer extended-storage studies reinforce the importance of temperature, but direct full-text access and the reported sampling duration require further verification.\n\nA selected full-text review of Jones et al. provides important numerical context: at 15 weeks the three refrigerated groups had mean Haugh scores of 64.5 (washed), 67.3 (washed and oiled) and 63.3 (unwashed). Cumulative weight losses were 1.51%, 0.33% and 1.59%, respectively; the unwashed room-temperature group lost 15.72%. The study used one commercial flock and did not measure cuticle integrity. Its ambient group had no corresponding washed control, so the experiment cannot independently estimate every wash-temperature interaction. These are quality measurements, not validated storage advice.",
           [
             2,
             3,
             4,
-            5
+            5,
+            17
           ]
         ],
         [
           "Washing evidence and counterevidence",
-          "The 2011 Swedish study found no irreversible cuticle damage under the evaluated commercial process. The 2024 full text reports assay-dependent results: fluorescence-based Salmonella adherence did not differ significantly, while culture-based counts were lower on unwashed than washed shells. These results do not establish that all washing methods are harmless, but they contradict an unconditional assertion that washing destroys the protective barrier.\n\nAn experimental Salmonella challenge study found greater penetration of washed eggs for some strains. Its exposure conditions cannot be converted directly into consumer illness rates. Conversely, the 2004 commercial washing study documented a substantial reduction in shell Salmonella under its optimal protocol, and commercial processing observations also reported reduced surface contamination. The relevant comparison is between defined processes and realistic contamination conditions, not between idealized versions of washed and unwashed eggs.",
+          "The 2011 Swedish study found no irreversible cuticle damage under the evaluated commercial process. The 2024 full text reports assay-dependent results: fluorescence-based Salmonella adherence did not differ significantly, while culture-based counts were lower on unwashed than washed shells. These results do not establish that all washing methods are harmless, but they contradict an unconditional assertion that washing destroys the protective barrier.\n\nAn experimental Salmonella challenge study found greater penetration of washed eggs for some strains. Its exposure conditions cannot be converted directly into consumer illness rates. Conversely, the 2004 commercial washing study documented a substantial reduction in shell Salmonella under its optimal protocol, and commercial processing observations also reported reduced surface contamination. The relevant comparison is between defined processes and realistic contamination conditions, not between idealized versions of washed and unwashed eggs.\n\nThe full-text Gole challenge study illustrates why detection methods matter. At 20°C, direct culture reported penetration in 18% of washed and 16% of unwashed eggs, whereas enrichment PCR detected internal positives in 74% and 36%, respectively. The authors caution that PCR detection does not establish organism viability. The two assays must not be averaged or treated as separate independent experiments. A separate study from the same research group adds evidence on experimental penetration, but is not a replication of the proposed Arkansas pathway.\n\nDe Reu and colleagues reported a relationship between lower cuticle deposition and penetration across tested bacterial strains. Bain and colleagues reported less susceptibility to bacterial penetration with stronger natural cuticle deposition in genetically distinct lines. Both records are currently abstract-level appraisals. Neither establishes that every washing process increases consumer risk.",
           [
             6,
             7,
             8,
             9,
-            10
+            10,
+            18,
+            19,
+            20,
+            21
           ]
         ],
         [
@@ -223,14 +228,19 @@
         ],
         [
           "Evidence limitations and research needs",
-          "The register contains different study designs, including quality trials, laboratory challenge experiments, processing observations, a review, modeled risk analysis and agency guidance. They answer different questions and should not be pooled as if they measured the same endpoint. The 2026 spoilage study record has an unresolved final-sampling-week discrepancy; its refrigerated spoilage finding is not a pathogen finding.\n\nThe EU marketing framework provides a regulatory comparison with distinct production and distribution assumptions, not evidence that a proposed Arkansas program has equal risk. The next scientific review should verify original methods and numerical results, evaluate study transferability, identify missing evidence on small-farm practices, and obtain independent poultry microbiology input. Until then, the claim register should distinguish supported mechanisms, conditional results, contradictory evidence and unresolved comparative safety.",
+          "The register contains different study designs, including quality trials, laboratory challenge experiments, processing observations, a review, modeled risk analysis and agency guidance. They answer different questions and should not be pooled as if they measured the same endpoint. The 2026 spoilage study record has an unresolved final-sampling-week discrepancy; its refrigerated spoilage finding is not a pathogen finding.\n\nThe EU marketing framework provides a regulatory comparison with distinct production and distribution assumptions, not evidence that a proposed Arkansas program has equal risk. The next scientific review should verify original methods and numerical results, evaluate study transferability, identify missing evidence on small-farm practices, and obtain independent poultry microbiology input. Until then, the claim register should distinguish supported mechanisms, conditional results, contradictory evidence and unresolved comparative safety.\n\nThe expanded register has four selected full-text appraisals. The review remains purposive rather than systematic; no formal risk-of-bias tool, pooled effect size or independent expert endorsement is claimed. Distinguish within-study assay comparisons from between-study comparisons. Preserve the measured outcome, population, time, conditions, and source locator in any future quantitative synthesis.",
           [
             4,
             5,
             11,
             12,
             14,
-            15
+            15,
+            17,
+            18,
+            19,
+            20,
+            21
           ]
         ]
       ],
@@ -298,6 +308,26 @@
         [
           "SCI-015 · Genotype and age study",
           "https://pmc.ncbi.nlm.nih.gov/articles/PMC8814822/"
+        ],
+        [
+          "SCI-003 · Jones et al. 2018 full text (university-hosted copy)",
+          "https://avys.omu.edu.tr/storage/app/public/msarica/110428/Impact%20of%20egg%20handling%20and%20conditions%20during%20extended%20storage%20on%20egg%20quality%2C%20Poultry%20Sci%2C%202018.pdf"
+        ],
+        [
+          "SCI-008 · Gole et al. 2014 full text",
+          "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0090987"
+        ],
+        [
+          "SCI-019 · De Reu et al. 2006",
+          "https://pubmed.ncbi.nlm.nih.gov/16822571/"
+        ],
+        [
+          "SCI-020 · Bain et al. 2019",
+          "https://pubmed.ncbi.nlm.nih.gov/30476345/"
+        ],
+        [
+          "SCI-021 · Separate Gole et al. 2014 study",
+          "https://pubmed.ncbi.nlm.nih.gov/24859187/"
         ]
       ],
       "related": [
@@ -310,7 +340,7 @@
           "Claim register"
         ]
       ],
-      "version": "0.3",
+      "version": "0.4",
       "reviewStatus": "Research synthesis; independent review outstanding"
     },
     {
