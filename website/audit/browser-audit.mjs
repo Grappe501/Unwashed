@@ -23,7 +23,7 @@ let browser;
 try{
  browser=await chromium.launch({headless:true});
  const viewports=[{width:1440,height:900},{width:1366,height:768},{width:390,height:844},{width:320,height:568}];
- const routes=['/','/bill/','/bill/topics/standards/','/research/','/research/states/','/legislators/','/legislators/papers/legal/','/citizens/','/citizens/share/','/citizens/support/','/economics/calculator/','/search/','/bill/status/','/bill/redline/','/legislators/legal/','/legislators/legal/state/203/','/safety/','/safety/science/','/safety/science/faq/spoilage/','/research/studies/sci-007/','/research/states/map/','/arkansas/','/arkansas/counties/','/arkansas/counties/white/','/arkansas/atlas/','/arkansas/atlas/rankings/','/arkansas/atlas/compare/','/arkansas/atlas/history/','/arkansas/atlas/distribution/','/economics/intelligence/','/economics/intelligence/scenarios/','/economics/intelligence/sensitivity/','/citizens/media/','/citizens/media/farms/','/citizens/privacy/'];
+ const routes=['/','/bill/','/bill/topics/standards/','/research/','/research/states/','/legislators/','/legislators/papers/legal/','/citizens/','/citizens/learn/','/citizens/learn/law/','/citizens/learn/science/','/citizens/learn/handling/','/citizens/learn/farms/','/citizens/learn/economics/','/citizens/learn/evidence/','/citizens/participation/','/citizens/share/','/citizens/support/','/economics/calculator/','/search/','/bill/status/','/bill/redline/','/legislators/legal/','/legislators/legal/state/203/','/safety/','/safety/science/','/safety/science/faq/spoilage/','/research/studies/sci-007/','/research/states/map/','/arkansas/','/arkansas/counties/','/arkansas/counties/white/','/arkansas/atlas/','/arkansas/atlas/rankings/','/arkansas/atlas/compare/','/arkansas/atlas/history/','/arkansas/atlas/distribution/','/economics/intelligence/','/economics/intelligence/scenarios/','/economics/intelligence/sensitivity/','/citizens/media/','/citizens/media/farms/','/citizens/privacy/'];
  for(const viewport of viewports){
   const context=await browser.newContext({viewport,deviceScaleFactor:1,bypassCSP:true});
   const page=await context.newPage();
@@ -44,7 +44,7 @@ try{
     const record={route,viewport,timing,layout,...geometry,horizontalOverflow:Math.max(0,geometry.documentWidth-viewport.width),verticalOverflow:Math.max(0,geometry.documentHeight-viewport.height),violations,errors};
     report.pages.push(record);
     if(!geometry.heading||errors.length||record.horizontalOverflow>2||violations.some(v=>v.impact==='critical'||v.impact==='serious'))report.critical.push({route,viewport,reason:'Missing heading, runtime error, horizontal overflow or serious automated accessibility finding',errors,overflow:record.horizontalOverflow});
-    if((route==='/'||(['/research/','/safety/science/','/arkansas/','/legislators/'].includes(route)))&&record.verticalOverflow>12)report.critical.push({route,viewport,reason:'Priority dashboard screen-fit regression',overflow:record.verticalOverflow});
+    if((route==='/'||(['/research/','/safety/science/','/arkansas/','/legislators/','/citizens/'].includes(route)))&&record.verticalOverflow>12)report.critical.push({route,viewport,reason:'Priority dashboard screen-fit regression',overflow:record.verticalOverflow});
     if(record.verticalOverflow>12||violations.length||geometry.images.some(i=>i.status!=='loaded'))report.observations.push({route,viewport,verticalOverflow:record.verticalOverflow,violations,images:geometry.images.filter(i=>i.status!=='loaded')});
     if(record.verticalOverflow>12||['/research/','/safety/science/','/arkansas/','/research/states/map/','/citizens/media/','/economics/intelligence/scenarios/','/economics/intelligence/sensitivity/','/','/bill/','/bill/topics/standards/','/legislators/','/legislators/papers/legal/','/citizens/','/citizens/support/','/economics/calculator/','/search/'].includes(route))await page.screenshot({path:path.join(out,viewport.width+'x'+viewport.height+'-'+(route==='/'?'home':route.replaceAll('/','-').replace(/^-|-$/g,''))+'.png'),timeout:10000});
    }catch(e){report.critical.push({route,viewport,reason:e.message});}
@@ -187,7 +187,7 @@ try{
  report.checks.push({name:'Map interpretation accessible by keyboard',pass:await page.locator('.map-key[open]').count()===1});
  await page.goto(origin+'/legislators/legal/rule/');
  report.checks.push({name:'Official alternate rule PDF available',pass:await page.locator('main a[href*="2CARpt157.pdf"]').count()===1});
- for(const [route,expected] of [['/research/',5],['/arkansas/',4],['/safety/science/',4],['/legislators/',5]]){
+ for(const [route,expected] of [['/research/',5],['/arkansas/',4],['/safety/science/',4],['/legislators/',5],['/citizens/',5]]){
   await page.goto(origin+route);
   report.checks.push({name:'Premium dashboard destinations and heading: '+route,pass:await page.locator('main.premium-dashboard h1').count()===1&&await page.locator('.premium-index a.premium-destination').count()===expected});
  }
@@ -228,6 +228,18 @@ try{
  report.checks.push({name:'Historical atlas preserves statewide scope and 2017 baseline',pass:(await page.locator('main').innerText()).includes('3,879')&&(await page.locator('main').innerText()).includes('4,092')&&(await page.locator('main').innerText()).includes('No county-level 2017 dataset')});
  await page.goto(origin+'/arkansas/atlas/distribution/');
  report.checks.push({name:'Distribution shows nine published bands and threshold caveat',pass:await page.locator('.atlas-table tbody tr').count()===9&&(await page.locator('main').innerText()).includes('cannot be split at 700')});
+ await page.goto(origin+'/citizens/learn/');
+ report.checks.push({name:'Public learning index links all six modules',pass:await page.locator('.learning-grid a').count()===6});
+ for(const id of ['law','science','handling','farms','economics','evidence']){
+  await page.goto(origin+'/citizens/learn/'+id+'/');
+  report.checks.push({name:'Public module has three source-linked concepts and a local-only self-check: '+id,pass:await page.locator('.lesson-concepts article').count()===3&&await page.locator('.lesson-concepts article a').count()===3&&await page.locator('.lesson-check details').count()===1&&await page.locator('main form').count()===0});
+ }
+ await page.goto(origin+'/citizens/learn/science/');
+ await page.locator('.lesson-check summary').focus();
+ await page.keyboard.press('Enter');
+ report.checks.push({name:'Self-check opens by keyboard and preserves Salmonella caveat',pass:await page.locator('.lesson-check details[open]').count()===1&&(await page.locator('.lesson-check details').innerText()).includes('not proof of pathogen absence')});
+ await page.goto(origin+'/citizens/participation/');
+ report.checks.push({name:'Civic information retains disabled signup and privacy routes',pass:await page.locator('main a[href="/citizens/support/"]').count()===1&&await page.locator('main a[href="/citizens/privacy/"]').count()===1&&(await page.locator('main').innerText()).includes('Registration is disabled')});
  await page.close();
 }catch(e){report.critical.push({reason:'Browser or interaction test: '+e.message});}
 finally{
