@@ -15,7 +15,7 @@
       "Owner review and independent specialist review remain separate"
     ],
     "suggestedWords": "500–900 for technical analyses; county profiles 250–450 where evidence supports it; existing complete papers retain full text and add analytical orientation only",
-    "releaseGate": "Owner authorized isolated preparation on child development branch while engineering acceptance is outstanding. No integration until critical browser and full applicable acceptance gates pass; no main merge without explicit authorization."
+    "releaseGate": "Isolated child preparation permitted. UE-079 engineering stabilization precedes UE-080 visual review and UE-081 completion of UE-078.04. No integration into primary development until applicable acceptance gates pass. No main merge or production deployment without explicit approval."
   },
   "passes": [
     {
@@ -1146,5 +1146,7 @@
         }
       ]
     }
-  ]
+  ],
+  "productRoadmap": "website/architecture/MASTER_PRODUCT_ROADMAP.json",
+  "activeProductPhase": "UE-079"
 }

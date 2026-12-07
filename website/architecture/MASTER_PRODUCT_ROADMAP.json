@@ -1,0 +1,120 @@
+{
+  "schemaVersion": 1,
+  "adopted": "2026-12-07",
+  "status": "active",
+  "activePhase": "UE-079",
+  "baseline": {
+    "main": "f312d0c0d99c6914a82ad2d32b81a62c2eeb1032",
+    "primary": "8116aec26c4435c5e83543d89973e729b1811b6b",
+    "candidateParent": "09d820c3adc29813d8d1087745d8bdb9b52a95d0",
+    "productionDeploy": "6b16d2fa6043fb7ea900301c"
+  },
+  "policy": "Existing UE-078 assignments remain canonical; phase sequence governs product development. Child is integrated candidate of both development streams by ancestry, not accepted or merged. Preserve canonical legislative text, datasets and seven frozen PDFs. No main merge or production deployment without separate authorization. No signup, personal data collection or face photography.",
+  "phases": [
+    {
+      "id": "UE-079",
+      "title": "Engineering stabilization and integration",
+      "assignments": [],
+      "exitGate": "Reproducible integrated candidate; static, exact text, frozen hashes, full/focused browser and exact-revision preview evidence; no promotion without gate.",
+      "status": "implementation_pending_acceptance"
+    },
+    {
+      "id": "UE-080",
+      "title": "Visual experience forensic review",
+      "assignments": [],
+      "exitGate": "Real desktop/laptop/tablet/mobile screenshots and owner-approved differentiated editorial design; verify accessibility and usability.",
+      "status": "queued"
+    },
+    {
+      "id": "UE-081",
+      "title": "Legislative intelligence command center",
+      "assignments": [
+        "UE-078.04"
+      ],
+      "exitGate": "Nine legal narratives, decision dashboard, primary-source scope and counsel worklist.",
+      "status": "queued"
+    },
+    {
+      "id": "UE-082",
+      "title": "Scientific evidence intelligence",
+      "assignments": [
+        "UE-078.05",
+        "UE-078.06"
+      ],
+      "exitGate": "Method and safeguard synthesis, competing evidence, transparent limits.",
+      "status": "queued"
+    },
+    {
+      "id": "UE-083",
+      "title": "Arkansas agricultural and economic intelligence",
+      "assignments": [
+        "UE-078.07",
+        "UE-078.08",
+        "UE-078.09",
+        "UE-078.10",
+        "UE-078.11",
+        "UE-078.12"
+      ],
+      "exitGate": "75 county profiles, statewide comparisons, transparent scenario assumptions.",
+      "status": "queued"
+    },
+    {
+      "id": "UE-084",
+      "title": "National regulatory intelligence",
+      "assignments": [
+        "UE-078.13"
+      ],
+      "exitGate": "50-state scope-aware regulatory evidence and unresolved classifications.",
+      "status": "queued"
+    },
+    {
+      "id": "UE-085",
+      "title": "Public education and producer experience",
+      "assignments": [],
+      "exitGate": "Tested audience journeys; current law vs proposal; no signup, no personal data.",
+      "status": "queued"
+    },
+    {
+      "id": "UE-086",
+      "title": "Publications and independent review",
+      "assignments": [
+        "UE-078.14",
+        "UE-078.15"
+      ],
+      "exitGate": "Review-ready publications, source traceability, independent counsel/scientific/economic review status; preserve historical editions.",
+      "status": "queued"
+    },
+    {
+      "id": "UE-087",
+      "title": "Deep-source and whole-system reconciliation",
+      "assignments": [],
+      "exitGate": "Review 271 source nodes selectively, reconcile graph/search/citations/downloads and status labels.",
+      "status": "queued"
+    },
+    {
+      "id": "UE-088",
+      "title": "Production release candidate",
+      "assignments": [],
+      "exitGate": "Final evidence-backed ten-critic review, exact-revision release checks, rollback and explicit owner authorization.",
+      "status": "queued"
+    }
+  ],
+  "evidence": {
+    "lastStaticRun": 47899538704,
+    "staticTestsPassed": 21,
+    "fullBrowserRun": 47889735904,
+    "focusedCancelled": [
+      47893340573,
+      47894211558
+    ],
+    "startupFailure": 47899961539,
+    "immutablePreviewPass": 47889193306,
+    "artifacts": [
+      16092081726,
+      16090687549,
+      16089059677,
+      16094284456,
+      16095058304
+    ]
+  }
+}

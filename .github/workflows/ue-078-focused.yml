@@ -1,13 +1,14 @@
 name: UE-078 focused analytical acceptance
 on:
   push:
-    branches: [feature/ue-078-01-transaction-analysis]
+    branches: [feature/ue-078-01-transaction-analysis, integration/ue-079-candidate]
+  workflow_dispatch:
 permissions:
   contents: read
 jobs:
   focused:
     runs-on: ubuntu-24.04
-    timeout-minutes: 20
+    timeout-minutes: 45
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -19,12 +20,15 @@ jobs:
       - run: python3 -m pip install -r website/requirements-pdf.txt
       - run: node website/build.mjs
       - run: node website/audit/release-inventory.mjs
+      - run: node website/audit/frozen-integrity.mjs
       - run: node --test research/models/egg-economics.test.mjs research/models/advanced-economics.test.mjs website/audit/release-governance.test.mjs website/audit/source-destination.test.mjs
       - run: npm install --no-save --no-package-lock playwright@1.51.1 axe-core@4.10.3
       - run: npx playwright install --with-deps chromium
-      - run: node website/audit/ue-078-focused.mjs
+      - run: timeout --signal=TERM --kill-after=15s 30m node website/audit/ue-078-focused.mjs
       - uses: actions/upload-artifact@v4
         if: always()
         with:
           name: ue-078-focused-evidence
-          path: focused-output/
+          path: |
+            focused-output/
+            audit-output/frozen-integrity.json

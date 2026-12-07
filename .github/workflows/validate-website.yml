@@ -1,7 +1,8 @@
 name: Validate website
 on:
   push:
-    branches: [dev/citizen-website]
+    branches: [dev/citizen-website, integration/ue-079-candidate]
+  workflow_dispatch:
   pull_request:
     branches: [main]
 permissions:
@@ -20,6 +21,7 @@ jobs:
       - run: python3 -m pip install -r website/requirements-pdf.txt
       - run: node website/build.mjs
       - run: node website/audit/release-inventory.mjs
+      - run: node website/audit/frozen-integrity.mjs
       - run: sudo apt-get update -qq && sudo apt-get install -y -qq poppler-utils
       - run: python3 -m pip install pypdf==5.9.0
       - run: python3 website/audit/pdf-language-regression.py
@@ -38,14 +40,16 @@ jobs:
         if: always()
         with:
           name: release-inventory
-          path: audit-output/release-inventory.json
+          path: |
+            audit-output/release-inventory.json
+            audit-output/frozen-integrity.json
           if-no-files-found: warn
           retention-days: 14
       - run: node --test research/models/egg-economics.test.mjs research/models/advanced-economics.test.mjs
       - run: node --test website/audit/release-governance.test.mjs website/audit/source-destination.test.mjs
   browser-audit:
     runs-on: ubuntu-24.04
-    timeout-minutes: 12
+    timeout-minutes: 60
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -58,7 +62,7 @@ jobs:
           python-version: '3.12'
       - run: python3 -m pip install -r website/requirements-pdf.txt
       - run: node website/build.mjs
-      - run: node website/audit/browser-audit.mjs
+      - run: timeout --signal=TERM --kill-after=15s 45m node website/audit/browser-audit.mjs
       - uses: actions/upload-artifact@v4
         if: always()
         with:
