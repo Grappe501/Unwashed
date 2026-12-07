@@ -620,7 +620,7 @@
       "sections": [
         [
           "Scope and method",
-          "The national register contains 50 states, 50 initially screened jurisdictions, fifteen scoped washing classifications and no completed formal legal reviews. The other 35 remain unresolved. The classifications are attached to particular sales pathways; they should not be rendered as a binary map of states that allow or prohibit unwashed eggs. In particular, an unknown classification is neither permission nor prohibition.\n\nFor meaningful comparison, record the source type, effective date, eligible producer, flock or volume threshold, own-production condition, channel, product definition, required cleaning, grading, packaging, refrigeration, permits and enforcement. A statute is distinct from agency guidance and Extension interpretation. Incomplete records should disclose which variables remain unresolved.",
+          "The national register contains 50 states, 50 initially screened jurisdictions, sixteen scoped washing classifications and no completed formal legal reviews. The other 34 remain unresolved. The classifications are attached to particular sales pathways; they should not be rendered as a binary map of states that allow or prohibit unwashed eggs. In particular, an unknown classification is neither permission nor prohibition.\n\nFor meaningful comparison, record the source type, effective date, eligible producer, flock or volume threshold, own-production condition, channel, product definition, required cleaning, grading, packaging, refrigeration, permits and enforcement. A statute is distinct from agency guidance and Extension interpretation. Incomplete records should disclose which variables remain unresolved.",
           [
             13,
             14,
@@ -684,7 +684,7 @@
         ],
         [
           "Policy transfer limits",
-          "A comparison is most valuable when it reveals alternative regulatory mechanisms and identifies unanswered questions. Differences in distribution, production practices, public health systems and enforcement prevent a simple inference that one state’s approach will have the same consequences elsewhere. The existence of a category is evidence of regulatory precedent, not evidence of safety equivalence or fiscal benefit.\n\nThe next comparative review should resolve the 38 screened but unclassified records, and verify all relevant source language and effective dates before any classification is described as complete. The draft may be evaluated alongside precedents, but the decision on Arkansas scope and safeguards requires independent legal and scientific review.",
+          "A comparison is most valuable when it reveals alternative regulatory mechanisms and identifies unanswered questions. Differences in distribution, production practices, public health systems and enforcement prevent a simple inference that one state’s approach will have the same consequences elsewhere. The existence of a category is evidence of regulatory precedent, not evidence of safety equivalence or fiscal benefit.\n\nThe next comparative review should resolve the 34 screened but unclassified records, and verify all relevant source language and effective dates before any classification is described as complete. The draft may be evaluated alongside precedents, but the decision on Arkansas scope and safeguards requires independent legal and scientific review.",
           [
             13,
             14
@@ -692,7 +692,7 @@
         ],
         [
           "Comparative pathways and non-equivalent thresholds",
-          "The expanded register describes fifteen scoped classifications out of fifty jurisdictions. Arizona's explicit nest-run category is a volume-limited sales pathway; Wisconsin's explicit nest-run category is a producer-to-licensed-handler pathway. Although both recognize an unwashed product, the destination and applicable downstream controls differ. A count of explicit product categories therefore cannot be interpreted as a count of direct household exemptions.\n\nPennsylvania's May 2026 guidance describes small-flock conditions and conditional washing, with a geographic limitation, applicable licensing, minimum grade and refrigeration requirements. Oregon's farm-direct license exception and Extension cleaning guidance are distinct elements of its framework. Washington's current shell-cleaning rule recognizes a dry method, but a separate channel and licensing analysis remains necessary. Minnesota's guidance likewise distinguishes cleaning recognition from the conditions of sale. These distinctions are more informative than a binary permissive-versus-restrictive ranking.\n\nA flock threshold is an inventory condition, whereas a weekly, monthly or annual volume limit concerns sales or production. The figures cannot be translated reliably without observed laying rates, rejection and household-use quantities, and actual sold volume. Geographic restrictions, retailer eligibility and producer aggregation introduce additional differences. The proposed Arkansas route uses a narrower household destination, no interstate sale and an own-flock limit. Comparing alternatives requires documenting each variable on its own terms.\n\nThe UE-033 agency review adds Maryland's recognition of sanding for lightly soiled eggs, Illinois's explicit washing requirement for virtual-platform retail delivery or shipment, and Michigan's cleanliness standard for licensed processors. Michigan's language describing good washing practices does not establish that unwashed direct household sales are authorized. Alaska remains unresolved: its homemade-food exemption and regulated sales guidance concern different routes. These records require controlling-law and independent legal review.",
+          "The expanded register describes sixteen scoped classifications out of fifty jurisdictions. Arizona's explicit nest-run category is a volume-limited sales pathway; Wisconsin's explicit nest-run category is a producer-to-licensed-handler pathway. Although both recognize an unwashed product, the destination and applicable downstream controls differ. A count of explicit product categories therefore cannot be interpreted as a count of direct household exemptions.\n\nPennsylvania's May 2026 guidance describes small-flock conditions and conditional washing, with a geographic limitation, applicable licensing, minimum grade and refrigeration requirements. Oregon's farm-direct license exception and Extension cleaning guidance are distinct elements of its framework. Washington's current shell-cleaning rule recognizes a dry method, but a separate channel and licensing analysis remains necessary. Minnesota's guidance likewise distinguishes cleaning recognition from the conditions of sale. These distinctions are more informative than a binary permissive-versus-restrictive ranking.\n\nA flock threshold is an inventory condition, whereas a weekly, monthly or annual volume limit concerns sales or production. The figures cannot be translated reliably without observed laying rates, rejection and household-use quantities, and actual sold volume. Geographic restrictions, retailer eligibility and producer aggregation introduce additional differences. The proposed Arkansas route uses a narrower household destination, no interstate sale and an own-flock limit. Comparing alternatives requires documenting each variable on its own terms.\n\nThe UE-033 agency review adds Maryland's recognition of sanding for lightly soiled eggs, Illinois's explicit washing requirement for virtual-platform retail delivery or shipment, and Michigan's cleanliness standard for licensed processors. Michigan's language describing good washing practices does not establish that unwashed direct household sales are authorized. The separate conditional exclusion from the Food Law is now cross-referenced to MCL 289.7114(10). Alaska remains unresolved: its homemade-food exemption and regulated sales guidance concern different routes. These records require controlling-law and independent legal review.\n\nColorado's official 8 CCR 1202-10 section 2.2 establishes washing and sanitation obligations for Class I dealers and producers selling through farmers markets or community-supported agricultural organizations. Its separate limited grading exception does not establish a washing exemption. Michigan's statutory conditional exclusion from its Food Law applies only if all four conditions in MCL 289.7114(10) are met. South Dakota's direct-consumer licensing exception, Montana's farm/home sales guidance and Florida's limited farm permit category require further washing-scope review. Florida's rule index records an amendment effective November 11, 2025; older secondary text cannot resolve the present threshold wording. These are pathway-specific findings, not conclusions about comparative illness risk.",
           [
             1,
             5,
@@ -707,12 +707,20 @@
             22,
             23,
             24,
-            25
+            25,
+            26,
+            27,
+            28,
+            29,
+            30,
+            31,
+            32,
+            33
           ]
         ],
         [
           "Interpreting the border-state record",
-          "Border proximity alone does not establish comparable law. Tennessee's repeal and Extension guidance provide a distinct example of a limited regulatory interpretation, while Oklahoma's recent amendment creates an own-flock ungraded channel with a monthly volume limit. Neither automatically answers the separate question of federal requirements or the applicability of a particular cleaning process.\n\nMissouri, Louisiana, Mississippi and Texas each present exemptions or scoped provisions that warrant precise treatment. A licensing exemption changes the requirement to hold a particular license; a grading exception changes whether a grade is assigned; a cleaning rule specifies a different product or process condition. An exemption from one does not establish an exemption from another. Where the register has not located direct language resolving washing, the classification remains unresolved. Earlier agency guidance that predates an amendment requires renewed review.\n\nA future comparative review should retrieve the official consolidated statute, the latest effective administrative rule, any applicable agency guidance, and relevant federal references. It should mark each source's effective date and channel, distinguish proposed amendments from adopted law, and preserve conflicting text until resolved. The 38 unresolved states are a research gap, not evidence that they prohibit or permit the contemplated sale. No state record currently constitutes a completed formal legal opinion.",
+          "Border proximity alone does not establish comparable law. Tennessee's repeal and Extension guidance provide a distinct example of a limited regulatory interpretation, while Oklahoma's recent amendment creates an own-flock ungraded channel with a monthly volume limit. Neither automatically answers the separate question of federal requirements or the applicability of a particular cleaning process.\n\nMissouri, Louisiana, Mississippi and Texas each present exemptions or scoped provisions that warrant precise treatment. A licensing exemption changes the requirement to hold a particular license; a grading exception changes whether a grade is assigned; a cleaning rule specifies a different product or process condition. An exemption from one does not establish an exemption from another. Where the register has not located direct language resolving washing, the classification remains unresolved. Earlier agency guidance that predates an amendment requires renewed review.\n\nA future comparative review should retrieve the official consolidated statute, the latest effective administrative rule, any applicable agency guidance, and relevant federal references. It should mark each source's effective date and channel, distinguish proposed amendments from adopted law, and preserve conflicting text until resolved. The 34 unresolved states are a research gap, not evidence that they prohibit or permit the contemplated sale. No state record currently constitutes a completed formal legal opinion.",
           [
             6,
             7,
@@ -840,6 +848,38 @@
         [
           "Alaska · official agency guidance (UE-033 scoped review)",
           "https://dec.alaska.gov/eh/fss/resources/selling-eggs"
+        ],
+        [
+          "Colorado · UE-042 scoped reference (official source)",
+          "https://www.sos.state.co.us/CCR/GenerateRulePdf.do?fileName=8+CCR+1202-10&ruleVersionId=5976"
+        ],
+        [
+          "Colorado · UE-042 scoped reference (secondary reproduction)",
+          "https://www.law.cornell.edu/regulations/colorado/8-CCR-1202-10-2.0"
+        ],
+        [
+          "Michigan · UE-042 scoped reference (official source)",
+          "https://legislature.mi.gov/Laws/MCL?objectName=mcl-289-7114"
+        ],
+        [
+          "South Dakota · UE-042 scoped reference (official source)",
+          "https://sdlegislature.gov/api/Statutes/39-11-2.html"
+        ],
+        [
+          "South Dakota · UE-042 scoped reference (official source)",
+          "https://sdlegislature.gov/Rules/Administrative/12%3A26%3A12%3A01"
+        ],
+        [
+          "South Dakota · UE-042 scoped reference (secondary reproduction)",
+          "https://regulations.justia.com/states/south-dakota/title-12/article-12-26/chapter-12-26-12/section-12-26-12-01/"
+        ],
+        [
+          "Florida · UE-042 scoped reference (official source)",
+          "https://flrules.org/gateway/ruleNo.asp?id=5K-4.033"
+        ],
+        [
+          "Florida · UE-042 scoped reference (official source)",
+          "https://www.fdacs.gov/Business-Services/Food/Food-Establishments/Limited-Poultry-and-Egg-Farms"
         ]
       ],
       "related": [
@@ -852,7 +892,7 @@
           "Policy alternatives"
         ]
       ],
-      "version": "0.7",
+      "version": "0.8",
       "reviewStatus": "Expanded research synthesis; independent review outstanding"
     },
     {
@@ -1041,7 +1081,7 @@
       },
       {
         "title": "National research coverage",
-        "text": "All 50 states have an initial source record in the project’s December 6, 2026 regulatory register. Fifteen have scoped washing classifications; 35 remain unresolved. Some classifications concern processor sales, not household sales. Licensing exemptions do not automatically establish washing permission.",
+        "text": "All 50 states have an initial source record in the project’s December 6, 2026 regulatory register. Sixteen have scoped washing classifications; 34 remain unresolved. Some classifications concern processor sales, not household sales. Licensing exemptions do not automatically establish washing permission.",
         "path": "/citizens/media/states/"
       },
       {

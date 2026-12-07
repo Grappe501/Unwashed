@@ -5,7 +5,7 @@
   "stats": {
     "states": 50,
     "screened": 50,
-    "classified": 15,
+    "classified": 16,
     "complete": 0
   },
   "states": [
@@ -100,16 +100,18 @@
       "code": "CO",
       "name": "Colorado",
       "researchStatus": "screened",
-      "washingModel": "unresolved",
-      "sourceType": "extension",
-      "threshold": "<250 dozen/month for own-farm exemption (guidance)",
-      "channelScope": "On-farm; other channels separately regulated",
-      "refrigeration": null,
-      "labeling": null,
+      "washingModel": "mandatory_wash",
+      "sourceType": "rule_and_agency",
+      "threshold": "<250 dozen/month is a separate limited sales/grade exemption; not washing exemption",
+      "channelScope": "Class I dealers and producers selling at farmers markets or community-supported agricultural organizations under 8 CCR 1202-10 §2.2",
+      "refrigeration": "Rule 1.1.1: 33–41°F ambient for dealers, subject to USDA-handler exception in 1.1.2",
+      "labeling": "Producer identification and pack date; limited size/grade exception in §3.4",
       "sources": [
-        "https://cofarmtomarket.com/raw-agricultural-products/eggs/"
+        "https://cofarmtomarket.com/raw-agricultural-products/eggs/",
+        "https://www.sos.state.co.us/CCR/GenerateRulePdf.do?fileName=8+CCR+1202-10&ruleVersionId=5976",
+        "https://www.law.cornell.edu/regulations/colorado/8-CCR-1202-10-2.0"
       ],
-      "notes": "Guidance recommends washing in some channels; confirm current statutory and rule applicability.",
+      "notes": "Official Colorado Secretary of State rule version 5976, printed pages 1–2 visually examined on 2026-12-06. Section 2.2 applies washing and sanitation requirements to Class I dealers and producers selling at farmers markets or community-supported agricultural organizations. Rule history records whole-rule effective date 2014-11-14. Separate limited grading/licensing exceptions do not waive §2.2. Do not generalize to all on-farm transactions; current consolidated statutory and federal scope review remains outstanding. Agency test-domain guidance was also read but not relied upon as controlling law.",
       "reviewDate": "2026-12-06",
       "legalReviewComplete": false
     },
@@ -152,15 +154,17 @@
       "name": "Florida",
       "researchStatus": "screened",
       "washingModel": "unresolved",
-      "sourceType": "rule_reproduction",
-      "threshold": "<1,000 poultry under reviewed rule",
-      "channelScope": "Intrastate limited farm route; no wholesale or mail order",
+      "sourceType": "agency_and_rule_index_secondary_reproduction",
+      "threshold": "Agency describes up to 1,000 laying hens annually; older rule reproduction says fewer than 1,000; confirm latest operative text",
+      "channelScope": "Permitted limited poultry and egg farm operation",
       "refrigeration": null,
       "labeling": null,
       "sources": [
-        "https://www.law.cornell.edu/regulations/florida/Fla-Admin-Code-Ann-R-5K-4-033"
+        "https://www.law.cornell.edu/regulations/florida/Fla-Admin-Code-Ann-R-5K-4-033",
+        "https://flrules.org/gateway/ruleNo.asp?id=5K-4.033",
+        "https://www.fdacs.gov/Business-Services/Food/Food-Establishments/Limited-Poultry-and-Egg-Farms"
       ],
-      "notes": "Rule reproduction establishes permit pathway; official rule version and cleaning requirements need review.",
+      "notes": "Official rule index identifies 5K-4.033 amendment effective 2025-11-11. FDACS program page describes a food establishment permit and up to 1,000 laying hens annually. Cornell reproduction contains older adopted references and less-than-1,000 language; latest controlling text must be reconciled before deciding the boundary or washing requirements. Keep unresolved; no blanket permit exemption.",
       "reviewDate": "2026-12-06",
       "legalReviewComplete": false
     },
@@ -378,16 +382,17 @@
       "name": "Michigan",
       "researchStatus": "screened",
       "washingModel": "cleanliness_standard",
-      "sourceType": "agency_guidance",
-      "threshold": "<3,000 hens for separate conditional licensing exemption, not the classified licensed route",
+      "sourceType": "statute_and_agency",
+      "threshold": "<3,000 hens for conditional exclusion from Food Law under MCL 289.7114(10)",
       "channelScope": "Licensed shell egg processors under MDARD operational requirements; separate small-processor exemption",
       "refrigeration": "Agency licensed-processor requirements: ambient 45°F or below",
       "labeling": "Licensed-processor grade, size, responsible party and other labeling; exempt processors have separate uninspected-facility disclosure",
       "sources": [
         "https://www.michigan.gov/mdard/faqs/food/farmers-markets",
-        "https://www.michigan.gov/mdard/licensing/food/shell-egg-processor"
+        "https://www.michigan.gov/mdard/licensing/food/shell-egg-processor",
+        "https://legislature.mi.gov/Laws/MCL?objectName=mcl-289-7114"
       ],
-      "notes": "MDARD licensed shell egg processor requirements specify clean eggs and describe washing as good practice. This establishes a cleanliness standard in the reviewed guidance, not an affirmative wet-washing exemption. Separate licensing exemption for qualifying small processors does not establish the washing rules for exempt direct-household sales. Verify controlling statutes and rules before concluding unwashed sales are permitted.",
+      "notes": "MDARD licensed shell egg processor guidance specifies clean eggs and describes washing as good practice. This is not an affirmative wet-washing exemption. MCL 289.7114(10), official HTML reviewed 2026-12-06, excludes qualifying producers from the act if they directly produce eggs from fewer than 3,000 hens, sell only directly to consumers or first receivers, disclose the uninspected facility on each container and do not sell by internet, mail order or consignment. This is an act-level conditional exclusion, not merely a license exception. Section 7114(4) addresses official grade/quality examination; subsection (9) specifies 45°F ambient beginning 36 hours after lay subject to its scope and exception. Do not infer that all other sanitation or federal requirements are waived.",
       "reviewDate": "2026-12-06",
       "legalReviewComplete": false
     },
@@ -452,14 +457,14 @@
       "researchStatus": "screened",
       "washingModel": "unresolved",
       "sourceType": "agency_guidance",
-      "threshold": "Grading license above 25 cases/month or resale",
-      "channelScope": "Backyard flock farm/home direct",
+      "threshold": "Agency FAQ: grading license if resale channel or more than 25 cases (750 dozen) monthly",
+      "channelScope": "Backyard flock direct farm/home sales versus resale and higher-volume sales",
       "refrigeration": null,
       "labeling": null,
       "sources": [
         "https://liv.mt.gov/meat-milk-inspection/milk-and-egg-bureau/FAQ"
       ],
-      "notes": "On-farm direct license exception; washing unresolved.",
+      "notes": "Montana Department of Livestock FAQ reopened. Backyard flock direct farm/home sales to friends and neighbors described as license-free. Resale or monthly volume above 25 cases requires grading license under the guidance. Retail eggs must be graded. Exact wet-washing duties for direct household transactions remain unresolved; the FAQ is not an exhaustive statutory crosswalk.",
       "reviewDate": "2026-12-06",
       "legalReviewComplete": false
     },
@@ -712,15 +717,18 @@
       "name": "South Dakota",
       "researchStatus": "screened",
       "washingModel": "unresolved",
-      "sourceType": "agency_guidance",
+      "sourceType": "statute_rule_and_agency",
       "threshold": null,
-      "channelScope": null,
+      "channelScope": "Own-production direct-to-consumer delivery licensing exception; separate egg-cleaning rule",
       "refrigeration": null,
       "labeling": null,
       "sources": [
-        "https://danr.sd.gov/Agriculture/Livestock/DairyEggs/eggs.aspx"
+        "https://danr.sd.gov/Agriculture/Livestock/DairyEggs/eggs.aspx",
+        "https://sdlegislature.gov/api/Statutes/39-11-2.html",
+        "https://sdlegislature.gov/Rules/Administrative/12%3A26%3A12%3A01",
+        "https://regulations.justia.com/states/south-dakota/title-12/article-12-26/chapter-12-26-12/section-12-26-12-01/"
       ],
-      "notes": "State egg program identified; small-producer exceptions and washing remain unresolved.",
+      "notes": "Official SDCL 39-11-2(2) exempts producers selling and delivering only their own production to consumers from specified licensing. ARSD 12:26:12:01 secondary reproduction describes cleaning methods for eggs requiring cleaning; official rule page could not be fully rendered. The scope of washing for the exempt direct-consumer route is not resolved. No classification change.",
       "reviewDate": "2026-12-06",
       "legalReviewComplete": false
     },

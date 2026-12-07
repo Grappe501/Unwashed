@@ -195,7 +195,7 @@ try{
  await page.goto(origin+'/research/studies/sci-008/');
  report.checks.push({name:'Culture and PCR measurements distinguished with viability caveat',pass:await page.locator('main').innerText().then(t=>['18','16','74','36','nonviable'].every(n=>t.includes(n)))});
  await page.goto(origin+'/research/states/map/');
- report.checks.push({name:'State map derives 15 classifications and 35 unresolved records',pass:(await page.locator('.state-map a:not(.unresolved)').count())===15&&await page.locator('.state-map a.unresolved').count()===35});
+ report.checks.push({name:'State map derives 16 classifications and 34 unresolved records',pass:(await page.locator('.state-map a:not(.unresolved)').count())===16&&await page.locator('.state-map a.unresolved').count()===34});
  await page.goto(origin+'/research/states/pathways/');
  report.checks.push({name:'Pathway comparison distinguishes processor-only scope',pass:await page.locator('main a[href="/research/states/wi/"]').count()===1&&(await page.locator('main').innerText()).includes('not direct household permission')});
  await page.goto(origin+'/research/states/wi/');
@@ -246,7 +246,7 @@ try{
  await page.locator('#discovery-filter').fill('White County');
  report.checks.push({name:'Graph search finds county and incoming dataset relationship',pass:await page.locator('#discovery-record option').count()===1&&(await page.locator('#discovery-related').innerText()).includes('Incoming')});
  await page.goto(origin+'/research/discovery/gaps/');
- report.checks.push({name:'Research gap register preserves 35 unresolved states',pass:await page.locator('.discovery-gap').count()===6&&(await page.locator('main').innerText()).includes('35 of 50')});
+ report.checks.push({name:'Research gap register preserves 34 unresolved states',pass:await page.locator('.discovery-gap').count()===6&&(await page.locator('main').innerText()).includes('34 of 50')});
  await page.goto(origin+'/research/studies/sci-007/');
  report.checks.push({name:'Study record links back to graph',pass:await page.locator('main a[href="/research/discovery/explore/?record=SCI-007"]').count()===1});
  await page.goto(origin+'/legislators/review/');
@@ -295,7 +295,7 @@ try{
  await page.setViewportSize({width:1366,height:768});
  await page.goto(origin+'/');
  report.checks.push({name:'Editorial homepage prioritizes two visible audience pathways',pass:await page.locator('.home-audiences a:visible').count()===2&&await page.locator('.home-audiences a[href="/legislators/"]').isVisible()&&await page.locator('.home-audiences a[href="/citizens/"]').isVisible()});
- report.checks.push({name:'Homepage research snapshot matches canonical inventories',pass:(await page.locator('.home-evidence-grid strong').allTextContents()).join(',')==='4,092,15 / 50,23,13'});
+ report.checks.push({name:'Homepage research snapshot matches canonical inventories',pass:(await page.locator('.home-evidence-grid strong').allTextContents()).join(',')==='4,092,16 / 50,23,13'});
  await page.setViewportSize({width:320,height:568});
  await page.goto(origin+'/');
  report.checks.push({name:'Compact homepage promotes legislative and citizen routes first',pass:await page.locator('.mobile-directory a:visible').nth(0).getAttribute('href')==='/legislators/'&&await page.locator('.mobile-directory a:visible').nth(1).getAttribute('href')==='/citizens/'});
@@ -312,6 +312,10 @@ try{
  report.checks.push({name:'Review criteria and disposition are initially collapsed',pass:await page.locator('.review-criteria[open],.review-disposition[open]').count()===0&&await page.locator('.review-status').isVisible()});
  await page.locator('.review-criteria summary').focus();await page.keyboard.press('Enter');
  report.checks.push({name:'All acceptance criteria are keyboard accessible',pass:await page.locator('.review-criteria[open] ol li:visible').count()===3});
+ for(const [code,phrase] of [['co','Class I dealers'],['mi','act-level conditional exclusion'],['sd','not resolved'],['mt','750 dozen'],['fl','2025-11-11']]){
+  await page.goto(origin+'/research/states/'+code+'/');
+  report.checks.push({name:'UE-042 scoped state evidence: '+code,pass:(await page.locator('main').innerText()).includes(phrase)});
+ }
  await page.close();
 }catch(e){report.critical.push({reason:'Browser or interaction test: '+e.message});}
 finally{
