@@ -23,7 +23,7 @@ let browser;
 try{
  browser=await chromium.launch({headless:true});
  const viewports=[{width:1440,height:900},{width:1366,height:768},{width:390,height:844},{width:320,height:568}];
- const routes=['/','/bill/','/bill/topics/standards/','/research/','/research/discovery/','/research/discovery/explore/','/research/discovery/gaps/','/research/discovery/method/','/research/discovery/topics/science/','/research/states/','/legislators/','/legislators/papers/legal/','/citizens/','/citizens/learn/','/citizens/learn/law/','/citizens/learn/science/','/citizens/learn/handling/','/citizens/learn/farms/','/citizens/learn/economics/','/citizens/learn/evidence/','/citizens/participation/','/citizens/share/','/citizens/support/','/economics/calculator/','/search/','/bill/status/','/bill/redline/','/legislators/legal/','/legislators/legal/state/203/','/safety/','/safety/science/','/safety/science/faq/spoilage/','/research/studies/sci-007/','/research/states/map/','/arkansas/','/arkansas/counties/','/arkansas/counties/white/','/arkansas/atlas/','/arkansas/atlas/rankings/','/arkansas/atlas/compare/','/arkansas/atlas/history/','/arkansas/atlas/distribution/','/economics/intelligence/','/economics/intelligence/scenarios/','/economics/intelligence/sensitivity/','/citizens/media/','/citizens/media/farms/','/citizens/privacy/'];
+ const routes=['/','/bill/','/bill/topics/standards/','/research/','/research/discovery/','/research/discovery/explore/','/research/discovery/gaps/','/research/discovery/method/','/research/discovery/topics/science/','/research/states/','/legislators/','/legislators/review/','/legislators/review/legal/','/legislators/review/states/','/legislators/review/assignment/ar-203/','/legislators/review/assignment/cl-06/','/legislators/review/method/','/legislators/papers/legal/','/citizens/','/citizens/learn/','/citizens/learn/law/','/citizens/learn/science/','/citizens/learn/handling/','/citizens/learn/farms/','/citizens/learn/economics/','/citizens/learn/evidence/','/citizens/participation/','/citizens/share/','/citizens/support/','/economics/calculator/','/search/','/bill/status/','/bill/redline/','/legislators/legal/','/legislators/legal/state/203/','/safety/','/safety/science/','/safety/science/faq/spoilage/','/research/studies/sci-007/','/research/states/map/','/arkansas/','/arkansas/counties/','/arkansas/counties/white/','/arkansas/atlas/','/arkansas/atlas/rankings/','/arkansas/atlas/compare/','/arkansas/atlas/history/','/arkansas/atlas/distribution/','/economics/intelligence/','/economics/intelligence/scenarios/','/economics/intelligence/sensitivity/','/citizens/media/','/citizens/media/farms/','/citizens/privacy/'];
  for(const viewport of viewports){
   const context=await browser.newContext({viewport,deviceScaleFactor:1,bypassCSP:true});
   const page=await context.newPage();
@@ -252,6 +252,17 @@ try{
  report.checks.push({name:'Research gap register preserves 38 unresolved states',pass:await page.locator('.discovery-gap').count()===6&&(await page.locator('main').innerText()).includes('38 of 50')});
  await page.goto(origin+'/research/studies/sci-007/');
  report.checks.push({name:'Study record links back to graph',pass:await page.locator('main a[href="/research/discovery/explore/?record=SCI-007"]').count()===1});
+ await page.goto(origin+'/legislators/review/');
+ report.checks.push({name:'Independent review register has seven workstreams and zero completed reviews',pass:await page.locator('.learning-grid a').count()===7&&(await page.locator('.intel-strip').innerText()).includes('Independent reviews completed')&&(await page.locator('main').innerText()).includes('No specialist has been assigned')});
+ await page.goto(origin+'/legislators/review/assignment/cl-06/');
+ report.checks.push({name:'Scientific review assignment retains unresolved claim, acceptance criteria and no submission',pass:await page.locator('main a[href="/research/claims/cl-06/"]').count()===1&&await page.locator('main ol li').count()===3&&await page.locator('main form').count()===0&&(await page.locator('main').innerText()).includes('No reviewer')});
+ await page.goto(origin+'/legislators/review/states/page-7/');
+ report.checks.push({name:'All fifty state review tasks are paginated to last two entries',pass:await page.locator('.review-list a').count()===2});
+ await page.goto(origin+'/legislators/review/method/');
+ report.checks.push({name:'Review protocol permits contradiction and preserves collection gate',pass:(await page.locator('main').innerText()).includes('contradicted')&&(await page.locator('main').innerText()).includes('All collection remains disabled')});
+ const register=await page.request.get(origin+'/downloads/independent-review-register.json');
+ const reviewData=await register.json();
+ report.checks.push({name:'Review register has 99 unique unassigned tasks without reviewer or disposition',pass:reviewData.items.length===99&&new Set(reviewData.items.map(x=>x.id)).size===99&&reviewData.items.every(x=>x.status==='unassigned'&&x.reviewer===null&&x.disposition===null)});
  await page.close();
 }catch(e){report.critical.push({reason:'Browser or interaction test: '+e.message});}
 finally{
