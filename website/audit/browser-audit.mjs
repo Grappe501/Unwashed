@@ -23,7 +23,7 @@ let browser;
 try{
  browser=await chromium.launch({headless:true});
  const viewports=[{width:1440,height:900},{width:1366,height:768},{width:390,height:844},{width:320,height:568}];
- const routes=['/','/bill/','/bill/topics/standards/','/research/','/research/states/','/legislators/','/legislators/papers/legal/','/citizens/','/citizens/share/','/citizens/support/','/economics/calculator/','/search/','/bill/status/','/bill/redline/','/legislators/legal/','/legislators/legal/state/203/','/safety/','/safety/science/','/safety/science/faq/spoilage/','/research/studies/sci-007/','/research/states/map/','/arkansas/','/arkansas/counties/','/arkansas/counties/white/','/economics/intelligence/','/economics/intelligence/scenarios/','/economics/intelligence/sensitivity/','/citizens/media/','/citizens/media/farms/','/citizens/privacy/'];
+ const routes=['/','/bill/','/bill/topics/standards/','/research/','/research/states/','/legislators/','/legislators/papers/legal/','/citizens/','/citizens/share/','/citizens/support/','/economics/calculator/','/search/','/bill/status/','/bill/redline/','/legislators/legal/','/legislators/legal/state/203/','/safety/','/safety/science/','/safety/science/faq/spoilage/','/research/studies/sci-007/','/research/states/map/','/arkansas/','/arkansas/counties/','/arkansas/counties/white/','/arkansas/atlas/','/arkansas/atlas/rankings/','/arkansas/atlas/compare/','/arkansas/atlas/history/','/arkansas/atlas/distribution/','/economics/intelligence/','/economics/intelligence/scenarios/','/economics/intelligence/sensitivity/','/citizens/media/','/citizens/media/farms/','/citizens/privacy/'];
  for(const viewport of viewports){
   const context=await browser.newContext({viewport,deviceScaleFactor:1,bypassCSP:true});
   const page=await context.newPage();
@@ -209,6 +209,25 @@ try{
  report.checks.push({name:'New legal sections are reachable and bounded',pass:await page.locator('.brief-sections a.tile').count()===4&&await page.locator('main a[href="/legislators/papers/legal/section-9/"]').count()===1});
  await page.goto(origin+'/legislators/papers/economics/section-8/');
  report.checks.push({name:'Expanded economics paper distinguishes illustrative cash and time',pass:(await page.locator('main').innerText()).includes('$233.75')&&(await page.locator('main').innerText()).includes('not additional cash profit')});
+ await page.goto(origin+'/arkansas/atlas/rankings/');
+ await page.locator('#atlas-filter').waitFor({state:'visible'});
+ report.checks.push({name:'Atlas ranking has 75 rows and 10 visible initial results',pass:await page.locator('#atlas-rows tr').count()===75&&await page.locator('#atlas-rows tr:not([hidden])').count()===10});
+ await page.locator('#atlas-filter').fill('White');
+ report.checks.push({name:'County search preserves withheld inventory',pass:await page.locator('#atlas-rows tr:not([hidden])').count()===1&&(await page.locator('#atlas-rows tr:not([hidden])').innerText()).includes('Withheld (D)')});
+ await page.locator('#atlas-filter').fill('');
+ await page.locator('#atlas-next').click();
+ report.checks.push({name:'Atlas pagination advances',pass:(await page.locator('#atlas-count').innerText()).includes('11–20')});
+ await page.locator('#atlas-sort').selectOption('layers');
+ report.checks.push({name:'Layer sort keeps unknown values outside first results',pass:!(await page.locator('#atlas-rows tr:not([hidden])').allTextContents()).some(t=>t.includes('Withheld (D)'))});
+ await page.goto(origin+'/arkansas/atlas/compare/');
+ await page.locator('#atlas-a').waitFor({state:'visible'});
+ await page.locator('#atlas-a').selectOption('white');
+ await page.locator('#atlas-b').selectOption('benton');
+ report.checks.push({name:'County comparison updates both selections and preserves withheld data',pass:(await page.locator('#atlas-compare').innerText()).includes('White')&&(await page.locator('#atlas-compare').innerText()).includes('Benton')&&(await page.locator('#atlas-compare').innerText()).includes('Withheld (D)')});
+ await page.goto(origin+'/arkansas/atlas/history/');
+ report.checks.push({name:'Historical atlas preserves statewide scope and 2017 baseline',pass:(await page.locator('main').innerText()).includes('3,879')&&(await page.locator('main').innerText()).includes('4,092')&&(await page.locator('main').innerText()).includes('No county-level 2017 dataset')});
+ await page.goto(origin+'/arkansas/atlas/distribution/');
+ report.checks.push({name:'Distribution shows nine published bands and threshold caveat',pass:await page.locator('.atlas-table tbody tr').count()===9&&(await page.locator('main').innerText()).includes('cannot be split at 700')});
  await page.close();
 }catch(e){report.critical.push({reason:'Browser or interaction test: '+e.message});}
 finally{
