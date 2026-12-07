@@ -18,7 +18,7 @@ try{
  const manifest=await manifestResponse.json();
  check('Revision binding',manifestResponse.ok()&&(baseline?manifest.routes.length===668:manifest.revision===revision),{actualRevision:manifest.revision||null,routes:manifest.routes.length});
  // Exact CI reference for the frozen candidate; other revisions only verify their own manifest.
- const candidates=['UE-059_CANDIDATE.json','UE-056_CANDIDATE.json','UE-047_CANDIDATE.json'].map(file=>JSON.parse(fs.readFileSync('website/audit/'+file,'utf8')));
+ const candidates=['UE-060_CANDIDATE.json','UE-059_CANDIDATE.json','UE-056_CANDIDATE.json','UE-047_CANDIDATE.json'].map(file=>JSON.parse(fs.readFileSync('website/audit/'+file,'utf8')));
  const candidate=candidates.find(c=>c.revision===revision)||candidates[0];
  if(revision===candidate.revision&&origin!==candidate.immutableUrl)throw Error('Frozen candidate immutable URL mismatch');
  const expectedFiles=['research-paper-legal.pdf','research-paper-science.pdf','research-paper-economics.pdf','research-paper-precedents.pdf','research-paper-implementation.pdf','legislative-research-packet.pdf','public-fact-sheet.pdf'];

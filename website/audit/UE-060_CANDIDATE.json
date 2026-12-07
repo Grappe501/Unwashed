@@ -1,0 +1,144 @@
+{
+  "schemaVersion": "1.1",
+  "revision": "2254ce3ac12666a2300e5476b89bc27a902d9e14",
+  "deployId": "6b16d001634cbcdcd57e642e",
+  "immutableUrl": "https://6b16d001634cbcdcd57e642e--unwashed-eggs.netlify.app",
+  "productionAuthorized": false,
+  "decision": "HOLD",
+  "supersedesEngineeringCandidate": "fd2133545195e7deb4b4d74d60e4c41dce51565c",
+  "ci": {
+    "runId": 47853958646,
+    "validate": "success",
+    "browser": "pending",
+    "readiness": "pending",
+    "routes": 696,
+    "searchRecords": 695,
+    "links": 21113,
+    "external": 232,
+    "browserAssessments": null,
+    "browserChecks": null,
+    "critical": null,
+    "detailScroll": null
+  },
+  "publication": {
+    "edition": "1.6",
+    "artifactId": 16075951268,
+    "packetPages": 34,
+    "paragraphs": 136,
+    "uniqueSourceUrls": 126,
+    "bookmarks": 55,
+    "sparseFlags": 0,
+    "linkAnnotations": 473,
+    "paperWords": 8982,
+    "paperSourceEntries": 136,
+    "manifestAsOf": "2026-12-07",
+    "latestResearchDate": "2026-12-07",
+    "visualSample": "Prior Edition 1.6: all 69 rendered pages examined in contact sheets. Current citation patch changes two PDF files; no full-size acceptance or human accessibility claim. All seven exact CI integrity checks passed, page word counts unchanged.",
+    "accessibility": {
+      "taggedDocuments": 0,
+      "languageMetadataDocuments": 7,
+      "extractableTextDocuments": 7,
+      "certifiedAccessibleDocuments": 0
+    },
+    "documents": [
+      {
+        "file": "research-paper-legal.pdf",
+        "sha256": "fb2202db3c023bac8fe2a02b6db7a61ab3ec906cfc7e43956b23f694a7e7ca6a",
+        "bytes": 49457
+      },
+      {
+        "file": "research-paper-science.pdf",
+        "sha256": "65d1c49d28e5f16fe50b8d024c4a690a3b55af588b7f219b95eec2e6d2aecd70",
+        "bytes": 54768
+      },
+      {
+        "file": "research-paper-economics.pdf",
+        "sha256": "0c050c606b09efd88c7edde6263e11168a9f199dffe7fa1ab15774e57d64c076",
+        "bytes": 33975
+      },
+      {
+        "file": "research-paper-precedents.pdf",
+        "sha256": "82e431ac3cf8a84f24688bc5634b5cb2cc12f692de59cb7f053adf8fdd8b4305",
+        "bytes": 60666
+      },
+      {
+        "file": "research-paper-implementation.pdf",
+        "sha256": "2f6c5eaf289ae404c45402000aa0a7a907b9c76fbf2b16d8b5c37ee07f18945c",
+        "bytes": 30635
+      },
+      {
+        "file": "legislative-research-packet.pdf",
+        "sha256": "062b349a9c9923297e6c6e3bc983bdc78483b3872946c9bfa1ba2d439233880d",
+        "bytes": 226432
+      },
+      {
+        "file": "public-fact-sheet.pdf",
+        "sha256": "a59dc8cb3ed1f8c25b46d9d17c22b2d912efef2e4e78b85b9da8298db3da17de",
+        "bytes": 8574
+      }
+    ]
+  },
+  "live": {
+    "status": "pending_exact_candidate",
+    "expectedChecks": 43,
+    "revision": "2254ce3ac12666a2300e5476b89bc27a902d9e14"
+  },
+  "sourceTransport": {
+    "status": "success",
+    "revision": "2254ce3ac12666a2300e5476b89bc27a902d9e14",
+    "runId": 47853958656,
+    "artifactId": 16075451482,
+    "urls": 232,
+    "reviewQueue": 43,
+    "graphOnly": 0,
+    "totals": {
+      "reachable": 189,
+      "redirect_reachable": 6,
+      "access_limited": 31,
+      "network_unverified": 2,
+      "destination_mismatch": 1,
+      "access_block_destination": 3,
+      "not_found": 0
+    }
+  },
+  "research": {
+    "statesScreened": 50,
+    "statesClassified": 18,
+    "statesUnresolved": 32,
+    "independentLegalReviews": 0,
+    "scienceRecords": 24,
+    "selectedFullTextAppraisals": 7,
+    "claims": 13,
+    "independentSafetyReviews": 0,
+    "counties": 75,
+    "fiscalVerifiedTasks": 0,
+    "fiscalTasks": 8
+  },
+  "outstanding": [
+    "independent_legal",
+    "independent_safety",
+    "human_accessibility",
+    "substantive_sources",
+    "full_publication_visual",
+    "branch_governance",
+    "authorized_staging_rollback",
+    "owner_release"
+  ],
+  "editorialFindings": [
+    {
+      "id": "snapshot_date",
+      "status": "resolved",
+      "detail": "All seven publication compilation dates verified; original 2022 census year preserved."
+    },
+    {
+      "id": "pdf_language",
+      "status": "resolved",
+      "detail": "All seven PDF language catalogs en-US; no tagging certification."
+    },
+    {
+      "id": "usda_archive",
+      "status": "resolved",
+      "detail": "Corrected official USDA archive reference; exact source transport run 47853958656 reports zero not_found URLs and the new citation is not in exception queue. No changes to numeric evidence."
+    }
+  ]
+}

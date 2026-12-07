@@ -79,9 +79,31 @@
     ]
   },
   "live": {
-    "status": "pending_exact_candidate",
-    "expectedChecks": 43,
-    "revision": "fd2133545195e7deb4b4d74d60e4c41dce51565c"
+    "status": "passed",
+    "revision": "fd2133545195e7deb4b4d74d60e4c41dce51565c",
+    "runId": 47853958844,
+    "jobId": 146749758999,
+    "checksPassed": 43,
+    "checksTotal": 43,
+    "publicationHashesMatched": 7,
+    "externalRequests": 0,
+    "nonReadRequests": 0,
+    "runtimeErrors": 0,
+    "loadMs": [
+      210,
+      224,
+      257,
+      253,
+      181,
+      370,
+      503,
+      329,
+      163,
+      222,
+      219,
+      176,
+      151
+    ]
   },
   "sourceTransport": {
     "status": "success",

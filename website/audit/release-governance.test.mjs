@@ -24,4 +24,8 @@ test('missing current live evidence cannot pass engineering acceptance',()=>{con
 
 const edition16=JSON.parse(fs.readFileSync(new URL('./UE-059_CANDIDATE.json',import.meta.url)));
 const edition16Policy=JSON.parse(fs.readFileSync(new URL('./UE-059_GOVERNANCE.json',import.meta.url)));
-test('Edition 1.6 candidate has exact CI source evidence but requires exact live proof',()=>{const r=assess(edition16,edition16Policy);assert.equal(r.sourceTransportExact,true);assert.equal(r.engineeringEvidenceRecorded,false);assert.equal(r.productionAuthorized,false);});
+test('Edition 1.6 baseline has completed exact engineering evidence',()=>{const r=assess(edition16,edition16Policy);assert.equal(r.sourceTransportExact,true);assert.equal(r.engineeringEvidenceRecorded,true);assert.equal(r.productionAuthorized,false);});
+
+const finalCandidate=JSON.parse(fs.readFileSync(new URL('./UE-060_CANDIDATE.json',import.meta.url)));
+const finalPolicy=JSON.parse(fs.readFileSync(new URL('./UE-060_GOVERNANCE.json',import.meta.url)));
+test('citation-corrected candidate cannot inherit prior live proof',()=>{const r=assess(finalCandidate,finalPolicy);assert.equal(r.sourceTransportExact,true);assert.equal(r.engineeringEvidenceRecorded,false);assert.equal(r.productionAuthorized,false);});
