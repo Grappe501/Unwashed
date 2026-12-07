@@ -261,9 +261,9 @@ try{
  const reviewData=await register.json();
  report.checks.push({name:'Review register has 98 unique unassigned tasks without reviewer or disposition',pass:reviewData.items.length===98&&new Set(reviewData.items.map(x=>x.id)).size===98&&reviewData.items.every(x=>x.status==='unassigned'&&x.reviewer===null&&x.disposition===null)});
  await page.goto(origin+'/legislators/review/assignment/cl-06/');
- await page.locator('.review-evidence summary').focus();
+ await page.locator('.review-sources summary').focus();
  await page.keyboard.press('Enter');
- report.checks.push({name:'Review evidence disclosure opens with keyboard',pass:await page.locator('.review-evidence[open]').count()===1&&await page.locator('.review-evidence a[href="/research/claims/cl-06/"]').isVisible()});
+ report.checks.push({name:'Review evidence disclosure opens with keyboard',pass:await page.locator('.review-sources[open]').count()===1&&await page.locator('.review-sources a[href="/research/claims/cl-06/"]').isVisible()});
  await page.setViewportSize({width:320,height:568});
  await page.goto(origin+'/research/discovery/explore/?record=CL-06');
  await page.locator('#discovery-record').waitFor({state:'visible'});
