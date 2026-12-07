@@ -54,9 +54,11 @@
       "refrigeration": null,
       "labeling": "Nest run designation; advance notice; invoices",
       "sources": [
-        "https://www.azleg.gov/viewdocument/?docName=https%3A%2F%2Fwww.azleg.gov%2Fars%2F3%2F00715.htm"
+        "https://www.azleg.gov/ars/3/00715.htm",
+        "https://www.azleg.gov/ars/3/00701.htm",
+        "https://www.azleg.gov/ars/3/00718.htm"
       ],
-      "notes": "ARS 3-715 permits 25 cases annually; definition in 3-701. Refrigeration and registration details still require crosswalk.",
+      "notes": "ARS 3-715 permits 25 cases annually from own production, requires written notice and nest-run markings, and restricts simultaneous graded/nest-run sales. ARS 3-701(5), (20) defines a case as 30 dozen and nest-run eggs as not washed, sized or candled for quality. ARS 3-718 specifies invoices. Primary provisions reopened 2026-12-06; refrigeration and complete applicability review remain outstanding.",
       "reviewDate": "2026-12-06",
       "legalReviewComplete": false
     },
