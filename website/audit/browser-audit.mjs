@@ -97,6 +97,22 @@ try{
  report.checks.push({name:'County inventory preserves withheld value and published small-flock count',pass:(await page.locator('main').innerText()).includes('Withheld (D)')&&(await page.locator('main').innerText()).includes('200')});
  await page.goto(origin+'/arkansas/counties/pulaski/bands/');
  report.checks.push({name:'County band detail links original USDA table',pass:await page.locator('main a[href*="st05_2_019_019.pdf"]').count()===1&&(await page.locator('main').innerText()).includes('77')});
+ await page.goto(origin+'/economics/intelligence/scenarios/');
+ await page.waitForFunction(()=>document.querySelectorAll('.scenario-grid article').length===3);
+ report.checks.push({name:'Economics scenario comparison includes adverse and reference outcomes',pass:(await page.locator('#advanced-results').innerText()).includes('-$322.71')&&(await page.locator('#advanced-results').innerText()).includes('$233.75')});
+ await page.goto(origin+'/economics/intelligence/sensitivity/');
+ await page.waitForFunction(()=>document.querySelectorAll('.sensitivity tbody td').length===15);
+ report.checks.push({name:'Sensitivity matrix contains 15 cells',pass:await page.locator('.sensitivity tbody td').count()===15});
+ await page.goto(origin+'/economics/intelligence/batch/');
+ await page.waitForFunction(()=>document.querySelector('#advanced-results').innerText.includes('$0.15'));
+ await page.locator('.calc-settings summary').click();
+ await page.locator('input[name=dozens]').fill('20');
+ await page.waitForFunction(()=>document.querySelector('#advanced-results').innerText.includes('$0.08'));
+ await page.locator('button[type=reset]').click();
+ await page.waitForFunction(()=>document.querySelector('#advanced-results').innerText.includes('$0.15'));
+ report.checks.push({name:'Batch worksheet recalculates and resets',pass:true});
+ await page.goto(origin+'/economics/intelligence/measurement/consumer/');
+ report.checks.push({name:'Consumer research does not collect responses',pass:await page.locator('main form').count()===0});
  await page.close();
 }catch(e){report.critical.push({reason:'Browser or interaction test: '+e.message});}
 finally{
