@@ -170,6 +170,19 @@
       "publish": true,
       "credit": "Project owner — original photography",
       "rights": "Copyright retained; authorized for this project"
+    },
+    {
+      "id": "owner-capitol",
+      "assetId": "014",
+      "file": "FB_IMG_1796662259599.jpg",
+      "title": "Arkansas State Capitol — black and white",
+      "alt": "Black-and-white photograph of the Arkansas State Capitol facade and dome beneath a cloud-filled sky",
+      "crop": null,
+      "placement": "Bill and legislative research headers, legislative history, legal crosswalk and research publication landing pages; replace previous Capitol image site-wide",
+      "publish": true,
+      "credit": "Project owner — original photography",
+      "rights": "Copyright retained; authorized for this project",
+      "context": "Owner-supplied original monochrome architectural photograph. Preserve full composition."
     }
   ]
 }
