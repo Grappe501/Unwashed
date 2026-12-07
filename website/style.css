@@ -298,3 +298,41 @@ main.dashboard{margin:0 auto;min-height:0;align-self:center;display:block;flex:1
  .dashboard .sensitivity th,.dashboard .sensitivity td{padding:2px 2px}.dashboard .sensitivity caption{line-height:1.2}
  .dashboard .sensitivity-wrap+p{font-size:11px;line-height:1.25;margin:4px 0}
 }
+
+/* UE-021D: protect the one-screen overview after adding headline metrics. */
+@media(min-width:1000px){
+ .dashboard>.intel-strip+.cards,.dashboard>.intel-strip+.primary+.cards{grid-template-columns:repeat(4,minmax(0,1fr))}
+ .dashboard>.intel-chart+.cards{grid-template-columns:repeat(5,minmax(0,1fr));gap:8px}
+ .dashboard>.intel-chart+.cards>.tile{padding:12px}
+ .dashboard>.intel-chart+.cards>.tile h2{font-size:22px}
+}
+@media(min-width:1000px) and (max-height:800px){
+ .dashboard .intel-strip{margin:7px 0 10px;gap:8px}
+ .dashboard .intel-strip a{min-height:72px;padding:8px 12px}
+ .dashboard .intel-strip strong{font-size:34px}
+ .dashboard>.cards>.tile{padding:10px 12px}
+ .dashboard>.cards>.tile h2{font-size:22px}
+ .dashboard>.cards>.tile p{font-size:12px}
+ .dashboard .intel-chart{padding:7px 12px;margin:6px 0}
+ .dashboard .intel-chart h2{font-size:18px}
+ .dashboard .intel-bar{margin:4px 0}
+}
+@media(max-width:360px) and (max-height:650px){
+ .dashboard .intel-strip{grid-template-columns:repeat(4,minmax(0,1fr));gap:3px}
+ .dashboard .intel-strip a{padding:5px 4px}
+ .dashboard .intel-strip strong{font-size:18px}
+ .dashboard .intel-strip span{font-size:10px;overflow-wrap:anywhere}
+ .dashboard .intel-chart{display:none} /* Same complete band counts available in Laying flocks. */
+ .dashboard>.intel-strip+.cards,.dashboard>.intel-strip+.primary+.cards,.dashboard>.intel-chart+.cards{gap:4px}
+ .dashboard .state-legend{grid-template-columns:repeat(2,minmax(0,1fr));font-size:10px}
+ .dashboard .state-legend span{line-height:1.1}
+ .dashboard .state-map{margin:3px 0}
+ .dashboard .state-map~p.muted{font-size:11px;line-height:1.25;margin:3px 0}
+ .dashboard .state-map~a.secondary{padding:6px 8px}
+ .dashboard .scenario-grid{display:grid;grid-template-columns:1fr;gap:3px}
+ .dashboard .scenario-grid article{padding:4px 6px}
+ .dashboard .scenario-grid h2{font-size:15px;margin:0}
+ .dashboard .scenario-grid dl{margin:2px 0;line-height:1.15}
+ .dashboard .scenario-assumptions summary{padding:2px 0}
+ .dashboard .advanced-model .calc-settings>summary{min-height:30px}
+}
