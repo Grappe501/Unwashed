@@ -225,6 +225,8 @@ function page(route,title,level,body,shareMeta=null){
   }
   body=body.slice(0,end)+reading(resourceSubjectStories[route],'resource-subject-reading')+visual+body.slice(end);
  }
+ // UE-077.1: preserve verbatim text and allow keyboard scrolling in every legal preformatted region.
+ body=body.replace(/<pre class="legal">/g,'<pre class="legal" tabindex="0" role="region" aria-label="Verbatim legal text; scroll to read the full text">');
  const plain=s=>String(s).replace(/<script\b[^>]*>[\s\S]*?<\/script>/gi,' ').replace(/<[^>]+>/g,' ').replace(/&(?:amp|lt|gt|quot|#39);/g,m=>({'&amp;':'&','&lt;':'<','&gt;':'>','&quot;':'"','&#39;':"'"}[m])).replace(/\s+/g,' ').trim();
  const category=route.split('/')[1]||'home';
  if(!['/search/'].includes(route))searchRecords.push({route,title,level,category,summary:plain(body.match(/<p class="lede">([\s\S]*?)<\/p>/)?.[1]||body).slice(0,230),text:plain(body).slice(0,12000)});
