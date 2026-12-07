@@ -24,7 +24,7 @@ let browser;
 try{
  browser=await chromium.launch({headless:true});
  const viewports=[{width:1440,height:900},{width:1366,height:768},{width:390,height:844},{width:320,height:568}];
- const routes=['/','/bill/','/bill/topics/standards/','/research/','/research/discovery/','/research/discovery/explore/','/research/discovery/gaps/','/research/discovery/method/','/research/discovery/topics/science/','/research/states/','/legislators/','/legislators/review/','/legislators/review/legal/','/legislators/review/states/','/legislators/review/assignment/ar-203/','/legislators/review/assignment/cl-06/','/legislators/review/method/','/legislators/papers/legal/','/citizens/','/citizens/learn/','/citizens/learn/law/','/citizens/learn/science/','/citizens/learn/handling/','/citizens/learn/farms/','/citizens/learn/economics/','/citizens/learn/evidence/','/citizens/participation/','/citizens/share/','/economics/calculator/','/search/','/bill/status/','/bill/redline/','/legislators/legal/','/legislators/legal/state/203/','/safety/','/safety/science/','/safety/science/faq/spoilage/','/research/studies/sci-007/','/research/states/map/','/arkansas/','/arkansas/counties/','/arkansas/counties/white/','/arkansas/atlas/','/arkansas/atlas/rankings/','/arkansas/atlas/compare/','/arkansas/atlas/history/','/arkansas/atlas/distribution/','/economics/intelligence/','/economics/intelligence/scenarios/','/economics/intelligence/sensitivity/','/citizens/media/','/citizens/media/farms/'];
+ const routes=['/','/bill/','/bill/topics/standards/','/research/','/research/discovery/','/research/discovery/explore/','/research/discovery/gaps/','/research/discovery/method/','/research/discovery/topics/science/','/research/discovery/topics/science/page-4/','/research/states/','/legislators/','/legislators/review/','/legislators/review/legal/','/legislators/review/states/','/legislators/review/assignment/ar-203/','/legislators/review/assignment/cl-06/','/legislators/review/method/','/legislators/papers/legal/','/citizens/','/citizens/learn/','/citizens/learn/law/','/citizens/learn/science/','/citizens/learn/handling/','/citizens/learn/farms/','/citizens/learn/economics/','/citizens/learn/evidence/','/citizens/participation/','/citizens/share/','/economics/calculator/','/search/','/bill/status/','/bill/redline/','/legislators/legal/','/legislators/legal/state/203/','/safety/','/safety/science/','/safety/science/faq/spoilage/','/research/studies/sci-007/','/research/states/map/','/arkansas/','/arkansas/counties/','/arkansas/counties/white/','/arkansas/atlas/','/arkansas/atlas/rankings/','/arkansas/atlas/compare/','/arkansas/atlas/history/','/arkansas/atlas/distribution/','/economics/intelligence/','/economics/intelligence/scenarios/','/economics/intelligence/sensitivity/','/citizens/media/','/citizens/media/farms/'];
  for(const viewport of viewports){
   const context=await browser.newContext({viewport,deviceScaleFactor:1,bypassCSP:true});
   const page=await context.newPage();
@@ -298,7 +298,20 @@ try{
  report.checks.push({name:'Homepage research snapshot matches canonical inventories',pass:(await page.locator('.home-evidence-grid strong').allTextContents()).join(',')==='4,092,15 / 50,23,13'});
  await page.setViewportSize({width:320,height:568});
  await page.goto(origin+'/');
- report.checks.push({name:'Compact homepage promotes legislative and citizen routes first',pass:(await page.locator('.mobile-directory a:visible').evaluateAll(els=>els.map(e=>e.getAttribute('href')))).slice(0,2).join(',')==='/legislators/,/citizens/'});
+ report.checks.push({name:'Compact homepage promotes legislative and citizen routes first',pass:await page.locator('.mobile-directory a:visible').nth(0).getAttribute('href')==='/legislators/'&&await page.locator('.mobile-directory a:visible').nth(1).getAttribute('href')==='/citizens/'});
+ await page.goto(origin+'/research/discovery/topics/science/');
+ report.checks.push({name:'Scientific pathway presents three records and all four page links',pass:await page.locator('.discovery-list li').count()===3&&await page.locator('.research-pager').first().locator('a.page-number').count()===4&&(await page.locator('.pathway-count').innerText()).includes('1–3 of 10')});
+ const scienceLinks=[];
+ for(let i=0;i<4;i++){
+  await page.goto(origin+'/research/discovery/topics/science/'+(i?'page-'+(i+1)+'/':''));
+  const items=page.locator('.discovery-list li>a:first-of-type');
+  for(let n=0;n<await items.count();n++)scienceLinks.push(await items.nth(n).getAttribute('href'));
+ }
+ report.checks.push({name:'Static pagination retains all ten unique scientific pathway records',pass:scienceLinks.length===10&&new Set(scienceLinks).size===10&&scienceLinks.includes('/research/claims/cl-06/')});
+ await page.goto(origin+'/legislators/review/assignment/cl-06/');
+ report.checks.push({name:'Review criteria and disposition are initially collapsed',pass:await page.locator('.review-criteria[open],.review-disposition[open]').count()===0&&await page.locator('.review-status').isVisible()});
+ await page.locator('.review-criteria summary').focus();await page.keyboard.press('Enter');
+ report.checks.push({name:'All acceptance criteria are keyboard accessible',pass:await page.locator('.review-criteria[open] ol li:visible').count()===3});
  await page.close();
 }catch(e){report.critical.push({reason:'Browser or interaction test: '+e.message});}
 finally{

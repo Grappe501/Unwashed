@@ -13,6 +13,9 @@ import {economicsCenter} from './economics-center.mjs';
 import {mediaCenter} from './media-center.mjs';
 import {researchDashboard,agricultureDashboard} from './premium-dashboards.mjs';
 const data=JSON.parse(fs.readFileSync('website/bill-explorer.json','utf8'));
+const sci=JSON.parse(fs.readFileSync('research/data/scientific-evidence.json','utf8'));
+const states=JSON.parse(fs.readFileSync('research/data/state-egg-regulations.json','utf8'));
+const econ=JSON.parse(fs.readFileSync('research/data/agricultural-economics.json','utf8'));
 const draft=fs.readFileSync(data.draftPath,'utf8');
 const law=draft.slice(draft.indexOf('SECTION 1.'),draft.indexOf('## Alternative A'));
 const out='dist';fs.rmSync(out,{recursive:true,force:true});fs.mkdirSync(out,{recursive:true});
@@ -82,8 +85,6 @@ page('/bill/full-text/','Full discussion draft','5 FT / COMPLETE DRAFT',link('/b
 page('/bill/options/','Legislative alternatives','500 FT / POLICY OPTIONS',link('/bill/','← Bill overview')+h('Three policy approaches','Working option B is not a final policy decision.')+link('/bill/redline/','Compare amendment structures','primary')+cards([['/bill/full-text/','OPTION A','Minimum amendment','Modify the existing retailer-purchase pathway.'],['/bill/','OPTION B','Direct household sales','Explicit own-flock route; preserve the existing washed retail pathway.'],['/bill/full-text/','OPTION C','Independent retail expansion','An outlined option requiring additional legal analysis.']]));
 const base='https://github.com/Grappe501/Unwashed/blob/research/arkansas-egg-marketing/research';
 
-const sci=JSON.parse(fs.readFileSync('research/data/scientific-evidence.json','utf8'));
-const states=JSON.parse(fs.readFileSync('research/data/state-egg-regulations.json','utf8'));
 const countyStats=JSON.parse(fs.readFileSync('research/data/arkansas-county-poultry.json','utf8')).totals;
 const dataStrip=(items)=>'<div class="intel-strip">'+items.map(([v,t,u])=>'<a href="'+esc(u)+'"><strong>'+esc(v)+'</strong><span>'+esc(t)+'</span></a>').join('')+'</div>';
 const pct=(n,d)=>(100*n/d).toFixed(1)+'%';
@@ -91,7 +92,6 @@ const researchStrip=dataStrip([[states.stats.screened,'States initially screened
 const countyStrip=dataStrip([[countyStats.farmsWithLayers.toLocaleString('en-US'),'Farms with layers · 2022','/arkansas/flocks/'],[countyStats.smallFlockFarms.toLocaleString('en-US'),'Farms with 1–399 layers','/arkansas/counties/'],[pct(countyStats.smallFlockFarms,countyStats.farmsWithLayers),'Share of farms with layers','/arkansas/counties/method/']]);
 const countyChart='<section class="intel-chart"><h2>Small-flock size bands</h2><p>USDA 2022 · farms, not hens or sellers</p>'+countyStats.bands.map((v,i)=>'<div class="intel-bar"><span>'+['1–49','50–99','100–399'][i]+' layers</span><div class="intel-track" aria-hidden="true"><i style="width:'+pct(v,countyStats.smallFlockFarms)+'"></i></div><b>'+v.toLocaleString('en-US')+'</b></div>').join('')+'</section>';
 
-const econ=JSON.parse(fs.readFileSync('research/data/agricultural-economics.json','utf8'));
 const box=(title,body)=>'<article><h2>'+esc(title)+'</h2><p>'+esc(body)+'</p></article>';
 const back=(u,t)=>'<div class="breadcrumbs">'+link(u,'← '+t)+'</div>';
 const sciCard=e=>['/research/studies/'+e.id.toLowerCase()+'/',e.id+' · '+e.year,e.title,e.finding];

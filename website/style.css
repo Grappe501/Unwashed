@@ -479,3 +479,36 @@ main.dashboard{margin:0 auto;min-height:0;align-self:center;display:block;flex:1
  .home .mobile-directory a:nth-child(1){background:#244b38;border-color:#244b38;color:#fffdf7}
  .home .mobile-directory a:nth-child(1) span{color:#fffdf7}
 }
+
+/* UE-039: compact research navigation, native disclosures and static pagination. */
+.pathway-count{font-size:13px;color:var(--green);font-weight:700}
+.research-pager{display:flex;flex-wrap:wrap;gap:5px;align-items:center;margin:9px 0;justify-content:flex-start}
+.research-pager a{display:inline-flex;align-items:center;justify-content:center;min-height:44px;border:1px solid #a3ad99;border-radius:4px;padding:6px 10px;font:650 13px/1.2 system-ui,sans-serif;text-decoration:none;white-space:normal}
+.research-pager .page-number{min-width:44px;color:#254f38;background:#fffdf7}
+.research-pager .page-number[aria-current]{background:#254f38;color:#fffdf7;border-color:#254f38}
+.research-pager .primary{background:#254f38;color:#fffdf7}
+.research-pager .secondary{background:#fffdf7;color:#254f38}
+.gap-index{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin:8px 0}
+.gap-index .discovery-gap{margin:0}
+.gap-index h2{font-size:21px;margin:0 0 4px}
+.gap-index p{font-size:13px;line-height:1.35;margin:0}
+.gap-link{display:inline-flex;align-items:center;min-height:44px;font-size:13px;font-weight:650}
+.review-status{background:#e9eee3;border:1px solid #a5b49e;border-radius:4px;padding:9px 12px;color:#254f38}
+.review-status p{font-size:13px;margin:3px 0 0}
+.review-criteria ol{padding-left:22px;font-size:14px;line-height:1.45}
+.review-disposition p{font-size:14px;line-height:1.45}
+@media(max-width:680px){
+ .gap-index{grid-template-columns:1fr;gap:6px}
+ .gap-index .discovery-gap{padding:9px 11px}
+ .gap-index h2{font-size:18px;line-height:1.15}
+ .gap-index p{font-size:13px}
+ .review-workstreams{gap:5px;margin:8px 0}
+ .review-workstreams .learning-card{grid-template-columns:38px minmax(0,1fr) 14px;padding:7px 8px;min-height:64px}
+ .review-workstreams .learning-card h2{font-size:18px;line-height:1.15;margin:0}
+ .review-workstreams .learning-card p{font-size:11px;line-height:1.25;margin:3px 0}
+ .review-workstreams .learning-number{min-height:35px;font-size:21px}
+ .review-evidence{margin:7px 0}
+ .research-pager{display:flex;margin:7px 0;gap:4px}
+ .research-pager a{padding:6px 8px}
+ .pathway-count{margin:6px 0}
+}
