@@ -339,7 +339,8 @@ try{
  report.checks.push({name:'UE-045 skip link moves focus to main',pass:await sp.locator('main:focus').count()===1});
  await sp.locator('.mobile-navigation summary').focus();await sp.keyboard.press('Enter');
  report.checks.push({name:'UE-045 mobile menu opens by keyboard',pass:await sp.locator('.mobile-navigation[open]').count()===1});
- await sp.locator('.mobile-navigation a[href="/research/"]').focus();await sp.keyboard.press('Enter');
+ await sp.locator('.mobile-navigation a[href="/research/"]').focus();
+ await Promise.all([sp.waitForURL(origin+'/research/',{timeout:10000}),sp.keyboard.press('Enter')]);
  report.checks.push({name:'UE-045 mobile keyboard reaches research',pass:new URL(sp.url()).pathname==='/research/'});
  await sp.goto(origin+'/economics/intelligence/evidence/budget/');
  await sp.locator('.table-wrap').focus();

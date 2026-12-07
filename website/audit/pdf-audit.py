@@ -7,7 +7,7 @@ audit=Path("audit-output/publications")
 audit.mkdir(parents=True,exist_ok=True)
 manifest=json.loads((out/"publication-manifest.json").read_text())
 data=json.loads(Path("website/public-resources.json").read_text())
-assert manifest["edition"]=="1.4"
+assert manifest["edition"]=="1.5"
 assert len(manifest["documents"])==7
 assert len({r["file"] for r in manifest["documents"]})==7
 def norm(s):

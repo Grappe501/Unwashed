@@ -18,7 +18,7 @@ INK=colors.HexColor("#24392d")
 MUTED=colors.HexColor("#536253")
 RUST=colors.HexColor("#884b35")
 LINE=colors.HexColor("#cbb17d")
-EDITION="1.4"
+EDITION="1.5"
 TITLE="Arkansas Unwashed Egg Consumer Choice Act"
 NOTICE="Discussion draft - not filed or enacted. Current law remains in effect. Independent legal and food-safety review outstanding."
 
@@ -132,6 +132,8 @@ def paper_story(paper,data,inputs):
         result.extend([p(f"SECTION {i:02d} / {len(paper['sections']):02d}","section_number"),marked(p(heading,"heading"),f"{paper['id']}-section-{i}",heading,1)])
         result.extend(p(t) for t in re.split(r"\n\n+",body) if t.strip())
         result.append(rich("Sources: "+", ".join(url_markup(paper["sources"][n-1][1],f"[{n}]") for n in refs),"refs"))
+    if paper["id"]=="economics":
+        result.append(PageBreak())
     result.extend([HRFlowable(width="100%",thickness=0.7,color=LINE,spaceBefore=12,spaceAfter=4),marked(p("Source register","heading"),paper["id"]+"-sources","Source register",1),p("Numbered references are local to this paper. Original source links are provided for independent examination.","panel_caption")])
     entries=[source_entry(label,url,i) for i,(label,url) in enumerate(paper["sources"],1)]
     # Keep a meaningful final reference group together for longer bibliographies.
@@ -195,7 +197,7 @@ def main():
     for k,f in {"economics":"agricultural-economics.json","science":"scientific-evidence.json","states":"state-egg-regulations.json","legal":"legal-intelligence.json"}.items():
         path=Path("research/data")/f
         manifest["sourceHashes"][str(path)]=hashlib.sha256(path.read_bytes()).hexdigest()
-    manifest["design"]={"format":"US Letter","navigation":"PDF bookmarks and linked collection contents","sourceRegister":"compact numbered links; final ten science and precedents citations kept together; implementation conclusion on dedicated final section page","analytics":"canonical dataset snapshots; no new research findings"}
+    manifest["design"]={"format":"US Letter","navigation":"PDF bookmarks and linked collection contents","sourceRegister":"compact numbered links; final ten science and precedents citations kept together; implementation conclusion on dedicated final section page; economics source register on dedicated reference page","analytics":"canonical dataset snapshots; no new research findings"}
     (downloads/"publication-manifest.json").write_text(json.dumps(manifest,indent=2)+"\n",encoding="utf-8")
     print("Generated",len(manifest["documents"]),"versioned PDF editions.")
 if __name__=="__main__":main()
