@@ -4,7 +4,6 @@ import hashlib
 import json
 import re
 from pathlib import Path
-from functools import partial
 from reportlab.pdfgen.canvas import Canvas
 from xml.sax.saxutils import escape, quoteattr
 
@@ -146,11 +145,17 @@ def paper_story(paper,data,inputs):
     else:
         result.extend(KeepTogether([entry]) for entry in entries)
     return result
+def english_canvas(*args,**kwargs):
+    # DocTemplate supplies lang explicitly (including None), which overrides
+    # functools.partial defaults. Set the effective argument at construction.
+    kwargs['lang']='en-US'
+    return Canvas(*args,**kwargs)
+
 def build_pdf(dest,title,story,asof,subject):
     doc=ResearchDocument(str(dest),pagesize=letter,rightMargin=48,leftMargin=48,topMargin=60,bottomMargin=55,
                           title=title,author="Arkansas Unwashed Eggs - independent research",
                           subject=subject,keywords="discussion draft, research, "+asof,invariant=1)
-    doc.build(story,onFirstPage=header,onLaterPages=header,canvasmaker=partial(Canvas,lang="en-US"))
+    doc.build(story,onFirstPage=header,onLaterPages=header,canvasmaker=english_canvas)
     return {"file":dest.name,"title":title,"sha256":hashlib.sha256(dest.read_bytes()).hexdigest(),"bytes":dest.stat().st_size}
 def main():
     ap=argparse.ArgumentParser()

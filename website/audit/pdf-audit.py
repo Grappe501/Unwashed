@@ -23,6 +23,7 @@ def strip_furniture(s):
 records=[]
 for r in manifest["documents"]:
     f=out/r["file"]
+    assert f.stat().st_size==r["bytes"],(f.name,"Manifest length mismatch")
     assert hashlib.sha256(f.read_bytes()).hexdigest()==r["sha256"]
     info=subprocess.check_output(["pdfinfo",str(f)],text=True)
     pages=int(re.search(r"^Pages:\s+(\d+)",info,re.M).group(1))
@@ -85,6 +86,7 @@ for r in manifest["documents"]:
                 if part.strip():assert body_key(part) in full_body,(r["file"],title,"Full paragraph content check",norm(part)[:65])
         assert "Source register" in text
     if r["file"]=="public-fact-sheet.pdf":
+        assert "2022 Census of Agriculture" in text,(f.name,"Original county observation year not visible")
         for title in ["Current law and the proposal","Arkansas small-flock farms","Egg quality is not egg safety","National regulatory research"]:
             assert title in text,title
     page_text=[p for p in content.split("\f") if p.strip()]

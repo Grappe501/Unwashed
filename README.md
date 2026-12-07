@@ -48,3 +48,6 @@ Frozen UE-055 revision `05103b6ffe8495b50ff9499058b0d50c61698cda`; exact CI and 
 
 ## UE-057 publication remediation
 UE-056 frozen product passed all 43 live checks including seven exact publication hashes. Edition 1.6 source changes align the December 7 compilation date across working papers and media, add English-language PDF metadata and verify HTML alternatives. A new exact revision requires its own validation and live proof. No PDF/UA or human approval claimed; HOLD.
+
+## Merge closeout
+Owner direction 2026-12-07: close engineering issues before merging main. UE-058 fixes the two exact UE-057 validation failures. A passing rerun, publication visual acceptance and exact live candidate verification are required before a merge decision. Open research questions remain explicitly documented; do not misrepresent independent reviews. Production remains held pending acceptance of the exact revision and release scope.
