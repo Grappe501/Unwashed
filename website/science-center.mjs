@@ -7,7 +7,7 @@ export function scienceCenter({page,h,link,cards,esc,sci,out}){
  const get=id=>{const e=sci.evidence.find(e=>e.id===id);assert.ok(e,'Missing scientific record '+id);return e};
  const evidenceCards=ids=>cards(ids.map(id=>{const e=get(id);return ['/research/studies/'+id.toLowerCase()+'/',id+' · '+e.year,e.title,e.type.replaceAll('_',' ')];}));
  const sources=ids=>'<ul class="sources">'+ids.map(id=>'<li>'+link(get(id).url,id+' · '+get(id).title)+'</li>').join('')+'</ul>';
- page('/safety/science/','Scientific intelligence','15,000 FT / SCIENTIFIC INTELLIGENCE',back('/safety/','Safety')+scienceDashboard(sci));
+ page('/safety/science/','Scientific intelligence','5,000 FT / SCIENTIFIC INTELLIGENCE',back('/safety/','Safety')+scienceDashboard(sci));
  page('/safety/science/topics/','Scientific topics','5,000 FT / TOPIC INDEX',back('/safety/science/','Scientific intelligence')+h('Research by topic','Choose a scientific question.')+cards(d.topics.map(t=>['/safety/science/topics/'+t.id+'/',t.evidence.length+' RECORDS',t.title,t.summary])));
  for(const t of d.topics){
   const u='/safety/science/topics/'+t.id+'/';
