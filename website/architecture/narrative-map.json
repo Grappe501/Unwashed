@@ -317,7 +317,7 @@
       "title": "Small-flock inventory",
       "question": "What do the published size bands measure?",
       "kind": "narrative",
-      "editorialStatus": "written_owner_review_pending",
+      "editorialStatus": "owner_advanced_to_next_pass",
       "readabilityTarget": "Grades 11–12 editorial target"
     },
     {
@@ -327,7 +327,7 @@
       "title": "Local markets",
       "question": "What do all-product direct sales data establish?",
       "kind": "narrative",
-      "editorialStatus": "written_owner_review_pending",
+      "editorialStatus": "owner_advanced_to_next_pass",
       "readabilityTarget": "Grades 11–12 editorial target"
     },
     {
@@ -337,7 +337,7 @@
       "title": "Egg production",
       "question": "How do statewide annual totals differ from small-farm production?",
       "kind": "narrative",
-      "editorialStatus": "written_owner_review_pending",
+      "editorialStatus": "owner_advanced_to_next_pass",
       "readabilityTarget": "Grades 11–12 editorial target"
     },
     {
@@ -347,7 +347,7 @@
       "title": "Agricultural atlas",
       "question": "How do geographical and historical comparisons work?",
       "kind": "narrative",
-      "editorialStatus": "written_owner_review_pending",
+      "editorialStatus": "owner_advanced_to_next_pass",
       "readabilityTarget": "Grades 11–12 editorial target"
     },
     {
@@ -357,7 +357,7 @@
       "title": "County agricultural data",
       "question": "How should local inventories and withheld data be interpreted?",
       "kind": "narrative",
-      "editorialStatus": "written_owner_review_pending",
+      "editorialStatus": "owner_advanced_to_next_pass",
       "readabilityTarget": "Grades 11–12 editorial target"
     },
     {
@@ -387,7 +387,8 @@
       "title": "Research papers",
       "question": "What does the full research in each discipline establish?",
       "kind": "narrative",
-      "editorialStatus": "review_required"
+      "editorialStatus": "written_owner_review_pending",
+      "readabilityTarget": "Grades 11–12 editorial target"
     },
     {
       "id": "packet",
@@ -396,7 +397,8 @@
       "title": "Research collection",
       "question": "How do the five working papers fit together?",
       "kind": "narrative",
-      "editorialStatus": "review_required"
+      "editorialStatus": "written_owner_review_pending",
+      "readabilityTarget": "Grades 11–12 editorial target"
     },
     {
       "id": "review",
@@ -415,7 +417,8 @@
       "title": "Public learning",
       "question": "What facts and distinctions should a citizen understand?",
       "kind": "narrative",
-      "editorialStatus": "review_required"
+      "editorialStatus": "written_owner_review_pending",
+      "readabilityTarget": "Grades 11–12 editorial target"
     },
     {
       "id": "facts",
@@ -424,7 +427,8 @@
       "title": "Qualified facts",
       "question": "Which statements can be accurately explained?",
       "kind": "narrative",
-      "editorialStatus": "review_required"
+      "editorialStatus": "written_owner_review_pending",
+      "readabilityTarget": "Grades 11–12 editorial target"
     },
     {
       "id": "participation",
@@ -433,7 +437,8 @@
       "title": "Civic information",
       "question": "Where can readers examine official records?",
       "kind": "narrative",
-      "editorialStatus": "review_required"
+      "editorialStatus": "written_owner_review_pending",
+      "readabilityTarget": "Grades 11–12 editorial target"
     },
     {
       "id": "media",
@@ -442,7 +447,8 @@
       "title": "Media evidence",
       "question": "How can graphics and reporting be understood with their sources?",
       "kind": "narrative",
-      "editorialStatus": "review_required"
+      "editorialStatus": "written_owner_review_pending",
+      "readabilityTarget": "Grades 11–12 editorial target"
     },
     {
       "id": "p_eligibility",
@@ -4340,6 +4346,222 @@
       "question": "How can readers compare two counties?",
       "kind": "utility",
       "editorialStatus": "review_required"
+    },
+    {
+      "id": "citizen_contact",
+      "level": null,
+      "route": "/citizens/contact/",
+      "title": "Official legislative information",
+      "question": "Where can readers locate public legislative records?",
+      "kind": "utility",
+      "editorialStatus": "review_required"
+    },
+    {
+      "id": "media_fact_sheet",
+      "level": 5,
+      "route": "/citizens/media/fact-sheet/",
+      "title": "Printable factual reference",
+      "question": "What are the original summaries and source records?",
+      "kind": "source_record",
+      "editorialStatus": "review_required"
+    },
+    {
+      "id": "media_editorial",
+      "level": 500,
+      "route": "/citizens/media/editorial/",
+      "title": "Editorial source desk",
+      "question": "Which evidence and limits apply to public reporting?",
+      "kind": "narrative",
+      "editorialStatus": "review_required"
+    },
+    {
+      "id": "citizen_writing",
+      "level": 500,
+      "route": "/citizens/writing/",
+      "title": "Writing source pack",
+      "question": "How are research and independent interpretation distinguished?",
+      "kind": "narrative",
+      "editorialStatus": "review_required"
+    },
+    {
+      "id": "media_law",
+      "level": 500,
+      "route": "/citizens/media/law/",
+      "title": "law factual graphic",
+      "question": "What does this graphic establish and not establish?",
+      "kind": "narrative",
+      "editorialStatus": "review_required"
+    },
+    {
+      "id": "media_law_sources",
+      "level": 5,
+      "route": "/citizens/media/law/sources/",
+      "title": "law graphic source record",
+      "question": "What original evidence supports the graphic?",
+      "kind": "source_record",
+      "editorialStatus": "review_required"
+    },
+    {
+      "id": "media_farms",
+      "level": 500,
+      "route": "/citizens/media/farms/",
+      "title": "farms factual graphic",
+      "question": "What does this graphic establish and not establish?",
+      "kind": "narrative",
+      "editorialStatus": "review_required"
+    },
+    {
+      "id": "media_farms_sources",
+      "level": 5,
+      "route": "/citizens/media/farms/sources/",
+      "title": "farms graphic source record",
+      "question": "What original evidence supports the graphic?",
+      "kind": "source_record",
+      "editorialStatus": "review_required"
+    },
+    {
+      "id": "media_safety",
+      "level": 500,
+      "route": "/citizens/media/safety/",
+      "title": "safety factual graphic",
+      "question": "What does this graphic establish and not establish?",
+      "kind": "narrative",
+      "editorialStatus": "review_required"
+    },
+    {
+      "id": "media_safety_sources",
+      "level": 5,
+      "route": "/citizens/media/safety/sources/",
+      "title": "safety graphic source record",
+      "question": "What original evidence supports the graphic?",
+      "kind": "source_record",
+      "editorialStatus": "review_required"
+    },
+    {
+      "id": "media_states",
+      "level": 500,
+      "route": "/citizens/media/states/",
+      "title": "states factual graphic",
+      "question": "What does this graphic establish and not establish?",
+      "kind": "narrative",
+      "editorialStatus": "review_required"
+    },
+    {
+      "id": "media_states_sources",
+      "level": 5,
+      "route": "/citizens/media/states/sources/",
+      "title": "states graphic source record",
+      "question": "What original evidence supports the graphic?",
+      "kind": "source_record",
+      "editorialStatus": "review_required"
+    },
+    {
+      "id": "social_post_1",
+      "level": null,
+      "route": "/citizens/share/post-1/",
+      "title": "Bill overview",
+      "question": "What dated source and caption accompany this resource?",
+      "kind": "utility",
+      "editorialStatus": "review_required"
+    },
+    {
+      "id": "social_post_2",
+      "level": null,
+      "route": "/citizens/share/post-2/",
+      "title": "Science and food safety",
+      "question": "What dated source and caption accompany this resource?",
+      "kind": "utility",
+      "editorialStatus": "review_required"
+    },
+    {
+      "id": "social_post_3",
+      "level": null,
+      "route": "/citizens/share/post-3/",
+      "title": "Small-farm data",
+      "question": "What dated source and caption accompany this resource?",
+      "kind": "utility",
+      "editorialStatus": "review_required"
+    },
+    {
+      "id": "social_post_4",
+      "level": null,
+      "route": "/citizens/share/post-4/",
+      "title": "National research coverage",
+      "question": "What dated source and caption accompany this resource?",
+      "kind": "utility",
+      "editorialStatus": "review_required"
+    },
+    {
+      "id": "social_post_5",
+      "level": null,
+      "route": "/citizens/share/post-5/",
+      "title": "Home refrigeration",
+      "question": "What dated source and caption accompany this resource?",
+      "kind": "utility",
+      "editorialStatus": "review_required"
+    },
+    {
+      "id": "social_post_6",
+      "level": null,
+      "route": "/citizens/share/post-6/",
+      "title": "Economic research limits",
+      "question": "What dated source and caption accompany this resource?",
+      "kind": "utility",
+      "editorialStatus": "review_required"
+    },
+    {
+      "id": "social_post_7",
+      "level": null,
+      "route": "/citizens/share/post-7/",
+      "title": "The hidden labor of hand-washing",
+      "question": "What dated source and caption accompany this resource?",
+      "kind": "utility",
+      "editorialStatus": "review_required"
+    },
+    {
+      "id": "social_post_8",
+      "level": null,
+      "route": "/citizens/share/post-8/",
+      "title": "Production manager",
+      "question": "What dated source and caption accompany this resource?",
+      "kind": "utility",
+      "editorialStatus": "review_required"
+    },
+    {
+      "id": "social_post_9",
+      "level": null,
+      "route": "/citizens/share/post-9/",
+      "title": "Chief operating rooster",
+      "question": "What dated source and caption accompany this resource?",
+      "kind": "utility",
+      "editorialStatus": "review_required"
+    },
+    {
+      "id": "social_post_10",
+      "level": null,
+      "route": "/citizens/share/post-10/",
+      "title": "The breakfast department",
+      "question": "What dated source and caption accompany this resource?",
+      "kind": "utility",
+      "editorialStatus": "review_required"
+    },
+    {
+      "id": "social_post_11",
+      "level": null,
+      "route": "/citizens/share/post-11/",
+      "title": "Bad feather day",
+      "question": "What dated source and caption accompany this resource?",
+      "kind": "utility",
+      "editorialStatus": "review_required"
+    },
+    {
+      "id": "social_post_12",
+      "level": null,
+      "route": "/citizens/share/post-12/",
+      "title": "The original variety pack",
+      "question": "What dated source and caption accompany this resource?",
+      "kind": "utility",
+      "editorialStatus": "review_required"
     }
   ],
   "edges": [
@@ -5514,12 +5736,6 @@
       "kind": "optional_contextual_link"
     },
     {
-      "from": "papers",
-      "to": "paper_legal",
-      "phrase": "Statutory design and regulatory compatibility",
-      "kind": "optional_contextual_link"
-    },
-    {
       "from": "paper_legal",
       "to": "paper_legal_full",
       "phrase": "complete paper and references",
@@ -5583,12 +5799,6 @@
       "from": "paper_legal_full",
       "to": "paper_legal_s9",
       "phrase": "Rulemaking, federal overlay and unresolved legal dependencies",
-      "kind": "optional_contextual_link"
-    },
-    {
-      "from": "papers",
-      "to": "paper_science",
-      "phrase": "Cuticle integrity, shelf life and microbiological risk",
       "kind": "optional_contextual_link"
     },
     {
@@ -5658,12 +5868,6 @@
       "kind": "optional_contextual_link"
     },
     {
-      "from": "papers",
-      "to": "paper_economics",
-      "phrase": "Small-farm economics and measurement framework",
-      "kind": "optional_contextual_link"
-    },
-    {
       "from": "paper_economics",
       "to": "paper_economics_full",
       "phrase": "complete paper and references",
@@ -5730,12 +5934,6 @@
       "kind": "optional_contextual_link"
     },
     {
-      "from": "papers",
-      "to": "paper_precedents",
-      "phrase": "Comparative state regulatory models",
-      "kind": "optional_contextual_link"
-    },
-    {
       "from": "paper_precedents",
       "to": "paper_precedents_full",
       "phrase": "complete paper and references",
@@ -5799,12 +5997,6 @@
       "from": "paper_precedents_full",
       "to": "paper_precedents_s9",
       "phrase": "Regulatory design questions rather than safety equivalence",
-      "kind": "optional_contextual_link"
-    },
-    {
-      "from": "papers",
-      "to": "paper_implementation",
-      "phrase": "Implementation, oversight and outstanding decisions",
       "kind": "optional_contextual_link"
     },
     {
@@ -6321,42 +6513,6 @@
       "from": "county_yell",
       "to": "county_yell_bands",
       "phrase": "underlying flock-size bands",
-      "kind": "optional_contextual_link"
-    },
-    {
-      "from": "learn",
-      "to": "learn_law",
-      "phrase": "law",
-      "kind": "optional_contextual_link"
-    },
-    {
-      "from": "learn",
-      "to": "learn_science",
-      "phrase": "science",
-      "kind": "optional_contextual_link"
-    },
-    {
-      "from": "learn",
-      "to": "learn_handling",
-      "phrase": "handling",
-      "kind": "optional_contextual_link"
-    },
-    {
-      "from": "learn",
-      "to": "learn_farms",
-      "phrase": "farms",
-      "kind": "optional_contextual_link"
-    },
-    {
-      "from": "learn",
-      "to": "learn_economics",
-      "phrase": "economics",
-      "kind": "optional_contextual_link"
-    },
-    {
-      "from": "learn",
-      "to": "learn_evidence",
-      "phrase": "evidence",
       "kind": "optional_contextual_link"
     },
     {
@@ -9175,6 +9331,482 @@
       "from": "counties",
       "to": "county_yell",
       "phrase": "Yell County",
+      "kind": "optional_directory_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "papers",
+      "to": "paper_legal_full",
+      "phrase": "statutory design paper",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "papers",
+      "to": "draft",
+      "phrase": "exact working draft",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "papers",
+      "to": "paper_science_full",
+      "phrase": "scientific working paper",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "papers",
+      "to": "paper_economics_full",
+      "phrase": "economics paper",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "papers",
+      "to": "paper_precedents_full",
+      "phrase": "comparative regulatory paper",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "papers",
+      "to": "paper_implementation_full",
+      "phrase": "implementation paper",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "papers",
+      "to": "review",
+      "phrase": "independent review center",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "papers",
+      "to": "packet",
+      "phrase": "complete research collection",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "packet",
+      "to": "papers",
+      "phrase": "working-paper library",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "packet",
+      "to": "paper_legal_full",
+      "phrase": "legal paper",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "packet",
+      "to": "paper_science_full",
+      "phrase": "science paper",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "packet",
+      "to": "paper_economics_full",
+      "phrase": "economics paper",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "packet",
+      "to": "paper_precedents_full",
+      "phrase": "state comparison paper",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "packet",
+      "to": "paper_implementation_full",
+      "phrase": "implementation paper",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "packet",
+      "to": "draft",
+      "phrase": "complete working draft",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "packet",
+      "to": "legal",
+      "phrase": "legal crosswalk",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "packet",
+      "to": "source_review",
+      "phrase": "source review register",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "packet",
+      "to": "review_method",
+      "phrase": "independent review protocol",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "learn",
+      "to": "draft",
+      "phrase": "complete draft",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "learn",
+      "to": "research",
+      "phrase": "research library",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "learn",
+      "to": "learn_law",
+      "phrase": "law lesson",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "learn",
+      "to": "learn_science",
+      "phrase": "science lesson",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "learn",
+      "to": "learn_handling",
+      "phrase": "handling lesson",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "learn",
+      "to": "learn_farms",
+      "phrase": "farm data lesson",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "learn",
+      "to": "learn_economics",
+      "phrase": "economics lesson",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "learn",
+      "to": "learn_evidence",
+      "phrase": "evidence lesson",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "learn",
+      "to": "claims",
+      "phrase": "claim register",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "learn",
+      "to": "facts",
+      "phrase": "qualified fact sheet",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "facts",
+      "to": "claims",
+      "phrase": "claim verification register",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "facts",
+      "to": "access",
+      "phrase": "direct-household route",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "facts",
+      "to": "draft",
+      "phrase": "exact working language",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "facts",
+      "to": "standards",
+      "phrase": "safeguards explanation",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "facts",
+      "to": "science",
+      "phrase": "scientific evidence",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "facts",
+      "to": "study_sci-012",
+      "phrase": "FDA guidance record",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "facts",
+      "to": "flocks",
+      "phrase": "small-flock inventory",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "facts",
+      "to": "econ_intel",
+      "phrase": "economic research",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "facts",
+      "to": "review",
+      "phrase": "independent review center",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "participation",
+      "to": "status",
+      "phrase": "legislative status page",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "participation",
+      "to": "draft",
+      "phrase": "complete working draft",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "participation",
+      "to": "citizen_contact",
+      "phrase": "official legislative information resource",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "participation",
+      "to": "history",
+      "phrase": "legislative history",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "participation",
+      "to": "implementation",
+      "phrase": "implementation explanation",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "participation",
+      "to": "learn",
+      "phrase": "public learning center",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "participation",
+      "to": "facts",
+      "phrase": "fact sheet",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "participation",
+      "to": "papers",
+      "phrase": "working papers",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "participation",
+      "to": "media",
+      "phrase": "media research library",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "media",
+      "to": "media_law",
+      "phrase": "current law graphic",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "media",
+      "to": "media_farms",
+      "phrase": "agricultural inventory graphic",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "media",
+      "to": "media_safety",
+      "phrase": "food-safety graphic",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "media",
+      "to": "media_states",
+      "phrase": "national research graphic",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "media",
+      "to": "media_fact_sheet",
+      "phrase": "printable fact sheet",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "media",
+      "to": "media_editorial",
+      "phrase": "editorial source desk",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "media",
+      "to": "citizen_writing",
+      "phrase": "writing resource",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "media",
+      "to": "claims",
+      "phrase": "claim register",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "media",
+      "to": "share",
+      "phrase": "social resource library",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "media",
+      "to": "packet",
+      "phrase": "complete research collection",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "media",
+      "to": "social_post_1",
+      "phrase": "Bill overview",
+      "kind": "optional_directory_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "media",
+      "to": "social_post_2",
+      "phrase": "Science and food safety",
+      "kind": "optional_directory_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "media",
+      "to": "social_post_3",
+      "phrase": "Small-farm data",
+      "kind": "optional_directory_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "media",
+      "to": "social_post_4",
+      "phrase": "National research coverage",
+      "kind": "optional_directory_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "media",
+      "to": "social_post_5",
+      "phrase": "Home refrigeration",
+      "kind": "optional_directory_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "media",
+      "to": "social_post_6",
+      "phrase": "Economic research limits",
+      "kind": "optional_directory_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "media",
+      "to": "social_post_7",
+      "phrase": "The hidden labor of hand-washing",
+      "kind": "optional_directory_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "media",
+      "to": "social_post_8",
+      "phrase": "Production manager",
+      "kind": "optional_directory_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "media",
+      "to": "social_post_9",
+      "phrase": "Chief operating rooster",
+      "kind": "optional_directory_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "media",
+      "to": "social_post_10",
+      "phrase": "The breakfast department",
+      "kind": "optional_directory_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "media",
+      "to": "social_post_11",
+      "phrase": "Bad feather day",
+      "kind": "optional_directory_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "media",
+      "to": "social_post_12",
+      "phrase": "The original variety pack",
       "kind": "optional_directory_link",
       "implementation": "authored_pending_browser_acceptance"
     }
