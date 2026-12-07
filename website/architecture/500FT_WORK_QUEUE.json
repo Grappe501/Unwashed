@@ -1075,57 +1075,70 @@
           "id": "pathways",
           "route": "/research/states/pathways/",
           "title": "Comparable regulatory pathways",
-          "question": "How can equivalent sales channels be compared?"
+          "question": "How can equivalent sales channels be compared?",
+          "status": "prepared_pending_acceptance"
         },
         {
           "id": "discovery_gaps",
           "route": "/research/discovery/gaps/",
           "title": "Research gaps",
-          "question": "Which grouped questions remain unresolved?"
+          "question": "Which grouped questions remain unresolved?",
+          "status": "prepared_pending_acceptance"
         },
         {
           "id": "source_review",
           "route": "/research/discovery/sources/",
           "title": "Source review register",
-          "question": "What does the historical source exception queue establish?"
+          "question": "What does the historical source exception queue establish?",
+          "status": "prepared_pending_acceptance"
         },
         {
           "id": "discovery_topic_law",
           "route": "/research/discovery/topics/law/",
           "title": "Eligibility and legal scope",
-          "question": "What records address this research question?"
+          "question": "What records address this research question?",
+          "status": "prepared_pending_acceptance"
         },
         {
           "id": "discovery_topic_science",
           "route": "/research/discovery/topics/science/",
           "title": "Washing and microbial risk",
-          "question": "What records address this research question?"
+          "question": "What records address this research question?",
+          "status": "prepared_pending_acceptance"
         },
         {
           "id": "discovery_topic_storage",
           "route": "/research/discovery/topics/storage/",
           "title": "Refrigeration and shelf life",
-          "question": "What records address this research question?"
+          "question": "What records address this research question?",
+          "status": "prepared_pending_acceptance"
         },
         {
           "id": "discovery_topic_farms",
           "route": "/research/discovery/topics/farms/",
           "title": "Arkansas farms and economics",
-          "question": "What records address this research question?"
+          "question": "What records address this research question?",
+          "status": "prepared_pending_acceptance"
         },
         {
           "id": "discovery_topic_precedents",
           "route": "/research/discovery/topics/precedents/",
           "title": "Regulatory pathways",
-          "question": "What records address this research question?"
+          "question": "What records address this research question?",
+          "status": "prepared_pending_acceptance"
         },
         {
           "id": "discovery_topic_oversight",
           "route": "/research/discovery/topics/oversight/",
           "title": "Implementation and safeguards",
-          "question": "What records address this research question?"
+          "question": "What records address this research question?",
+          "status": "prepared_pending_acceptance"
         }
-      ]
+      ],
+      "status": "prepared_pending_critical_browser_acceptance",
+      "preparedArticles": 9,
+      "sourceModule": "website/discovery-analyses.mjs",
+      "sourceVerification": "2026-12-07 WA WAC 16-104-350, WI DATCP, IL Egg Law agency reproduction, OR official rule division reopened. Archived MI/PA/UT/AK, scientific/economic and exception records retained at existing appraisal levels. No national reclassification or independent closure."
     },
     {
       "id": "UE-078.14",

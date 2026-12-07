@@ -1193,7 +1193,7 @@
       "title": "Comparable regulatory pathways",
       "question": "How can equivalent sales channels be compared?",
       "kind": "narrative",
-      "editorialStatus": "review_required"
+      "editorialStatus": "prepared_pending_acceptance"
     },
     {
       "id": "state_al",
@@ -4154,7 +4154,7 @@
       "title": "Research gaps",
       "question": "Which grouped questions remain unresolved?",
       "kind": "narrative",
-      "editorialStatus": "review_required"
+      "editorialStatus": "prepared_pending_acceptance"
     },
     {
       "id": "source_review",
@@ -4163,7 +4163,7 @@
       "title": "Source review register",
       "question": "What does the historical source exception queue establish?",
       "kind": "narrative",
-      "editorialStatus": "review_required"
+      "editorialStatus": "prepared_pending_acceptance"
     },
     {
       "id": "review_method",
@@ -4190,7 +4190,7 @@
       "title": "Eligibility and legal scope",
       "question": "What records address this research question?",
       "kind": "narrative",
-      "editorialStatus": "review_required"
+      "editorialStatus": "prepared_pending_acceptance"
     },
     {
       "id": "discovery_topic_science",
@@ -4199,7 +4199,7 @@
       "title": "Washing and microbial risk",
       "question": "What records address this research question?",
       "kind": "narrative",
-      "editorialStatus": "review_required"
+      "editorialStatus": "prepared_pending_acceptance"
     },
     {
       "id": "discovery_topic_storage",
@@ -4208,7 +4208,7 @@
       "title": "Refrigeration and shelf life",
       "question": "What records address this research question?",
       "kind": "narrative",
-      "editorialStatus": "review_required"
+      "editorialStatus": "prepared_pending_acceptance"
     },
     {
       "id": "discovery_topic_farms",
@@ -4217,7 +4217,7 @@
       "title": "Arkansas farms and economics",
       "question": "What records address this research question?",
       "kind": "narrative",
-      "editorialStatus": "review_required"
+      "editorialStatus": "prepared_pending_acceptance"
     },
     {
       "id": "discovery_topic_precedents",
@@ -4226,7 +4226,7 @@
       "title": "Regulatory pathways",
       "question": "What records address this research question?",
       "kind": "narrative",
-      "editorialStatus": "review_required"
+      "editorialStatus": "prepared_pending_acceptance"
     },
     {
       "id": "discovery_topic_oversight",
@@ -4235,7 +4235,7 @@
       "title": "Implementation and safeguards",
       "question": "What records address this research question?",
       "kind": "narrative",
-      "editorialStatus": "review_required"
+      "editorialStatus": "prepared_pending_acceptance"
     },
     {
       "id": "review_group_legal",
@@ -14796,6 +14796,462 @@
       "from": "county_yell",
       "to": "county_method",
       "phrase": "county methodology",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "pathways",
+      "to": "ar_203",
+      "phrase": "Arkansas applicability record",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "pathways",
+      "to": "state_wi",
+      "phrase": "Wisconsin state record",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "pathways",
+      "to": "state_wa",
+      "phrase": "Washington record",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "pathways",
+      "to": "state_or",
+      "phrase": "Oregon record",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "pathways",
+      "to": "state_il",
+      "phrase": "Illinois record",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "pathways",
+      "to": "state_mi",
+      "phrase": "Michigan record",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "pathways",
+      "to": "claim_cl-06",
+      "phrase": "comparative illness-risk record",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "discovery_gaps",
+      "to": "discovery_method",
+      "phrase": "relationship methodology",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "discovery_gaps",
+      "to": "ar_203",
+      "phrase": "section 203 record",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "discovery_gaps",
+      "to": "ar_209",
+      "phrase": "permit record",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "discovery_gaps",
+      "to": "claim_cl-06",
+      "phrase": "comparative illness-risk claim",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "discovery_gaps",
+      "to": "study_sci-008",
+      "phrase": "experimental penetration study",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "discovery_gaps",
+      "to": "county_method",
+      "phrase": "county methodology",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "discovery_gaps",
+      "to": "econ_measure_producer",
+      "phrase": "producer measurement worksheet",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "discovery_gaps",
+      "to": "review_method",
+      "phrase": "independent review methodology",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "source_review",
+      "to": "discovery_method",
+      "phrase": "relationship methodology",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "source_review",
+      "to": "ar_202",
+      "phrase": "Arkansas definitions record",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "source_review",
+      "to": "fed_115-50",
+      "phrase": "federal refrigeration record",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "source_review",
+      "to": "study_sci-003",
+      "phrase": "extended-storage study record",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "source_review",
+      "to": "study_sci-005",
+      "phrase": "spoilage study record",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "source_review",
+      "to": "state_ny",
+      "phrase": "New York state record",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "source_review",
+      "to": "county_method",
+      "phrase": "county methodology",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "discovery_topic_law",
+      "to": "ar_202",
+      "phrase": "Arkansas definitions record",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "discovery_topic_law",
+      "to": "ar_203",
+      "phrase": "applicability provision",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "discovery_topic_law",
+      "to": "ar_206",
+      "phrase": "quality standards record",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "discovery_topic_law",
+      "to": "ar_212",
+      "phrase": "retail packaging record",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "discovery_topic_law",
+      "to": "p_definitions_text",
+      "phrase": "exact definitions language",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "discovery_topic_law",
+      "to": "fed_118-1",
+      "phrase": "production rule scope",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "discovery_topic_law",
+      "to": "fed_101-17",
+      "phrase": "safe-handling labeling record",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "discovery_topic_law",
+      "to": "discovery_method",
+      "phrase": "relationship methodology",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "discovery_topic_law",
+      "to": "rule",
+      "phrase": "Arkansas egg marketing rule",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "discovery_topic_science",
+      "to": "claim_cl-01",
+      "phrase": "cuticle barrier claim",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "discovery_topic_science",
+      "to": "claim_cl-05",
+      "phrase": "commercial contamination-reduction claim",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "discovery_topic_science",
+      "to": "study_sci-015",
+      "phrase": "cuticle variation study",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "discovery_topic_science",
+      "to": "study_sci-007",
+      "phrase": "adherence study",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "discovery_topic_science",
+      "to": "study_sci-008",
+      "phrase": "penetration experiment",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "discovery_topic_science",
+      "to": "study_sci-016",
+      "phrase": "controlled treatment experiment",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "discovery_topic_science",
+      "to": "discovery_method",
+      "phrase": "relationship methodology",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "discovery_topic_science",
+      "to": "study_sci-012",
+      "phrase": "FDA consumer safety record",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "discovery_topic_science",
+      "to": "claim_cl-06",
+      "phrase": "comparative illness-risk claim",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "discovery_topic_storage",
+      "to": "claim_cl-03",
+      "phrase": "longevity claim assessment",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "discovery_topic_storage",
+      "to": "study_sci-003",
+      "phrase": "2018 extended-storage record",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "discovery_topic_storage",
+      "to": "study_sci-004",
+      "phrase": "longer quality experiment",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "discovery_topic_storage",
+      "to": "study_sci-005",
+      "phrase": "spoilage record",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "discovery_topic_storage",
+      "to": "study_sci-011",
+      "phrase": "EFSA storage risk assessment",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "discovery_topic_storage",
+      "to": "claim_cl-07",
+      "phrase": "ambient-storage claim record",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "discovery_topic_storage",
+      "to": "fed_115-50",
+      "phrase": "federal retail refrigeration record",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "discovery_topic_storage",
+      "to": "study_sci-012",
+      "phrase": "FDA consumer guidance",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "discovery_topic_storage",
+      "to": "ar_210",
+      "phrase": "Arkansas refrigeration record",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "discovery_topic_storage",
+      "to": "fed_590-50",
+      "phrase": "USDA temperature and label record",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "discovery_topic_farms",
+      "to": "county_method",
+      "phrase": "county methodology",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "discovery_topic_farms",
+      "to": "county_benton_bands",
+      "phrase": "Benton band record",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "discovery_topic_farms",
+      "to": "county_carroll_bands",
+      "phrase": "Carroll band record",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "discovery_topic_farms",
+      "to": "p_eligibility_text",
+      "phrase": "exact eligibility text",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "discovery_topic_farms",
+      "to": "paper_economics_sources",
+      "phrase": "economic paper source register",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "discovery_topic_farms",
+      "to": "econ_measure_producer",
+      "phrase": "producer observation worksheet",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "discovery_topic_farms",
+      "to": "claim_cl-10",
+      "phrase": "economic evidence claim",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "discovery_topic_precedents",
+      "to": "rule",
+      "phrase": "Arkansas egg marketing rule",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "discovery_topic_precedents",
+      "to": "state_wi",
+      "phrase": "Wisconsin record",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "discovery_topic_precedents",
+      "to": "state_or",
+      "phrase": "Oregon record",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "discovery_topic_precedents",
+      "to": "state_wa",
+      "phrase": "Washington record",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "discovery_topic_precedents",
+      "to": "state_mi",
+      "phrase": "Michigan record",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "discovery_topic_precedents",
+      "to": "state_ut",
+      "phrase": "Utah record",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "discovery_topic_precedents",
+      "to": "state_ak",
+      "phrase": "Alaska record",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "discovery_topic_precedents",
+      "to": "fed_101-17",
+      "phrase": "federal labeling record",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "discovery_topic_precedents",
+      "to": "claim_cl-08",
+      "phrase": "international regulatory claim",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "discovery_topic_precedents",
+      "to": "paper_precedents_sources",
+      "phrase": "precedents paper source register",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "discovery_topic_oversight",
+      "to": "p_safety_text",
+      "phrase": "exact safety text",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "discovery_topic_oversight",
+      "to": "p_records_text",
+      "phrase": "exact records text",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "discovery_topic_oversight",
+      "to": "ar_209",
+      "phrase": "handler permit record",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "discovery_topic_oversight",
+      "to": "ar_214",
+      "phrase": "enforcement authority record",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "discovery_topic_oversight",
+      "to": "study_sci-012",
+      "phrase": "FDA consumer safety record",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "discovery_topic_oversight",
+      "to": "study_sci-018",
+      "phrase": "outbreak investigation record",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "discovery_topic_oversight",
+      "to": "claim_cl-06",
+      "phrase": "comparative illness-risk claim",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "discovery_topic_oversight",
+      "to": "p_rules_text",
+      "phrase": "exact rulemaking text",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "discovery_topic_oversight",
+      "to": "review_method",
+      "phrase": "independent review methodology",
       "kind": "optional_contextual_link"
     }
   ],

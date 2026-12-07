@@ -18,6 +18,7 @@ import {createBillVisuals} from './bill-visuals.mjs';
 import {createReading,homeStory,overviewStory,billStory,topicStories,sectionContext,hubStories} from './reading-narratives.mjs';
 import {reviewCenter} from './review-center.mjs';
 import {discovery} from './discovery.mjs';
+import {discoveryAnalyses} from './discovery-analyses.mjs';
 import {publicResources} from './public-resources.mjs';
 import {legalIntelligence} from './legal-intelligence.mjs';
 import {scienceCenter} from './science-center.mjs';
@@ -367,10 +368,10 @@ publicResources({page,h,link,cards,esc,out});
 execFileSync('python3',['website/share-graphics.py',out],{stdio:'inherit'});
 legalIntelligence({page,h,link,cards,esc,out,billVisuals,reading,implementationAnalyses,legalAnalyses});
 scienceCenter({page,h,link,cards,esc,sci,out,reading,scientificAnalyses,safetyAppraisalAnalyses});
-geography({page,h,link,cards,esc,states,out,reading,economicMethodAnalyses,countyAnalyses01:{...countyAnalyses01,...countyAnalyses02,...countyAnalyses03,...countyAnalyses04,...countyAnalyses05}});
+geography({page,h,link,cards,esc,states,out,reading,economicMethodAnalyses,discoveryAnalyses,countyAnalyses01:{...countyAnalyses01,...countyAnalyses02,...countyAnalyses03,...countyAnalyses04,...countyAnalyses05}});
 economicsCenter({page,h,link,cards,esc,out,reading,economicMethodAnalyses});
 mediaCenter({page,h,link,cards,esc,out,sci,states});
-discovery({page,h,link,esc,out});
+discovery({page,h,link,esc,out,reading,discoveryAnalyses});
 reviewCenter({page,h,link,cards,esc,out});
 execFileSync('python3',['website/publish-pdfs.py',out],{stdio:'inherit'});
 page('/search/','Search the library','RESEARCH / SEARCH',h('Find the evidence','Search bill text and research.')+'<form id="library-search" role="search" class="library-search"><label>Search terms<input name="q" type="search" placeholder="e.g. refrigeration, Arizona, cuticle"></label><label>Category<select name="category"><option value="all">All public pages</option>'+[['bill','Legislation'],['research','Research'],['safety','Food safety'],['economics','Economics'],['arkansas','Arkansas'],['legislators','Legislative papers'],['citizens','Citizen resources']].map(([v,t])=>'<option value="'+v+'">'+t+'</option>').join('')+'</select></label><button type="submit" class="primary">Search</button></form><p id="search-status" role="status" aria-live="polite">Loading the research index…</p><ol id="search-results" class="search-results"></ol><div class="actions search-pager"><button id="search-prev" class="secondary" type="button" disabled>← Previous</button><button id="search-next" class="secondary" type="button" disabled>Next →</button></div><noscript>JavaScript is required for search. Use the primary navigation to browse the library.</noscript><script type="module" src="/search.mjs"></script>');
@@ -482,9 +483,13 @@ const verifyDeepAnalyses=analyses=>Object.entries(analyses).map(([route,story])=
  assert.ok(start>=0&&end>start);
  const exactPage=routes.get('/bill/'+provision+'/text/');
  assert.ok(exactPage.includes('>'+esc(law.slice(start,end).trim())+'</pre>'),'Exact provision changed '+provision);
- } else { assert.ok(route==='/bill/redline/'||route==='/bill/redline/retail/'||Object.hasOwn(legalAnalyses,route)||Object.hasOwn(scientificAnalyses,route)||Object.hasOwn(safetyAppraisalAnalyses,route)||Object.hasOwn(economicMethodAnalyses,route)||Object.hasOwn(countyAnalyses01,route)||Object.hasOwn(countyAnalyses02,route)||Object.hasOwn(countyAnalyses03,route)||Object.hasOwn(countyAnalyses04,route)||Object.hasOwn(countyAnalyses05,route),'Unclassified analytical route '+route); }
+ } else { assert.ok(route==='/bill/redline/'||route==='/bill/redline/retail/'||Object.hasOwn(legalAnalyses,route)||Object.hasOwn(scientificAnalyses,route)||Object.hasOwn(safetyAppraisalAnalyses,route)||Object.hasOwn(economicMethodAnalyses,route)||Object.hasOwn(countyAnalyses01,route)||Object.hasOwn(countyAnalyses02,route)||Object.hasOwn(countyAnalyses03,route)||Object.hasOwn(countyAnalyses04,route)||Object.hasOwn(countyAnalyses05,route)||Object.hasOwn(discoveryAnalyses,route),'Unclassified analytical route '+route); }
  return {route,sections:story.length,words:prose.replace(/\[([^\]]+)\]\([^)]+\)/g,(_,label)=>label).trim().split(/\s+/).length,links:expected.length};
 });
+const discoveryAudit=verifyDeepAnalyses(discoveryAnalyses);
+assert.deepEqual(discoveryAudit.map(x=>x.route).sort(),plan500.passes[12].nodes.map(n=>n.route).sort());
+assert.ok(discoveryAudit.every(x=>x.words>=500));
+fs.writeFileSync(path.join(out,'downloads','discovery-analysis-inventory.json'),JSON.stringify({scope:'UE-078.13A prepared; independent review and browser acceptance pending.',articles:discoveryAudit},null,2)+'\n');
 const countyAudit05=verifyDeepAnalyses(countyAnalyses05);
 assert.deepEqual(countyAudit05.map(x=>x.route).sort(),plan500.passes[11].nodes.map(n=>n.route).sort());
 assert.ok(countyAudit05.every(x=>x.words>=250&&x.words<=450));
