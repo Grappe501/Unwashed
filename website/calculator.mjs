@@ -11,6 +11,6 @@ function render(){
  output.replaceChildren(...rows.map(([label,value])=>{const div=document.createElement('div');const b=document.createElement('strong');b.textContent=value;const s=document.createElement('span');s.textContent=label;div.append(b,s);return div;}));
  }catch(e){output.textContent='Check the scenario inputs.';}
 }
-form.addEventListener('input',render);form.addEventListener('submit',e=>e.preventDefault());form.addEventListener('reset',()=>queueMicrotask(render));
+form.addEventListener('input',render);form.addEventListener('submit',e=>e.preventDefault());form.addEventListener('reset',e=>{e.preventDefault();for(const input of form.querySelectorAll('input[type=number]'))input.value=input.defaultValue;render();});
 for(const group of form.querySelectorAll('details'))group.addEventListener('toggle',()=>{if(group.open)for(const other of form.querySelectorAll('details[open]'))if(other!==group)other.open=false;});
 render();
