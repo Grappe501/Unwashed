@@ -154,6 +154,16 @@ try{
   });
   report.checks.push({name:'Media graphic text within canvas: '+id,pass:dimensions});
  }
+ await page.goto(origin+'/arkansas/');
+ report.checks.push({name:'Agriculture dashboard shows reconciled counts and three flock bands',pass:(await page.locator('.intel-strip').innerText()).includes('4,092')&&(await page.locator('.intel-strip').innerText()).includes('4,525')&&await page.locator('.intel-bar').count()===3});
+ await page.goto(origin+'/research/');
+ report.checks.push({name:'Research dashboard metrics match current evidence inventory',pass:(await page.locator('.intel-strip').innerText()).includes('18')&&(await page.locator('.intel-strip').innerText()).includes('12')});
+ await page.goto(origin+'/bill/status/method/');
+ report.checks.push({name:'Filing methodology remains accessible',pass:(await page.locator('main').innerText()).includes('Title-level screening')});
+ await page.goto(origin+'/economics/intelligence/scenarios/');
+ await page.waitForFunction(()=>document.querySelectorAll('.scenario-assumptions').length===3);
+ await page.locator('.scenario-assumptions summary').first().click();
+ report.checks.push({name:'Scenario assumptions accessible on demand',pass:await page.locator('.scenario-assumptions[open]').count()===1&&(await page.locator('.scenario-assumptions[open]').innerText()).includes('annual transition')});
  await page.close();
 }catch(e){report.critical.push({reason:'Browser or interaction test: '+e.message});}
 finally{
