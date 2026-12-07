@@ -37,7 +37,8 @@
       "title": "Arkansas eggs: the big picture",
       "question": "What is the proposal, why might it matter, and what remains unchanged?",
       "kind": "narrative",
-      "editorialStatus": "review_required"
+      "editorialStatus": "written_owner_review_pending",
+      "readabilityTarget": "Grade 8; human acceptance pending"
     },
     {
       "id": "overview",
@@ -46,7 +47,8 @@
       "title": "The issue in context",
       "question": "How do local farms, household choices, law and safety connect?",
       "kind": "narrative",
-      "editorialStatus": "review_required"
+      "editorialStatus": "written_owner_review_pending",
+      "readabilityTarget": "Grade 8; human acceptance pending"
     },
     {
       "id": "bill",
@@ -3993,96 +3995,6 @@
   ],
   "edges": [
     {
-      "from": "home",
-      "to": "overview",
-      "phrase": "the issue in context",
-      "kind": "optional_contextual_link"
-    },
-    {
-      "from": "home",
-      "to": "bill",
-      "phrase": "the proposed law",
-      "kind": "optional_contextual_link"
-    },
-    {
-      "from": "overview",
-      "to": "bill",
-      "phrase": "the proposed law",
-      "kind": "optional_contextual_link"
-    },
-    {
-      "from": "home",
-      "to": "research",
-      "phrase": "evidence and research",
-      "kind": "optional_contextual_link"
-    },
-    {
-      "from": "overview",
-      "to": "research",
-      "phrase": "evidence and research",
-      "kind": "optional_contextual_link"
-    },
-    {
-      "from": "home",
-      "to": "safety",
-      "phrase": "food safety",
-      "kind": "optional_contextual_link"
-    },
-    {
-      "from": "overview",
-      "to": "safety",
-      "phrase": "food safety",
-      "kind": "optional_contextual_link"
-    },
-    {
-      "from": "home",
-      "to": "economics",
-      "phrase": "farm economics",
-      "kind": "optional_contextual_link"
-    },
-    {
-      "from": "overview",
-      "to": "economics",
-      "phrase": "farm economics",
-      "kind": "optional_contextual_link"
-    },
-    {
-      "from": "home",
-      "to": "arkansas",
-      "phrase": "arkansas agriculture",
-      "kind": "optional_contextual_link"
-    },
-    {
-      "from": "overview",
-      "to": "arkansas",
-      "phrase": "arkansas agriculture",
-      "kind": "optional_contextual_link"
-    },
-    {
-      "from": "home",
-      "to": "legislators",
-      "phrase": "legislative research",
-      "kind": "optional_contextual_link"
-    },
-    {
-      "from": "overview",
-      "to": "legislators",
-      "phrase": "legislative research",
-      "kind": "optional_contextual_link"
-    },
-    {
-      "from": "home",
-      "to": "citizens",
-      "phrase": "citizen education",
-      "kind": "optional_contextual_link"
-    },
-    {
-      "from": "overview",
-      "to": "citizens",
-      "phrase": "citizen education",
-      "kind": "optional_contextual_link"
-    },
-    {
       "from": "bill",
       "to": "access",
       "phrase": "eligibility and sales channels",
@@ -7360,9 +7272,129 @@
     },
     {
       "from": "home",
+      "to": "bill",
+      "phrase": "proposed change to Arkansas law",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "home",
+      "to": "research",
+      "phrase": "research on the current law",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "home",
+      "to": "safety",
+      "phrase": "science of egg safety",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "home",
+      "to": "economics",
+      "phrase": "the time and cost of raising and selling eggs",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "home",
+      "to": "arkansas",
+      "phrase": "small flocks in Arkansas agriculture",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "home",
       "to": "draft",
-      "phrase": "exact draft text",
-      "kind": "optional_contextual_link"
+      "phrase": "complete draft",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "home",
+      "to": "citizens",
+      "phrase": "guide for citizens",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "home",
+      "to": "legislators",
+      "phrase": "research for lawmakers",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "home",
+      "to": "overview",
+      "phrase": "read more about how the issue fits together",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "overview",
+      "to": "bill",
+      "phrase": "proposed law",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "overview",
+      "to": "options",
+      "phrase": "three ways the law could change",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "overview",
+      "to": "research",
+      "phrase": "research behind them",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "overview",
+      "to": "arkansas",
+      "phrase": "the Arkansas farm numbers",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "overview",
+      "to": "safety",
+      "phrase": "food safety research",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "overview",
+      "to": "economics",
+      "phrase": "farm cost research",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "overview",
+      "to": "legislators",
+      "phrase": "lawmakers' research center",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "overview",
+      "to": "citizens",
+      "phrase": "citizen learning center",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
+    },
+    {
+      "from": "overview",
+      "to": "draft",
+      "phrase": "actual draft language",
+      "kind": "optional_contextual_link",
+      "implementation": "authored_pending_browser_acceptance"
     }
   ],
   "coveragePolicy": "All remaining generated routes must be classified by the build inventory before narrative conversion; utilities and record-pagination may remain non-narrative.",
