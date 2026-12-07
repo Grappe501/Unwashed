@@ -515,7 +515,8 @@
       "title": "Cleanliness and inspection",
       "question": "Why is § 20-58-203(b)(3)(A–B) included and how could it affect people?",
       "kind": "narrative",
-      "editorialStatus": "review_required"
+      "editorialStatus": "prepared_pending_engineering_and_specialist_review",
+      "readabilityTarget": "Undergraduate and graduate analytical depth"
     },
     {
       "id": "p_safety_compare",
@@ -524,7 +525,8 @@
       "title": "Cleanliness and inspection — current law and proposal",
       "question": "What precisely changes and what still requires review?",
       "kind": "narrative",
-      "editorialStatus": "review_required"
+      "editorialStatus": "prepared_pending_engineering_and_specialist_review",
+      "readabilityTarget": "Undergraduate and graduate analytical depth"
     },
     {
       "id": "p_safety_text",
@@ -542,7 +544,8 @@
       "title": "Packaging and disclosure",
       "question": "Why is § 20-58-203(b)(3)(C–E) included and how could it affect people?",
       "kind": "narrative",
-      "editorialStatus": "review_required"
+      "editorialStatus": "prepared_pending_engineering_and_specialist_review",
+      "readabilityTarget": "Undergraduate and graduate analytical depth"
     },
     {
       "id": "p_packaging_compare",
@@ -551,7 +554,8 @@
       "title": "Packaging and disclosure — current law and proposal",
       "question": "What precisely changes and what still requires review?",
       "kind": "narrative",
-      "editorialStatus": "review_required"
+      "editorialStatus": "prepared_pending_engineering_and_specialist_review",
+      "readabilityTarget": "Undergraduate and graduate analytical depth"
     },
     {
       "id": "p_packaging_text",
@@ -569,7 +573,8 @@
       "title": "Refrigeration",
       "question": "Why is § 20-58-203(b)(3)(F) included and how could it affect people?",
       "kind": "narrative",
-      "editorialStatus": "review_required"
+      "editorialStatus": "prepared_pending_engineering_and_specialist_review",
+      "readabilityTarget": "Undergraduate and graduate analytical depth"
     },
     {
       "id": "p_refrigeration_compare",
@@ -578,7 +583,8 @@
       "title": "Refrigeration — current law and proposal",
       "question": "What precisely changes and what still requires review?",
       "kind": "narrative",
-      "editorialStatus": "review_required"
+      "editorialStatus": "prepared_pending_engineering_and_specialist_review",
+      "readabilityTarget": "Undergraduate and graduate analytical depth"
     },
     {
       "id": "p_refrigeration_text",
@@ -596,7 +602,8 @@
       "title": "Traceability",
       "question": "Why is § 20-58-203(b)(4) included and how could it affect people?",
       "kind": "narrative",
-      "editorialStatus": "review_required"
+      "editorialStatus": "prepared_pending_engineering_and_specialist_review",
+      "readabilityTarget": "Undergraduate and graduate analytical depth"
     },
     {
       "id": "p_records_compare",
@@ -605,7 +612,8 @@
       "title": "Traceability — current law and proposal",
       "question": "What precisely changes and what still requires review?",
       "kind": "narrative",
-      "editorialStatus": "review_required"
+      "editorialStatus": "prepared_pending_engineering_and_specialist_review",
+      "readabilityTarget": "Undergraduate and graduate analytical depth"
     },
     {
       "id": "p_records_text",
@@ -623,7 +631,8 @@
       "title": "Grading and truthful labels",
       "question": "Why is § 20-58-203(b)(5) included and how could it affect people?",
       "kind": "narrative",
-      "editorialStatus": "review_required"
+      "editorialStatus": "prepared_pending_engineering_and_specialist_review",
+      "readabilityTarget": "Undergraduate and graduate analytical depth"
     },
     {
       "id": "p_grading_compare",
@@ -632,7 +641,8 @@
       "title": "Grading and truthful labels — current law and proposal",
       "question": "What precisely changes and what still requires review?",
       "kind": "narrative",
-      "editorialStatus": "review_required"
+      "editorialStatus": "prepared_pending_engineering_and_specialist_review",
+      "readabilityTarget": "Undergraduate and graduate analytical depth"
     },
     {
       "id": "p_grading_text",
@@ -4572,96 +4582,6 @@
   ],
   "edges": [
     {
-      "from": "p_safety",
-      "to": "p_safety_compare",
-      "phrase": "compare existing law and proposed text",
-      "kind": "optional_contextual_link"
-    },
-    {
-      "from": "p_safety",
-      "to": "p_safety_text",
-      "phrase": "read the exact proposed wording",
-      "kind": "optional_contextual_link"
-    },
-    {
-      "from": "p_safety_compare",
-      "to": "p_safety_text",
-      "phrase": "actual statutory language",
-      "kind": "optional_contextual_link"
-    },
-    {
-      "from": "p_packaging",
-      "to": "p_packaging_compare",
-      "phrase": "compare existing law and proposed text",
-      "kind": "optional_contextual_link"
-    },
-    {
-      "from": "p_packaging",
-      "to": "p_packaging_text",
-      "phrase": "read the exact proposed wording",
-      "kind": "optional_contextual_link"
-    },
-    {
-      "from": "p_packaging_compare",
-      "to": "p_packaging_text",
-      "phrase": "actual statutory language",
-      "kind": "optional_contextual_link"
-    },
-    {
-      "from": "p_refrigeration",
-      "to": "p_refrigeration_compare",
-      "phrase": "compare existing law and proposed text",
-      "kind": "optional_contextual_link"
-    },
-    {
-      "from": "p_refrigeration",
-      "to": "p_refrigeration_text",
-      "phrase": "read the exact proposed wording",
-      "kind": "optional_contextual_link"
-    },
-    {
-      "from": "p_refrigeration_compare",
-      "to": "p_refrigeration_text",
-      "phrase": "actual statutory language",
-      "kind": "optional_contextual_link"
-    },
-    {
-      "from": "p_records",
-      "to": "p_records_compare",
-      "phrase": "compare existing law and proposed text",
-      "kind": "optional_contextual_link"
-    },
-    {
-      "from": "p_records",
-      "to": "p_records_text",
-      "phrase": "read the exact proposed wording",
-      "kind": "optional_contextual_link"
-    },
-    {
-      "from": "p_records_compare",
-      "to": "p_records_text",
-      "phrase": "actual statutory language",
-      "kind": "optional_contextual_link"
-    },
-    {
-      "from": "p_grading",
-      "to": "p_grading_compare",
-      "phrase": "compare existing law and proposed text",
-      "kind": "optional_contextual_link"
-    },
-    {
-      "from": "p_grading",
-      "to": "p_grading_text",
-      "phrase": "read the exact proposed wording",
-      "kind": "optional_contextual_link"
-    },
-    {
-      "from": "p_grading_compare",
-      "to": "p_grading_text",
-      "phrase": "actual statutory language",
-      "kind": "optional_contextual_link"
-    },
-    {
       "from": "p_rules",
       "to": "p_rules_compare",
       "phrase": "compare existing law and proposed text",
@@ -6477,30 +6397,6 @@
       "from": "home",
       "to": "credits",
       "phrase": "Photo credits",
-      "kind": "optional_contextual_link"
-    },
-    {
-      "from": "p_safety",
-      "to": "bloom",
-      "phrase": "natural cuticle",
-      "kind": "optional_contextual_link"
-    },
-    {
-      "from": "p_refrigeration",
-      "to": "storage",
-      "phrase": "household refrigeration guidance",
-      "kind": "optional_contextual_link"
-    },
-    {
-      "from": "p_packaging",
-      "to": "p_grading",
-      "phrase": "ungraded labels",
-      "kind": "optional_contextual_link"
-    },
-    {
-      "from": "p_records",
-      "to": "p_packaging",
-      "phrase": "packing-date disclosure",
       "kind": "optional_contextual_link"
     },
     {
@@ -10139,6 +10035,755 @@
       "from": "p_limits_compare",
       "to": "review_group_legal",
       "phrase": "independent legal review workstream",
+      "kind": "optional_contextual_link",
+      "implementation": "prepared_pending_acceptance"
+    },
+    {
+      "from": "p_safety",
+      "to": "p_safety_text",
+      "phrase": "exact proposed clause",
+      "kind": "optional_contextual_link",
+      "implementation": "prepared_pending_acceptance"
+    },
+    {
+      "from": "p_safety",
+      "to": "appraisal_flock",
+      "phrase": "flock environment appraisal",
+      "kind": "optional_contextual_link",
+      "implementation": "prepared_pending_acceptance"
+    },
+    {
+      "from": "p_safety",
+      "to": "study_sci-013",
+      "phrase": "backyard poultry guidance record",
+      "kind": "optional_contextual_link",
+      "implementation": "prepared_pending_acceptance"
+    },
+    {
+      "from": "p_safety",
+      "to": "p_definitions_text",
+      "phrase": "unwashed definition",
+      "kind": "optional_contextual_link",
+      "implementation": "prepared_pending_acceptance"
+    },
+    {
+      "from": "p_safety",
+      "to": "study_sci-001",
+      "phrase": "cuticle research",
+      "kind": "optional_contextual_link",
+      "implementation": "prepared_pending_acceptance"
+    },
+    {
+      "from": "p_safety",
+      "to": "study_sci-009",
+      "phrase": "controlled washing study",
+      "kind": "optional_contextual_link",
+      "implementation": "prepared_pending_acceptance"
+    },
+    {
+      "from": "p_safety",
+      "to": "appraisal_collection",
+      "phrase": "collection appraisal",
+      "kind": "optional_contextual_link",
+      "implementation": "prepared_pending_acceptance"
+    },
+    {
+      "from": "p_safety",
+      "to": "ar_209",
+      "phrase": "existing permit record",
+      "kind": "optional_contextual_link",
+      "implementation": "prepared_pending_acceptance"
+    },
+    {
+      "from": "p_safety",
+      "to": "ar_206",
+      "phrase": "quality standards record",
+      "kind": "optional_contextual_link",
+      "implementation": "prepared_pending_acceptance"
+    },
+    {
+      "from": "p_safety",
+      "to": "p_safety_compare",
+      "phrase": "comparison with current law",
+      "kind": "optional_contextual_link",
+      "implementation": "prepared_pending_acceptance"
+    },
+    {
+      "from": "p_safety",
+      "to": "appraisal_verification",
+      "phrase": "independent validation appraisal",
+      "kind": "optional_contextual_link",
+      "implementation": "prepared_pending_acceptance"
+    },
+    {
+      "from": "p_safety_compare",
+      "to": "ar_203",
+      "phrase": "existing applicability record",
+      "kind": "optional_contextual_link",
+      "implementation": "prepared_pending_acceptance"
+    },
+    {
+      "from": "p_safety_compare",
+      "to": "rule",
+      "phrase": "official rule",
+      "kind": "optional_contextual_link",
+      "implementation": "prepared_pending_acceptance"
+    },
+    {
+      "from": "p_safety_compare",
+      "to": "p_safety_text",
+      "phrase": "proposed inspection language",
+      "kind": "optional_contextual_link",
+      "implementation": "prepared_pending_acceptance"
+    },
+    {
+      "from": "p_safety_compare",
+      "to": "ar_206",
+      "phrase": "§20-58-206 crosswalk",
+      "kind": "optional_contextual_link",
+      "implementation": "prepared_pending_acceptance"
+    },
+    {
+      "from": "p_safety_compare",
+      "to": "ar_207",
+      "phrase": "§20-58-207 crosswalk",
+      "kind": "optional_contextual_link",
+      "implementation": "prepared_pending_acceptance"
+    },
+    {
+      "from": "p_safety_compare",
+      "to": "option_a",
+      "phrase": "minimum amendment alternative",
+      "kind": "optional_contextual_link",
+      "implementation": "prepared_pending_acceptance"
+    },
+    {
+      "from": "p_safety_compare",
+      "to": "option_b",
+      "phrase": "preferred draft text",
+      "kind": "optional_contextual_link",
+      "implementation": "prepared_pending_acceptance"
+    },
+    {
+      "from": "p_safety_compare",
+      "to": "study_sci-007",
+      "phrase": "bacterial adherence study",
+      "kind": "optional_contextual_link",
+      "implementation": "prepared_pending_acceptance"
+    },
+    {
+      "from": "p_safety_compare",
+      "to": "study_sci-008",
+      "phrase": "penetration study",
+      "kind": "optional_contextual_link",
+      "implementation": "prepared_pending_acceptance"
+    },
+    {
+      "from": "p_safety_compare",
+      "to": "appraisal_washing",
+      "phrase": "washing appraisal",
+      "kind": "optional_contextual_link",
+      "implementation": "prepared_pending_acceptance"
+    },
+    {
+      "from": "p_safety_compare",
+      "to": "finding_permit",
+      "phrase": "permit finding",
+      "kind": "optional_contextual_link",
+      "implementation": "prepared_pending_acceptance"
+    },
+    {
+      "from": "p_safety_compare",
+      "to": "p_rules_text",
+      "phrase": "exact rulemaking clause",
+      "kind": "optional_contextual_link",
+      "implementation": "prepared_pending_acceptance"
+    },
+    {
+      "from": "p_safety_compare",
+      "to": "appraisal_verification",
+      "phrase": "independent verification appraisal",
+      "kind": "optional_contextual_link",
+      "implementation": "prepared_pending_acceptance"
+    },
+    {
+      "from": "p_packaging",
+      "to": "p_packaging_text",
+      "phrase": "exact proposed packaging clause",
+      "kind": "optional_contextual_link",
+      "implementation": "prepared_pending_acceptance"
+    },
+    {
+      "from": "p_packaging",
+      "to": "appraisal_packaging",
+      "phrase": "packaging appraisal",
+      "kind": "optional_contextual_link",
+      "implementation": "prepared_pending_acceptance"
+    },
+    {
+      "from": "p_packaging",
+      "to": "p_definitions_text",
+      "phrase": "process definition",
+      "kind": "optional_contextual_link",
+      "implementation": "prepared_pending_acceptance"
+    },
+    {
+      "from": "p_packaging",
+      "to": "p_grading_text",
+      "phrase": "grading exception",
+      "kind": "optional_contextual_link",
+      "implementation": "prepared_pending_acceptance"
+    },
+    {
+      "from": "p_packaging",
+      "to": "fed_101-17",
+      "phrase": "federal label record",
+      "kind": "optional_contextual_link",
+      "implementation": "prepared_pending_acceptance"
+    },
+    {
+      "from": "p_packaging",
+      "to": "ar_210",
+      "phrase": "state refrigeration record",
+      "kind": "optional_contextual_link",
+      "implementation": "prepared_pending_acceptance"
+    },
+    {
+      "from": "p_packaging",
+      "to": "appraisal_consumer",
+      "phrase": "consumer disclosure appraisal",
+      "kind": "optional_contextual_link",
+      "implementation": "prepared_pending_acceptance"
+    },
+    {
+      "from": "p_packaging",
+      "to": "p_records_text",
+      "phrase": "traceability text",
+      "kind": "optional_contextual_link",
+      "implementation": "prepared_pending_acceptance"
+    },
+    {
+      "from": "p_packaging",
+      "to": "p_packaging_compare",
+      "phrase": "current-law comparison",
+      "kind": "optional_contextual_link",
+      "implementation": "prepared_pending_acceptance"
+    },
+    {
+      "from": "p_packaging_compare",
+      "to": "ar_212",
+      "phrase": "§20-58-212 record",
+      "kind": "optional_contextual_link",
+      "implementation": "prepared_pending_acceptance"
+    },
+    {
+      "from": "p_packaging_compare",
+      "to": "rule",
+      "phrase": "retailer rule",
+      "kind": "optional_contextual_link",
+      "implementation": "prepared_pending_acceptance"
+    },
+    {
+      "from": "p_packaging_compare",
+      "to": "p_packaging_text",
+      "phrase": "proposed packaging text",
+      "kind": "optional_contextual_link",
+      "implementation": "prepared_pending_acceptance"
+    },
+    {
+      "from": "p_packaging_compare",
+      "to": "history_2025-285",
+      "phrase": "Act 285 history",
+      "kind": "optional_contextual_link",
+      "implementation": "prepared_pending_acceptance"
+    },
+    {
+      "from": "p_packaging_compare",
+      "to": "finding_repackaging",
+      "phrase": "repackaging finding",
+      "kind": "optional_contextual_link",
+      "implementation": "prepared_pending_acceptance"
+    },
+    {
+      "from": "p_packaging_compare",
+      "to": "p_grading_text",
+      "phrase": "grading text",
+      "kind": "optional_contextual_link",
+      "implementation": "prepared_pending_acceptance"
+    },
+    {
+      "from": "p_packaging_compare",
+      "to": "fed_101-17",
+      "phrase": "federal safe-handling record",
+      "kind": "optional_contextual_link",
+      "implementation": "prepared_pending_acceptance"
+    },
+    {
+      "from": "p_packaging_compare",
+      "to": "ar_210",
+      "phrase": "state refrigeration provision",
+      "kind": "optional_contextual_link",
+      "implementation": "prepared_pending_acceptance"
+    },
+    {
+      "from": "p_packaging_compare",
+      "to": "fed_590-50",
+      "phrase": "USDA temperature and label record",
+      "kind": "optional_contextual_link",
+      "implementation": "prepared_pending_acceptance"
+    },
+    {
+      "from": "p_packaging_compare",
+      "to": "p_records_text",
+      "phrase": "batch record",
+      "kind": "optional_contextual_link",
+      "implementation": "prepared_pending_acceptance"
+    },
+    {
+      "from": "p_packaging_compare",
+      "to": "appraisal_packaging",
+      "phrase": "packaging appraisal",
+      "kind": "optional_contextual_link",
+      "implementation": "prepared_pending_acceptance"
+    },
+    {
+      "from": "p_packaging_compare",
+      "to": "econ_intel",
+      "phrase": "economic research center",
+      "kind": "optional_contextual_link",
+      "implementation": "prepared_pending_acceptance"
+    },
+    {
+      "from": "p_refrigeration",
+      "to": "p_refrigeration_text",
+      "phrase": "exact proposed refrigeration clause",
+      "kind": "optional_contextual_link",
+      "implementation": "prepared_pending_acceptance"
+    },
+    {
+      "from": "p_refrigeration",
+      "to": "appraisal_temperature",
+      "phrase": "cold-chain appraisal",
+      "kind": "optional_contextual_link",
+      "implementation": "prepared_pending_acceptance"
+    },
+    {
+      "from": "p_refrigeration",
+      "to": "study_sci-003",
+      "phrase": "15-week quality study",
+      "kind": "optional_contextual_link",
+      "implementation": "prepared_pending_acceptance"
+    },
+    {
+      "from": "p_refrigeration",
+      "to": "study_sci-004",
+      "phrase": "27-week quality study",
+      "kind": "optional_contextual_link",
+      "implementation": "prepared_pending_acceptance"
+    },
+    {
+      "from": "p_refrigeration",
+      "to": "study_sci-011",
+      "phrase": "modeled risk assessment",
+      "kind": "optional_contextual_link",
+      "implementation": "prepared_pending_acceptance"
+    },
+    {
+      "from": "p_refrigeration",
+      "to": "ar_210",
+      "phrase": "state refrigeration record",
+      "kind": "optional_contextual_link",
+      "implementation": "prepared_pending_acceptance"
+    },
+    {
+      "from": "p_refrigeration",
+      "to": "fed_115-50",
+      "phrase": "federal retail rule record",
+      "kind": "optional_contextual_link",
+      "implementation": "prepared_pending_acceptance"
+    },
+    {
+      "from": "p_refrigeration",
+      "to": "study_sci-012",
+      "phrase": "FDA consumer guidance record",
+      "kind": "optional_contextual_link",
+      "implementation": "prepared_pending_acceptance"
+    },
+    {
+      "from": "p_refrigeration",
+      "to": "p_refrigeration_compare",
+      "phrase": "statutory comparison",
+      "kind": "optional_contextual_link",
+      "implementation": "prepared_pending_acceptance"
+    },
+    {
+      "from": "p_refrigeration_compare",
+      "to": "ar_210",
+      "phrase": "2025 §20-58-210 reproduction",
+      "kind": "optional_contextual_link",
+      "implementation": "prepared_pending_acceptance"
+    },
+    {
+      "from": "p_refrigeration_compare",
+      "to": "rule",
+      "phrase": "official rule record",
+      "kind": "optional_contextual_link",
+      "implementation": "prepared_pending_acceptance"
+    },
+    {
+      "from": "p_refrigeration_compare",
+      "to": "p_refrigeration_text",
+      "phrase": "proposed clause",
+      "kind": "optional_contextual_link",
+      "implementation": "prepared_pending_acceptance"
+    },
+    {
+      "from": "p_refrigeration_compare",
+      "to": "fed_115-50",
+      "phrase": "21 CFR 115.50 record",
+      "kind": "optional_contextual_link",
+      "implementation": "prepared_pending_acceptance"
+    },
+    {
+      "from": "p_refrigeration_compare",
+      "to": "fed_118-1",
+      "phrase": "production rule scope record",
+      "kind": "optional_contextual_link",
+      "implementation": "prepared_pending_acceptance"
+    },
+    {
+      "from": "p_refrigeration_compare",
+      "to": "fed_590-50",
+      "phrase": "USDA temperature and label provision",
+      "kind": "optional_contextual_link",
+      "implementation": "prepared_pending_acceptance"
+    },
+    {
+      "from": "p_refrigeration_compare",
+      "to": "finding_federal",
+      "phrase": "federal compatibility finding",
+      "kind": "optional_contextual_link",
+      "implementation": "prepared_pending_acceptance"
+    },
+    {
+      "from": "p_refrigeration_compare",
+      "to": "p_eligibility_text",
+      "phrase": "exact eligibility clause",
+      "kind": "optional_contextual_link",
+      "implementation": "prepared_pending_acceptance"
+    },
+    {
+      "from": "p_refrigeration_compare",
+      "to": "appraisal_temperature",
+      "phrase": "temperature appraisal",
+      "kind": "optional_contextual_link",
+      "implementation": "prepared_pending_acceptance"
+    },
+    {
+      "from": "p_refrigeration_compare",
+      "to": "fed_101-17",
+      "phrase": "federal safe-handling label",
+      "kind": "optional_contextual_link",
+      "implementation": "prepared_pending_acceptance"
+    },
+    {
+      "from": "p_refrigeration_compare",
+      "to": "study_sci-012",
+      "phrase": "FDA household guidance",
+      "kind": "optional_contextual_link",
+      "implementation": "prepared_pending_acceptance"
+    },
+    {
+      "from": "p_records",
+      "to": "p_records_text",
+      "phrase": "exact traceability clause",
+      "kind": "optional_contextual_link",
+      "implementation": "prepared_pending_acceptance"
+    },
+    {
+      "from": "p_records",
+      "to": "p_packaging_text",
+      "phrase": "packaging clause",
+      "kind": "optional_contextual_link",
+      "implementation": "prepared_pending_acceptance"
+    },
+    {
+      "from": "p_records",
+      "to": "appraisal_traceability",
+      "phrase": "traceability appraisal",
+      "kind": "optional_contextual_link",
+      "implementation": "prepared_pending_acceptance"
+    },
+    {
+      "from": "p_records",
+      "to": "finding_permit",
+      "phrase": "permit and enforcement finding",
+      "kind": "optional_contextual_link",
+      "implementation": "prepared_pending_acceptance"
+    },
+    {
+      "from": "p_records",
+      "to": "p_limits_text",
+      "phrase": "excluded-transaction clause",
+      "kind": "optional_contextual_link",
+      "implementation": "prepared_pending_acceptance"
+    },
+    {
+      "from": "p_records",
+      "to": "study_sci-018",
+      "phrase": "2026 outbreak record",
+      "kind": "optional_contextual_link",
+      "implementation": "prepared_pending_acceptance"
+    },
+    {
+      "from": "p_records",
+      "to": "p_records_compare",
+      "phrase": "existing invoice comparison",
+      "kind": "optional_contextual_link",
+      "implementation": "prepared_pending_acceptance"
+    },
+    {
+      "from": "p_records",
+      "to": "appraisal_verification",
+      "phrase": "independent verification appraisal",
+      "kind": "optional_contextual_link",
+      "implementation": "prepared_pending_acceptance"
+    },
+    {
+      "from": "p_records_compare",
+      "to": "ar_211",
+      "phrase": "§20-58-211 source record",
+      "kind": "optional_contextual_link",
+      "implementation": "prepared_pending_acceptance"
+    },
+    {
+      "from": "p_records_compare",
+      "to": "rule",
+      "phrase": "official retailer rule",
+      "kind": "optional_contextual_link",
+      "implementation": "prepared_pending_acceptance"
+    },
+    {
+      "from": "p_records_compare",
+      "to": "p_records_text",
+      "phrase": "proposed traceability clause",
+      "kind": "optional_contextual_link",
+      "implementation": "prepared_pending_acceptance"
+    },
+    {
+      "from": "p_records_compare",
+      "to": "ar_203",
+      "phrase": "existing applicability record",
+      "kind": "optional_contextual_link",
+      "implementation": "prepared_pending_acceptance"
+    },
+    {
+      "from": "p_records_compare",
+      "to": "p_limits_text",
+      "phrase": "excluded-transaction clause",
+      "kind": "optional_contextual_link",
+      "implementation": "prepared_pending_acceptance"
+    },
+    {
+      "from": "p_records_compare",
+      "to": "p_packaging_text",
+      "phrase": "packaging text",
+      "kind": "optional_contextual_link",
+      "implementation": "prepared_pending_acceptance"
+    },
+    {
+      "from": "p_records_compare",
+      "to": "ar_214",
+      "phrase": "state enforcement record",
+      "kind": "optional_contextual_link",
+      "implementation": "prepared_pending_acceptance"
+    },
+    {
+      "from": "p_records_compare",
+      "to": "finding_federal",
+      "phrase": "federal compatibility finding",
+      "kind": "optional_contextual_link",
+      "implementation": "prepared_pending_acceptance"
+    },
+    {
+      "from": "p_records_compare",
+      "to": "econ_measure_producer",
+      "phrase": "producer measurement instrument",
+      "kind": "optional_contextual_link",
+      "implementation": "prepared_pending_acceptance"
+    },
+    {
+      "from": "p_records_compare",
+      "to": "appraisal_traceability",
+      "phrase": "traceability appraisal",
+      "kind": "optional_contextual_link",
+      "implementation": "prepared_pending_acceptance"
+    },
+    {
+      "from": "p_records_compare",
+      "to": "study_sci-018",
+      "phrase": "2026 outbreak record",
+      "kind": "optional_contextual_link",
+      "implementation": "prepared_pending_acceptance"
+    },
+    {
+      "from": "p_grading",
+      "to": "p_grading_text",
+      "phrase": "exact grading clause",
+      "kind": "optional_contextual_link",
+      "implementation": "prepared_pending_acceptance"
+    },
+    {
+      "from": "p_grading",
+      "to": "p_definitions_text",
+      "phrase": "definitions text",
+      "kind": "optional_contextual_link",
+      "implementation": "prepared_pending_acceptance"
+    },
+    {
+      "from": "p_grading",
+      "to": "p_packaging_text",
+      "phrase": "packaging text",
+      "kind": "optional_contextual_link",
+      "implementation": "prepared_pending_acceptance"
+    },
+    {
+      "from": "p_grading",
+      "to": "study_sci-012",
+      "phrase": "FDA guidance record",
+      "kind": "optional_contextual_link",
+      "implementation": "prepared_pending_acceptance"
+    },
+    {
+      "from": "p_grading",
+      "to": "ar_206",
+      "phrase": "quality standards record",
+      "kind": "optional_contextual_link",
+      "implementation": "prepared_pending_acceptance"
+    },
+    {
+      "from": "p_grading",
+      "to": "ar_207",
+      "phrase": "prohibited acts record",
+      "kind": "optional_contextual_link",
+      "implementation": "prepared_pending_acceptance"
+    },
+    {
+      "from": "p_grading",
+      "to": "ar_208",
+      "phrase": "grade and size display record",
+      "kind": "optional_contextual_link",
+      "implementation": "prepared_pending_acceptance"
+    },
+    {
+      "from": "p_grading",
+      "to": "ar_212",
+      "phrase": "retail packaging record",
+      "kind": "optional_contextual_link",
+      "implementation": "prepared_pending_acceptance"
+    },
+    {
+      "from": "p_grading",
+      "to": "p_safety_text",
+      "phrase": "screening clause",
+      "kind": "optional_contextual_link",
+      "implementation": "prepared_pending_acceptance"
+    },
+    {
+      "from": "p_grading",
+      "to": "costs",
+      "phrase": "production-cost research",
+      "kind": "optional_contextual_link",
+      "implementation": "prepared_pending_acceptance"
+    },
+    {
+      "from": "p_grading",
+      "to": "p_grading_compare",
+      "phrase": "current-law comparison",
+      "kind": "optional_contextual_link",
+      "implementation": "prepared_pending_acceptance"
+    },
+    {
+      "from": "p_grading",
+      "to": "finding_grading",
+      "phrase": "grading legal finding",
+      "kind": "optional_contextual_link",
+      "implementation": "prepared_pending_acceptance"
+    },
+    {
+      "from": "p_grading_compare",
+      "to": "p_grading_text",
+      "phrase": "proposed grading text",
+      "kind": "optional_contextual_link",
+      "implementation": "prepared_pending_acceptance"
+    },
+    {
+      "from": "p_grading_compare",
+      "to": "ar_206",
+      "phrase": "§206 record",
+      "kind": "optional_contextual_link",
+      "implementation": "prepared_pending_acceptance"
+    },
+    {
+      "from": "p_grading_compare",
+      "to": "ar_207",
+      "phrase": "§207 record",
+      "kind": "optional_contextual_link",
+      "implementation": "prepared_pending_acceptance"
+    },
+    {
+      "from": "p_grading_compare",
+      "to": "ar_208",
+      "phrase": "§208 record",
+      "kind": "optional_contextual_link",
+      "implementation": "prepared_pending_acceptance"
+    },
+    {
+      "from": "p_grading_compare",
+      "to": "ar_212",
+      "phrase": "§212 record",
+      "kind": "optional_contextual_link",
+      "implementation": "prepared_pending_acceptance"
+    },
+    {
+      "from": "p_grading_compare",
+      "to": "fed_101-17",
+      "phrase": "federal safe-handling record",
+      "kind": "optional_contextual_link",
+      "implementation": "prepared_pending_acceptance"
+    },
+    {
+      "from": "p_grading_compare",
+      "to": "p_packaging_text",
+      "phrase": "exact packaging language",
+      "kind": "optional_contextual_link",
+      "implementation": "prepared_pending_acceptance"
+    },
+    {
+      "from": "p_grading_compare",
+      "to": "rule",
+      "phrase": "official retailer rule",
+      "kind": "optional_contextual_link",
+      "implementation": "prepared_pending_acceptance"
+    },
+    {
+      "from": "p_grading_compare",
+      "to": "option_a",
+      "phrase": "minimum amendment alternative",
+      "kind": "optional_contextual_link",
+      "implementation": "prepared_pending_acceptance"
+    },
+    {
+      "from": "p_grading_compare",
+      "to": "finding_grading",
+      "phrase": "grading finding",
+      "kind": "optional_contextual_link",
+      "implementation": "prepared_pending_acceptance"
+    },
+    {
+      "from": "p_grading_compare",
+      "to": "finding_permit",
+      "phrase": "permit finding",
       "kind": "optional_contextual_link",
       "implementation": "prepared_pending_acceptance"
     }
