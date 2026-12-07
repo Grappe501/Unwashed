@@ -1,0 +1,343 @@
+{
+  "asOf": "2026-12-06",
+  "schemaVersion": "1.0.0",
+  "status": {
+    "projectStage": "Discussion draft v0.1",
+    "officialBillNumber": null,
+    "sponsor": null,
+    "officialStatus": "No matching filing identified in the displayed bill titles",
+    "method": "Manual review of official 2027 House and Senate bill range pages, each page 1 of 1 at access. Title-level screening only, not full-text search or live feed.",
+    "houseUrl": "https://www.arkleg.state.ar.us/Bills/ViewBills?ddBienniumSession=2027%2F2027R&type=HB",
+    "senateUrl": "https://www.arkleg.state.ar.us/Bills/ViewBills?ddBienniumSession=2027%2F2027R&type=SB",
+    "updateMode": "manual dated snapshot",
+    "officialEvents": [],
+    "reviewRequired": true
+  },
+  "rule": {
+    "url": "https://codeofarrules.arkansas.gov/Rules/Rule?chapterID=3&levelType=section&partID=211&sectionID=23265&subChapterID=9&subPartID=3794&titleID=2",
+    "lastUpdated": "2026-11-30",
+    "summary": "Official §157-101(a) adds retailer origin invoice to four statutory conditions; (c) retains other Part 157 obligations.",
+    "limits": "Official database updates weekly and may not reflect recent rulemaking. Agency interpretation still needed."
+  },
+  "state": [
+    {
+      "id": "201",
+      "citation": "§ 20-58-201",
+      "title": "Title",
+      "disposition": "Retain",
+      "proposal": "No proposed name change to the existing act.",
+      "question": "Verify consolidated code.",
+      "url": "https://law.justia.com/codes/arkansas/title-20/subtitle-4/chapter-58/subchapter-2/section-20-58-201/",
+      "sourceType": "2025 secondary statutory reproduction",
+      "verification": "prior project screening; current full text review pending"
+    },
+    {
+      "id": "202",
+      "citation": "§ 20-58-202",
+      "title": "Definitions",
+      "disposition": "Review",
+      "proposal": "Define direct household sale and own-flock unwashed chicken eggs separately.",
+      "question": "Consumer includes additional channels; species and aggregation require counsel review.",
+      "url": "https://law.justia.com/codes/arkansas/title-20/subtitle-4/chapter-58/subchapter-2/section-20-58-202/",
+      "sourceType": "2025 secondary statutory reproduction",
+      "verification": "prior project screening; current full text review pending"
+    },
+    {
+      "id": "203",
+      "citation": "§ 20-58-203",
+      "title": "Applicability",
+      "disposition": "Amend",
+      "proposal": "Retain existing retailer route; add §203(b) own-flock direct household pathway and (c) rulemaking.",
+      "question": "2025 statutory reproduction and official rule freshly checked. Neither establishes the proposed new pathway.",
+      "url": "https://law.justia.com/codes/arkansas/title-20/subtitle-4/chapter-58/subchapter-2/section-20-58-203/",
+      "sourceType": "2025 secondary statutory reproduction",
+      "verification": "reopened 2026-12-06"
+    },
+    {
+      "id": "204",
+      "citation": "§ 20-58-204",
+      "title": "Penalties",
+      "disposition": "Retain",
+      "proposal": "Preserve applicable sanctions.",
+      "question": "Verify interaction with new exception.",
+      "url": "https://law.justia.com/codes/arkansas/title-20/subtitle-4/chapter-58/subchapter-2/section-20-58-204/",
+      "sourceType": "2025 secondary statutory reproduction",
+      "verification": "prior project screening; current full text review pending"
+    },
+    {
+      "id": "205",
+      "citation": "§ 20-58-205",
+      "title": "Agency duties",
+      "disposition": "Retain",
+      "proposal": "Use current Board and Department names.",
+      "question": "Verify Act 703 conforming amendments.",
+      "url": "https://law.justia.com/codes/arkansas/title-20/subtitle-4/chapter-58/subchapter-2/section-20-58-205/",
+      "sourceType": "2025 secondary statutory reproduction",
+      "verification": "prior project screening; current full text review pending"
+    },
+    {
+      "id": "206",
+      "citation": "§ 20-58-206",
+      "title": "Quality standards",
+      "disposition": "Narrow exception",
+      "proposal": "Address grading only; preserve other fitness standards.",
+      "question": "Counsel to check exact reach of proposed exception.",
+      "url": "https://law.justia.com/codes/arkansas/title-20/subtitle-4/chapter-58/subchapter-2/section-20-58-206/",
+      "sourceType": "2025 secondary statutory reproduction",
+      "verification": "prior project screening; current full text review pending"
+    },
+    {
+      "id": "207",
+      "citation": "§ 20-58-207",
+      "title": "Prohibited acts",
+      "disposition": "Narrow exception",
+      "proposal": "Allow accurate unwashed and ungraded labels; no false grade or freshness claims.",
+      "question": "Retail replacement language is not unwashed authorization.",
+      "url": "https://law.justia.com/codes/arkansas/title-20/subtitle-4/chapter-58/subchapter-2/section-20-58-207/",
+      "sourceType": "2025 secondary statutory reproduction",
+      "verification": "prior project screening; current full text review pending"
+    },
+    {
+      "id": "208",
+      "citation": "§ 20-58-208",
+      "title": "Grade and size display",
+      "disposition": "Narrow exception",
+      "proposal": "Reconcile grade and size display with ungraded category.",
+      "question": "Verify required disclosures.",
+      "url": "https://law.justia.com/codes/arkansas/title-20/subtitle-4/chapter-58/subchapter-2/section-20-58-208/",
+      "sourceType": "2025 secondary statutory reproduction",
+      "verification": "prior project screening; current full text review pending"
+    },
+    {
+      "id": "209",
+      "citation": "§ 20-58-209",
+      "title": "Egg handler permit",
+      "disposition": "Open question",
+      "proposal": "No blanket permit exemption proposed.",
+      "question": "Published subsection (d) addresses processing plants and candling rooms. Obtain agency interpretation for ordinary farm packing.",
+      "url": "https://law.justia.com/codes/arkansas/title-20/subtitle-4/chapter-58/subchapter-2/section-20-58-209/",
+      "sourceType": "2025 secondary statutory reproduction",
+      "verification": "reopened 2026-12-06"
+    },
+    {
+      "id": "210",
+      "citation": "§ 20-58-210",
+      "title": "Refrigeration and labeling",
+      "disposition": "Retain",
+      "proposal": "Preserve applicable 45°F ambient limit and delivery requirements.",
+      "question": "Check cooling timing before packing and exact applicable label statement.",
+      "url": "https://law.justia.com/codes/arkansas/title-20/subtitle-4/chapter-58/subchapter-2/section-20-58-210/",
+      "sourceType": "2025 secondary statutory reproduction",
+      "verification": "reopened 2026-12-06"
+    },
+    {
+      "id": "211",
+      "citation": "§ 20-58-211",
+      "title": "Invoices",
+      "disposition": "Review",
+      "proposal": "Existing invoices retained; proposed separate batch records.",
+      "question": "Two-year batch retention provisional; avoid treating retail invoice rule as direct-household requirement.",
+      "url": "https://law.justia.com/codes/arkansas/title-20/subtitle-4/chapter-58/subchapter-2/section-20-58-211/",
+      "sourceType": "2025 secondary statutory reproduction",
+      "verification": "prior project screening; current full text review pending"
+    },
+    {
+      "id": "212",
+      "citation": "§ 20-58-212",
+      "title": "Retail packaging",
+      "disposition": "Narrow exception",
+      "proposal": "Reconcile grade and size; keep applicable identity and date requirements.",
+      "question": "Verify subsection cross-references and packing labels.",
+      "url": "https://law.justia.com/codes/arkansas/title-20/subtitle-4/chapter-58/subchapter-2/section-20-58-212/",
+      "sourceType": "2025 secondary statutory reproduction",
+      "verification": "prior project screening; current full text review pending"
+    },
+    {
+      "id": "213",
+      "citation": "§ 20-58-213",
+      "title": "Possession",
+      "disposition": "Retain",
+      "proposal": "No intentional change.",
+      "question": "Verify applicability to new category.",
+      "url": "https://law.justia.com/codes/arkansas/title-20/subtitle-4/chapter-58/subchapter-2/section-20-58-213/",
+      "sourceType": "2025 secondary statutory reproduction",
+      "verification": "prior project screening; current full text review pending"
+    },
+    {
+      "id": "214",
+      "citation": "§ 20-58-214",
+      "title": "Enforcement",
+      "disposition": "Retain",
+      "proposal": "Retain inspections and stop-sale authority.",
+      "question": "Confirm scope and procedure for farm/home premises.",
+      "url": "https://law.justia.com/codes/arkansas/title-20/subtitle-4/chapter-58/subchapter-2/section-20-58-214/",
+      "sourceType": "2025 secondary statutory reproduction",
+      "verification": "prior project screening; current full text review pending"
+    },
+    {
+      "id": "215",
+      "citation": "§ 20-58-215",
+      "title": "Inspection fees",
+      "disposition": "Open question",
+      "proposal": "No fee change assumed.",
+      "question": "Determine applicability and actual fiscal effects.",
+      "url": "https://law.justia.com/codes/arkansas/title-20/subtitle-4/chapter-58/subchapter-2/section-20-58-215/",
+      "sourceType": "2025 secondary statutory reproduction",
+      "verification": "prior project screening; current full text review pending"
+    },
+    {
+      "id": "216",
+      "citation": "§ 20-58-216",
+      "title": "Audits",
+      "disposition": "Retain",
+      "proposal": "Preserve applicable audit powers.",
+      "question": "Confirm scope of records.",
+      "url": "https://law.justia.com/codes/arkansas/title-20/subtitle-4/chapter-58/subchapter-2/section-20-58-216/",
+      "sourceType": "2025 secondary statutory reproduction",
+      "verification": "prior project screening; current full text review pending"
+    }
+  ],
+  "history": [
+    {
+      "id": "1969-220",
+      "date": "1969",
+      "dateType": "act year",
+      "title": "Act 220",
+      "description": "Original Egg Marketing Act; identified by statutory history. Original enrolled text not retrieved.",
+      "url": "https://law.justia.com/codes/arkansas/title-20/subtitle-4/chapter-58/subchapter-2/section-20-58-203/",
+      "sourceType": "secondary statutory history",
+      "votes": []
+    },
+    {
+      "id": "1997-700",
+      "date": "1997-03-21",
+      "dateType": "notification date, not enactment date",
+      "title": "Act 700 / HB1598",
+      "description": "Revision to the Egg Marketing Act; official bill history confirms Act 700. Original enrolled act still pending full review.",
+      "url": "https://www.arkleg.state.ar.us/Bills/Detail?ddBienniumSession=1997%2FR&id=HB1598",
+      "sourceType": "official bill history",
+      "votes": []
+    },
+    {
+      "id": "2023-467",
+      "date": "2023-04-04",
+      "dateType": "act date",
+      "title": "Act 467 / SB338",
+      "description": "Raised the producer threshold to fewer than 700 hens; retained washing. Earlier project review of act text.",
+      "url": "https://www.arkleg.state.ar.us/Bills/Detail?ddBienniumSession=2023%2F2023R&id=SB338",
+      "sourceType": "official bill history",
+      "votes": [
+        {
+          "chamber": "Senate",
+          "date": "2023-03-13",
+          "yea": 35,
+          "nay": 0,
+          "nonVoting": 0,
+          "present": 0,
+          "excused": 0,
+          "url": "https://arkleg.state.ar.us/Bills/Votes?chamber=Senate&ddBienniumSession=2023%2F2023R&id=SB338&rcs=458"
+        }
+      ],
+      "limitations": "House vote page unavailable in this pass; no House count asserted."
+    },
+    {
+      "id": "2023-598",
+      "date": "2023-04-11",
+      "dateType": "act date",
+      "title": "Act 598 / HB1788",
+      "description": "Further egg-marketing amendments; raised threshold and retained washing. Prior act-text review.",
+      "url": "https://www.arkleg.state.ar.us/Bills/Detail?ddBienniumSession=2023%2F2023R&id=HB1788",
+      "sourceType": "official bill history",
+      "votes": [
+        {
+          "chamber": "House",
+          "date": "2023-04-04",
+          "yea": 95,
+          "nay": 0,
+          "nonVoting": 3,
+          "present": 2,
+          "excused": 0,
+          "url": "https://arkleg.state.ar.us/Bills/Votes?chamber=House&ddBienniumSession=2023%2F2023R&id=HB1788&rcs=900"
+        },
+        {
+          "chamber": "Senate",
+          "date": "2023-04-06",
+          "yea": 32,
+          "nay": 0,
+          "nonVoting": 1,
+          "present": 0,
+          "excused": 2,
+          "url": "https://arkleg.state.ar.us/Bills/Votes?chamber=Senate&ddBienniumSession=2023%2F2023R&id=HB1788&rcs=1081"
+        }
+      ]
+    },
+    {
+      "id": "2025-285",
+      "date": "2025-03-12",
+      "dateType": "act date",
+      "title": "Act 285 / HB1279",
+      "description": "Limited retail repackaging changes. Not authorization for unwashed egg sales.",
+      "url": "https://www.arkleg.state.ar.us/Bills/Detail?ddBienniumSession=2025%2F2025R&id=HB1279",
+      "sourceType": "official bill history",
+      "votes": []
+    },
+    {
+      "id": "2025-703",
+      "date": "2025-04-16",
+      "dateType": "act date",
+      "title": "Act 703 / SB550",
+      "description": "Renamed the Arkansas Livestock and Poultry Commission as the Board of Animal Health; prior project crosswalk covers egg-marketing amendments.",
+      "url": "https://www.arkleg.state.ar.us/Bills/Detail?ddBienniumSession=2025%2F2025R&id=SB550",
+      "sourceType": "official bill history",
+      "votes": []
+    }
+  ],
+  "federal": [
+    {
+      "id": "115-50",
+      "citation": "21 CFR 115.50",
+      "title": "Retail refrigeration",
+      "summary": "Applicable intrastate and interstate shell eggs held for retail distribution must be refrigerated at an ambient maximum of 45°F, subject to the specified treatment exception.",
+      "limit": "Retail rule is distinct from the production threshold. Retain applicable requirements.",
+      "url": "https://www.law.cornell.edu/cfr/text/21/115.50",
+      "verification": "CFR text accessed 2026-12-06 via Cornell reproduction; applicability review pending"
+    },
+    {
+      "id": "101-17",
+      "citation": "21 CFR 101.17(h)",
+      "title": "Safe handling label",
+      "summary": "Requires a safe-handling statement and specified prominent placement, bold heading and box; specified Salmonella-destroying treatment exception.",
+      "limit": "State unwashed disclosure cannot replace federal safe-handling instructions.",
+      "url": "https://www.law.cornell.edu/cfr/text/21/101.17",
+      "verification": "CFR text accessed 2026-12-06 via Cornell reproduction; applicability review pending"
+    },
+    {
+      "id": "118-1",
+      "citation": "21 CFR 118.1",
+      "title": "Production rule scope",
+      "summary": "Specified table-egg farms with 3,000 or more laying hens that do not sell all eggs directly to consumers are subject to some or all requirements; separate transport/holding scope.",
+      "limit": "Exclusion from this part does not waive retail refrigeration or labeling.",
+      "url": "https://www.law.cornell.edu/cfr/text/21/118.1",
+      "verification": "CFR text accessed 2026-12-06 via Cornell reproduction; applicability review pending"
+    },
+    {
+      "id": "57-100",
+      "citation": "7 CFR 57.100",
+      "title": "Restricted egg exemptions",
+      "summary": "Specific conditional exemptions from restricted-egg controls; specified exemptions do not apply where state or local law prohibits the eggs.",
+      "limit": "Do not interpret as general authorization to sell unwashed eggs.",
+      "url": "https://www.law.cornell.edu/cfr/text/7/57.100",
+      "verification": "CFR text accessed 2026-12-06 via Cornell reproduction; applicability review pending"
+    },
+    {
+      "id": "590-50",
+      "citation": "9 CFR 590.50",
+      "title": "USDA temperature and label rule",
+      "summary": "Separate temperature and label rule with scoped producer-packer exemption described in prior research.",
+      "limit": "Review exact exemption and applicable FDA obligations independently.",
+      "url": "https://www.law.cornell.edu/cfr/text/9/590.50",
+      "verification": "CFR text accessed 2026-12-06 via Cornell reproduction; applicability review pending"
+    }
+  ],
+  "limitations": "No independent counsel review, official consolidated statute retrieval or comprehensive 2027 bill-text review. Historical votes do not establish current support."
+}
