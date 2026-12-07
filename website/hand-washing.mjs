@@ -6,5 +6,11 @@ function render(){
  const annual=hours*read('labor-days',366);
  const values=document.querySelectorAll('#labor-results strong');
  values[0].textContent=fmt.format(hours)+' hours';values[1].textContent=fmt.format(annual);values[2].textContent=usd.format(annual*read('labor-wage',1000));
+ const lo=read('labor-eggs',10000)*30/3600,hi=read('labor-eggs',10000)*60/3600;
+ const days=read('labor-days',366),wage=read('labor-wage',1000);
+ const range=document.querySelectorAll('#labor-range-results strong');
+ range[0].textContent=fmt.format(lo)+'–'+fmt.format(hi)+' hours';
+ range[1].textContent=fmt.format(lo*days)+'–'+fmt.format(hi*days);
+ range[2].textContent=usd.format(lo*days*wage)+'–'+usd.format(hi*days*wage);
 }
 document.querySelectorAll('.labor-inputs input').forEach(el=>el.addEventListener('input',render));render();
