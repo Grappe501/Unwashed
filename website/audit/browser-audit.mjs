@@ -89,7 +89,26 @@ try{
  await page.locator('.mobile-navigation a[href="/bill/"]').click();
  report.checks.push({name:'Mobile navigation reaches bill',pass:new URL(page.url()).pathname==='/bill/'});
  await page.goto(origin+'/citizens/share/post-1/');
- report.checks.push({name:'Preview external sharing disabled',pass:await page.locator('.share-post:disabled').count()===1});
+ report.checks.push({name:'UE-065 sharing controls enabled',pass:await page.locator('.share-post:enabled').count()===1&&await page.locator('.social-platform').count()===6});
+ const sharing=await browser.newContext({viewport:{width:390,height:844}});
+ await sharing.addInitScript(()=>{window.shareCalls=[];window.open=(...args)=>{window.shareCalls.push({kind:'open',args});return null;};Object.defineProperty(navigator,'clipboard',{configurable:true,value:{writeText:async text=>window.shareCalls.push({kind:'copy',text})}});Object.defineProperty(navigator,'share',{configurable:true,value:async data=>window.shareCalls.push({kind:'native',data})});});
+ const sharePage=await sharing.newPage(),shareRequests=[];
+ sharePage.on('request',q=>{if(!q.url().startsWith(origin+'/')&&!/^(data:|blob:)/.test(q.url()))shareRequests.push(q.url());});
+ for(let i=1;i<=6;i++){
+  await sharePage.goto(origin+'/citizens/share/post-'+i+'/');
+  const expected='https://unwashed-eggs.netlify.app/citizens/share/post-'+i+'/';
+  await sharePage.locator('.copy-post').click();await sharePage.locator('.copy-link').click();await sharePage.locator('.share-post').click();
+  for(const platform of ['facebook','x','linkedin','bluesky','whatsapp'])await sharePage.locator('[data-platform="'+platform+'"]').click();
+  const calls=await sharePage.evaluate(()=>window.shareCalls);
+  const opened=calls.filter(x=>x.kind==='open').map(x=>new URL(x.args[0]));
+  const hostnames=['www.facebook.com','x.com','www.linkedin.com','bsky.app','wa.me'];
+  const image=sharePage.locator('.social-preview');
+  await image.waitFor({state:'visible'});
+  const img=await image.evaluate(async el=>{await el.decode();return [el.naturalWidth,el.naturalHeight]});
+  report.checks.push({name:'UE-065 post '+i+' copy, native, platform destinations and metadata',pass:calls.filter(x=>x.kind==='copy').length===2&&calls.some(x=>x.kind==='copy'&&x.text===expected)&&calls.some(x=>x.kind==='copy'&&x.text.includes('Research: https://unwashed-eggs.netlify.app/')&&x.text.includes(expected))&&calls.some(x=>x.kind==='native'&&x.data.url===expected)&&opened.length===5&&opened.every((u,j)=>u.hostname===hostnames[j]&&[...u.searchParams.values()].some(v=>v.includes(expected)))&&await sharePage.locator('[data-platform="email"]').count()===1&&await sharePage.locator('meta[property="og:url"]').getAttribute('content')===expected&&img[0]===1200&&img[1]===630&&await sharePage.locator('meta[name="robots"]').getAttribute('content')==='noindex,nofollow'});
+ }
+ report.checks.push({name:'UE-065 no background social network requests',pass:shareRequests.length===0,shareRequests});
+ await sharing.close();
  await page.goto(origin+'/bill/status/');
  report.checks.push({name:'Status distinguishes draft from official filing',pass:(await page.locator('main').innerText()).includes('No official bill number or sponsor confirmed')&&(await page.locator('main').innerText()).includes('Manual snapshot')});
  await page.goto(origin+'/legislators/legal/state/203/');
@@ -136,7 +155,7 @@ try{
  await page.goto(origin+'/citizens/share/page-2/');
  report.checks.push({name:'Second page contains new factual resource links',pass:await page.locator('main a[href="/citizens/share/post-6/"]').count()===1});
  await page.goto(origin+'/citizens/share/post-6/');
- report.checks.push({name:'New factual resource retains preview sharing gate',pass:await page.locator('.share-post:disabled').count()===1});
+ report.checks.push({name:'UE-065 second-page factual resource sharing enabled',pass:await page.locator('.share-post:enabled').count()===1});
  await page.setViewportSize({width:1366,height:768});
  await page.goto(origin+'/');
  await page.keyboard.press('Tab');
