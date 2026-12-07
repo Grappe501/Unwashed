@@ -188,6 +188,9 @@ try{
  await page.locator('.scenario-assumptions summary').first().click();
  report.checks.push({name:'Scenario assumptions accessible on demand',pass:await page.locator('.scenario-assumptions[open]').count()===1&&(await page.locator('.scenario-assumptions[open]').innerText()).includes('annual transition')});
  await page.goto(origin+'/');
+ await page.goto(origin+'/safety/handling/');
+ const gatheredPhoto=page.locator('img[src="/photos/owner-gathered.jpg"]');
+ report.checks.push({name:'UE-066 owner-approved gathered egg photo',pass:await gatheredPhoto.count()===1&&await gatheredPhoto.evaluate(async im=>{await im.decode();return im.naturalWidth>0;})});
  await page.goto(origin+'/economics/hand-washing/');
  await page.locator('#labor-eggs').fill('100');
  await page.locator('#labor-seconds').fill('60');
