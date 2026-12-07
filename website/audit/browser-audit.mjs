@@ -128,6 +128,12 @@ try{
  report.checks.push({name:'Second page contains new factual resource links',pass:await page.locator('main a[href="/citizens/share/post-6/"]').count()===1});
  await page.goto(origin+'/citizens/share/post-6/');
  report.checks.push({name:'New factual resource retains preview sharing gate',pass:await page.locator('.share-post:disabled').count()===1});
+ await page.goto(origin+'/citizens/support/');
+ report.checks.push({name:'Support preview has no submission form and all personal inputs are disabled',pass:await page.locator('main form').count()===0&&await page.locator('.support-form input:not(:disabled)').count()===0&&await page.locator('.support-form input').count()===5});
+ await page.goto(origin+'/citizens/privacy/');
+ report.checks.push({name:'Privacy proposal discloses disabled collection and unapproved status',pass:(await page.locator('main').innerText()).includes('No collection in any environment')&&(await page.locator('main').innerText()).includes('not yet approved')});
+ await page.goto(origin+'/citizens/support/thanks/');
+ report.checks.push({name:'Disabled registration confirmation does not imply receipt',pass:(await page.locator('main').innerText()).includes('No submission has been recorded')});
  await page.close();
 }catch(e){report.critical.push({reason:'Browser or interaction test: '+e.message});}
 finally{
