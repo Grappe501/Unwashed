@@ -192,6 +192,18 @@ try{
    report.checks.push({name:'UE-075 primary narrative '+route+' '+viewport.width,pass:prose.split(/\s+/).length>=300&&links>=5&&visible&&await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2)});
   }
  }
+ // UE-076.1: seven subject articles; verify mobile readability and contextual targets.
+ for(const viewport of [{width:1440,height:900},{width:390,height:844},{width:320,height:568}]){
+  await page.setViewportSize(viewport);
+  for(const route of ['/bill/topics/access/','/bill/topics/standards/','/bill/topics/implementation/','/bill/options/','/bill/status/','/legislators/legal/','/bill/history/']){
+   await page.goto(origin+route);
+   const article=page.locator('.legislative-subject-reading');
+   const metrics=await article.evaluate(el=>({words:el.innerText.trim().split(/\s+/).length,links:[...el.querySelectorAll('p a.reading-link')].map(a=>a.getAttribute('href')),visible:[...el.querySelectorAll('p')].every(p=>p.getBoundingClientRect().height>0),overflow:document.documentElement.scrollWidth>innerWidth+2}));
+   report.checks.push({name:'UE-076.1 legislative narrative '+route+' '+viewport.width,pass:metrics.words>=350&&metrics.links.length>=5&&metrics.visible&&!metrics.overflow});
+  }
+ }
+ await page.goto(origin+'/bill/history/');
+ report.checks.push({name:'UE-076.1 six historical source records',pass:await page.locator('.subject-history li').count()===6});
  // UE-070: every layer has substantive reading and contextual links.
  for(const viewport of [{width:1440,height:900},{width:390,height:844},{width:320,height:568}]){
   await page.setViewportSize(viewport);
