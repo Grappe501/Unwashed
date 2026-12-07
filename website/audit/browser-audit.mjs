@@ -255,6 +255,24 @@ try{
  report.checks.push({name:'UE-076.4 testimony range independent of selected seconds',pass:(await page.locator('#labor-results').innerText()).includes('3.33 hours')&&(await page.locator('#labor-range-results').innerText()).includes('$3,750.00–$7,500.00')});
  await page.locator('#labor-days').fill('0');
  report.checks.push({name:'UE-076.4 zero annual days yields zero annual gross value',pass:(await page.locator('#labor-range-results').innerText()).includes('$0.00–$0.00')});
+ // UE-076.5 — five agricultural narratives, figures, photographs and direct source-record access.
+ for(const viewport of [{width:1440,height:900},{width:390,height:844},{width:320,height:568}]){
+  await page.setViewportSize(viewport);
+  for(const route of ['/arkansas/flocks/','/arkansas/markets/','/arkansas/production/','/arkansas/atlas/','/arkansas/counties/']){
+   await page.goto(origin+route);
+   const article=page.locator('.agriculture-subject-reading');
+   const metrics=await article.evaluate(el=>({words:el.innerText.trim().split(/\s+/).length,links:[...el.querySelectorAll('p a.reading-link')].map(a=>a.getAttribute('href')),visible:[...el.querySelectorAll('p')].every(p=>p.getBoundingClientRect().height>0),overflow:document.documentElement.scrollWidth>innerWidth+2}));
+   const header=page.locator('[data-header-photo] img').first();
+   report.checks.push({name:'UE-076.5 agriculture narrative '+route+' '+viewport.width,pass:metrics.words>=350&&metrics.links.length>=6&&metrics.visible&&!metrics.overflow&&await page.locator('.agriculture-subject-figure').isVisible()&&await header.evaluate(async im=>{await im.decode();return im.naturalWidth>0&&im.getBoundingClientRect().height>20;})});
+   if(viewport.width===1440)for(const href of new Set(metrics.links)){const response=await page.request.get(origin+href);report.checks.push({name:'UE-076.5 contextual link '+route+' → '+href,pass:response.ok()});}
+  }
+ }
+ await page.goto(origin+'/arkansas/counties/');
+ const countyDirectory=await page.locator('.county-direct-directory li a').evaluateAll(es=>es.map(e=>e.getAttribute('href')));
+ report.checks.push({name:'UE-076.5 75 unique county directory links',pass:countyDirectory.length===75&&new Set(countyDirectory).size===75});
+ for(const href of countyDirectory){const response=await page.request.get(origin+href);report.checks.push({name:'UE-076.5 county direct access '+href,pass:response.ok()});}
+ await page.goto(origin+'/arkansas/flocks/');
+ report.checks.push({name:'UE-076.5 separate farm and layer denominators',pass:(await page.locator('.agriculture-subject-figure').innerText()).includes('90.43%')&&(await page.locator('.agriculture-subject-figure').innerText()).includes('0.65%')});
  // UE-070: every layer has substantive reading and contextual links.
  for(const viewport of [{width:1440,height:900},{width:390,height:844},{width:320,height:568}]){
   await page.setViewportSize(viewport);
