@@ -23,7 +23,7 @@ let browser;
 try{
  browser=await chromium.launch({headless:true});
  const viewports=[{width:1440,height:900},{width:1366,height:768},{width:390,height:844},{width:320,height:568}];
- const routes=['/','/bill/','/bill/topics/standards/','/research/','/research/states/','/legislators/','/legislators/papers/legal/','/citizens/','/citizens/learn/','/citizens/learn/law/','/citizens/learn/science/','/citizens/learn/handling/','/citizens/learn/farms/','/citizens/learn/economics/','/citizens/learn/evidence/','/citizens/participation/','/citizens/share/','/citizens/support/','/economics/calculator/','/search/','/bill/status/','/bill/redline/','/legislators/legal/','/legislators/legal/state/203/','/safety/','/safety/science/','/safety/science/faq/spoilage/','/research/studies/sci-007/','/research/states/map/','/arkansas/','/arkansas/counties/','/arkansas/counties/white/','/arkansas/atlas/','/arkansas/atlas/rankings/','/arkansas/atlas/compare/','/arkansas/atlas/history/','/arkansas/atlas/distribution/','/economics/intelligence/','/economics/intelligence/scenarios/','/economics/intelligence/sensitivity/','/citizens/media/','/citizens/media/farms/','/citizens/privacy/'];
+ const routes=['/','/bill/','/bill/topics/standards/','/research/','/research/discovery/','/research/discovery/explore/','/research/discovery/gaps/','/research/discovery/method/','/research/discovery/topics/science/','/research/states/','/legislators/','/legislators/papers/legal/','/citizens/','/citizens/learn/','/citizens/learn/law/','/citizens/learn/science/','/citizens/learn/handling/','/citizens/learn/farms/','/citizens/learn/economics/','/citizens/learn/evidence/','/citizens/participation/','/citizens/share/','/citizens/support/','/economics/calculator/','/search/','/bill/status/','/bill/redline/','/legislators/legal/','/legislators/legal/state/203/','/safety/','/safety/science/','/safety/science/faq/spoilage/','/research/studies/sci-007/','/research/states/map/','/arkansas/','/arkansas/counties/','/arkansas/counties/white/','/arkansas/atlas/','/arkansas/atlas/rankings/','/arkansas/atlas/compare/','/arkansas/atlas/history/','/arkansas/atlas/distribution/','/economics/intelligence/','/economics/intelligence/scenarios/','/economics/intelligence/sensitivity/','/citizens/media/','/citizens/media/farms/','/citizens/privacy/'];
  for(const viewport of viewports){
   const context=await browser.newContext({viewport,deviceScaleFactor:1,bypassCSP:true});
   const page=await context.newPage();
@@ -240,6 +240,18 @@ try{
  report.checks.push({name:'Self-check opens by keyboard and preserves Salmonella caveat',pass:await page.locator('.lesson-check details[open]').count()===1&&(await page.locator('.lesson-check details').innerText()).includes('not proof of pathogen absence')});
  await page.goto(origin+'/citizens/participation/');
  report.checks.push({name:'Civic information retains disabled signup and privacy routes',pass:await page.locator('main a[href="/citizens/support/"]').count()===1&&await page.locator('main a[href="/citizens/privacy/"]').count()===1&&(await page.locator('main').innerText()).includes('Registration is disabled')});
+ await page.goto(origin+'/research/discovery/');
+ report.checks.push({name:'Research discovery provides six source-linked pathways',pass:await page.locator('.learning-grid a').count()===6});
+ await page.goto(origin+'/research/discovery/explore/?record=CL-06');
+ await page.locator('#discovery-record').waitFor({state:'visible'});
+ report.checks.push({name:'Graph explorer preserves unresolved claim and typed relationships',pass:(await page.locator('#discovery-selected').innerText()).includes('unresolved')&&(await page.locator('#discovery-related').innerText()).includes('Claim register reference')});
+ await page.locator('#discovery-type').selectOption('county');
+ await page.locator('#discovery-filter').fill('White County');
+ report.checks.push({name:'Graph search finds county and incoming dataset relationship',pass:await page.locator('#discovery-record option').count()===1&&(await page.locator('#discovery-related').innerText()).includes('Incoming')});
+ await page.goto(origin+'/research/discovery/gaps/');
+ report.checks.push({name:'Research gap register preserves 38 unresolved states',pass:await page.locator('.discovery-gap').count()===6&&(await page.locator('main').innerText()).includes('38 of 50')});
+ await page.goto(origin+'/research/studies/sci-007/');
+ report.checks.push({name:'Study record links back to graph',pass:await page.locator('main a[href="/research/discovery/explore/?record=SCI-007"]').count()===1});
  await page.close();
 }catch(e){report.critical.push({reason:'Browser or interaction test: '+e.message});}
 finally{
