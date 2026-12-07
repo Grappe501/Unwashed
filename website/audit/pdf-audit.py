@@ -6,6 +6,7 @@ audit=Path("audit-output/publications")
 audit.mkdir(parents=True,exist_ok=True)
 manifest=json.loads((out/"publication-manifest.json").read_text())
 data=json.loads(Path("website/public-resources.json").read_text())
+assert manifest["edition"]=="1.2"
 assert len(manifest["documents"])==7
 assert len({r["file"] for r in manifest["documents"]})==7
 def norm(s):
@@ -38,8 +39,19 @@ for r in manifest["documents"]:
     if r["file"]=="public-fact-sheet.pdf":
         for title in ["Current law and the proposal","Arkansas small-flock farms","Egg quality is not egg safety","National regulatory research"]:
             assert title in text,title
+    page_text=[p for p in content.split("\f") if p.strip()]
+    assert len(page_text)==pages,(f.name,len(page_text),pages)
+    body_counts=[]
+    for page_content in page_text:
+        body="\n".join(line for line in page_content.splitlines() if not line.startswith(("ARKANSAS UNWASHED EGGS","Research edition","Page ")))
+        body_counts.append(len(body.split()))
+    sparse=[i for i,n in enumerate(body_counts,1) if n<65]
+    if papers:
+        assert "RESEARCH AT A GLANCE" in text
+        assert text.count("Source register")>=len(papers)
+        assert text.count("SECTION 01 / 09")>=len(papers)
     (audit/(f.stem+".txt")).write_text(content)
     subprocess.run(["pdftoppm","-png","-r","100",str(f),str(audit/f.stem)],check=True)
-    records.append({"file":f.name,"pages":pages,"bytes":f.stat().st_size,"sha256":r["sha256"]})
+    records.append({"file":f.name,"pages":pages,"bytes":f.stat().st_size,"sha256":r["sha256"],"pageWordCounts":body_counts,"sparsePagesForVisualReview":sparse})
 (audit/"report.json").write_text(json.dumps(records,indent=2)+"\n")
 print(json.dumps(records,indent=2))
