@@ -166,3 +166,34 @@ main{min-height:0;flex:1 0 auto;width:100%}
  .search-pager{margin:5px 0}
  footer{padding:4px 8px}
 }
+
+/* UE-013C: small-screen audit fixes, with explicit disclosures rather than clipping. */
+.calc-settings{border:1px solid var(--line);background:var(--white);border-radius:5px;margin-top:8px}
+.calc-settings>summary{cursor:pointer;font-weight:750;padding:12px;min-height:44px}
+.calc-settings[open]>.calc-groups{padding:8px}
+.calc-group summary:focus-visible,.calc-settings summary:focus-visible{outline:3px solid var(--rust);outline-offset:-3px}
+.support-form label:has(input[name="name"]){grid-column:1;grid-row:auto}
+.support-form label:has(input[name="zip"]){grid-column:2;grid-row:auto}
+.support-form label:has(input[name="email"]){grid-column:1/-1;grid-row:auto}
+/* Place name and ZIP on one row without changing keyboard order: use DOM order on small screens. */
+@media(max-width:360px) and (max-height:650px){
+ .brief-sections .cards{grid-template-columns:repeat(2,minmax(0,1fr));gap:5px}
+ .brief-sections .cards .tile{display:block;min-height:55px;padding:7px}
+ .brief-sections .cards .tile .kicker{display:block;margin-bottom:4px}
+ .brief-sections .cards .tile h2{font-size:15px;line-height:1.15}
+ .brief-sections .cards .tile .arrow{display:none}
+ .calc-results div{padding:5px}
+ .calc-results span{font-size:11px;line-height:1.2}
+ .calc .actions{display:grid;grid-template-columns:1fr 1fr;gap:5px}
+ .calc .actions a,.calc .actions button{font-size:12px;padding:7px 5px;min-height:38px}
+ .calc-settings>summary{padding:9px 11px;min-height:42px}
+ .search-results li .kicker{font-size:9px;line-height:1.1}
+ .search-results li>a{margin:2px 0;font-size:16px;line-height:1.2}
+ .search-results li{padding:5px 7px}
+ .search-results li>p{display:none}
+ .search-pager button{min-height:39px;padding:7px 12px}
+ .support-form{grid-template-columns:minmax(0,2fr) minmax(0,1fr);gap:7px;padding:8px}
+ .support-form>label{min-width:0}
+ .support-form .consent{font-size:12px}
+ .support-form input:not([type=checkbox]){min-height:36px}
+}
