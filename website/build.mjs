@@ -403,5 +403,50 @@ const subjectAudit=subjects.map(([route,story])=>{
  return {route,words:prose.replace(/\[([^\]]+)\]\([^)]+\)/g,(_,label)=>label).trim().split(/\s+/).length,sections:story.length,contextualLinks:contextual.length,editorialStatus:node.editorialStatus};
 });
 fs.writeFileSync(path.join(out,'downloads','subject-narrative-inventory.json'),JSON.stringify({scope:'Build-time subject route and graph reconciliation; not human readability, scientific or browser acceptance.',subjects:subjectAudit},null,2)+'\n');
+// UE-077: audit rendered prose, actual inline links and the entire graph route inventory.
+const completeNarratives=[
+ ['/',homeStory,'home-reading'],['/overview/',overviewStory,'overview-reading'],['/bill/',billStory,'bill-reading'],
+ ...Object.entries(hubStories).filter(([r])=>r!=='/safety/science/').map(([r,s])=>[r,s,'hub-reading']),
+ ...subjects.map(([r,s])=>[r,s,'subject-reading'])
+];
+assert.equal(completeNarratives.length,42);
+assert.equal(new Set(completeNarratives.map(x=>x[0])).size,42);
+const graphIds=new Set(narrativeGraph.nodes.map(n=>n.id));
+assert.equal(graphIds.size,narrativeGraph.nodes.length);
+assert.equal(new Set(narrativeGraph.nodes.map(n=>n.route)).size,narrativeGraph.nodes.length);
+assert.ok(narrativeGraph.edges.every(e=>graphIds.has(e.from)&&graphIds.has(e.to)));
+const proseMetrics=prose=>{
+ const plain=prose.replace(/\[([^\]]+)\]\([^)]+\)/g,(_,label)=>label);
+ const words=plain.match(/\b[A-Za-z]+(?:['’–-][A-Za-z]+)*\b/g)||[];
+ const sentences=plain.split(/(?<=[.!?])\s+(?=[A-Z“])/).length;
+ const syllables=words.reduce((a,w)=>{w=w.toLowerCase().replace(/[^a-z]/g,'');if(w.length<=3)return a+1;w=w.replace(/(?:[^laeiouy]es|ed|[^laeiouy]e)$/,'').replace(/^y/,'');return a+Math.max(1,(w.match(/[aeiouy]{1,2}/g)||[]).length)},0);
+ return {words:words.length,sentences,estimatedGrade:Math.round((.39*words.length/sentences+11.8*syllables/words.length-15.59)*10)/10};
+};
+const narrativeAudit=completeNarratives.map(([route,story,cls])=>{
+ const node=narrativeGraph.nodes.find(n=>n.route===route);
+ assert.ok(node&&routes.has(route),'Missing narrative node/route '+route);
+ const html=routes.get(route);
+ const articles=[...html.matchAll(/<article class="narrative-reading ([^"]*)"[^>]*>([\s\S]*?)<\/article>/g)].filter(m=>m[1].includes(cls));
+ assert.equal(articles.length,1,'Expected one main narrative article '+route);
+ const prose=story.flatMap(s=>s.slice(1)).join(' ');
+ const expected=[...prose.matchAll(/\[([^\]]+)\]\((\/[^)]+)\)/g)].map(m=>({phrase:m[1],target:m[2]}));
+ const rendered=[...articles[0][2].matchAll(/<a class="reading-link" href="([^"]+)">([^<]*)<\/a>/g)].map(m=>({target:m[1],phrase:m[2]}));
+ assert.deepEqual(rendered,expected.map(e=>({target:esc(e.target),phrase:esc(e.phrase)})),'Rendered narrative link mismatch '+route);
+ const missingGraph=expected.filter(e=>!narrativeGraph.edges.some(x=>x.from===node.id&&narrativeGraph.nodes.find(n=>n.id===x.to)?.route===e.target&&x.phrase===e.phrase));
+ assert.equal(missingGraph.length,0,'Missing graph links '+route);
+ assert.ok(expected.every(e=>routes.has(e.target)),'Missing narrative destination '+route);
+ return {route,level:node.level,sections:story.length,links:expected.length,...proseMetrics(prose),review:'human and specialist review outstanding'};
+});
+const mappedRoutes=new Set(narrativeGraph.nodes.map(n=>n.route));
+const unmappedRoutes=[...routes.keys()].filter(r=>!mappedRoutes.has(r));
+const missingMappedRoutes=narrativeGraph.nodes.filter(n=>!routes.has(n.route)).map(n=>({id:n.id,route:n.route,level:n.level}));
+const classify=r=>/\/page-\d+\/$/.test(r)?'pagination_alias':r.includes('/assignment/')?'review_record':r.includes('/faq/')?'technical_question':r.includes('/sources/')?'source_record':r.includes('/map/')||r.includes('/compare/')?'utility': 'requires_editorial_classification';
+const plan500=JSON.parse(fs.readFileSync('website/architecture/500FT_WORK_QUEUE.json','utf8'));
+const queueIds=plan500.passes.flatMap(p=>p.nodes.map(n=>n.id));
+assert.equal(queueIds.length,162);
+assert.equal(new Set(queueIds).size,162);
+assert.deepEqual([...queueIds].sort(),narrativeGraph.nodes.filter(n=>n.level===500).map(n=>n.id).sort());
+fs.writeFileSync(path.join(out,'downloads','narrative-acceptance-inventory.json'),JSON.stringify({scope:'Static generated article and graph reconciliation. Estimated grade uses heuristic syllable counts, not certified reading levels. Browser and specialist acceptance are separate.',narratives:narrativeAudit,mappedNodes:narrativeGraph.nodes.length,graphEdges:narrativeGraph.edges.length,generatedRoutes:routes.size,missingMappedRoutes,unmappedRoutes:unmappedRoutes.map(route=>({route,category:classify(route)})),planned500FootSubjects:queueIds.length},null,2)+'\n');
+console.log('UE-077 reconciled '+narrativeAudit.length+' rendered narratives; '+missingMappedRoutes.length+' mapped route mismatches; '+unmappedRoutes.length+' generated routes outside graph.');
 console.log('UE-076.6 reconciled '+subjectAudit.length+' subject narratives.');
 console.log('Built and validated '+routes.size+' pages and '+data.sections.length+' provision anchors.');
