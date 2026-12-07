@@ -14,6 +14,10 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python3 -m pip install -r website/requirements-pdf.txt
       - run: node website/build.mjs
       - run: node website/audit/release-inventory.mjs
       - uses: actions/upload-artifact@v4
@@ -34,6 +38,10 @@ jobs:
           node-version: '22'
       - run: npm install --no-save --no-package-lock playwright@1.51.1 axe-core@4.10.3
       - run: npx playwright install --with-deps chromium
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python3 -m pip install -r website/requirements-pdf.txt
       - run: node website/build.mjs
       - run: node website/audit/browser-audit.mjs
       - uses: actions/upload-artifact@v4
