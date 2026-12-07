@@ -73,6 +73,51 @@
             15,
             17
           ]
+        ],
+        [
+          "Provision-by-provision analysis: eligible producer and product",
+          "Proposed subsection 203(b)(1) would authorize washed or unwashed eggs only for the specified producer and transaction. The fewer-than-700-hen limit is a continuation of a threshold in the existing applicability provision, not a new scientific safety threshold. The draft counts hens rather than only laying hens, includes multiple production locations, and addresses subdivision of commonly controlled flocks. Counsel should determine how ownership and common control can be defined without inadvertently aggregating unrelated household operations.\n\nProposed subsection (b)(2) differentiates the product, producer and buyer. Domesticated chicken eggs from the producer's own flock are the intended category; eggs obtained from another producer are excluded. The definition of unwashed excludes liquid treatment after laying. It does not independently validate dry cleaning: whether an approved dry method should be allowed requires agency and specialist review. Direct sale includes an authorized employee, but not an intervening purchase for resale. Independent carrier delivery is an unresolved drafting question.\n\nIllustrative boundary cases include a farm selling its own qualifying eggs at a market, a producer selling purchased eggs, and a restaurant buying eggs for food preparation. Only the first example is within the proposed channel definition, and even that example would remain subject to all other conditions. These examples are interpretations of the discussion draft, not advice that such transactions are currently lawful. The distinction between existing law and proposed law must appear in any derivative summary.",
+          [
+            1,
+            5,
+            14,
+            15
+          ]
+        ],
+        [
+          "Provision-by-provision analysis: safeguards and exceptions",
+          "Subsection (b)(3) sets product acceptance, packaging, disclosure and temperature conditions. It does not authorize visibly dirty, cracked, leaking or inedible eggs. Required screening is left to methods consistent with applicable safety standards. The draft permits previously used cartons only when prior identifying and brand information has been removed; counsel must reconcile this with existing packaging and truthful identity requirements. The contemplated label distinguishes ungraded status from unwashed status. Neither term implies a particular grade, freshness, health benefit or safety equivalence.\n\nSubsection (b)(4) proposes records of packing date, quantity, date and channel of sale sufficient to identify affected batches. Two-year retention is provisional, and individual household purchaser identities are not required solely by this proposed provision. Counsel should examine whether existing invoices apply, whether a batch identifier is needed, and what records may lawfully be requested. A separate label and records crosswalk should document each obligation, not collapse them into a single general traceability rule.\n\nSubsection (b)(5) identifies narrow grading and descriptive-label exceptions to sections 206, 207(b)(2), 208(a), and 212(b) and (c)(3). It expressly retains inedible-egg, misleading-label and fitness prohibitions. The references are drafting hypotheses requiring line-by-line reconciliation. Subsection (b)(6) excludes resale, food-service, institutional, interstate and other-producer sales and does not create a general permit exemption. Existing enforcement and fee provisions should be checked even when no amendment is proposed.",
+          [
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            18
+          ]
+        ],
+        [
+          "Rulemaking, federal overlay and unresolved legal dependencies",
+          "Proposed subsection (c) directs the Arkansas Board of Animal Health to adopt implementing rules and limits a wet-wash requirement imposed solely on qualifying unwashed eggs. It expressly preserves lawful disease-control and stop-sale actions. Sections 2 and 3 contemplate coordination with agriculture and health agencies and an operative date of January 1, 2028, which is a placeholder. Counsel should evaluate the effective-date mechanism, delegation language, administrative rule process and whether a delayed operative date is necessary.\n\nThe federal provisions in the register regulate different activities. Section 115.50 addresses retail refrigeration; section 101.17(h) addresses safe-handling labeling; section 118.1 concerns the scope of federal production and related holding or transportation requirements. The fewer-than-3,000 production threshold cannot be substituted for the Arkansas draft's fewer-than-700 threshold or used to waive all federal duties. USDA restricted-egg and temperature provisions require separate review. The current Arkansas rule and its official PDF are complementary sources; the online version remains the primary version check.\n\nA counsel-reviewed decision record should identify the exact version of each affected provision, the intended legal effect, any conflict with a definition or cross-reference, and the disposition of that conflict. Issues not resolved by the available text include permit applicability to farm packing, cooling before packing, record retention, label placement, mixed cartons and agency responsibilities. No finding of preemption, constitutionality, administrative approval or current exemption is made here.",
+          [
+            2,
+            3,
+            4,
+            9,
+            10,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20
+          ]
         ]
       ],
       "sources": [
@@ -143,6 +188,18 @@
         [
           "Arkansas refrigeration rule",
           "https://codeofarrules.arkansas.gov/Rules/Rule?chapterID=3&levelType=section&partID=211&sectionID=23267&subChapterID=9&subPartID=3794&titleID=2"
+        ],
+        [
+          "Official Part 157 rule PDF, March 22, 2026",
+          "https://webftp.blr.arkansas.gov/Home/FTPDocument?path=CAR%2FParts%2F2CARpt157.pdf"
+        ],
+        [
+          "7 CFR 57.100 · Restricted egg exemptions",
+          "https://www.law.cornell.edu/cfr/text/7/57.100"
+        ],
+        [
+          "9 CFR 590.50 · USDA temperature and labeling",
+          "https://www.law.cornell.edu/cfr/text/9/590.50"
         ]
       ],
       "related": [
@@ -155,8 +212,8 @@
           "Legal crosswalk"
         ]
       ],
-      "version": "0.2",
-      "reviewStatus": "Research synthesis; independent review outstanding"
+      "version": "0.3",
+      "reviewStatus": "Expanded research synthesis; independent review outstanding"
     },
     {
       "id": "science",
@@ -241,6 +298,43 @@
             19,
             20,
             21
+          ]
+        ],
+        [
+          "Interpreting experimental evidence and uncertainty",
+          "A useful evidence hierarchy for this question is organized by outcome, not by whether a result favors a particular regulatory choice. Physical quality studies estimate changes in albumen or yolk characteristics, weight, shell properties and similar measurements. Microbial surface and penetration studies examine organism recovery or detection under specified conditions. Outbreak investigations and risk assessments address different links between contamination, exposure and illness. The studies cannot be combined into a single measure of safety without a defensible model connecting those outcomes.\n\nIn the Jones comparison, the refrigerated washed and unwashed arms had nearly identical cumulative weight loss at week fifteen, whereas washed and oiled eggs had markedly lower loss. The unwashed ambient arm lost much more weight. The absence of a washed ambient comparator prevents a complete factorial wash-temperature interpretation. The study does not measure pathogen risk or prove that a fifteen-week storage period is safe.\n\nIn the Gole challenge study, direct culture and enrichment PCR provide different estimates. A positive molecular result may reflect material from organisms that are not viable. It is therefore incorrect to convert the higher PCR proportion into a proportion of consumers likely to become ill. Culture also has limitations; its result is conditional on the methods and detection conditions. Record the assay, organism, sample denominator, storage temperature and experimental setting together. The two results are measurements within one study, not independent replications.",
+          [
+            3,
+            8,
+            17,
+            18,
+            22
+          ]
+        ],
+        [
+          "Biological variability and transferability to small flocks",
+          "The natural cuticle varies by hen, genotype, age and egg. The register's 2022 genotype study documents variability within modern laying strains. Research on bacterial penetration and deposition adds support for the biological barrier mechanism, but it does not guarantee that an unwashed egg has complete coverage. A handling category is consequently not a measurement of cuticle condition. A visibly clean shell likewise is not evidence that either the shell or contents are free of a pathogen.\n\nTransferability is a separate question from internal study validity. Experimental eggs from a commercial flock, eggs from selected genetic lines, and eggs deliberately exposed to organisms under laboratory conditions do not necessarily represent Arkansas small-farm practices. Relevant differences may include collection frequency, housing, environmental exposure, sorting, transport, cold-chain performance and household handling. These are factors to evaluate, not established differences in contamination rates between producer types.\n\nA specialist review should compare how the studies measure the cuticle, how wash treatments were defined, whether comparison groups were otherwise comparable, and whether methods and results are available in the original paper. The current project records four selected full-text appraisals out of twenty-one heterogeneous evidence records. The three newer penetration records have abstract-level appraisals only. The selected review is not a systematic review, and it lacks independent risk-of-bias assessment.",
+          [
+            1,
+            7,
+            16,
+            19,
+            20,
+            21,
+            22
+          ]
+        ],
+        [
+          "Food-safety assessment questions and limits of inference",
+          "The central unanswered question is the comparative risk of a specified regulated direct-household pathway, not whether an individual laboratory study shows a favorable biological property. A defensible review would first describe the proposed producer population, acceptance criteria, transport conditions and household use. It would then examine contamination and exposure pathways, including contamination before laying and after laying, and the evidence for the proposed controls. The review should identify where primary data are missing and where an extrapolation is required.\n\nThe proposal does not waive applicable refrigeration or federal safe-handling instructions. The current consumer reference remains official FDA guidance: prompt refrigeration at 40°F or below, best quality within three weeks, and suitable cooking or pasteurized eggs for raw or undercooked preparations. The 45°F ambient retail requirement serves a different regulatory function and does not replace household advice. Experimental storage periods, spoilage outcomes and cuticle measurements cannot support a new consumer expiration date.\n\nReviewers should examine the cleanliness criterion, exclusion of damaged or inedible eggs, screening methods, suitability of packaging, temperature management, traceability and incident response. A qualified food-safety specialist must determine whether proposed controls are adequate, whether additional conditions are needed and how any unresolved risk should be communicated. The project makes no finding that washed or unwashed eggs are categorically safer, no Arkansas-specific comparative illness estimate, and no recommendation to conduct unvalidated handling or sales.",
+          [
+            8,
+            9,
+            11,
+            12,
+            13,
+            18,
+            22
           ]
         ]
       ],
@@ -328,6 +422,10 @@
         [
           "SCI-021 · Separate Gole et al. 2014 study",
           "https://pubmed.ncbi.nlm.nih.gov/24859187/"
+        ],
+        [
+          "UE-024 quantitative appraisal record",
+          "https://github.com/Grappe501/Unwashed/blob/f339916bddd02ecb5e04ea10adb7c006ad33b161/research/UE-024_SCIENTIFIC_APPRAISAL.md"
         ]
       ],
       "related": [
@@ -340,8 +438,8 @@
           "Claim register"
         ]
       ],
-      "version": "0.4",
-      "reviewStatus": "Research synthesis; independent review outstanding"
+      "version": "0.5",
+      "reviewStatus": "Expanded research synthesis; independent review outstanding"
     },
     {
       "id": "economics",
@@ -397,6 +495,36 @@
           [
             5
           ]
+        ],
+        [
+          "Inventory denominators and historical comparison",
+          "The 2022 census counts 4,525 Arkansas farms with layers, versus 4,249 in 2017. The three smallest published inventory bands contain 4,092 farms in 2022 and 3,879 in 2017. The difference is 213 farms, approximately 5.5% of the earlier count. These are census snapshots, not matched farms or a measured rate of new entry. Changes in reported inventories, farm composition and census coverage may contribute. The three bands contain 93,745 layers in 2022, less than one percent of the statewide layer inventory.\n\nThe eight farms in the 400–3,199 band are not individually classified by the proposed fewer-than-700 threshold. Neither the published band nor its combined inventory identifies how many qualify. In addition, the draft uses hens across production locations, while the census reports farms with layers. Eligibility also requires own production and a qualifying sales channel. A small-flock census count is consequently not a count of qualifying businesses, sellers, households or supporters.\n\nThe direct consumer food-sales measure covers all products: approximately $8.537 million among 1,436 reporting farms in 2022, compared with $9.215 million among 1,509 in 2017. The separate local retail, institutional and hub channel includes different transactions and may overlap in farm count. The annual egg production report includes hatching eggs as well as table eggs. None of these denominators can be treated as a direct estimate of the market for unwashed shell eggs.",
+          [
+            1,
+            2,
+            3,
+            7
+          ]
+        ],
+        [
+          "Illustrative marginal economics and break-even",
+          "The existing model estimates the incremental change associated with a hypothetical shift in the handling of a fixed quantity of eggs. For a 100-hen example with 220 eggs per hen annually, 85% of eggs sold and half of the sold volume shifted, the affected volume is approximately 779.17 dozen per year. A net cash difference of five cents per shifted dozen produces approximately $38.96 before transition costs. A net time saving of one minute per dozen produces approximately 12.99 hours per year; valuing that time at $15 per hour produces $194.79 of imputed labor value. The combined illustrative value is $233.75, not additional cash profit.\n\nA producer with additional sorting, packaging or documentation burdens may instead have negative net cash or time savings. The added-cost scenario changes those assumptions and produces a loss, while the time-saving scenario illustrates a different outcome. The model keeps sales volume and refrigeration unchanged and does not assume a price premium. The result cannot be multiplied by the census farm count to estimate statewide benefits.\n\nFor a positive shifted volume, the cash break-even premium per dozen equals annual transition cost divided by shifted dozens, less avoided washing cash cost per dozen, plus additional unwashed handling cash cost per dozen. A negative calculated premium would mean that the modeled avoided costs exceed the modeled additional costs even without a positive premium. Actual prices, demand and costs have not been measured. The separate owner-time valuation should never be added again to an already labor-inclusive cash measure.",
+          [
+            5,
+            6,
+            8,
+            9
+          ]
+        ],
+        [
+          "Measurement design and fiscal uncertainty",
+          "An economic evaluation needs two distinct records: a baseline of ordinary lawful operations and a hypothetical alternative accounting for the proposed requirements. For baseline observations, the existing protocol records batch quantities, active and cleanup time, supplies, water, energy and avoidable future equipment costs. It separates rejected or unsold eggs from sales. Sunk equipment should not be treated as recoverable cash savings. Observations and hypothetical inputs must be labeled separately.\n\nA consumer research instrument should describe washed and unwashed alternatives without implying superior safety or quality. The protocol includes equal-price preference questions, neutral response choices and comparable product characteristics. It is not active, and no responses have been collected. Even a future convenience sample would not establish statewide demand without a defensible sampling and inference design. Privacy, consent, access, retention and deletion review precede any collection.\n\nThe fiscal worksheet separates one-time rulemaking, guidance, training and administrative work from ongoing inspection, records review, inquiries and incident response. It requests hours, loaded labor rates, nonlabor costs and verified offsets from responsible agencies. Unknown entries remain unknown rather than zero. No agency estimate has been supplied. A decision record should explicitly differentiate private incremental cash effects, owner-time effects, public administrative costs and consumer preferences rather than combine them into a single speculative net benefit.",
+          [
+            4,
+            5,
+            8,
+            9
+          ]
         ]
       ],
       "sources": [
@@ -427,6 +555,14 @@
         [
           "UE-017 USDA county poultry inventory",
           "https://www.nass.usda.gov/sites/default/files/publications/agcensus/2022/Full_Report/Volume_1,_Chapter_2_County_Level/Arkansas/st05_2_019_019.pdf"
+        ],
+        [
+          "UE-018 advanced economic model",
+          "https://github.com/Grappe501/Unwashed/blob/7c6422ace0ca28c167e4a20d396d1fbef558d372/research/models/advanced-economics.mjs"
+        ],
+        [
+          "UE-018 economic measurement protocol",
+          "https://github.com/Grappe501/Unwashed/blob/7c6422ace0ca28c167e4a20d396d1fbef558d372/research/UE-018_ECONOMIC_MEASUREMENT.md"
         ]
       ],
       "related": [
@@ -439,8 +575,8 @@
           "Census data"
         ]
       ],
-      "version": "0.4",
-      "reviewStatus": "Research synthesis; independent review outstanding"
+      "version": "0.5",
+      "reviewStatus": "Expanded research synthesis; independent review outstanding"
     },
     {
       "id": "precedents",
@@ -513,6 +649,51 @@
           [
             13,
             14
+          ]
+        ],
+        [
+          "Comparative pathways and non-equivalent thresholds",
+          "The expanded register describes twelve scoped classifications out of fifty jurisdictions. Arizona's explicit nest-run category is a volume-limited sales pathway; Wisconsin's explicit nest-run category is a producer-to-licensed-handler pathway. Although both recognize an unwashed product, the destination and applicable downstream controls differ. A count of explicit product categories therefore cannot be interpreted as a count of direct household exemptions.\n\nPennsylvania's May 2026 guidance describes small-flock conditions and conditional washing, with a geographic limitation, applicable licensing, minimum grade and refrigeration requirements. Oregon's farm-direct license exception and Extension cleaning guidance are distinct elements of its framework. Washington's current shell-cleaning rule recognizes a dry method, but a separate channel and licensing analysis remains necessary. Minnesota's guidance likewise distinguishes cleaning recognition from the conditions of sale. These distinctions are more informative than a binary permissive-versus-restrictive ranking.\n\nA flock threshold is an inventory condition, whereas a weekly, monthly or annual volume limit concerns sales or production. The figures cannot be translated reliably without observed laying rates, rejection and household-use quantities, and actual sold volume. Geographic restrictions, retailer eligibility and producer aggregation introduce additional differences. The proposed Arkansas route uses a narrower household destination, no interstate sale and an own-flock limit. Comparing alternatives requires documenting each variable on its own terms.",
+          [
+            1,
+            5,
+            12,
+            14,
+            15,
+            17,
+            18,
+            19,
+            20,
+            21
+          ]
+        ],
+        [
+          "Interpreting the border-state record",
+          "Border proximity alone does not establish comparable law. Tennessee's repeal and Extension guidance provide a distinct example of a limited regulatory interpretation, while Oklahoma's recent amendment creates an own-flock ungraded channel with a monthly volume limit. Neither automatically answers the separate question of federal requirements or the applicability of a particular cleaning process.\n\nMissouri, Louisiana, Mississippi and Texas each present exemptions or scoped provisions that warrant precise treatment. A licensing exemption changes the requirement to hold a particular license; a grading exception changes whether a grade is assigned; a cleaning rule specifies a different product or process condition. An exemption from one does not establish an exemption from another. Where the register has not located direct language resolving washing, the classification remains unresolved. Earlier agency guidance that predates an amendment requires renewed review.\n\nA future comparative review should retrieve the official consolidated statute, the latest effective administrative rule, any applicable agency guidance, and relevant federal references. It should mark each source's effective date and channel, distinguish proposed amendments from adopted law, and preserve conflicting text until resolved. The 38 unresolved states are a research gap, not evidence that they prohibit or permit the contemplated sale. No state record currently constitutes a completed formal legal opinion.",
+          [
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            13,
+            14
+          ]
+        ],
+        [
+          "Regulatory design questions rather than safety equivalence",
+          "The comparative evidence can inform a neutral design review of the proposed category. One question is whether the statutory definition should distinguish unwashed from ungraded status and require separate disclosure. Another is which parties may participate in the transaction and whether a processing or resale channel needs its own conditions. A third is how the producer threshold, recordkeeping and applicable permit conditions interact. These questions arise from the reviewed regulatory mechanisms, not from measured outcomes of those mechanisms.\n\nThe working Arkansas option B is limited to household sales and leaves the existing retailer route intact. Option A instead changes the current applicability provision and could affect a broader channel. Option C contemplates a later separate retailer extension. Because different routes create different legal and operational dependencies, their implications should be analyzed independently. The comparison register should not present a provision permitting nest-run sales to processors as precedent for an identical household exemption.\n\nIndependent counsel should verify the exact current rules of any jurisdiction used as a direct comparison. A separate food-safety appraisal should address whether production, distribution and exposure assumptions are comparable. The existence of an alternative regulation does not show that it produces lower illness rates, reduced costs or higher demand. The dataset identifies questions for review rather than supplying those conclusions.",
+          [
+            1,
+            12,
+            13,
+            14,
+            15,
+            17,
+            18,
+            20,
+            21
           ]
         ]
       ],
@@ -612,8 +793,8 @@
           "Policy alternatives"
         ]
       ],
-      "version": "0.5",
-      "reviewStatus": "Research synthesis; independent review outstanding"
+      "version": "0.6",
+      "reviewStatus": "Expanded research synthesis; independent review outstanding"
     },
     {
       "id": "implementation",
@@ -676,6 +857,39 @@
             4,
             5
           ]
+        ],
+        [
+          "Pre-operative dependencies and accountable roles",
+          "The draft is a proposal, not a filed bill, enacted law or approved implementation program. The provisional date of January 1, 2028 is intended to leave time for rulemaking and guidance, but its adequacy and legal mechanics require review. A planning sequence would separate pre-filing drafting review, legislative consideration if a bill is filed, any required rulemaking after enactment, preparation of producer information and operational readiness. None of those later events is represented as having occurred.\n\nUnder the proposed text, the Board of Animal Health would develop implementing rules with the Department of Agriculture and Department of Health. The exact allocation of regulatory duties, inspection responsibilities, market oversight and incident response must be determined by qualified counsel and the agencies. Act 703 is part of the existing authority context, not evidence of approval of this proposal. Each agency review should identify the provision it addresses, the legal authority it relies on, its resource implications and any required changes.\n\nA readiness record should preserve both the proposed text version and the corresponding rule version. Where an agency identifies an inconsistency, the record should distinguish a statutory amendment from an implementing rule or nonbinding guidance change. No operating procedure, training material or producer eligibility determination should be treated as approved until the appropriate authority has acted.",
+          [
+            1,
+            2,
+            4,
+            5,
+            6
+          ]
+        ],
+        [
+          "Batch traceability and incident-response questions",
+          "The proposed batch records cover packing date, quantity, date and channel of sale, with a provisional two-year retention period. The policy objective is to support identification of affected batches in a food-safety investigation while avoiding a new requirement to collect individual household purchaser identities solely under the proposed provision. That objective does not override otherwise applicable lawful records duties, and the retention period is not yet justified by an agency assessment.\n\nA reviewer should determine how a batch is defined, whether several collection or packing dates may be combined, how rejected product is recorded, and whether label information can identify the affected batch. The draft does not specify a universal electronic system. Paper records may be more proportionate for some small operations if the applicable requirements permit them. Conversely, a poorly defined record could make an investigation impractical even when records exist.\n\nIncident-response planning should identify lawful responsibility for receiving a complaint, evaluating an affected batch, stopping sales, notifying relevant parties and coordinating with public-health authorities. These are planning questions, not a replacement for an agency-approved recall plan. Existing disease-control and enforcement powers are expressly preserved. The records design, retention and access procedures require legal, food-safety and operational review before implementation.",
+          [
+            2,
+            4,
+            5,
+            6
+          ]
+        ],
+        [
+          "Acceptance criteria, measurement and review disposition",
+          "A prospective implementation assessment should distinguish three kinds of evidence: a documented legal authority, an operational capability and an observed outcome. The existence of draft language is not an operational capability. A prepared template is not evidence that a producer follows it. A completed inspection is not automatically evidence of a specific population-level risk reduction. Each proposed requirement should have a defined reviewer and a documented disposition.\n\nThe current project includes blank economic and fiscal worksheets, a scientific register, a legal crosswalk and a comparative state register. They can support review but do not supply measured adoption, demand, statewide savings, agency costs or comparative illness rates. Any future evaluation should state the observation period, denominator, source and missing information. Small samples and convenience surveys should not be presented as representative statewide evidence.\n\nA decision record should distinguish accepted provisions, provisions requiring revision, unresolved evidence and matters outside the proposed route. Important open questions include permit applicability, screening methods, dry cleaning, timing of refrigeration, carton disclosure, the two-year records proposal, rulemaking authority and operative date. Independent legal and food-safety review remain outstanding. No registration or survey collection is active, and this implementation analysis does not authorize present sales or the future release of a collection system.",
+          [
+            1,
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
         ]
       ],
       "sources": [
@@ -702,6 +916,10 @@
         [
           "Official egg-marketing rule",
           "https://codeofarrules.arkansas.gov/Rules/Rule?chapterID=3&levelType=section&partID=211&sectionID=23265&subChapterID=9&subPartID=3794&titleID=2"
+        ],
+        [
+          "UE-018 implementation and economic measurement protocol",
+          "https://github.com/Grappe501/Unwashed/blob/7c6422ace0ca28c167e4a20d396d1fbef558d372/research/UE-018_ECONOMIC_MEASUREMENT.md"
         ]
       ],
       "related": [
@@ -714,8 +932,8 @@
           "Complete draft"
         ]
       ],
-      "version": "0.3",
-      "reviewStatus": "Research synthesis; independent review outstanding"
+      "version": "0.4",
+      "reviewStatus": "Expanded research synthesis; independent review outstanding"
     }
   ],
   "citizen": {
