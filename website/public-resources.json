@@ -165,7 +165,7 @@
       "sections": [
         [
           "Executive finding",
-          "The cuticle is one component of an egg’s protective system. Its condition is relevant to the design of a distinct unwashed product category, but its presence cannot certify microbiological safety. The available evidence supports an important distinction between maintaining physical quality and preventing foodborne illness. Washing effects depend on protocol, shell properties and the endpoint being measured.\n\nThis paper synthesizes the existing rapid evidence register rather than a new systematic review. It includes studies that support preservation of the cuticle and studies documenting benefits of controlled washing. A legislative decision should not rely on a categorical claim that unwashed eggs are always safer or last longer. No Arkansas-specific comparative illness-risk assessment has been completed.",
+          "The cuticle is one component of an egg’s protective system. Its condition is relevant to the design of a distinct unwashed product category, but its presence cannot certify microbiological safety. The available evidence supports an important distinction between maintaining physical quality and preventing foodborne illness. Washing effects depend on protocol, shell properties and the endpoint being measured.\n\nThis paper synthesizes the existing rapid evidence register rather than a new systematic review. It includes studies that support preservation of the cuticle and studies documenting benefits of controlled washing. A legislative decision should not rely on a categorical claim that unwashed eggs are always safer or last longer. No Arkansas-specific comparative illness-risk assessment has been completed.\n\nA separate 2022 study of 4,320 eggs found substantial variation in cuticle coverage by genotype and age. An unwashed designation therefore describes handling, not uniform biological protection.",
           [
             1,
             2,
@@ -174,7 +174,8 @@
             8,
             9,
             12,
-            15
+            15,
+            16
           ]
         ],
         [
@@ -189,7 +190,7 @@
         ],
         [
           "Washing evidence and counterevidence",
-          "The 2011 Swedish study found no irreversible cuticle damage under the evaluated commercial process. A 2024 study found no significant effect of its evaluated washing and hen-age comparison on measured bacterial adherence. These results do not establish that all washing methods are harmless, but they contradict an unconditional assertion that washing destroys the protective barrier.\n\nAn experimental Salmonella challenge study found greater penetration of washed eggs for some strains. Its exposure conditions cannot be converted directly into consumer illness rates. Conversely, the 2004 commercial washing study documented a substantial reduction in shell Salmonella under its optimal protocol, and commercial processing observations also reported reduced surface contamination. The relevant comparison is between defined processes and realistic contamination conditions, not between idealized versions of washed and unwashed eggs.",
+          "The 2011 Swedish study found no irreversible cuticle damage under the evaluated commercial process. The 2024 full text reports assay-dependent results: fluorescence-based Salmonella adherence did not differ significantly, while culture-based counts were lower on unwashed than washed shells. These results do not establish that all washing methods are harmless, but they contradict an unconditional assertion that washing destroys the protective barrier.\n\nAn experimental Salmonella challenge study found greater penetration of washed eggs for some strains. Its exposure conditions cannot be converted directly into consumer illness rates. Conversely, the 2004 commercial washing study documented a substantial reduction in shell Salmonella under its optimal protocol, and commercial processing observations also reported reduced surface contamination. The relevant comparison is between defined processes and realistic contamination conditions, not between idealized versions of washed and unwashed eggs.",
           [
             6,
             7,
@@ -259,8 +260,8 @@
           "https://pubmed.ncbi.nlm.nih.gov/22004811/"
         ],
         [
-          "SCI-007 · Effect of Egg Washing and Hen Age on Cuticle Quality and Bacterial Adherence in Table Eggs",
-          "https://pubmed.ncbi.nlm.nih.gov/39458336/"
+          "SCI-007 · Full text, 2024 bacterial adherence study",
+          "https://pmc.ncbi.nlm.nih.gov/articles/PMC11509795/"
         ],
         [
           "SCI-008 · Effect of egg washing and correlation between eggshell characteristics and egg penetration by various Salmonella Typhimurium strains",
@@ -293,6 +294,10 @@
         [
           "UE-005 evidence synthesis",
           "https://github.com/Grappe501/Unwashed/blob/research/arkansas-egg-marketing/research/UE-005_SCIENTIFIC_EVIDENCE.md"
+        ],
+        [
+          "SCI-015 · Genotype and age study",
+          "https://pmc.ncbi.nlm.nih.gov/articles/PMC8814822/"
         ]
       ],
       "related": [
@@ -305,7 +310,7 @@
           "Claim register"
         ]
       ],
-      "version": "0.2",
+      "version": "0.3",
       "reviewStatus": "Research synthesis; independent review outstanding"
     },
     {
@@ -689,5 +694,5 @@
       }
     ]
   },
-  "researchMethod": "Expanded synthesis of existing dated project research, with selected legal and FDA sources rechecked; not a new systematic review, complete legal review, or agency fiscal analysis."
+  "researchMethod": "Expanded synthesis of existing dated project research, with selected legal and FDA sources rechecked; not a new systematic review, complete legal review, or agency fiscal analysis. UE-016 includes selected full-text methods and results from two scientific studies."
 }
