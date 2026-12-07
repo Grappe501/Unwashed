@@ -1,0 +1,1070 @@
+{
+  "schemaVersion": "1.0.0",
+  "year": 2022,
+  "asOf": "2026-12-06",
+  "source": "https://www.nass.usda.gov/sites/default/files/publications/agcensus/2022/Full_Report/Volume_1,_Chapter_2_County_Level/Arkansas/st05_2_019_019.pdf",
+  "sourceLocator": "Table 19, printed pp. 416–426; visually transcribed from all 11 pages",
+  "profiles": "https://www.nass.usda.gov/Publications/AgCensus/2022/Online_Resources/County_Profiles/Arkansas/",
+  "method": "Dash recorded as zero; (D) recorded as null, never imputed. Counts reconcile to statewide Table 19 totals. Farm counts are inventories, not sellers, eligible producers, supporters or demand.",
+  "totals": {
+    "farmsWithLayers": 4525,
+    "smallFlockFarms": 4092,
+    "bands": [
+      3734,
+      265,
+      93
+    ]
+  },
+  "counties": [
+    {
+      "name": "Arkansas",
+      "id": "arkansas",
+      "farmsWithLayers": 10,
+      "layers": 192,
+      "layerInventoryStatus": "reported",
+      "bands": {
+        "oneTo49": 9,
+        "fiftyTo99": 1,
+        "hundredTo399": 0
+      },
+      "smallFlockFarms": 10,
+      "printedPage": 416
+    },
+    {
+      "name": "Ashley",
+      "id": "ashley",
+      "farmsWithLayers": 60,
+      "layers": 245346,
+      "layerInventoryStatus": "reported",
+      "bands": {
+        "oneTo49": 46,
+        "fiftyTo99": 5,
+        "hundredTo399": 2
+      },
+      "smallFlockFarms": 53,
+      "printedPage": 416
+    },
+    {
+      "name": "Baxter",
+      "id": "baxter",
+      "farmsWithLayers": 63,
+      "layers": 1456,
+      "layerInventoryStatus": "reported",
+      "bands": {
+        "oneTo49": 57,
+        "fiftyTo99": 5,
+        "hundredTo399": 1
+      },
+      "smallFlockFarms": 63,
+      "printedPage": 416
+    },
+    {
+      "name": "Benton",
+      "id": "benton",
+      "farmsWithLayers": 293,
+      "layers": 1469123,
+      "layerInventoryStatus": "reported",
+      "bands": {
+        "oneTo49": 244,
+        "fiftyTo99": 14,
+        "hundredTo399": 0
+      },
+      "smallFlockFarms": 258,
+      "printedPage": 416
+    },
+    {
+      "name": "Boone",
+      "id": "boone",
+      "farmsWithLayers": 139,
+      "layers": 290424,
+      "layerInventoryStatus": "reported",
+      "bands": {
+        "oneTo49": 112,
+        "fiftyTo99": 13,
+        "hundredTo399": 4
+      },
+      "smallFlockFarms": 129,
+      "printedPage": 416
+    },
+    {
+      "name": "Bradley",
+      "id": "bradley",
+      "farmsWithLayers": 28,
+      "layers": 547270,
+      "layerInventoryStatus": "reported",
+      "bands": {
+        "oneTo49": 11,
+        "fiftyTo99": 2,
+        "hundredTo399": 0
+      },
+      "smallFlockFarms": 13,
+      "printedPage": 417
+    },
+    {
+      "name": "Calhoun",
+      "id": "calhoun",
+      "farmsWithLayers": 21,
+      "layers": 263,
+      "layerInventoryStatus": "reported",
+      "bands": {
+        "oneTo49": 21,
+        "fiftyTo99": 0,
+        "hundredTo399": 0
+      },
+      "smallFlockFarms": 21,
+      "printedPage": 417
+    },
+    {
+      "name": "Carroll",
+      "id": "carroll",
+      "farmsWithLayers": 120,
+      "layers": 1932126,
+      "layerInventoryStatus": "reported",
+      "bands": {
+        "oneTo49": 89,
+        "fiftyTo99": 3,
+        "hundredTo399": 8
+      },
+      "smallFlockFarms": 100,
+      "printedPage": 417
+    },
+    {
+      "name": "Chicot",
+      "id": "chicot",
+      "farmsWithLayers": 8,
+      "layers": 48,
+      "layerInventoryStatus": "reported",
+      "bands": {
+        "oneTo49": 8,
+        "fiftyTo99": 0,
+        "hundredTo399": 0
+      },
+      "smallFlockFarms": 8,
+      "printedPage": 417
+    },
+    {
+      "name": "Clark",
+      "id": "clark",
+      "farmsWithLayers": 42,
+      "layers": null,
+      "layerInventoryStatus": "withheld_D",
+      "bands": {
+        "oneTo49": 37,
+        "fiftyTo99": 1,
+        "hundredTo399": 2
+      },
+      "smallFlockFarms": 40,
+      "printedPage": 417
+    },
+    {
+      "name": "Clay",
+      "id": "clay",
+      "farmsWithLayers": 15,
+      "layers": 251,
+      "layerInventoryStatus": "reported",
+      "bands": {
+        "oneTo49": 15,
+        "fiftyTo99": 0,
+        "hundredTo399": 0
+      },
+      "smallFlockFarms": 15,
+      "printedPage": 417
+    },
+    {
+      "name": "Cleburne",
+      "id": "cleburne",
+      "farmsWithLayers": 87,
+      "layers": null,
+      "layerInventoryStatus": "withheld_D",
+      "bands": {
+        "oneTo49": 82,
+        "fiftyTo99": 0,
+        "hundredTo399": 3
+      },
+      "smallFlockFarms": 85,
+      "printedPage": 417
+    },
+    {
+      "name": "Cleveland",
+      "id": "cleveland",
+      "farmsWithLayers": 11,
+      "layers": 100436,
+      "layerInventoryStatus": "reported",
+      "bands": {
+        "oneTo49": 7,
+        "fiftyTo99": 0,
+        "hundredTo399": 0
+      },
+      "smallFlockFarms": 7,
+      "printedPage": 418
+    },
+    {
+      "name": "Columbia",
+      "id": "columbia",
+      "farmsWithLayers": 30,
+      "layers": 41550,
+      "layerInventoryStatus": "reported",
+      "bands": {
+        "oneTo49": 25,
+        "fiftyTo99": 0,
+        "hundredTo399": 3
+      },
+      "smallFlockFarms": 28,
+      "printedPage": 418
+    },
+    {
+      "name": "Conway",
+      "id": "conway",
+      "farmsWithLayers": 75,
+      "layers": null,
+      "layerInventoryStatus": "withheld_D",
+      "bands": {
+        "oneTo49": 51,
+        "fiftyTo99": 20,
+        "hundredTo399": 3
+      },
+      "smallFlockFarms": 74,
+      "printedPage": 418
+    },
+    {
+      "name": "Craighead",
+      "id": "craighead",
+      "farmsWithLayers": 28,
+      "layers": 702,
+      "layerInventoryStatus": "reported",
+      "bands": {
+        "oneTo49": 24,
+        "fiftyTo99": 4,
+        "hundredTo399": 0
+      },
+      "smallFlockFarms": 28,
+      "printedPage": 418
+    },
+    {
+      "name": "Crawford",
+      "id": "crawford",
+      "farmsWithLayers": 116,
+      "layers": 2102,
+      "layerInventoryStatus": "reported",
+      "bands": {
+        "oneTo49": 113,
+        "fiftyTo99": 1,
+        "hundredTo399": 2
+      },
+      "smallFlockFarms": 116,
+      "printedPage": 418
+    },
+    {
+      "name": "Crittenden",
+      "id": "crittenden",
+      "farmsWithLayers": 24,
+      "layers": 838,
+      "layerInventoryStatus": "reported",
+      "bands": {
+        "oneTo49": 18,
+        "fiftyTo99": 6,
+        "hundredTo399": 0
+      },
+      "smallFlockFarms": 24,
+      "printedPage": 418
+    },
+    {
+      "name": "Cross",
+      "id": "cross",
+      "farmsWithLayers": 17,
+      "layers": 338,
+      "layerInventoryStatus": "reported",
+      "bands": {
+        "oneTo49": 17,
+        "fiftyTo99": 0,
+        "hundredTo399": 0
+      },
+      "smallFlockFarms": 17,
+      "printedPage": 418
+    },
+    {
+      "name": "Dallas",
+      "id": "dallas",
+      "farmsWithLayers": 15,
+      "layers": 272,
+      "layerInventoryStatus": "reported",
+      "bands": {
+        "oneTo49": 15,
+        "fiftyTo99": 0,
+        "hundredTo399": 0
+      },
+      "smallFlockFarms": 15,
+      "printedPage": 419
+    },
+    {
+      "name": "Desha",
+      "id": "desha",
+      "farmsWithLayers": 8,
+      "layers": 95,
+      "layerInventoryStatus": "reported",
+      "bands": {
+        "oneTo49": 8,
+        "fiftyTo99": 0,
+        "hundredTo399": 0
+      },
+      "smallFlockFarms": 8,
+      "printedPage": 419
+    },
+    {
+      "name": "Drew",
+      "id": "drew",
+      "farmsWithLayers": 41,
+      "layers": 169082,
+      "layerInventoryStatus": "reported",
+      "bands": {
+        "oneTo49": 33,
+        "fiftyTo99": 2,
+        "hundredTo399": 0
+      },
+      "smallFlockFarms": 35,
+      "printedPage": 419
+    },
+    {
+      "name": "Faulkner",
+      "id": "faulkner",
+      "farmsWithLayers": 171,
+      "layers": 4121,
+      "layerInventoryStatus": "reported",
+      "bands": {
+        "oneTo49": 153,
+        "fiftyTo99": 12,
+        "hundredTo399": 6
+      },
+      "smallFlockFarms": 171,
+      "printedPage": 419
+    },
+    {
+      "name": "Franklin",
+      "id": "franklin",
+      "farmsWithLayers": 46,
+      "layers": 162541,
+      "layerInventoryStatus": "reported",
+      "bands": {
+        "oneTo49": 41,
+        "fiftyTo99": 0,
+        "hundredTo399": 0
+      },
+      "smallFlockFarms": 41,
+      "printedPage": 419
+    },
+    {
+      "name": "Fulton",
+      "id": "fulton",
+      "farmsWithLayers": 114,
+      "layers": 66176,
+      "layerInventoryStatus": "reported",
+      "bands": {
+        "oneTo49": 99,
+        "fiftyTo99": 6,
+        "hundredTo399": 2
+      },
+      "smallFlockFarms": 107,
+      "printedPage": 419
+    },
+    {
+      "name": "Garland",
+      "id": "garland",
+      "farmsWithLayers": 69,
+      "layers": null,
+      "layerInventoryStatus": "withheld_D",
+      "bands": {
+        "oneTo49": 64,
+        "fiftyTo99": 3,
+        "hundredTo399": 0
+      },
+      "smallFlockFarms": 67,
+      "printedPage": 419
+    },
+    {
+      "name": "Grant",
+      "id": "grant",
+      "farmsWithLayers": 66,
+      "layers": 1289,
+      "layerInventoryStatus": "reported",
+      "bands": {
+        "oneTo49": 64,
+        "fiftyTo99": 2,
+        "hundredTo399": 0
+      },
+      "smallFlockFarms": 66,
+      "printedPage": 420
+    },
+    {
+      "name": "Greene",
+      "id": "greene",
+      "farmsWithLayers": 67,
+      "layers": 2059,
+      "layerInventoryStatus": "reported",
+      "bands": {
+        "oneTo49": 55,
+        "fiftyTo99": 7,
+        "hundredTo399": 5
+      },
+      "smallFlockFarms": 67,
+      "printedPage": 420
+    },
+    {
+      "name": "Hempstead",
+      "id": "hempstead",
+      "farmsWithLayers": 35,
+      "layers": 370581,
+      "layerInventoryStatus": "reported",
+      "bands": {
+        "oneTo49": 19,
+        "fiftyTo99": 0,
+        "hundredTo399": 1
+      },
+      "smallFlockFarms": 20,
+      "printedPage": 420
+    },
+    {
+      "name": "Hot Spring",
+      "id": "hot-spring",
+      "farmsWithLayers": 95,
+      "layers": 374506,
+      "layerInventoryStatus": "reported",
+      "bands": {
+        "oneTo49": 80,
+        "fiftyTo99": 4,
+        "hundredTo399": 1
+      },
+      "smallFlockFarms": 85,
+      "printedPage": 420
+    },
+    {
+      "name": "Howard",
+      "id": "howard",
+      "farmsWithLayers": 29,
+      "layers": 509529,
+      "layerInventoryStatus": "reported",
+      "bands": {
+        "oneTo49": 10,
+        "fiftyTo99": 0,
+        "hundredTo399": 1
+      },
+      "smallFlockFarms": 11,
+      "printedPage": 420
+    },
+    {
+      "name": "Independence",
+      "id": "independence",
+      "farmsWithLayers": 94,
+      "layers": null,
+      "layerInventoryStatus": "withheld_D",
+      "bands": {
+        "oneTo49": 89,
+        "fiftyTo99": 4,
+        "hundredTo399": 0
+      },
+      "smallFlockFarms": 93,
+      "printedPage": 420
+    },
+    {
+      "name": "Izard",
+      "id": "izard",
+      "farmsWithLayers": 61,
+      "layers": 86714,
+      "layerInventoryStatus": "reported",
+      "bands": {
+        "oneTo49": 50,
+        "fiftyTo99": 6,
+        "hundredTo399": 0
+      },
+      "smallFlockFarms": 56,
+      "printedPage": 420
+    },
+    {
+      "name": "Jackson",
+      "id": "jackson",
+      "farmsWithLayers": 20,
+      "layers": 545,
+      "layerInventoryStatus": "reported",
+      "bands": {
+        "oneTo49": 14,
+        "fiftyTo99": 6,
+        "hundredTo399": 0
+      },
+      "smallFlockFarms": 20,
+      "printedPage": 421
+    },
+    {
+      "name": "Jefferson",
+      "id": "jefferson",
+      "farmsWithLayers": 32,
+      "layers": 738,
+      "layerInventoryStatus": "reported",
+      "bands": {
+        "oneTo49": 28,
+        "fiftyTo99": 3,
+        "hundredTo399": 1
+      },
+      "smallFlockFarms": 32,
+      "printedPage": 421
+    },
+    {
+      "name": "Johnson",
+      "id": "johnson",
+      "farmsWithLayers": 74,
+      "layers": 380443,
+      "layerInventoryStatus": "reported",
+      "bands": {
+        "oneTo49": 49,
+        "fiftyTo99": 8,
+        "hundredTo399": 0
+      },
+      "smallFlockFarms": 57,
+      "printedPage": 421
+    },
+    {
+      "name": "Lafayette",
+      "id": "lafayette",
+      "farmsWithLayers": 13,
+      "layers": 221,
+      "layerInventoryStatus": "reported",
+      "bands": {
+        "oneTo49": 13,
+        "fiftyTo99": 0,
+        "hundredTo399": 0
+      },
+      "smallFlockFarms": 13,
+      "printedPage": 421
+    },
+    {
+      "name": "Lawrence",
+      "id": "lawrence",
+      "farmsWithLayers": 28,
+      "layers": 121832,
+      "layerInventoryStatus": "reported",
+      "bands": {
+        "oneTo49": 18,
+        "fiftyTo99": 4,
+        "hundredTo399": 0
+      },
+      "smallFlockFarms": 22,
+      "printedPage": 421
+    },
+    {
+      "name": "Lee",
+      "id": "lee",
+      "farmsWithLayers": 0,
+      "layers": 0,
+      "layerInventoryStatus": "reported",
+      "bands": {
+        "oneTo49": 0,
+        "fiftyTo99": 0,
+        "hundredTo399": 0
+      },
+      "smallFlockFarms": 0,
+      "printedPage": 421
+    },
+    {
+      "name": "Lincoln",
+      "id": "lincoln",
+      "farmsWithLayers": 15,
+      "layers": 182318,
+      "layerInventoryStatus": "reported",
+      "bands": {
+        "oneTo49": 9,
+        "fiftyTo99": 0,
+        "hundredTo399": 0
+      },
+      "smallFlockFarms": 9,
+      "printedPage": 421
+    },
+    {
+      "name": "Little River",
+      "id": "little-river",
+      "farmsWithLayers": 26,
+      "layers": 483275,
+      "layerInventoryStatus": "reported",
+      "bands": {
+        "oneTo49": 12,
+        "fiftyTo99": 1,
+        "hundredTo399": 0
+      },
+      "smallFlockFarms": 13,
+      "printedPage": 422
+    },
+    {
+      "name": "Logan",
+      "id": "logan",
+      "farmsWithLayers": 116,
+      "layers": 163089,
+      "layerInventoryStatus": "reported",
+      "bands": {
+        "oneTo49": 104,
+        "fiftyTo99": 3,
+        "hundredTo399": 2
+      },
+      "smallFlockFarms": 109,
+      "printedPage": 422
+    },
+    {
+      "name": "Lonoke",
+      "id": "lonoke",
+      "farmsWithLayers": 86,
+      "layers": 2446,
+      "layerInventoryStatus": "reported",
+      "bands": {
+        "oneTo49": 72,
+        "fiftyTo99": 11,
+        "hundredTo399": 3
+      },
+      "smallFlockFarms": 86,
+      "printedPage": 422
+    },
+    {
+      "name": "Madison",
+      "id": "madison",
+      "farmsWithLayers": 118,
+      "layers": 534734,
+      "layerInventoryStatus": "reported",
+      "bands": {
+        "oneTo49": 76,
+        "fiftyTo99": 11,
+        "hundredTo399": 2
+      },
+      "smallFlockFarms": 89,
+      "printedPage": 422
+    },
+    {
+      "name": "Marion",
+      "id": "marion",
+      "farmsWithLayers": 50,
+      "layers": 1170,
+      "layerInventoryStatus": "reported",
+      "bands": {
+        "oneTo49": 46,
+        "fiftyTo99": 2,
+        "hundredTo399": 2
+      },
+      "smallFlockFarms": 50,
+      "printedPage": 422
+    },
+    {
+      "name": "Miller",
+      "id": "miller",
+      "farmsWithLayers": 43,
+      "layers": 230793,
+      "layerInventoryStatus": "reported",
+      "bands": {
+        "oneTo49": 30,
+        "fiftyTo99": 5,
+        "hundredTo399": 0
+      },
+      "smallFlockFarms": 35,
+      "printedPage": 422
+    },
+    {
+      "name": "Mississippi",
+      "id": "mississippi",
+      "farmsWithLayers": 5,
+      "layers": 45040,
+      "layerInventoryStatus": "reported",
+      "bands": {
+        "oneTo49": 2,
+        "fiftyTo99": 0,
+        "hundredTo399": 0
+      },
+      "smallFlockFarms": 2,
+      "printedPage": 422
+    },
+    {
+      "name": "Monroe",
+      "id": "monroe",
+      "farmsWithLayers": 0,
+      "layers": 0,
+      "layerInventoryStatus": "reported",
+      "bands": {
+        "oneTo49": 0,
+        "fiftyTo99": 0,
+        "hundredTo399": 0
+      },
+      "smallFlockFarms": 0,
+      "printedPage": 423
+    },
+    {
+      "name": "Montgomery",
+      "id": "montgomery",
+      "farmsWithLayers": 43,
+      "layers": 121740,
+      "layerInventoryStatus": "reported",
+      "bands": {
+        "oneTo49": 36,
+        "fiftyTo99": 2,
+        "hundredTo399": 0
+      },
+      "smallFlockFarms": 38,
+      "printedPage": 423
+    },
+    {
+      "name": "Nevada",
+      "id": "nevada",
+      "farmsWithLayers": 42,
+      "layers": 193697,
+      "layerInventoryStatus": "reported",
+      "bands": {
+        "oneTo49": 29,
+        "fiftyTo99": 4,
+        "hundredTo399": 3
+      },
+      "smallFlockFarms": 36,
+      "printedPage": 423
+    },
+    {
+      "name": "Newton",
+      "id": "newton",
+      "farmsWithLayers": 38,
+      "layers": 770,
+      "layerInventoryStatus": "reported",
+      "bands": {
+        "oneTo49": 34,
+        "fiftyTo99": 4,
+        "hundredTo399": 0
+      },
+      "smallFlockFarms": 38,
+      "printedPage": 423
+    },
+    {
+      "name": "Ouachita",
+      "id": "ouachita",
+      "farmsWithLayers": 31,
+      "layers": 1287,
+      "layerInventoryStatus": "reported",
+      "bands": {
+        "oneTo49": 23,
+        "fiftyTo99": 5,
+        "hundredTo399": 3
+      },
+      "smallFlockFarms": 31,
+      "printedPage": 423
+    },
+    {
+      "name": "Perry",
+      "id": "perry",
+      "farmsWithLayers": 41,
+      "layers": 1795,
+      "layerInventoryStatus": "reported",
+      "bands": {
+        "oneTo49": 38,
+        "fiftyTo99": 0,
+        "hundredTo399": 0
+      },
+      "smallFlockFarms": 38,
+      "printedPage": 423
+    },
+    {
+      "name": "Phillips",
+      "id": "phillips",
+      "farmsWithLayers": 4,
+      "layers": 56,
+      "layerInventoryStatus": "reported",
+      "bands": {
+        "oneTo49": 4,
+        "fiftyTo99": 0,
+        "hundredTo399": 0
+      },
+      "smallFlockFarms": 4,
+      "printedPage": 423
+    },
+    {
+      "name": "Pike",
+      "id": "pike",
+      "farmsWithLayers": 48,
+      "layers": 629673,
+      "layerInventoryStatus": "reported",
+      "bands": {
+        "oneTo49": 24,
+        "fiftyTo99": 2,
+        "hundredTo399": 0
+      },
+      "smallFlockFarms": 26,
+      "printedPage": 424
+    },
+    {
+      "name": "Poinsett",
+      "id": "poinsett",
+      "farmsWithLayers": 1,
+      "layers": null,
+      "layerInventoryStatus": "withheld_D",
+      "bands": {
+        "oneTo49": 1,
+        "fiftyTo99": 0,
+        "hundredTo399": 0
+      },
+      "smallFlockFarms": 1,
+      "printedPage": 424
+    },
+    {
+      "name": "Polk",
+      "id": "polk",
+      "farmsWithLayers": 57,
+      "layers": 141618,
+      "layerInventoryStatus": "reported",
+      "bands": {
+        "oneTo49": 41,
+        "fiftyTo99": 7,
+        "hundredTo399": 0
+      },
+      "smallFlockFarms": 48,
+      "printedPage": 424
+    },
+    {
+      "name": "Pope",
+      "id": "pope",
+      "farmsWithLayers": 117,
+      "layers": 82714,
+      "layerInventoryStatus": "reported",
+      "bands": {
+        "oneTo49": 101,
+        "fiftyTo99": 7,
+        "hundredTo399": 1
+      },
+      "smallFlockFarms": 109,
+      "printedPage": 424
+    },
+    {
+      "name": "Prairie",
+      "id": "prairie",
+      "farmsWithLayers": 15,
+      "layers": 317,
+      "layerInventoryStatus": "reported",
+      "bands": {
+        "oneTo49": 15,
+        "fiftyTo99": 0,
+        "hundredTo399": 0
+      },
+      "smallFlockFarms": 15,
+      "printedPage": 424
+    },
+    {
+      "name": "Pulaski",
+      "id": "pulaski",
+      "farmsWithLayers": 84,
+      "layers": 2263,
+      "layerInventoryStatus": "reported",
+      "bands": {
+        "oneTo49": 77,
+        "fiftyTo99": 2,
+        "hundredTo399": 5
+      },
+      "smallFlockFarms": 84,
+      "printedPage": 424
+    },
+    {
+      "name": "Randolph",
+      "id": "randolph",
+      "farmsWithLayers": 110,
+      "layers": 1243034,
+      "layerInventoryStatus": "reported",
+      "bands": {
+        "oneTo49": 66,
+        "fiftyTo99": 6,
+        "hundredTo399": 0
+      },
+      "smallFlockFarms": 72,
+      "printedPage": 424
+    },
+    {
+      "name": "St. Francis",
+      "id": "st-francis",
+      "farmsWithLayers": 2,
+      "layers": null,
+      "layerInventoryStatus": "withheld_D",
+      "bands": {
+        "oneTo49": 2,
+        "fiftyTo99": 0,
+        "hundredTo399": 0
+      },
+      "smallFlockFarms": 2,
+      "printedPage": 425
+    },
+    {
+      "name": "Saline",
+      "id": "saline",
+      "farmsWithLayers": 61,
+      "layers": 1382,
+      "layerInventoryStatus": "reported",
+      "bands": {
+        "oneTo49": 58,
+        "fiftyTo99": 3,
+        "hundredTo399": 0
+      },
+      "smallFlockFarms": 61,
+      "printedPage": 425
+    },
+    {
+      "name": "Scott",
+      "id": "scott",
+      "farmsWithLayers": 44,
+      "layers": 89398,
+      "layerInventoryStatus": "reported",
+      "bands": {
+        "oneTo49": 37,
+        "fiftyTo99": 0,
+        "hundredTo399": 1
+      },
+      "smallFlockFarms": 38,
+      "printedPage": 425
+    },
+    {
+      "name": "Searcy",
+      "id": "searcy",
+      "farmsWithLayers": 75,
+      "layers": 1093,
+      "layerInventoryStatus": "reported",
+      "bands": {
+        "oneTo49": 75,
+        "fiftyTo99": 0,
+        "hundredTo399": 0
+      },
+      "smallFlockFarms": 75,
+      "printedPage": 425
+    },
+    {
+      "name": "Sebastian",
+      "id": "sebastian",
+      "farmsWithLayers": 122,
+      "layers": 197175,
+      "layerInventoryStatus": "reported",
+      "bands": {
+        "oneTo49": 107,
+        "fiftyTo99": 5,
+        "hundredTo399": 1
+      },
+      "smallFlockFarms": 113,
+      "printedPage": 425
+    },
+    {
+      "name": "Sevier",
+      "id": "sevier",
+      "farmsWithLayers": 34,
+      "layers": 101828,
+      "layerInventoryStatus": "reported",
+      "bands": {
+        "oneTo49": 24,
+        "fiftyTo99": 6,
+        "hundredTo399": 0
+      },
+      "smallFlockFarms": 30,
+      "printedPage": 425
+    },
+    {
+      "name": "Sharp",
+      "id": "sharp",
+      "farmsWithLayers": 78,
+      "layers": 226410,
+      "layerInventoryStatus": "reported",
+      "bands": {
+        "oneTo49": 67,
+        "fiftyTo99": 1,
+        "hundredTo399": 0
+      },
+      "smallFlockFarms": 68,
+      "printedPage": 425
+    },
+    {
+      "name": "Stone",
+      "id": "stone",
+      "farmsWithLayers": 37,
+      "layers": 1531,
+      "layerInventoryStatus": "reported",
+      "bands": {
+        "oneTo49": 32,
+        "fiftyTo99": 2,
+        "hundredTo399": 3
+      },
+      "smallFlockFarms": 37,
+      "printedPage": 426
+    },
+    {
+      "name": "Union",
+      "id": "union",
+      "farmsWithLayers": 37,
+      "layers": 756,
+      "layerInventoryStatus": "reported",
+      "bands": {
+        "oneTo49": 35,
+        "fiftyTo99": 2,
+        "hundredTo399": 0
+      },
+      "smallFlockFarms": 37,
+      "printedPage": 426
+    },
+    {
+      "name": "Van Buren",
+      "id": "van-buren",
+      "farmsWithLayers": 83,
+      "layers": 1760,
+      "layerInventoryStatus": "reported",
+      "bands": {
+        "oneTo49": 73,
+        "fiftyTo99": 9,
+        "hundredTo399": 1
+      },
+      "smallFlockFarms": 83,
+      "printedPage": 426
+    },
+    {
+      "name": "Washington",
+      "id": "washington",
+      "farmsWithLayers": 308,
+      "layers": 987503,
+      "layerInventoryStatus": "reported",
+      "bands": {
+        "oneTo49": 252,
+        "fiftyTo99": 7,
+        "hundredTo399": 11
+      },
+      "smallFlockFarms": 270,
+      "printedPage": 426
+    },
+    {
+      "name": "White",
+      "id": "white",
+      "farmsWithLayers": 203,
+      "layers": null,
+      "layerInventoryStatus": "withheld_D",
+      "bands": {
+        "oneTo49": 182,
+        "fiftyTo99": 11,
+        "hundredTo399": 7
+      },
+      "smallFlockFarms": 200,
+      "printedPage": 426
+    },
+    {
+      "name": "Woodruff",
+      "id": "woodruff",
+      "farmsWithLayers": 3,
+      "layers": 90,
+      "layerInventoryStatus": "reported",
+      "bands": {
+        "oneTo49": 3,
+        "fiftyTo99": 0,
+        "hundredTo399": 0
+      },
+      "smallFlockFarms": 3,
+      "printedPage": 426
+    },
+    {
+      "name": "Yell",
+      "id": "yell",
+      "farmsWithLayers": 83,
+      "layers": 471707,
+      "layerInventoryStatus": "reported",
+      "bands": {
+        "oneTo49": 59,
+        "fiftyTo99": 5,
+        "hundredTo399": 3
+      },
+      "smallFlockFarms": 67,
+      "printedPage": 426
+    }
+  ]
+}
