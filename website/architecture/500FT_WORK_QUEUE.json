@@ -232,57 +232,70 @@
           "id": "ar_statutes",
           "route": "/legislators/legal/state/",
           "title": "Arkansas statutory provisions",
-          "question": "Which existing laws interact with the proposal?"
+          "question": "Which existing laws interact with the proposal?",
+          "status": "prepared_pending_acceptance"
         },
         {
           "id": "federal",
           "route": "/legislators/legal/federal/",
           "title": "Federal rules",
-          "question": "What federal requirements apply in their particular scope?"
+          "question": "What federal requirements apply in their particular scope?",
+          "status": "prepared_pending_acceptance"
         },
         {
           "id": "findings",
           "route": "/legislators/legal/findings/",
           "title": "Outstanding legal conflicts",
-          "question": "What questions require independent counsel?"
+          "question": "What questions require independent counsel?",
+          "status": "prepared_pending_acceptance"
         },
         {
           "id": "finding_retailer",
           "route": "/legislators/legal/findings/retailer/",
           "title": "Retailer pathway versus household route",
-          "question": "What evidence, interpretation and unresolved issue require review?"
+          "question": "What evidence, interpretation and unresolved issue require review?",
+          "status": "prepared_pending_acceptance"
         },
         {
           "id": "finding_repackaging",
           "route": "/legislators/legal/findings/repackaging/",
           "title": "2025 statute and online rule discrepancy",
-          "question": "What evidence, interpretation and unresolved issue require review?"
+          "question": "What evidence, interpretation and unresolved issue require review?",
+          "status": "prepared_pending_acceptance"
         },
         {
           "id": "finding_grading",
           "route": "/legislators/legal/findings/grading/",
           "title": "Grading exceptions and retained quality",
-          "question": "What evidence, interpretation and unresolved issue require review?"
+          "question": "What evidence, interpretation and unresolved issue require review?",
+          "status": "prepared_pending_acceptance"
         },
         {
           "id": "finding_permit",
           "route": "/legislators/legal/findings/permit/",
           "title": "Permit, enforcement and fees",
-          "question": "What evidence, interpretation and unresolved issue require review?"
+          "question": "What evidence, interpretation and unresolved issue require review?",
+          "status": "prepared_pending_acceptance"
         },
         {
           "id": "finding_federal",
           "route": "/legislators/legal/findings/federal/",
           "title": "Federal refrigeration and labeling floors",
-          "question": "What evidence, interpretation and unresolved issue require review?"
+          "question": "What evidence, interpretation and unresolved issue require review?",
+          "status": "prepared_pending_acceptance"
         },
         {
           "id": "finding_food-freedom",
           "route": "/legislators/legal/findings/food-freedom/",
           "title": "Food Freedom Act is separate",
-          "question": "What evidence, interpretation and unresolved issue require review?"
+          "question": "What evidence, interpretation and unresolved issue require review?",
+          "status": "prepared_pending_acceptance"
         }
-      ]
+      ],
+      "status": "prepared_pending_critical_browser_acceptance",
+      "preparedArticles": 9,
+      "sourceModule": "website/legal-analyses.mjs",
+      "sourceVerification": "Official Act 285 (2025), Act 1040 (2021), Act 598 legislative history, FDA production and retail guidance and GovInfo 2026 7 CFR Part 57 and 9 CFR Part 590 source records; consolidated state code, current CFR applicability and independent counsel review outstanding."
     },
     {
       "id": "UE-078.05",

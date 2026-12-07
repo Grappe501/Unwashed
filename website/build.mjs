@@ -4,6 +4,7 @@ import {createHash} from 'node:crypto';
 import path from 'node:path';
 import assert from 'node:assert/strict';
 import {implementationAnalyses} from './implementation-analyses.mjs';
+import {legalAnalyses} from './legal-analyses.mjs';
 import {safeguardAnalyses} from './safeguard-analyses.mjs';
 import {transactionAnalyses} from './transaction-analyses.mjs';
 import {resourceSubjectStories} from './resource-subjects.mjs';
@@ -356,7 +357,7 @@ page('/arkansas/markets/','Local markets','5,000 FT / USDA DIRECT FOOD SALES',ba
 page('/arkansas/production/','Egg production','5,000 FT / USDA ANNUAL REPORT',back('/arkansas/','Arkansas')+h('Statewide egg production','2025 total includes hatching and table eggs.')+ownerEditorial('owner-trays','Eggs in production trays','Photograph cropped for composition; not a representative measure of statewide production.')+box('Total production',fmt(econ.annualProduction.year2025.totalEggs)+' eggs')+link(econ.sources[2].url,'USDA annual report','secondary')+link('/economics/intelligence/evidence/production-value/','Compare annual production value','primary'));
 publicResources({page,h,link,cards,esc,out});
 execFileSync('python3',['website/share-graphics.py',out],{stdio:'inherit'});
-legalIntelligence({page,h,link,cards,esc,out,billVisuals,reading,implementationAnalyses});
+legalIntelligence({page,h,link,cards,esc,out,billVisuals,reading,implementationAnalyses,legalAnalyses});
 scienceCenter({page,h,link,cards,esc,sci,out});
 geography({page,h,link,cards,esc,states,out});
 economicsCenter({page,h,link,cards,esc,out});
@@ -473,9 +474,13 @@ const verifyDeepAnalyses=analyses=>Object.entries(analyses).map(([route,story])=
  assert.ok(start>=0&&end>start);
  const exactPage=routes.get('/bill/'+provision+'/text/');
  assert.ok(exactPage.includes('>'+esc(law.slice(start,end).trim())+'</pre>'),'Exact provision changed '+provision);
- } else { assert.ok(route==='/bill/redline/'||route==='/bill/redline/retail/','Unclassified analytical route '+route); }
+ } else { assert.ok(route==='/bill/redline/'||route==='/bill/redline/retail/'||Object.hasOwn(legalAnalyses,route),'Unclassified analytical route '+route); }
  return {route,sections:story.length,words:prose.replace(/\[([^\]]+)\]\([^)]+\)/g,(_,label)=>label).trim().split(/\s+/).length,links:expected.length};
 });
+const legalAudit=verifyDeepAnalyses(legalAnalyses);
+assert.deepEqual(legalAudit.map(x=>x.route).sort(),plan500.passes[3].nodes.map(n=>n.route).sort());
+assert.ok(legalAudit.every(x=>x.words>=500));
+fs.writeFileSync(path.join(out,'downloads','legal-analysis-inventory.json'),JSON.stringify({scope:'UE-078.04 prepared; independent counsel and browser acceptance pending.',articles:legalAudit},null,2)+'\n');
 const implementationAudit=verifyDeepAnalyses(implementationAnalyses);
 assert.deepEqual(implementationAudit.map(x=>x.route).sort(),plan500.passes[2].nodes.map(n=>n.route).sort());
 assert.ok(implementationAudit.every(x=>x.words>=550));

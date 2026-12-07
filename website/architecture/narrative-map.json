@@ -1652,7 +1652,7 @@
       "title": "Arkansas statutory provisions",
       "question": "Which existing laws interact with the proposal?",
       "kind": "narrative",
-      "editorialStatus": "review_required"
+      "editorialStatus": "prepared_pending_acceptance"
     },
     {
       "id": "federal",
@@ -1661,7 +1661,7 @@
       "title": "Federal rules",
       "question": "What federal requirements apply in their particular scope?",
       "kind": "narrative",
-      "editorialStatus": "review_required"
+      "editorialStatus": "prepared_pending_acceptance"
     },
     {
       "id": "ar_201",
@@ -1868,7 +1868,7 @@
       "title": "Outstanding legal conflicts",
       "question": "What questions require independent counsel?",
       "kind": "narrative",
-      "editorialStatus": "review_required"
+      "editorialStatus": "prepared_pending_acceptance"
     },
     {
       "id": "finding_retailer",
@@ -1877,7 +1877,7 @@
       "title": "Retailer pathway versus household route",
       "question": "What evidence, interpretation and unresolved issue require review?",
       "kind": "narrative",
-      "editorialStatus": "review_required"
+      "editorialStatus": "prepared_pending_acceptance"
     },
     {
       "id": "finding_repackaging",
@@ -1886,7 +1886,7 @@
       "title": "2025 statute and online rule discrepancy",
       "question": "What evidence, interpretation and unresolved issue require review?",
       "kind": "narrative",
-      "editorialStatus": "review_required"
+      "editorialStatus": "prepared_pending_acceptance"
     },
     {
       "id": "finding_grading",
@@ -1895,7 +1895,7 @@
       "title": "Grading exceptions and retained quality",
       "question": "What evidence, interpretation and unresolved issue require review?",
       "kind": "narrative",
-      "editorialStatus": "review_required"
+      "editorialStatus": "prepared_pending_acceptance"
     },
     {
       "id": "finding_permit",
@@ -1904,7 +1904,7 @@
       "title": "Permit, enforcement and fees",
       "question": "What evidence, interpretation and unresolved issue require review?",
       "kind": "narrative",
-      "editorialStatus": "review_required"
+      "editorialStatus": "prepared_pending_acceptance"
     },
     {
       "id": "finding_federal",
@@ -1913,7 +1913,7 @@
       "title": "Federal refrigeration and labeling floors",
       "question": "What evidence, interpretation and unresolved issue require review?",
       "kind": "narrative",
-      "editorialStatus": "review_required"
+      "editorialStatus": "prepared_pending_acceptance"
     },
     {
       "id": "finding_food-freedom",
@@ -1922,7 +1922,7 @@
       "title": "Food Freedom Act is separate",
       "question": "What evidence, interpretation and unresolved issue require review?",
       "kind": "narrative",
-      "editorialStatus": "review_required"
+      "editorialStatus": "prepared_pending_acceptance"
     },
     {
       "id": "history_1969-220",
@@ -11227,6 +11227,408 @@
       "phrase": "permit record",
       "kind": "optional_contextual_link",
       "implementation": "prepared_pending_acceptance"
+    },
+    {
+      "from": "ar_statutes",
+      "to": "ar_202",
+      "phrase": "definitions record",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "ar_statutes",
+      "to": "ar_203",
+      "phrase": "section 203",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "ar_statutes",
+      "to": "rule",
+      "phrase": "official egg marketing rule",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "ar_statutes",
+      "to": "option_b",
+      "phrase": "preferred working draft",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "ar_statutes",
+      "to": "ar_206",
+      "phrase": "quality standards",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "ar_statutes",
+      "to": "ar_207",
+      "phrase": "prohibited representations",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "ar_statutes",
+      "to": "ar_208",
+      "phrase": "grade and size display",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "ar_statutes",
+      "to": "ar_210",
+      "phrase": "refrigeration and labeling",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "ar_statutes",
+      "to": "ar_209",
+      "phrase": "handler permit record",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "ar_statutes",
+      "to": "ar_214",
+      "phrase": "enforcement record",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "ar_statutes",
+      "to": "ar_215",
+      "phrase": "inspection fee record",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "federal",
+      "to": "fed_118-1",
+      "phrase": "production rule scope",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "federal",
+      "to": "fed_115-50",
+      "phrase": "retail refrigeration",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "federal",
+      "to": "fed_101-17",
+      "phrase": "safe-handling labeling",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "federal",
+      "to": "fed_57-100",
+      "phrase": "restricted-egg exemption record",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "federal",
+      "to": "fed_590-50",
+      "phrase": "USDA temperature and label record",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "federal",
+      "to": "option_b",
+      "phrase": "preferred working draft",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "findings",
+      "to": "ar_203",
+      "phrase": "existing applicability provision",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "findings",
+      "to": "rule",
+      "phrase": "official egg marketing rule",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "findings",
+      "to": "ar_202",
+      "phrase": "definitions provision",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "findings",
+      "to": "option_b",
+      "phrase": "preferred working draft",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "findings",
+      "to": "ar_207",
+      "phrase": "prohibited acts record",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "findings",
+      "to": "ar_206",
+      "phrase": "quality provision",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "findings",
+      "to": "ar_212",
+      "phrase": "retail packaging provision",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "findings",
+      "to": "ar_209",
+      "phrase": "permit record",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "findings",
+      "to": "fed_115-50",
+      "phrase": "federal retail refrigeration record",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "findings",
+      "to": "fed_101-17",
+      "phrase": "federal safe-handling record",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "finding_retailer",
+      "to": "ar_203",
+      "phrase": "section 203 retailer pathway",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "finding_retailer",
+      "to": "rule",
+      "phrase": "official egg marketing rule",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "finding_retailer",
+      "to": "option_b",
+      "phrase": "preferred working draft",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "finding_retailer",
+      "to": "ar_202",
+      "phrase": "statutory definitions",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "finding_retailer",
+      "to": "ar_211",
+      "phrase": "invoice requirements record",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "finding_retailer",
+      "to": "ar_210",
+      "phrase": "refrigeration and labeling provision",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "finding_retailer",
+      "to": "fed_101-17",
+      "phrase": "federal labeling record",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "finding_repackaging",
+      "to": "ar_207",
+      "phrase": "prohibited acts record",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "finding_repackaging",
+      "to": "rule",
+      "phrase": "official egg marketing rule",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "finding_repackaging",
+      "to": "ar_212",
+      "phrase": "retail packaging record",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "finding_repackaging",
+      "to": "ar_211",
+      "phrase": "invoice record",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "finding_repackaging",
+      "to": "option_b",
+      "phrase": "preferred working draft",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "finding_repackaging",
+      "to": "fed_101-17",
+      "phrase": "federal safe-handling label record",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "finding_grading",
+      "to": "ar_206",
+      "phrase": "quality standards provision",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "finding_grading",
+      "to": "ar_207",
+      "phrase": "prohibited acts provision",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "finding_grading",
+      "to": "ar_208",
+      "phrase": "grade and size display record",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "finding_grading",
+      "to": "ar_212",
+      "phrase": "retail packaging record",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "finding_grading",
+      "to": "option_b",
+      "phrase": "preferred working draft",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "finding_grading",
+      "to": "fed_57-100",
+      "phrase": "USDA restricted-egg record",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "finding_grading",
+      "to": "fed_101-17",
+      "phrase": "federal labeling record",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "finding_permit",
+      "to": "ar_209",
+      "phrase": "egg handler permit provision",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "finding_permit",
+      "to": "ar_202",
+      "phrase": "definitions record",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "finding_permit",
+      "to": "ar_214",
+      "phrase": "enforcement provision",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "finding_permit",
+      "to": "ar_216",
+      "phrase": "audit provision",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "finding_permit",
+      "to": "ar_215",
+      "phrase": "inspection fee provision",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "finding_permit",
+      "to": "option_b",
+      "phrase": "preferred working draft",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "finding_permit",
+      "to": "ar_204",
+      "phrase": "penalties record",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "finding_federal",
+      "to": "fed_115-50",
+      "phrase": "FDA retail refrigeration provision",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "finding_federal",
+      "to": "fed_101-17",
+      "phrase": "FDA safe-handling labeling provision",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "finding_federal",
+      "to": "fed_118-1",
+      "phrase": "production rule scope record",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "finding_federal",
+      "to": "fed_590-50",
+      "phrase": "USDA temperature and label record",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "finding_federal",
+      "to": "fed_57-100",
+      "phrase": "restricted egg exemption record",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "finding_federal",
+      "to": "ar_210",
+      "phrase": "Arkansas refrigeration and labeling record",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "finding_federal",
+      "to": "option_b",
+      "phrase": "preferred working draft",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "finding_food-freedom",
+      "to": "ar_203",
+      "phrase": "egg marketing applicability provision",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "finding_food-freedom",
+      "to": "ar_202",
+      "phrase": "egg marketing definitions",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "finding_food-freedom",
+      "to": "option_b",
+      "phrase": "preferred working draft",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "finding_food-freedom",
+      "to": "rule",
+      "phrase": "official egg marketing rule",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "finding_food-freedom",
+      "to": "fed_115-50",
+      "phrase": "federal refrigeration record",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "finding_food-freedom",
+      "to": "fed_101-17",
+      "phrase": "federal labeling record",
+      "kind": "optional_contextual_link"
     }
   ],
   "coveragePolicy": "All remaining generated routes must be classified by the build inventory before narrative conversion; utilities and record-pagination may remain non-narrative.",

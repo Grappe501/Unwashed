@@ -32,7 +32,7 @@
         "UE-078.04"
       ],
       "exitGate": "Nine legal narratives, decision dashboard, primary-source scope and counsel worklist.",
-      "status": "queued"
+      "status": "research_prepared_pending_acceptance"
     },
     {
       "id": "UE-082",
@@ -115,6 +115,13 @@
       16089059677,
       16094284456,
       16095058304
-    ]
-  }
+    ],
+    "latestStaticCandidate": {
+      "sha": "4eff02ca967d9565390c4ae920d7803c26f12708",
+      "run": 47901040213,
+      "static": "passed",
+      "browser": "pending"
+    }
+  },
+  "researchPriority": "Complete 500-ft and 5-ft expansion before visual implementation; isolated preparation permitted, no promotion without engineering gate."
 }
