@@ -1,4 +1,4 @@
-"""Generate people-free, metadata-stripped website derivatives from owner files."""
+"""Generate face-free, metadata-stripped website derivatives from owner files."""
 from pathlib import Path
 import hashlib, json, sys
 from PIL import Image, ImageOps
@@ -29,5 +29,5 @@ for a in data["assets"]:
 # Compatibility aliases for pre-existing image slots.
 for alias,owner in {"eggs":"owner-bowl","hen":"owner-pasture"}.items():
     (out/(alias+".jpg")).write_bytes((out/(owner+".jpg")).read_bytes())
-(out/"owner-manifest.json").write_text(json.dumps({"published":published,"referenceOnly":["owner-gathered"]},indent=2)+"\n",encoding="utf-8")
-print(f"Owner photography: {len(published)} published derivatives; one reference-only original.")
+(out/"owner-manifest.json").write_text(json.dumps({"published":published,"referenceOnly":[a["id"] for a in data["assets"] if not a["publish"]]},indent=2)+"\n",encoding="utf-8")
+print(f"Owner photography: {len(published)} published derivatives; original files remain outside dist.")
