@@ -45,7 +45,7 @@ for(const p of photoManifest.assets){
 execFileSync('python3',['website/prepare-owner-photos.py',out],{stdio:'inherit'});
 const ownerPhotos=JSON.parse(fs.readFileSync(path.join(out,'photos','owner-manifest.json'),'utf8')).published;
 for(const p of ownerPhotos)photos[p.id]={...p,src:'/photos/'+p.id+'.jpg'};
-photos.eggs=photos['owner-bowl'];photos.hen=photos['owner-pasture'];
+photos.eggs=photos['owner-bowl'];photos.hen=photos['owner-pasture'];photos.capitol=photos['owner-capitol'];
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const link=(url,label,cls='')=>'<a class="'+cls+'" href="'+esc(url)+'">'+esc(label)+'</a>';
 const photo=(id,cls='',decorative=false)=>{const p=photos[id];return '<img class="'+cls+'" src="'+esc(p.src)+'" alt="'+(decorative?'':esc(p.alt))+'" '+(id==='eggs'?'fetchpriority="high"':'loading="lazy"')+' decoding="async">';};
@@ -54,9 +54,18 @@ const nav=[['/','Home'],['/bill/','The Bill'],['/research/','Research'],['/safet
 function page(route,title,level,body,shareMeta=null){
  assert.ok(!routes.has(route),'Duplicate page '+route);
  if(hubStories[route]){
-  const headerEnd=body.match(/^<div class="(?:premium-heading|section-hero)[\s\S]*?<div class="section-photo">[\s\S]*?<\/div><\/div>/);
+  const headerEnd=body.match(/<div class="(?:premium-heading|section-hero)[\s\S]*?<div class="section-photo">[\s\S]*?<\/div><\/div>/);
   if(!headerEnd)throw Error('Narrative hub missing photographic header: '+route);
-  body=headerEnd[0]+reading(hubStories[route],'hub-reading')+body.slice(headerEnd[0].length);
+  const end=headerEnd.index+headerEnd[0].length;
+  body=body.slice(0,end)+reading(hubStories[route],'hub-reading')+body.slice(end);
+ }
+ // UE-071: preserve the existing navigation/header architecture and use the
+ // owner photograph for selected legislative/editorial entry pages.
+ const capitolHeaders=new Set(['/bill/history/','/legislators/legal/','/legislators/legal/state/','/legislators/papers/','/legislators/packet/','/research/legal/','/bill/status/']);
+ if(capitolHeaders.has(route)){
+  const heading=body.match(/<h1>[\s\S]*?<\/h1><p class="lede">[\s\S]*?<\/p>/);
+  assert.ok(heading,'Missing Capitol header insertion point '+route);
+  body=body.replace(heading[0],'<div class="section-hero nav-photo-heading" data-header-photo="capitol"><div>'+heading[0]+'</div><div class="section-photo"><img src="/photos/owner-capitol.jpg" alt="" decoding="async"></div></div>');
  }
  const plain=s=>String(s).replace(/<script\b[^>]*>[\s\S]*?<\/script>/gi,' ').replace(/<[^>]+>/g,' ').replace(/&(?:amp|lt|gt|quot|#39);/g,m=>({'&amp;':'&','&lt;':'<','&gt;':'>','&quot;':'"','&#39;':"'"}[m])).replace(/\s+/g,' ').trim();
  const category=route.split('/')[1]||'home';
@@ -77,7 +86,7 @@ page('/','Home','30,000 FT / THE BIG PICTURE',
  '<section class="home-evidence narrative-evidence" aria-label="Research snapshot"><div class="home-evidence-heading"><h2>Research in numbers</h2><span>DATED RESEARCH INVENTORY · NOT INDEPENDENTLY REVIEWED</span></div><div class="home-evidence-grid">'+[['4,092','Farms with 1–399 layers','USDA 2022 · not seller count','/arkansas/flocks/'],[String(states.stats.classified)+' / '+String(states.stats.states),'Scoped state classifications','Not a list of permissive states','/research/states/map/'],[String(sci.evidence.length),'Scientific evidence records','Selected study and agency records','/research/studies/'],[String(sci.claims.length),'Claim assessments','Supported, qualified or unresolved','/research/claims/']].map(([v,t,d,u])=>'<a href="'+u+'"><strong>'+esc(v)+'</strong><b>'+esc(t)+'</b><span>'+esc(d)+'</span></a>').join('')+'</div></section>'+
  '<p class="narrative-utilities">'+link('/overview/','Read the research overview')+' · '+link('/search/','Search the library')+'</p>');
 page('/overview/','Research overview','30,000 FT / ORIENTATION',h('Arkansas eggs: the big picture','A plain-language introduction to the proposed change, the people affected and the evidence behind it.')+reading(overviewStory));
-page('/photo-credits/','Photo credits','SOURCE RECORDS / PHOTOGRAPHY',h('Photography and credits','Original owner photography is authorized for this project; copyright is retained. Photos illustrate farm activity, not safety or legal eligibility. Washing and collection context is attributed to the photographer.')+'<h2>Original farm photography</h2><div class="photo-credits">'+ownerPhotos.map(p=>'<article><div class="credit-photo">'+photo(p.id,'',true)+'</div><h3>'+esc(p.title)+'</h3><p>'+esc(p.credit)+' · '+esc(p.rights)+'</p></article>').join('')+'</div><h2>Other licensed photography</h2><div class="photo-credits">'+photoManifest.assets.filter(p=>!['eggs','hen'].includes(p.id)).map(p=>'<article><div class="credit-photo">'+photo(p.id,'',true)+'</div><h3>'+esc(p.title)+'</h3><p>'+esc(p.credit)+' · '+link(p.licenseUrl,p.license)+'</p>'+link(p.source,'Original image record','secondary')+'</article>').join('')+'</div>');
+page('/photo-credits/','Photo credits','SOURCE RECORDS / PHOTOGRAPHY',h('Photography and credits','Original owner photography is authorized for this project; copyright is retained. Photos illustrate farm activity, not safety or legal eligibility. Washing and collection context is attributed to the photographer.')+'<h2>Original farm and Capitol photography</h2><div class="photo-credits">'+ownerPhotos.map(p=>'<article><div class="credit-photo">'+photo(p.id,'',true)+'</div><h3>'+esc(p.title)+'</h3><p>'+esc(p.credit)+' · '+esc(p.rights)+'</p></article>').join('')+'</div><h2>Other licensed photography</h2><div class="photo-credits">'+photoManifest.assets.filter(p=>!['eggs','hen','capitol'].includes(p.id)).map(p=>'<article><div class="credit-photo">'+photo(p.id,'',true)+'</div><h3>'+esc(p.title)+'</h3><p>'+esc(p.credit)+' · '+link(p.licenseUrl,p.license)+'</p>'+link(p.source,'Original image record','secondary')+'</article>').join('')+'</div>');
 const sectionHeader=(id,title,description)=>'<div class="section-hero nav-photo-heading" data-header-photo="'+esc(id)+'"><div>'+h(title,description)+'</div><div class="section-photo">'+photo(id,'',true)+'</div></div>';
 const ownerEditorial=(id,title,description)=>'<div class="owner-editorial"><div class="owner-editorial-image">'+photo(id)+'</div><div><span class="kicker">FROM THE FARM · ORIGINAL PHOTOGRAPHY</span><h2>'+esc(title)+'</h2><p>'+esc(description)+'</p></div></div>';
 
