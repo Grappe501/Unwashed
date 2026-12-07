@@ -157,7 +157,7 @@ try{
  await page.goto(origin+'/arkansas/');
  report.checks.push({name:'Agriculture dashboard shows reconciled counts and three flock bands',pass:(await page.locator('.intel-strip').innerText()).includes('4,092')&&(await page.locator('.intel-strip').innerText()).includes('4,525')&&await page.locator('.intel-bar').count()===3});
  await page.goto(origin+'/research/');
- report.checks.push({name:'Research dashboard metrics match current evidence inventory',pass:(await page.locator('.intel-strip').innerText()).includes('18')&&(await page.locator('.intel-strip').innerText()).includes('12')});
+ report.checks.push({name:'Research dashboard metrics match current evidence inventory',pass:(await page.locator('.intel-strip').innerText()).includes('21')&&(await page.locator('.intel-strip').innerText()).includes('13')});
  await page.goto(origin+'/bill/status/method/');
  report.checks.push({name:'Filing methodology remains accessible',pass:(await page.locator('main').innerText()).includes('Title-level screening')});
  await page.goto(origin+'/economics/intelligence/scenarios/');
@@ -191,6 +191,12 @@ try{
   await page.goto(origin+route);
   report.checks.push({name:'Premium dashboard destinations and heading: '+route,pass:await page.locator('main.premium-dashboard h1').count()===1&&await page.locator('.premium-index a.premium-destination').count()===expected});
  }
+ await page.goto(origin+'/safety/science/');
+ report.checks.push({name:'Expanded science dashboard reflects 21 records, 13 claims, four selected full-text reviews',pass:await page.locator('.premium-metrics strong').allTextContents().then(a=>a.join(',')==='21,13,4,0')});
+ await page.goto(origin+'/research/studies/sci-003/');
+ report.checks.push({name:'Storage quality record includes all four weight loss measurements',pass:await page.locator('main').innerText().then(t=>['1.51','0.33','1.59','15.72'].every(n=>t.includes(n)))});
+ await page.goto(origin+'/research/studies/sci-008/');
+ report.checks.push({name:'Culture and PCR measurements distinguished with viability caveat',pass:await page.locator('main').innerText().then(t=>['18','16','74','36','nonviable'].every(n=>t.includes(n)))});
  await page.close();
 }catch(e){report.critical.push({reason:'Browser or interaction test: '+e.message});}
 finally{
