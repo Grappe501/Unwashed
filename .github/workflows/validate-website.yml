@@ -16,3 +16,22 @@ jobs:
           node-version: '22'
       - run: node website/build.mjs
       - run: node --test research/models/egg-economics.test.mjs
+  browser-audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm install --no-save --no-package-lock playwright@1.51.1 axe-core@4.10.3
+      - run: npx playwright install --with-deps chromium
+      - run: node website/build.mjs
+      - run: node website/audit/browser-audit.mjs
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: browser-audit
+          path: audit-output/
+          if-no-files-found: warn
+          retention-days: 14
