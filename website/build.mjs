@@ -6,6 +6,7 @@ import {legalIntelligence} from './legal-intelligence.mjs';
 import {scienceCenter} from './science-center.mjs';
 import {geography} from './geography.mjs';
 import {economicsCenter} from './economics-center.mjs';
+import {mediaCenter} from './media-center.mjs';
 const data=JSON.parse(fs.readFileSync('website/bill-explorer.json','utf8'));
 const draft=fs.readFileSync(data.draftPath,'utf8');
 const law=draft.slice(draft.indexOf('SECTION 1.'),draft.indexOf('## Alternative A'));
@@ -113,6 +114,7 @@ legalIntelligence({page,h,link,cards,esc,out});
 scienceCenter({page,h,link,cards,esc,sci});
 geography({page,h,link,cards,esc,states,out});
 economicsCenter({page,h,link,cards,esc,out});
+mediaCenter({page,h,link,cards,esc,out,sci,states});
 page('/search/','Search the library','RESEARCH / SEARCH',h('Find the evidence','Search bill text and research.')+'<form id="library-search" role="search" class="library-search"><label>Search terms<input name="q" type="search" placeholder="e.g. refrigeration, Arizona, cuticle"></label><label>Category<select name="category"><option value="all">All public pages</option>'+[['bill','Legislation'],['research','Research'],['safety','Food safety'],['economics','Economics'],['arkansas','Arkansas'],['legislators','Legislative papers'],['citizens','Citizen resources']].map(([v,t])=>'<option value="'+v+'">'+t+'</option>').join('')+'</select></label><button type="submit" class="primary">Search</button></form><p id="search-status" role="status" aria-live="polite">Loading the research index…</p><ol id="search-results" class="search-results"></ol><div class="actions search-pager"><button id="search-prev" class="secondary" type="button" disabled>← Previous</button><button id="search-next" class="secondary" type="button" disabled>Next →</button></div><noscript>JavaScript is required for search. Use the primary navigation to browse the library.</noscript><script type="module" src="/search.mjs"></script>');
 fs.writeFileSync(path.join(out,'search-index.json'),JSON.stringify(searchRecords));
 fs.writeFileSync(path.join(out,'route-manifest.json'),JSON.stringify({routes:[...routes.keys()],draftVersion:data.draftVersion,asOf:data.asOf}));
@@ -126,6 +128,7 @@ fs.copyFileSync('website/search.mjs',path.join(out,'search.mjs'));
 fs.copyFileSync('research/models/egg-economics.mjs',path.join(out,'egg-economics.mjs'));
 fs.copyFileSync('research/models/advanced-economics.mjs',path.join(out,'advanced-economics.mjs'));
 fs.copyFileSync('website/advanced-calculator.mjs',path.join(out,'advanced-calculator.mjs'));
+fs.copyFileSync('website/media-export.mjs',path.join(out,'media-export.mjs'));
 
 for(const [route,html] of routes) for(const [,href] of html.matchAll(/href="(\/[^"]*)"/g)){const target=href.split(/[?#]/)[0];assert.ok(routes.has(target)||(target.startsWith('/downloads/')&&fs.existsSync(path.join(out,target.slice(1))))||['/style.css','/downloads/working-bill.md'].includes(target),route+' broken link '+href);}
 for(const [route,html] of routes) for(const [,src] of html.matchAll(/\bsrc="(\/[^"?]*)"/g)){assert.ok(fs.existsSync(path.join(out,src.slice(1))),route+' missing local asset '+src);}
