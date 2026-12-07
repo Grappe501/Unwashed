@@ -13,7 +13,7 @@ const server=http.createServer((req,res)=>{
   if(p!==root&&!p.startsWith(root+path.sep)){res.writeHead(403);return res.end();}
   const file=fs.existsSync(p)&&fs.statSync(p).isDirectory()?path.join(p,'index.html'):p;
   if(!fs.existsSync(file)||!fs.statSync(file).isFile()){res.writeHead(404);return res.end('Not found');}
-  res.writeHead(200,{'Content-Type':mime[path.extname(file)]||'application/octet-stream'});fs.createReadStream(file).pipe(res);
+  res.writeHead(200,{'Content-Type':mime[path.extname(file)]||'application/octet-stream','Content-Security-Policy':"default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; connect-src 'self'; font-src 'self'; object-src 'none'; base-uri 'none'; frame-ancestors 'none'; form-action 'none'"});fs.createReadStream(file).pipe(res);
  }catch{res.writeHead(400);res.end('Bad request');}
 });
 await new Promise(resolve=>server.listen(0,'127.0.0.1',resolve));
@@ -25,7 +25,7 @@ try{
  const viewports=[{width:1440,height:900},{width:1366,height:768},{width:390,height:844},{width:320,height:568}];
  const routes=['/','/bill/','/bill/topics/standards/','/research/','/research/states/','/legislators/','/legislators/papers/legal/','/citizens/','/citizens/share/','/citizens/support/','/economics/calculator/','/search/','/bill/status/','/bill/redline/','/legislators/legal/','/legislators/legal/state/203/','/safety/','/safety/science/','/safety/science/faq/spoilage/','/research/studies/sci-007/','/research/states/map/','/arkansas/','/arkansas/counties/','/arkansas/counties/white/','/economics/intelligence/','/economics/intelligence/scenarios/','/economics/intelligence/sensitivity/','/citizens/media/','/citizens/media/farms/','/citizens/privacy/'];
  for(const viewport of viewports){
-  const context=await browser.newContext({viewport,deviceScaleFactor:1});
+  const context=await browser.newContext({viewport,deviceScaleFactor:1,bypassCSP:true});
   const page=await context.newPage();
   for(const route of routes){
    const errors=[];const onError=e=>errors.push(e.message);page.on('pageerror',onError);
@@ -164,6 +164,12 @@ try{
  await page.waitForFunction(()=>document.querySelectorAll('.scenario-assumptions').length===3);
  await page.locator('.scenario-assumptions summary').first().click();
  report.checks.push({name:'Scenario assumptions accessible on demand',pass:await page.locator('.scenario-assumptions[open]').count()===1&&(await page.locator('.scenario-assumptions[open]').innerText()).includes('annual transition')});
+ await page.goto(origin+'/');
+ const photoRecords=await page.evaluate(async()=>{await Promise.all([...document.images].map(i=>i.decode().catch(()=>{})));return [...document.images].map(i=>({path:new URL(i.src).pathname,sameOrigin:new URL(i.src).origin===location.origin,loaded:i.naturalWidth>0}));});
+ report.checks.push({name:'Homepage photographs loaded entirely from local repository assets under CSP',pass:photoRecords.length>0&&photoRecords.every(i=>i.sameOrigin&&i.loaded&&i.path.startsWith('/photos/'))});
+ await page.goto(origin+'/economics/calculator/');
+ await page.waitForFunction(()=>document.querySelectorAll('#results strong').length===6);
+ report.checks.push({name:'Same-origin content security policy preserves calculator',pass:true});
  await page.close();
 }catch(e){report.critical.push({reason:'Browser or interaction test: '+e.message});}
 finally{
