@@ -29,3 +29,6 @@ PDF audit needs Poppler pdfinfo/pdftotext/pdftoppm. Serve generated dist locally
 ## Release boundaries
 
 Development branch dev/citizen-website / draft PR #1. No automatic merge or production promotion. Preview is publicly addressable; noindex is not access control. Registration is disabled at code level, and external sharing is disabled. No personal data or private reviewer findings in the repository. Independent legal, food-safety, editorial and human accessibility review remain outstanding. Explicit owner acceptance and tested rollback procedure required before production promotion. See website/audit/UE-032_PUBLICATION_ACCEPTANCE.md and prior UE-021 acceptance notes.
+
+## Registration laboratory
+`registration-lab/` is an isolated fake-data-only reference with no live endpoint or storage. Run `node --test registration-lab/offline-registry.test.mjs`. Never publish it into dist. See `website/audit/UE-035_REGISTRATION_ARCHITECTURE.md`. Provider selection and activation are separate approvals.

@@ -18,6 +18,12 @@ for(const route of routes){
  if(!body.includes('id="main"')||!body.includes('name="robots" content="noindex,nofollow"'))issue(route,'Missing main or review indexing lock');
  if(/data-netlify\s*=|<form[^>]+name="bill-support"|<form[^>]+method="POST"/i.test(body))issue(route,'Unexpected live submission markup');
  if(/<script[^>]+src="https?:\/\//i.test(body))issue(route,'External script');
+ if(route==='/citizens/support/'){
+  const controls=[...body.matchAll(/<input\b[^>]*>/g)].map(m=>m[0]);
+  if(controls.length!==5||controls.some(t=>! /\sdisabled(?:\s|>|=)/.test(t)))issue(route,'Registration preview controls not disabled');
+  if(/<form\b[^>]*>/i.test(body))issue(route,'Unexpected registration form');
+ }
+ if(/(?:registration-lab|offline-registry\.mjs|\/\.netlify\/functions\/[^"\s]*support)/i.test(body))issue(route,'Unexpected registration prototype or endpoint in generated HTML');
  if(/data-published="true"/.test(body))issue(route,'Unexpected publication sharing activation');
  if(/<button\b[^>]*class="[^"]*share-post[^"]*"[^>]*>/g.test(body)&&[...body.matchAll(/<button\b[^>]*class="[^"]*share-post[^"]*"[^>]*>/g)].some(m=>! /\sdisabled(?:\s|>|=)/.test(m[0])))issue(route,'Enabled external sharing button');
 }
@@ -41,6 +47,7 @@ for(const [route,body] of html){
   }
  }
 }
+for(const forbidden of ['registration-lab','offline-registry.mjs','support-governance.mjs'])if(fs.existsSync(path.join(root,forbidden)))issue('/','Unpublished registration prototype distributed: '+forbidden);
 const reachable=new Set(['/']),queue=['/'];while(queue.length){for(const n of graph.get(queue.shift())||[])if(!reachable.has(n)){reachable.add(n);queue.push(n);}}
 const unreachable=routes.filter(r=>!reachable.has(r));if(unreachable.length)observations.push({reason:'Not reachable by static links from home (may be intentionally direct-only)',routes:unreachable});
 const index=JSON.parse(fs.readFileSync(path.join(root,'search-index.json'),'utf8'));const excluded=new Set(['/search/','/citizens/support/','/citizens/support/thanks/','/citizens/privacy/']);
