@@ -1,0 +1,1114 @@
+{
+  "schemaVersion": 1,
+  "baselineRevision": "5e192575ff3bcb72a2240bb0075e83d432fb5ea6",
+  "scope": "All mapped 500-ft nodes at UE-077 baseline; no 500-ft authoring performed in UE-077.",
+  "acceptance": {
+    "target": "Undergraduate and graduate analytical depth, not formulaic jargon",
+    "required": [
+      "Answer the central question with a self-contained narrative",
+      "Distinguish source text, interpretation, model and unresolved issues",
+      "Explain method, competing interpretations, practical significance and limitations",
+      "Use precise contextual links to 5-ft source records and relevant cross-domain narratives",
+      "Preserve canonical legal text, data and accepted publications",
+      "Use source-derived visual only when informative; no face photography",
+      "Validate mobile widths, keyboard navigation, accessibility, link targets and source fidelity",
+      "Owner review and independent specialist review remain separate"
+    ],
+    "suggestedWords": "500–900 for technical analyses; county profiles 250–450 where evidence supports it; existing complete papers retain full text and add analytical orientation only",
+    "releaseGate": "Finish UE-077 acceptance before starting 500-ft writing; no merge without explicit authorization."
+  },
+  "passes": [
+    {
+      "id": "UE-078.01",
+      "title": "Eligibility, definitions and covered transactions",
+      "count": 6,
+      "standard": "Clause-by-clause scope, borderline cases, statutory comparisons; no permission under current law.",
+      "nodes": [
+        {
+          "id": "p_eligibility",
+          "route": "/bill/eligibility/",
+          "title": "Who qualifies?",
+          "question": "Why is § 20-58-203(b)(1) included and how could it affect people?"
+        },
+        {
+          "id": "p_eligibility_compare",
+          "route": "/bill/eligibility/comparison/",
+          "title": "Who qualifies? — current law and proposal",
+          "question": "What precisely changes and what still requires review?"
+        },
+        {
+          "id": "p_definitions",
+          "route": "/bill/definitions/",
+          "title": "Definitions and scope",
+          "question": "Why is § 20-58-203(b)(2) included and how could it affect people?"
+        },
+        {
+          "id": "p_definitions_compare",
+          "route": "/bill/definitions/comparison/",
+          "title": "Definitions and scope — current law and proposal",
+          "question": "What precisely changes and what still requires review?"
+        },
+        {
+          "id": "p_limits",
+          "route": "/bill/limits/",
+          "title": "What is excluded?",
+          "question": "Why is § 20-58-203(b)(6) included and how could it affect people?"
+        },
+        {
+          "id": "p_limits_compare",
+          "route": "/bill/limits/comparison/",
+          "title": "What is excluded? — current law and proposal",
+          "question": "What precisely changes and what still requires review?"
+        }
+      ]
+    },
+    {
+      "id": "UE-078.02",
+      "title": "Safeguards, labeling and traceability",
+      "count": 10,
+      "standard": "Control mechanism, operational alternatives, residual risk, exact cross-references and review questions.",
+      "nodes": [
+        {
+          "id": "p_safety",
+          "route": "/bill/safety/",
+          "title": "Cleanliness and inspection",
+          "question": "Why is § 20-58-203(b)(3)(A–B) included and how could it affect people?"
+        },
+        {
+          "id": "p_safety_compare",
+          "route": "/bill/safety/comparison/",
+          "title": "Cleanliness and inspection — current law and proposal",
+          "question": "What precisely changes and what still requires review?"
+        },
+        {
+          "id": "p_packaging",
+          "route": "/bill/packaging/",
+          "title": "Packaging and disclosure",
+          "question": "Why is § 20-58-203(b)(3)(C–E) included and how could it affect people?"
+        },
+        {
+          "id": "p_packaging_compare",
+          "route": "/bill/packaging/comparison/",
+          "title": "Packaging and disclosure — current law and proposal",
+          "question": "What precisely changes and what still requires review?"
+        },
+        {
+          "id": "p_refrigeration",
+          "route": "/bill/refrigeration/",
+          "title": "Refrigeration",
+          "question": "Why is § 20-58-203(b)(3)(F) included and how could it affect people?"
+        },
+        {
+          "id": "p_refrigeration_compare",
+          "route": "/bill/refrigeration/comparison/",
+          "title": "Refrigeration — current law and proposal",
+          "question": "What precisely changes and what still requires review?"
+        },
+        {
+          "id": "p_records",
+          "route": "/bill/records/",
+          "title": "Traceability",
+          "question": "Why is § 20-58-203(b)(4) included and how could it affect people?"
+        },
+        {
+          "id": "p_records_compare",
+          "route": "/bill/records/comparison/",
+          "title": "Traceability — current law and proposal",
+          "question": "What precisely changes and what still requires review?"
+        },
+        {
+          "id": "p_grading",
+          "route": "/bill/grading/",
+          "title": "Grading and truthful labels",
+          "question": "Why is § 20-58-203(b)(5) included and how could it affect people?"
+        },
+        {
+          "id": "p_grading_compare",
+          "route": "/bill/grading/comparison/",
+          "title": "Grading and truthful labels — current law and proposal",
+          "question": "What precisely changes and what still requires review?"
+        }
+      ]
+    },
+    {
+      "id": "UE-078.03",
+      "title": "Rulemaking, dates and legislative alternatives",
+      "count": 8,
+      "standard": "Agency authority, timeline dependencies, alternatives A/B/C; preserve exact draft and conditional status.",
+      "nodes": [
+        {
+          "id": "p_rules",
+          "route": "/bill/rules/",
+          "title": "Rulemaking and enforcement",
+          "question": "Why is § 20-58-203(c) included and how could it affect people?"
+        },
+        {
+          "id": "p_rules_compare",
+          "route": "/bill/rules/comparison/",
+          "title": "Rulemaking and enforcement — current law and proposal",
+          "question": "What precisely changes and what still requires review?"
+        },
+        {
+          "id": "p_implementation",
+          "route": "/bill/implementation/",
+          "title": "Implementation",
+          "question": "Why is Section 2 included and how could it affect people?"
+        },
+        {
+          "id": "p_implementation_compare",
+          "route": "/bill/implementation/comparison/",
+          "title": "Implementation — current law and proposal",
+          "question": "What precisely changes and what still requires review?"
+        },
+        {
+          "id": "p_effective_date",
+          "route": "/bill/effective-date/",
+          "title": "Effective date",
+          "question": "Why is Section 3 included and how could it affect people?"
+        },
+        {
+          "id": "p_effective_date_compare",
+          "route": "/bill/effective-date/comparison/",
+          "title": "Effective date — current law and proposal",
+          "question": "What precisely changes and what still requires review?"
+        },
+        {
+          "id": "option_redline",
+          "route": "/bill/redline/",
+          "title": "Statutory structure comparison",
+          "question": "What would this alternative change, and what language actually exists?"
+        },
+        {
+          "id": "option_c",
+          "route": "/bill/redline/retail/",
+          "title": "Option C — retail concept, not bill text",
+          "question": "What would this alternative change, and what language actually exists?"
+        }
+      ]
+    },
+    {
+      "id": "UE-078.04",
+      "title": "Statutory crosswalk and unresolved legal questions",
+      "count": 9,
+      "standard": "Authoritative sources and scope, effective dates, counterarguments, unresolved counsel decisions.",
+      "nodes": [
+        {
+          "id": "ar_statutes",
+          "route": "/legislators/legal/state/",
+          "title": "Arkansas statutory provisions",
+          "question": "Which existing laws interact with the proposal?"
+        },
+        {
+          "id": "federal",
+          "route": "/legislators/legal/federal/",
+          "title": "Federal rules",
+          "question": "What federal requirements apply in their particular scope?"
+        },
+        {
+          "id": "findings",
+          "route": "/legislators/legal/findings/",
+          "title": "Outstanding legal conflicts",
+          "question": "What questions require independent counsel?"
+        },
+        {
+          "id": "finding_retailer",
+          "route": "/legislators/legal/findings/retailer/",
+          "title": "Retailer pathway versus household route",
+          "question": "What evidence, interpretation and unresolved issue require review?"
+        },
+        {
+          "id": "finding_repackaging",
+          "route": "/legislators/legal/findings/repackaging/",
+          "title": "2025 statute and online rule discrepancy",
+          "question": "What evidence, interpretation and unresolved issue require review?"
+        },
+        {
+          "id": "finding_grading",
+          "route": "/legislators/legal/findings/grading/",
+          "title": "Grading exceptions and retained quality",
+          "question": "What evidence, interpretation and unresolved issue require review?"
+        },
+        {
+          "id": "finding_permit",
+          "route": "/legislators/legal/findings/permit/",
+          "title": "Permit, enforcement and fees",
+          "question": "What evidence, interpretation and unresolved issue require review?"
+        },
+        {
+          "id": "finding_federal",
+          "route": "/legislators/legal/findings/federal/",
+          "title": "Federal refrigeration and labeling floors",
+          "question": "What evidence, interpretation and unresolved issue require review?"
+        },
+        {
+          "id": "finding_food-freedom",
+          "route": "/legislators/legal/findings/food-freedom/",
+          "title": "Food Freedom Act is separate",
+          "question": "What evidence, interpretation and unresolved issue require review?"
+        }
+      ]
+    },
+    {
+      "id": "UE-078.05",
+      "title": "Scientific methods and mechanisms",
+      "count": 5,
+      "standard": "Study design, endpoints, sample and protocol, conflicting findings, uncertainty and applicability.",
+      "nodes": [
+        {
+          "id": "science_anatomy",
+          "route": "/safety/science/topics/anatomy/",
+          "title": "Eggshell anatomy",
+          "question": "How do methods, results and conflicting evidence relate to this topic?"
+        },
+        {
+          "id": "science_methods",
+          "route": "/safety/science/topics/methods/",
+          "title": "Washing and measurement",
+          "question": "How do methods, results and conflicting evidence relate to this topic?"
+        },
+        {
+          "id": "science_storage",
+          "route": "/safety/science/topics/storage/",
+          "title": "Storage experiments",
+          "question": "How do methods, results and conflicting evidence relate to this topic?"
+        },
+        {
+          "id": "science_risk",
+          "route": "/safety/science/topics/risk/",
+          "title": "Microbiological risk",
+          "question": "How do methods, results and conflicting evidence relate to this topic?"
+        },
+        {
+          "id": "science_international",
+          "route": "/safety/science/topics/international/",
+          "title": "International regulatory context",
+          "question": "How do methods, results and conflicting evidence relate to this topic?"
+        }
+      ]
+    },
+    {
+      "id": "UE-078.06",
+      "title": "Food-safety safeguard appraisal",
+      "count": 8,
+      "standard": "Hazard/control mechanism, evidence limitations, verification requirements; no validated HACCP or comparative risk claims.",
+      "nodes": [
+        {
+          "id": "appraisal_flock",
+          "route": "/safety/appraisal/flock/",
+          "title": "Flock environment and internal contamination",
+          "question": "Determine whether proportionate flock-health, sanitation, pest-control and outbreak-response safeguards are needed. Do not import Part 118 duties wholesale without scope review."
+        },
+        {
+          "id": "appraisal_collection",
+          "route": "/safety/appraisal/collection/",
+          "title": "Collection and screening",
+          "question": "Define acceptance and rejection criteria, method validation and disposition of rejected eggs. No unvalidated cleaning instructions."
+        },
+        {
+          "id": "appraisal_washing",
+          "route": "/safety/appraisal/washing/",
+          "title": "Washing and cuticle tradeoffs",
+          "question": "Compare actual handling systems, including surface and internal viable pathogen endpoints. No universal safety superiority, no approved dry-cleaning protocol."
+        },
+        {
+          "id": "appraisal_packaging",
+          "route": "/safety/appraisal/packaging/",
+          "title": "Packaging and cross-contamination",
+          "question": "Determine whether reused cartons require exclusion or validated sanitation, and ensure batch and label legibility."
+        },
+        {
+          "id": "appraisal_temperature",
+          "route": "/safety/appraisal/temperature/",
+          "title": "Cold chain and cooling",
+          "question": "Define monitoring, excursions, cooling before packing, thermometer accuracy and corrective action with regulators; no unsupported time-temperature limits."
+        },
+        {
+          "id": "appraisal_consumer",
+          "route": "/safety/appraisal/consumer/",
+          "title": "Household disclosure and use",
+          "question": "Test legibility and comprehension, especially for vulnerable consumers; preserve federal label requirements. No recommendation to consume raw unpasteurized eggs."
+        },
+        {
+          "id": "appraisal_traceability",
+          "route": "/safety/appraisal/traceability/",
+          "title": "Batch identity and recall readiness",
+          "question": "Test a hypothetical offline batch trace without personal information. Determine batch specificity, notification, retention and stop-sale authority; no real recall exercise performed."
+        },
+        {
+          "id": "appraisal_verification",
+          "route": "/safety/appraisal/verification/",
+          "title": "Independent validation and residual risk",
+          "question": "Qualified specialist review of the complete handling pathway, counterevidence, sampling design and residual risk; establish acceptance criteria before any lawful implementation."
+        }
+      ]
+    },
+    {
+      "id": "UE-078.07",
+      "title": "Economic methods and statewide atlas",
+      "count": 8,
+      "standard": "Reproducible calculations, source vintage, denominator and model sensitivity; no invented sales or demographics.",
+      "nodes": [
+        {
+          "id": "econ_threshold",
+          "route": "/economics/intelligence/evidence/threshold/",
+          "title": "Inventory threshold bounds",
+          "question": "What data, assumptions, uncertainties and measurement limits apply?"
+        },
+        {
+          "id": "econ_markets",
+          "route": "/economics/intelligence/evidence/markets/",
+          "title": "Historical food sales",
+          "question": "What data, assumptions, uncertainties and measurement limits apply?"
+        },
+        {
+          "id": "econ_budget",
+          "route": "/economics/intelligence/evidence/budget/",
+          "title": "Regional enterprise budget",
+          "question": "What data, assumptions, uncertainties and measurement limits apply?"
+        },
+        {
+          "id": "econ_production",
+          "route": "/economics/intelligence/evidence/production-value/",
+          "title": "Egg production value",
+          "question": "What data, assumptions, uncertainties and measurement limits apply?"
+        },
+        {
+          "id": "econ_measurement",
+          "route": "/economics/intelligence/measurement/",
+          "title": "Empirical measurement protocol",
+          "question": "What data, assumptions, uncertainties and measurement limits apply?"
+        },
+        {
+          "id": "econ_fiscal",
+          "route": "/economics/intelligence/fiscal/",
+          "title": "Fiscal impact and uncertainties",
+          "question": "What data, assumptions, uncertainties and measurement limits apply?"
+        },
+        {
+          "id": "atlas_distribution",
+          "route": "/arkansas/atlas/distribution/",
+          "title": "Statewide flock-size distribution",
+          "question": "How do farm counts and layer inventory differ?"
+        },
+        {
+          "id": "atlas_history",
+          "route": "/arkansas/atlas/history/",
+          "title": "Historical statewide inventory",
+          "question": "What changed between two census snapshots?"
+        }
+      ]
+    },
+    {
+      "id": "UE-078.08",
+      "title": "County inventory analysis 1 — Arkansas County to Conway County",
+      "count": 15,
+      "standard": "County-specific counts and bands, local comparisons with explicit denominator, withheld totals as unknown, direct Table 19 sources; no inferred seller counts or demographics.",
+      "nodes": [
+        {
+          "id": "county_arkansas",
+          "route": "/arkansas/counties/arkansas/",
+          "title": "Arkansas County",
+          "question": "What does this county's agricultural inventory measure?"
+        },
+        {
+          "id": "county_ashley",
+          "route": "/arkansas/counties/ashley/",
+          "title": "Ashley County",
+          "question": "What does this county's agricultural inventory measure?"
+        },
+        {
+          "id": "county_baxter",
+          "route": "/arkansas/counties/baxter/",
+          "title": "Baxter County",
+          "question": "What does this county's agricultural inventory measure?"
+        },
+        {
+          "id": "county_benton",
+          "route": "/arkansas/counties/benton/",
+          "title": "Benton County",
+          "question": "What does this county's agricultural inventory measure?"
+        },
+        {
+          "id": "county_boone",
+          "route": "/arkansas/counties/boone/",
+          "title": "Boone County",
+          "question": "What does this county's agricultural inventory measure?"
+        },
+        {
+          "id": "county_bradley",
+          "route": "/arkansas/counties/bradley/",
+          "title": "Bradley County",
+          "question": "What does this county's agricultural inventory measure?"
+        },
+        {
+          "id": "county_calhoun",
+          "route": "/arkansas/counties/calhoun/",
+          "title": "Calhoun County",
+          "question": "What does this county's agricultural inventory measure?"
+        },
+        {
+          "id": "county_carroll",
+          "route": "/arkansas/counties/carroll/",
+          "title": "Carroll County",
+          "question": "What does this county's agricultural inventory measure?"
+        },
+        {
+          "id": "county_chicot",
+          "route": "/arkansas/counties/chicot/",
+          "title": "Chicot County",
+          "question": "What does this county's agricultural inventory measure?"
+        },
+        {
+          "id": "county_clark",
+          "route": "/arkansas/counties/clark/",
+          "title": "Clark County",
+          "question": "What does this county's agricultural inventory measure?"
+        },
+        {
+          "id": "county_clay",
+          "route": "/arkansas/counties/clay/",
+          "title": "Clay County",
+          "question": "What does this county's agricultural inventory measure?"
+        },
+        {
+          "id": "county_cleburne",
+          "route": "/arkansas/counties/cleburne/",
+          "title": "Cleburne County",
+          "question": "What does this county's agricultural inventory measure?"
+        },
+        {
+          "id": "county_cleveland",
+          "route": "/arkansas/counties/cleveland/",
+          "title": "Cleveland County",
+          "question": "What does this county's agricultural inventory measure?"
+        },
+        {
+          "id": "county_columbia",
+          "route": "/arkansas/counties/columbia/",
+          "title": "Columbia County",
+          "question": "What does this county's agricultural inventory measure?"
+        },
+        {
+          "id": "county_conway",
+          "route": "/arkansas/counties/conway/",
+          "title": "Conway County",
+          "question": "What does this county's agricultural inventory measure?"
+        }
+      ]
+    },
+    {
+      "id": "UE-078.09",
+      "title": "County inventory analysis 2 — Craighead County to Hot Spring County",
+      "count": 15,
+      "standard": "County-specific counts and bands, local comparisons with explicit denominator, withheld totals as unknown, direct Table 19 sources; no inferred seller counts or demographics.",
+      "nodes": [
+        {
+          "id": "county_craighead",
+          "route": "/arkansas/counties/craighead/",
+          "title": "Craighead County",
+          "question": "What does this county's agricultural inventory measure?"
+        },
+        {
+          "id": "county_crawford",
+          "route": "/arkansas/counties/crawford/",
+          "title": "Crawford County",
+          "question": "What does this county's agricultural inventory measure?"
+        },
+        {
+          "id": "county_crittenden",
+          "route": "/arkansas/counties/crittenden/",
+          "title": "Crittenden County",
+          "question": "What does this county's agricultural inventory measure?"
+        },
+        {
+          "id": "county_cross",
+          "route": "/arkansas/counties/cross/",
+          "title": "Cross County",
+          "question": "What does this county's agricultural inventory measure?"
+        },
+        {
+          "id": "county_dallas",
+          "route": "/arkansas/counties/dallas/",
+          "title": "Dallas County",
+          "question": "What does this county's agricultural inventory measure?"
+        },
+        {
+          "id": "county_desha",
+          "route": "/arkansas/counties/desha/",
+          "title": "Desha County",
+          "question": "What does this county's agricultural inventory measure?"
+        },
+        {
+          "id": "county_drew",
+          "route": "/arkansas/counties/drew/",
+          "title": "Drew County",
+          "question": "What does this county's agricultural inventory measure?"
+        },
+        {
+          "id": "county_faulkner",
+          "route": "/arkansas/counties/faulkner/",
+          "title": "Faulkner County",
+          "question": "What does this county's agricultural inventory measure?"
+        },
+        {
+          "id": "county_franklin",
+          "route": "/arkansas/counties/franklin/",
+          "title": "Franklin County",
+          "question": "What does this county's agricultural inventory measure?"
+        },
+        {
+          "id": "county_fulton",
+          "route": "/arkansas/counties/fulton/",
+          "title": "Fulton County",
+          "question": "What does this county's agricultural inventory measure?"
+        },
+        {
+          "id": "county_garland",
+          "route": "/arkansas/counties/garland/",
+          "title": "Garland County",
+          "question": "What does this county's agricultural inventory measure?"
+        },
+        {
+          "id": "county_grant",
+          "route": "/arkansas/counties/grant/",
+          "title": "Grant County",
+          "question": "What does this county's agricultural inventory measure?"
+        },
+        {
+          "id": "county_greene",
+          "route": "/arkansas/counties/greene/",
+          "title": "Greene County",
+          "question": "What does this county's agricultural inventory measure?"
+        },
+        {
+          "id": "county_hempstead",
+          "route": "/arkansas/counties/hempstead/",
+          "title": "Hempstead County",
+          "question": "What does this county's agricultural inventory measure?"
+        },
+        {
+          "id": "county_hot-spring",
+          "route": "/arkansas/counties/hot-spring/",
+          "title": "Hot Spring County",
+          "question": "What does this county's agricultural inventory measure?"
+        }
+      ]
+    },
+    {
+      "id": "UE-078.10",
+      "title": "County inventory analysis 3 — Howard County to Marion County",
+      "count": 15,
+      "standard": "County-specific counts and bands, local comparisons with explicit denominator, withheld totals as unknown, direct Table 19 sources; no inferred seller counts or demographics.",
+      "nodes": [
+        {
+          "id": "county_howard",
+          "route": "/arkansas/counties/howard/",
+          "title": "Howard County",
+          "question": "What does this county's agricultural inventory measure?"
+        },
+        {
+          "id": "county_independence",
+          "route": "/arkansas/counties/independence/",
+          "title": "Independence County",
+          "question": "What does this county's agricultural inventory measure?"
+        },
+        {
+          "id": "county_izard",
+          "route": "/arkansas/counties/izard/",
+          "title": "Izard County",
+          "question": "What does this county's agricultural inventory measure?"
+        },
+        {
+          "id": "county_jackson",
+          "route": "/arkansas/counties/jackson/",
+          "title": "Jackson County",
+          "question": "What does this county's agricultural inventory measure?"
+        },
+        {
+          "id": "county_jefferson",
+          "route": "/arkansas/counties/jefferson/",
+          "title": "Jefferson County",
+          "question": "What does this county's agricultural inventory measure?"
+        },
+        {
+          "id": "county_johnson",
+          "route": "/arkansas/counties/johnson/",
+          "title": "Johnson County",
+          "question": "What does this county's agricultural inventory measure?"
+        },
+        {
+          "id": "county_lafayette",
+          "route": "/arkansas/counties/lafayette/",
+          "title": "Lafayette County",
+          "question": "What does this county's agricultural inventory measure?"
+        },
+        {
+          "id": "county_lawrence",
+          "route": "/arkansas/counties/lawrence/",
+          "title": "Lawrence County",
+          "question": "What does this county's agricultural inventory measure?"
+        },
+        {
+          "id": "county_lee",
+          "route": "/arkansas/counties/lee/",
+          "title": "Lee County",
+          "question": "What does this county's agricultural inventory measure?"
+        },
+        {
+          "id": "county_lincoln",
+          "route": "/arkansas/counties/lincoln/",
+          "title": "Lincoln County",
+          "question": "What does this county's agricultural inventory measure?"
+        },
+        {
+          "id": "county_little-river",
+          "route": "/arkansas/counties/little-river/",
+          "title": "Little River County",
+          "question": "What does this county's agricultural inventory measure?"
+        },
+        {
+          "id": "county_logan",
+          "route": "/arkansas/counties/logan/",
+          "title": "Logan County",
+          "question": "What does this county's agricultural inventory measure?"
+        },
+        {
+          "id": "county_lonoke",
+          "route": "/arkansas/counties/lonoke/",
+          "title": "Lonoke County",
+          "question": "What does this county's agricultural inventory measure?"
+        },
+        {
+          "id": "county_madison",
+          "route": "/arkansas/counties/madison/",
+          "title": "Madison County",
+          "question": "What does this county's agricultural inventory measure?"
+        },
+        {
+          "id": "county_marion",
+          "route": "/arkansas/counties/marion/",
+          "title": "Marion County",
+          "question": "What does this county's agricultural inventory measure?"
+        }
+      ]
+    },
+    {
+      "id": "UE-078.11",
+      "title": "County inventory analysis 4 — Miller County to Pulaski County",
+      "count": 15,
+      "standard": "County-specific counts and bands, local comparisons with explicit denominator, withheld totals as unknown, direct Table 19 sources; no inferred seller counts or demographics.",
+      "nodes": [
+        {
+          "id": "county_miller",
+          "route": "/arkansas/counties/miller/",
+          "title": "Miller County",
+          "question": "What does this county's agricultural inventory measure?"
+        },
+        {
+          "id": "county_mississippi",
+          "route": "/arkansas/counties/mississippi/",
+          "title": "Mississippi County",
+          "question": "What does this county's agricultural inventory measure?"
+        },
+        {
+          "id": "county_monroe",
+          "route": "/arkansas/counties/monroe/",
+          "title": "Monroe County",
+          "question": "What does this county's agricultural inventory measure?"
+        },
+        {
+          "id": "county_montgomery",
+          "route": "/arkansas/counties/montgomery/",
+          "title": "Montgomery County",
+          "question": "What does this county's agricultural inventory measure?"
+        },
+        {
+          "id": "county_nevada",
+          "route": "/arkansas/counties/nevada/",
+          "title": "Nevada County",
+          "question": "What does this county's agricultural inventory measure?"
+        },
+        {
+          "id": "county_newton",
+          "route": "/arkansas/counties/newton/",
+          "title": "Newton County",
+          "question": "What does this county's agricultural inventory measure?"
+        },
+        {
+          "id": "county_ouachita",
+          "route": "/arkansas/counties/ouachita/",
+          "title": "Ouachita County",
+          "question": "What does this county's agricultural inventory measure?"
+        },
+        {
+          "id": "county_perry",
+          "route": "/arkansas/counties/perry/",
+          "title": "Perry County",
+          "question": "What does this county's agricultural inventory measure?"
+        },
+        {
+          "id": "county_phillips",
+          "route": "/arkansas/counties/phillips/",
+          "title": "Phillips County",
+          "question": "What does this county's agricultural inventory measure?"
+        },
+        {
+          "id": "county_pike",
+          "route": "/arkansas/counties/pike/",
+          "title": "Pike County",
+          "question": "What does this county's agricultural inventory measure?"
+        },
+        {
+          "id": "county_poinsett",
+          "route": "/arkansas/counties/poinsett/",
+          "title": "Poinsett County",
+          "question": "What does this county's agricultural inventory measure?"
+        },
+        {
+          "id": "county_polk",
+          "route": "/arkansas/counties/polk/",
+          "title": "Polk County",
+          "question": "What does this county's agricultural inventory measure?"
+        },
+        {
+          "id": "county_pope",
+          "route": "/arkansas/counties/pope/",
+          "title": "Pope County",
+          "question": "What does this county's agricultural inventory measure?"
+        },
+        {
+          "id": "county_prairie",
+          "route": "/arkansas/counties/prairie/",
+          "title": "Prairie County",
+          "question": "What does this county's agricultural inventory measure?"
+        },
+        {
+          "id": "county_pulaski",
+          "route": "/arkansas/counties/pulaski/",
+          "title": "Pulaski County",
+          "question": "What does this county's agricultural inventory measure?"
+        }
+      ]
+    },
+    {
+      "id": "UE-078.12",
+      "title": "County inventory analysis 5 — Randolph County to Yell County",
+      "count": 15,
+      "standard": "County-specific counts and bands, local comparisons with explicit denominator, withheld totals as unknown, direct Table 19 sources; no inferred seller counts or demographics.",
+      "nodes": [
+        {
+          "id": "county_randolph",
+          "route": "/arkansas/counties/randolph/",
+          "title": "Randolph County",
+          "question": "What does this county's agricultural inventory measure?"
+        },
+        {
+          "id": "county_st-francis",
+          "route": "/arkansas/counties/st-francis/",
+          "title": "St. Francis County",
+          "question": "What does this county's agricultural inventory measure?"
+        },
+        {
+          "id": "county_saline",
+          "route": "/arkansas/counties/saline/",
+          "title": "Saline County",
+          "question": "What does this county's agricultural inventory measure?"
+        },
+        {
+          "id": "county_scott",
+          "route": "/arkansas/counties/scott/",
+          "title": "Scott County",
+          "question": "What does this county's agricultural inventory measure?"
+        },
+        {
+          "id": "county_searcy",
+          "route": "/arkansas/counties/searcy/",
+          "title": "Searcy County",
+          "question": "What does this county's agricultural inventory measure?"
+        },
+        {
+          "id": "county_sebastian",
+          "route": "/arkansas/counties/sebastian/",
+          "title": "Sebastian County",
+          "question": "What does this county's agricultural inventory measure?"
+        },
+        {
+          "id": "county_sevier",
+          "route": "/arkansas/counties/sevier/",
+          "title": "Sevier County",
+          "question": "What does this county's agricultural inventory measure?"
+        },
+        {
+          "id": "county_sharp",
+          "route": "/arkansas/counties/sharp/",
+          "title": "Sharp County",
+          "question": "What does this county's agricultural inventory measure?"
+        },
+        {
+          "id": "county_stone",
+          "route": "/arkansas/counties/stone/",
+          "title": "Stone County",
+          "question": "What does this county's agricultural inventory measure?"
+        },
+        {
+          "id": "county_union",
+          "route": "/arkansas/counties/union/",
+          "title": "Union County",
+          "question": "What does this county's agricultural inventory measure?"
+        },
+        {
+          "id": "county_van-buren",
+          "route": "/arkansas/counties/van-buren/",
+          "title": "Van Buren County",
+          "question": "What does this county's agricultural inventory measure?"
+        },
+        {
+          "id": "county_washington",
+          "route": "/arkansas/counties/washington/",
+          "title": "Washington County",
+          "question": "What does this county's agricultural inventory measure?"
+        },
+        {
+          "id": "county_white",
+          "route": "/arkansas/counties/white/",
+          "title": "White County",
+          "question": "What does this county's agricultural inventory measure?"
+        },
+        {
+          "id": "county_woodruff",
+          "route": "/arkansas/counties/woodruff/",
+          "title": "Woodruff County",
+          "question": "What does this county's agricultural inventory measure?"
+        },
+        {
+          "id": "county_yell",
+          "route": "/arkansas/counties/yell/",
+          "title": "Yell County",
+          "question": "What does this county's agricultural inventory measure?"
+        }
+      ]
+    },
+    {
+      "id": "UE-078.13",
+      "title": "Comparative regulation and research discovery",
+      "count": 9,
+      "standard": "Scoped sales pathways, typed evidence relationships, evidence gaps and source disposition; no equivalence inference.",
+      "nodes": [
+        {
+          "id": "pathways",
+          "route": "/research/states/pathways/",
+          "title": "Comparable regulatory pathways",
+          "question": "How can equivalent sales channels be compared?"
+        },
+        {
+          "id": "discovery_gaps",
+          "route": "/research/discovery/gaps/",
+          "title": "Research gaps",
+          "question": "Which grouped questions remain unresolved?"
+        },
+        {
+          "id": "source_review",
+          "route": "/research/discovery/sources/",
+          "title": "Source review register",
+          "question": "What does the historical source exception queue establish?"
+        },
+        {
+          "id": "discovery_topic_law",
+          "route": "/research/discovery/topics/law/",
+          "title": "Eligibility and legal scope",
+          "question": "What records address this research question?"
+        },
+        {
+          "id": "discovery_topic_science",
+          "route": "/research/discovery/topics/science/",
+          "title": "Washing and microbial risk",
+          "question": "What records address this research question?"
+        },
+        {
+          "id": "discovery_topic_storage",
+          "route": "/research/discovery/topics/storage/",
+          "title": "Refrigeration and shelf life",
+          "question": "What records address this research question?"
+        },
+        {
+          "id": "discovery_topic_farms",
+          "route": "/research/discovery/topics/farms/",
+          "title": "Arkansas farms and economics",
+          "question": "What records address this research question?"
+        },
+        {
+          "id": "discovery_topic_precedents",
+          "route": "/research/discovery/topics/precedents/",
+          "title": "Regulatory pathways",
+          "question": "What records address this research question?"
+        },
+        {
+          "id": "discovery_topic_oversight",
+          "route": "/research/discovery/topics/oversight/",
+          "title": "Implementation and safeguards",
+          "question": "What records address this research question?"
+        }
+      ]
+    },
+    {
+      "id": "UE-078.14",
+      "title": "Independent review and working-paper analysis",
+      "count": 12,
+      "standard": "Review criteria and cross-disciplinary analysis; preserve all 45 sections and canonical references, no reviewer or approval invented.",
+      "nodes": [
+        {
+          "id": "paper_legal",
+          "route": "/legislators/papers/legal/",
+          "title": "Statutory design and regulatory compatibility",
+          "question": "What does the complete working paper explain?"
+        },
+        {
+          "id": "paper_science",
+          "route": "/legislators/papers/science/",
+          "title": "Cuticle integrity, shelf life and microbiological risk",
+          "question": "What does the complete working paper explain?"
+        },
+        {
+          "id": "paper_economics",
+          "route": "/legislators/papers/economics/",
+          "title": "Small-farm economics and measurement framework",
+          "question": "What does the complete working paper explain?"
+        },
+        {
+          "id": "paper_precedents",
+          "route": "/legislators/papers/precedents/",
+          "title": "Comparative state regulatory models",
+          "question": "What does the complete working paper explain?"
+        },
+        {
+          "id": "paper_implementation",
+          "route": "/legislators/papers/implementation/",
+          "title": "Implementation, oversight and outstanding decisions",
+          "question": "What does the complete working paper explain?"
+        },
+        {
+          "id": "review_group_legal",
+          "route": "/legislators/review/legal/",
+          "title": "Arkansas and federal legal review",
+          "question": "What independent review tasks and acceptance criteria apply?"
+        },
+        {
+          "id": "review_group_science",
+          "route": "/legislators/review/science/",
+          "title": "Scientific and food-safety appraisal",
+          "question": "What independent review tasks and acceptance criteria apply?"
+        },
+        {
+          "id": "review_group_states",
+          "route": "/legislators/review/states/",
+          "title": "State regulatory verification",
+          "question": "What independent review tasks and acceptance criteria apply?"
+        },
+        {
+          "id": "review_group_economics",
+          "route": "/legislators/review/economics/",
+          "title": "Economic and fiscal measurement",
+          "question": "What independent review tasks and acceptance criteria apply?"
+        },
+        {
+          "id": "review_group_data",
+          "route": "/legislators/review/data/",
+          "title": "Agricultural data and geography",
+          "question": "What independent review tasks and acceptance criteria apply?"
+        },
+        {
+          "id": "review_group_implementation",
+          "route": "/legislators/review/implementation/",
+          "title": "Operational safeguards and governance",
+          "question": "What independent review tasks and acceptance criteria apply?"
+        },
+        {
+          "id": "review_group_publication",
+          "route": "/legislators/review/publication/",
+          "title": "Publication and source verification",
+          "question": "What independent review tasks and acceptance criteria apply?"
+        }
+      ]
+    },
+    {
+      "id": "UE-078.15",
+      "title": "Public learning, source desk and media interpretation",
+      "count": 12,
+      "standard": "Advanced critical reading, source and claim analysis, examples with limitations; no required course sequence or collection.",
+      "nodes": [
+        {
+          "id": "learn_law",
+          "route": "/citizens/learn/law/",
+          "title": "Public learning — law",
+          "question": "How does this concept affect citizens, and what are the supporting sources?"
+        },
+        {
+          "id": "learn_science",
+          "route": "/citizens/learn/science/",
+          "title": "Public learning — science",
+          "question": "How does this concept affect citizens, and what are the supporting sources?"
+        },
+        {
+          "id": "learn_handling",
+          "route": "/citizens/learn/handling/",
+          "title": "Public learning — handling",
+          "question": "How does this concept affect citizens, and what are the supporting sources?"
+        },
+        {
+          "id": "learn_farms",
+          "route": "/citizens/learn/farms/",
+          "title": "Public learning — farms",
+          "question": "How does this concept affect citizens, and what are the supporting sources?"
+        },
+        {
+          "id": "learn_economics",
+          "route": "/citizens/learn/economics/",
+          "title": "Public learning — economics",
+          "question": "How does this concept affect citizens, and what are the supporting sources?"
+        },
+        {
+          "id": "learn_evidence",
+          "route": "/citizens/learn/evidence/",
+          "title": "Public learning — evidence",
+          "question": "How does this concept affect citizens, and what are the supporting sources?"
+        },
+        {
+          "id": "media_editorial",
+          "route": "/citizens/media/editorial/",
+          "title": "Editorial source desk",
+          "question": "Which evidence and limits apply to public reporting?"
+        },
+        {
+          "id": "citizen_writing",
+          "route": "/citizens/writing/",
+          "title": "Writing source pack",
+          "question": "How are research and independent interpretation distinguished?"
+        },
+        {
+          "id": "media_law",
+          "route": "/citizens/media/law/",
+          "title": "law factual graphic",
+          "question": "What does this graphic establish and not establish?"
+        },
+        {
+          "id": "media_farms",
+          "route": "/citizens/media/farms/",
+          "title": "farms factual graphic",
+          "question": "What does this graphic establish and not establish?"
+        },
+        {
+          "id": "media_safety",
+          "route": "/citizens/media/safety/",
+          "title": "safety factual graphic",
+          "question": "What does this graphic establish and not establish?"
+        },
+        {
+          "id": "media_states",
+          "route": "/citizens/media/states/",
+          "title": "states factual graphic",
+          "question": "What does this graphic establish and not establish?"
+        }
+      ]
+    }
+  ]
+}
