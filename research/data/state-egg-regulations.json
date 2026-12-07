@@ -5,7 +5,7 @@
   "stats": {
     "states": 50,
     "screened": 50,
-    "classified": 16,
+    "classified": 18,
     "complete": 0
   },
   "states": [
@@ -276,17 +276,18 @@
       "code": "KS",
       "name": "Kansas",
       "researchStatus": "screened",
-      "washingModel": "unresolved",
-      "sourceType": "agency_guidance",
-      "threshold": "250 or fewer hens",
-      "channelScope": "Own ungraded eggs directly to end consumer",
-      "refrigeration": null,
-      "labeling": null,
+      "washingModel": "mandatory_wash",
+      "sourceType": "statute_and_agency",
+      "threshold": "50 or fewer hens: separate act exemption for own-flock ungraded eggs; more than 50 but fewer than 250: conditional exemption under KSA 2-2508(d)(1)(B)",
+      "channelScope": "Own-flock ungraded eggs, consumer-only sales under KSA 2-2508(d)(1)(B); washing classification applies to 51–249 hens only",
+      "refrigeration": "45°F or below under (d)(1)(B)(vi)",
+      "labeling": "Prepackaged, ungraded, producer name/address; reused cartons subject to removal of prior identifiers and foreign material",
       "sources": [
-        "https://www.agriculture.ks.gov/licenses/egg-applications-and-licenses"
+        "https://www.agriculture.ks.gov/licenses/egg-applications-and-licenses",
+        "https://www.kslegislature.gov/b2025_26/laws/////002_000_0000_chapter/002_025_0000_article/002_025_0008_section/002_025_0008_k/"
       ],
-      "notes": "License exemption only; washing not established.",
-      "reviewDate": "2026-12-06",
+      "notes": "Official 2026 Kansas Statutes §2-2508(d) rechecked 2026-12-07. The 51–249-hen conditional exemption expressly requires washing and cleanliness, consumer-only sales, packaging and refrigeration. The separate 50-or-fewer-hen clause exempts own-flock ungraded sales from this act; other legal requirements remain to be verified. Agency license page describes 250 or fewer hens, which differs from the statutory fewer-than-250 wording. Preserve the statutory boundary and seek agency reconciliation; no conclusion for exactly 250 hens. History shows last listed amendment effective July 1, 2006. No blanket washing classification or independent legal review.",
+      "reviewDate": "2026-12-07",
       "legalReviewComplete": false
     },
     {
@@ -790,10 +791,13 @@
         "https://ag.utah.gov/regulatory-services/eggs-and-poultry/",
         "https://www.law.cornell.edu/regulations/utah/Utah-Admin-Code-R70-410-5",
         "https://rules.utah.gov/publicat/code/r070/r070-410.htm",
-        "https://app.midpage.ai/laws/ut-adc/t70/r410/s4-273774"
+        "https://app.midpage.ai/laws/ut-adc/t70/r410/s4-273774",
+        "https://www.tocquevillelibrary.org/law/us-ut/uac/title-r70/rule-r70-410/section-r70-410-4",
+        "https://ag.utah.gov/regulatory-services/retail-food-regulatory-program/",
+        "https://adminrules.utah.gov/Rule/169"
       ],
-      "notes": "Agency notice framework reviewed. 2024 rule reproduction R70-410-5 recognized dry cleaning for restaurant sales, but later R70-410-4 reproduction (effective September 22, 2025) differs. Current official consolidated rule must be verified before classification. Do not rely on superseded rule.",
-      "reviewDate": "2026-12-06",
+      "notes": "Agency notice framework reviewed. 2024 rule reproduction R70-410-5 recognized dry cleaning for restaurant sales, but later R70-410-4 reproduction (effective September 22, 2025) differs. Current official consolidated rule must be verified before classification. Do not rely on superseded rule. UE-054: agency current retail program points to official eRules R70-410; legacy code URL redirects. Secondary reproduction of September 22, 2025 rule, saved October 17, 2026, rechecked. Section 4(1) addresses wholesale/restaurant cleaning as needed and refrigeration; later clauses discuss water and prohibited cleaning methods. No explicit current dry-method authorization established, nor direct-household rule conclusion. Retain unresolved pending official text and channel-specific verification.",
+      "reviewDate": "2026-12-07",
       "legalReviewComplete": false
     },
     {
@@ -817,17 +821,19 @@
       "code": "VA",
       "name": "Virginia",
       "researchStatus": "screened",
-      "washingModel": "unresolved",
-      "sourceType": "statute",
+      "washingModel": "dry_cleaning_recognized",
+      "sourceType": "statute_rule_and_older_agency_guidance",
       "threshold": "≤150 dozen own eggs/week; purchased eggs ≤60 dozen/week",
-      "channelScope": "Scoped producer exemption subject to edible quality and truthful representation",
-      "refrigeration": null,
-      "labeling": null,
+      "channelScope": "Small-flock sales described by VDACS handbook recommended handling practices; not a current controlling-rule determination of direct household sales",
+      "refrigeration": "VDACS handbook recommends 45°F or below; retail and other applicable rules independently apply",
+      "labeling": "Handbook recommends Grade A or better and new clean cartons; statutory quality representation and applicable labeling duties remain",
       "sources": [
-        "https://law.lis.virginia.gov/vacode/title3.2/subtitleIV/chapter53/section3.2-5305/"
+        "https://law.lis.virginia.gov/vacode/title3.2/subtitleIV/chapter53/section3.2-5305/",
+        "https://www.vdacs.virginia.gov/pdf/va-food-handbook.pdf#page=123",
+        "https://law.lis.virginia.gov/admincode/title2/agency5/chapter585/section360/"
       ],
-      "notes": "Statutory exemption; cleaning and applicable agency guidance still require crosswalk.",
-      "reviewDate": "2026-12-06",
+      "notes": "Official §3.2-5305 rechecked 2026-12-07: conditional exemption for own production up to 150 dozen/week or purchased eggs up to 60 dozen/week, with edible quality and truthful quality representation. VDACS older Handbook for Small Food Businesses PDF page 123 visually examined: its recommended practices for small-flock sales explicitly recognize light sanding as an alternative to wet washing lightly soiled eggs and distinguish the two methods. This classification concerns agency guidance, not binding permission for all sales. 2VAC5-585-360 separately describes clean/sound receiving standards. Current handbook applicability and full law/rule crosswalk remain outstanding; no household storage duration recommendation inferred.",
+      "reviewDate": "2026-12-07",
       "legalReviewComplete": false
     },
     {

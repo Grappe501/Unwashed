@@ -1,4 +1,7 @@
 import fs from 'node:fs';
+const stateInventory=JSON.parse(fs.readFileSync('research/data/state-egg-regulations.json','utf8'));
+const stateClassified=stateInventory.states.filter(s=>s.washingModel!=='unresolved').length;
+const stateUnresolved=stateInventory.states.length-stateClassified;
 import path from 'node:path';
 import http from 'node:http';
 import {createRequire} from 'node:module';
@@ -195,7 +198,7 @@ try{
  await page.goto(origin+'/research/studies/sci-008/');
  report.checks.push({name:'Culture and PCR measurements distinguished with viability caveat',pass:await page.locator('main').innerText().then(t=>['18','16','74','36','nonviable'].every(n=>t.includes(n)))});
  await page.goto(origin+'/research/states/map/');
- report.checks.push({name:'State map derives 16 classifications and 34 unresolved records',pass:(await page.locator('.state-map a:not(.unresolved)').count())===16&&await page.locator('.state-map a.unresolved').count()===34});
+ report.checks.push({name:'State map derives classifications and unresolved records from canonical inventory',pass:stateInventory.states.length===50&&new Set(stateInventory.states.map(s=>s.code)).size===50&&stateClassified===stateInventory.stats.classified&&(await page.locator('.state-map a:not(.unresolved)').count())===stateClassified&&await page.locator('.state-map a.unresolved').count()===stateUnresolved});
  await page.goto(origin+'/research/states/pathways/');
  report.checks.push({name:'Pathway comparison distinguishes processor-only scope',pass:await page.locator('main a[href="/research/states/wi/"]').count()===1&&(await page.locator('main').innerText()).includes('not direct household permission')});
  await page.goto(origin+'/research/states/wi/');
@@ -246,7 +249,7 @@ try{
  await page.locator('#discovery-filter').fill('White County');
  report.checks.push({name:'Graph search finds county and incoming dataset relationship',pass:await page.locator('#discovery-record option').count()===1&&(await page.locator('#discovery-related').innerText()).includes('Incoming')});
  await page.goto(origin+'/research/discovery/gaps/');
- report.checks.push({name:'Research gap register preserves 34 unresolved states',pass:await page.locator('.discovery-gap').count()===6&&(await page.locator('main').innerText()).includes('34 of 50')});
+ report.checks.push({name:'Research gap register preserves unresolved states',pass:await page.locator('.discovery-gap').count()===6&&(await page.locator('main').innerText()).includes(stateUnresolved+' of 50')});
  await page.goto(origin+'/research/studies/sci-007/');
  report.checks.push({name:'Study record links back to graph',pass:await page.locator('main a[href="/research/discovery/explore/?record=SCI-007"]').count()===1});
  await page.goto(origin+'/legislators/review/');
@@ -295,7 +298,7 @@ try{
  await page.setViewportSize({width:1366,height:768});
  await page.goto(origin+'/');
  report.checks.push({name:'Editorial homepage prioritizes two visible audience pathways',pass:await page.locator('.home-audiences a:visible').count()===2&&await page.locator('.home-audiences a[href="/legislators/"]').isVisible()&&await page.locator('.home-audiences a[href="/citizens/"]').isVisible()});
- report.checks.push({name:'Homepage research snapshot matches canonical inventories',pass:(await page.locator('.home-evidence-grid strong').allTextContents()).join(',')==='4,092,16 / 50,24,13'});
+ report.checks.push({name:'Homepage research snapshot matches canonical inventories',pass:(await page.locator('.home-evidence-grid strong').allTextContents()).join(',')===('4,092,'+stateClassified+' / 50,24,13')});
  await page.setViewportSize({width:320,height:568});
  await page.goto(origin+'/');
  report.checks.push({name:'Compact homepage promotes legislative and citizen routes first',pass:await page.locator('.mobile-directory a:visible').nth(0).getAttribute('href')==='/legislators/'&&await page.locator('.mobile-directory a:visible').nth(1).getAttribute('href')==='/citizens/'});
@@ -340,6 +343,12 @@ try{
  report.checks.push({name:'UE-052 historical queue and independent review status',pass:(await page.locator('main').innerText()).includes('39 exception and redirect records')&&(await page.locator('main').innerText()).includes('No independent review')});
  await page.goto(origin+'/research/discovery/sources/access_block_destination/');
  report.checks.push({name:'UE-052 blocked federal destinations are not source verification',pass:await page.locator('main article').count()===3&&(await page.locator('main').innerText()).includes('access-block page')});
+ await page.goto(origin+'/research/states/ks/');
+ report.checks.push({name:'UE-054 Kansas washing classification retains tier and threshold discrepancy',pass:(await page.locator('main').innerText()).includes('51–249')&&(await page.locator('main').innerText()).includes('exactly 250 hens')});
+ await page.goto(origin+'/research/states/va/');
+ report.checks.push({name:'UE-054 Virginia dry cleaning recognized as older guidance only',pass:(await page.locator('main').innerText()).includes('not binding permission')&&(await page.locator('main').innerText()).includes('light sanding')});
+ await page.goto(origin+'/research/states/ut/');
+ report.checks.push({name:'UE-054 Utah remains unresolved despite newer reproduction',pass:(await page.locator('main').innerText()).includes('Retain unresolved pending official text')});
  await page.close();
  // Separate strict-CSP contexts; no axe injection or external navigation.
  const secure=await browser.newContext({viewport:{width:320,height:568},reducedMotion:'reduce'});
