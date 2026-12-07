@@ -180,6 +180,18 @@ try{
    report.checks.push({name:'UE-074 complete Grade 8 narrative checkpoint '+route+' '+viewport.width,pass:prose.split(/\s+/).length>=350&&required.every(u=>links.includes(u))&&prose.includes('Current law')&&metrics.visible&&!metrics.overflow});
   }
  }
+ // UE-075: primary narratives provide a full explanation before optional indexes.
+ for(const viewport of [{width:1440,height:900},{width:390,height:844},{width:320,height:568}]){
+  await page.setViewportSize(viewport);
+  for(const route of ['/bill/','/research/','/safety/','/economics/','/arkansas/','/legislators/','/citizens/']){
+   await page.goto(origin+route);
+   const story=page.locator(route==='/bill/'?'.bill-reading':'.hub-reading');
+   const prose=(await story.innerText()).trim();
+   const links=await story.locator('p a.reading-link').count();
+   const visible=await story.locator('p').evaluateAll(ps=>ps.every(p=>p.getBoundingClientRect().height>0&&getComputedStyle(p).display!=='none'));
+   report.checks.push({name:'UE-075 primary narrative '+route+' '+viewport.width,pass:prose.split(/\s+/).length>=300&&links>=5&&visible&&await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2)});
+  }
+ }
  // UE-070: every layer has substantive reading and contextual links.
  for(const viewport of [{width:1440,height:900},{width:390,height:844},{width:320,height:568}]){
   await page.setViewportSize(viewport);
