@@ -1,0 +1,15 @@
+import {test} from 'node:test';
+import assert from 'node:assert/strict';
+import fs from 'node:fs';
+import {assess} from './release-governance.mjs';
+const candidate=JSON.parse(fs.readFileSync(new URL('./UE-047_CANDIDATE.json',import.meta.url)));
+const policy=JSON.parse(fs.readFileSync(new URL('./UE-048_GOVERNANCE.json',import.meta.url)));
+test('frozen candidate has recorded engineering evidence but remains held',()=>{const r=assess(candidate,policy);assert.equal(r.engineeringEvidenceRecorded,true);assert.equal(r.productionAuthorized,false);assert.equal(r.outstanding.length,8);assert.equal(r.sourceTransportExact,false);});
+test('mismatched candidate revision rejected',()=>{const p=structuredClone(policy);p.candidateRevision='0'.repeat(40);assert.throws(()=>assess(candidate,p));});
+test('duplicate or omitted gate rejected',()=>{const p=structuredClone(policy);p.gates[0]=p.gates[1];assert.throws(()=>assess(candidate,p));});
+test('authorization cannot be injected',()=>{const p=structuredClone(policy);p.productionAuthorized=true;assert.throws(()=>assess(candidate,p));});
+test('false rehearsal rejected',()=>{const p=structuredClone(policy);p.rollbackRehearsal.status='passed';assert.throws(()=>assess(candidate,p));});
+test('wrong live revision cannot pass engineering evidence',()=>{const c=structuredClone(candidate);c.live.revision='0'.repeat(40);assert.equal(assess(c,policy).engineeringEvidenceRecorded,false);});
+test('missing publication rejected',()=>{const c=structuredClone(candidate);c.publication.documents.pop();assert.throws(()=>assess(c,policy));});
+test('production and candidate cannot be same deploy',()=>{const p=structuredClone(policy);p.observedProduction.deployId=candidate.deployId;assert.throws(()=>assess(candidate,p));});
+console.log(JSON.stringify(assess(candidate,policy),null,2));

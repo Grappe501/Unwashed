@@ -41,6 +41,7 @@ jobs:
           if-no-files-found: warn
           retention-days: 14
       - run: node --test research/models/egg-economics.test.mjs research/models/advanced-economics.test.mjs
+      - run: node --test website/audit/release-governance.test.mjs
   browser-audit:
     runs-on: ubuntu-24.04
     timeout-minutes: 12

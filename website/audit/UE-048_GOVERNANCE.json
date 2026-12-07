@@ -1,0 +1,69 @@
+{
+  "schemaVersion": "1.0",
+  "scope": "Frozen discussion-edition candidate; no production writes or permission changes",
+  "candidateRevision": "392e6fd1d16e241f1471faa510fcad20f83b1b78",
+  "candidateDeployId": "6b16483d4def8474f14af3cd",
+  "observedProduction": {
+    "revision": "a64eaee7f7b60ed3d1138f89bbec544de791e7ce",
+    "deployId": "6b16096da58ecbf2b57f51b6",
+    "immutableUrl": "https://6b16096da58ecbf2b57f51b6--unwashed-eggs.netlify.app",
+    "observedReady": true
+  },
+  "repositoryObservation": {
+    "checkedOn": "2026-12-06",
+    "mainProtected": false,
+    "developmentProtected": false,
+    "rulesetsCount": 0,
+    "permissionChangesPerformed": false
+  },
+  "gates": [
+    {
+      "id": "independent_legal",
+      "status": "outstanding",
+      "requiredEvidence": "Qualified counsel disposition on exact candidate, Arkansas current law, draft provisions and federal scope."
+    },
+    {
+      "id": "independent_safety",
+      "status": "outstanding",
+      "requiredEvidence": "Independent food-safety specialist disposition on exact candidate, safeguards and scientific claims."
+    },
+    {
+      "id": "human_accessibility",
+      "status": "outstanding",
+      "requiredEvidence": "Human keyboard, screen reader, zoom/reflow, touch and PDF accessibility evidence."
+    },
+    {
+      "id": "substantive_sources",
+      "status": "outstanding",
+      "requiredEvidence": "Current primary-source applicability review; document remaining exceptions and candidate-specific source transport."
+    },
+    {
+      "id": "full_publication_visual",
+      "status": "outstanding",
+      "requiredEvidence": "All rendered pages visually inspected, publication navigation and accessible alternative accepted."
+    },
+    {
+      "id": "branch_governance",
+      "status": "outstanding",
+      "requiredEvidence": "Owner-approved branch rules, required CI checks, review and no-force-push policy actually verified."
+    },
+    {
+      "id": "authorized_staging_rollback",
+      "status": "outstanding",
+      "requiredEvidence": "Authorized isolated staging exercise, exact artifacts verified, restore and reapply observed; production untouched."
+    },
+    {
+      "id": "owner_release",
+      "status": "outstanding",
+      "requiredEvidence": "Explicit owner decision identifying approved revision, publication scope, deployment destination and indexing/sharing state."
+    }
+  ],
+  "decision": "HOLD",
+  "productionAuthorized": false,
+  "rollbackRehearsal": {
+    "status": "not_performed",
+    "productionMutations": 0,
+    "stagingTarget": null,
+    "restoreEvidence": null
+  }
+}

@@ -66,10 +66,27 @@
     ]
   },
   "live": {
-    "status": "pending_exact_candidate",
-    "priorRun": 47758792640,
-    "priorRevision": "939cce9d8dec1f18769a1085057e3b0d0eca1566",
-    "priorChecksPassed": 25
+    "status": "passed",
+    "runId": 47759212506,
+    "jobId": 146429499288,
+    "revision": "392e6fd1d16e241f1471faa510fcad20f83b1b78",
+    "checksPassed": 35,
+    "checksTotal": 35,
+    "publicationHashesMatched": 7,
+    "externalRequests": 0,
+    "nonReadRequests": 0,
+    "runtimeErrors": 0,
+    "loadMs": [
+      434,
+      363,
+      213,
+      205,
+      199,
+      394,
+      587,
+      339,
+      207
+    ]
   },
   "sourceTransport": {
     "status": "prior_revision_only",
@@ -79,7 +96,6 @@
     "reviewQueue": 34
   },
   "outstanding": [
-    "exact_candidate_live_audit",
     "independent_legal",
     "independent_safety",
     "human_accessibility",

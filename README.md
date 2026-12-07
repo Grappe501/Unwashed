@@ -39,3 +39,6 @@ CI aggregates revision-matched static, browser and publication artifacts in `rel
 
 ## Immutable preview smoke test
 `Audit immutable Netlify preview` checks a supplied immutable deployment URL and exact revision (from Netlify deploy metadata). It is read-only; the configured push checks the pinned UE-046 candidate. For that candidate it compares all seven live PDF hashes and sizes with the exact CI artifact. Other revisions receive live-manifest checks only. Manual dispatch on the development branch for each candidate. No production approval inferred. See `website/audit/UE-045_HARDENING.md`.
+
+## Release operator governance
+See `website/audit/UE-048_RELEASE_RUNBOOK.md` and `UE-048_GOVERNANCE.json`. The frozen candidate passed exact live checks, but production remains on HOLD. Governance verification is read-only and cannot authorize release.
