@@ -15,7 +15,7 @@ jobs:
         with:
           node-version: '22'
       - run: node website/build.mjs
-      - run: node --test research/models/egg-economics.test.mjs research/models/advanced-economics.test.mjs
+      - run: node --test research/models/egg-economics.test.mjs research/models/advanced-economics.test.mjs website/support-governance.test.mjs
   browser-audit:
     runs-on: ubuntu-24.04
     timeout-minutes: 12
