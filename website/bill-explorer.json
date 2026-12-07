@@ -1,0 +1,208 @@
+{
+  "schemaVersion": 1,
+  "draftVersion": "0.1",
+  "asOf": "2026-12-06",
+  "status": "Discussion draft — not filed or enacted; no sponsor confirmed",
+  "draftPath": "research/legislation/UE-007_WORKING_BILL_v0.1.md",
+  "sourceUrls": {
+    "AR203": "https://law.justia.com/codes/arkansas/title-20/subtitle-4/chapter-58/subchapter-2/section-20-58-203/",
+    "AR202": "https://law.justia.com/codes/arkansas/title-20/subtitle-4/chapter-58/subchapter-2/section-20-58-202/",
+    "ARrule": "https://codeofarrules.arkansas.gov/Rules/Rule?chapterID=3&levelType=section&partID=211&sectionID=23265&subChapterID=9&subPartID=3794&titleID=2",
+    "ACT703": "https://www.arkleg.state.ar.us/Home/FTPDocument?path=/ACTS/2025R/Public/ACT703.pdf",
+    "FDA": "https://www.fda.gov/food/buy-store-serve-safe-food/what-you-need-know-about-egg-safety",
+    "FEDLABEL": "https://www.law.cornell.edu/cfr/text/21/101.17",
+    "FEDCOLD": "https://www.law.cornell.edu/cfr/text/21/115.50",
+    "SESSION": "https://arkleg.state.ar.us/Home?ddBienniumSession=2027%2F2027R",
+    "AR206": "https://law.justia.com/codes/arkansas/title-20/subtitle-4/chapter-58/subchapter-2/section-20-58-206/",
+    "AR207": "https://law.justia.com/codes/arkansas/title-20/subtitle-4/chapter-58/subchapter-2/section-20-58-207/",
+    "AR208": "https://law.justia.com/codes/arkansas/title-20/subtitle-4/chapter-58/subchapter-2/section-20-58-208/",
+    "AR209": "https://law.justia.com/codes/arkansas/title-20/subtitle-4/chapter-58/subchapter-2/section-20-58-209/",
+    "AR210": "https://law.justia.com/codes/arkansas/title-20/subtitle-4/chapter-58/subchapter-2/section-20-58-210/",
+    "AR211": "https://law.justia.com/codes/arkansas/title-20/subtitle-4/chapter-58/subchapter-2/section-20-58-211/",
+    "AR212": "https://law.justia.com/codes/arkansas/title-20/subtitle-4/chapter-58/subchapter-2/section-20-58-212/"
+  },
+  "sections": [
+    {
+      "id": "eligibility",
+      "reference": "§ 20-58-203(b)(1)",
+      "title": "Who qualifies?",
+      "from": "(b)(1)",
+      "to": "(2) For purposes",
+      "summary": "A producer with fewer than 700 hens could sell eggs from their own Arkansas flock directly to household consumers, washed or unwashed.",
+      "current": "The existing exemption describes eggs purchased directly from a qualifying producer by a retailer; own-flock direct-sale wording needs clarification.",
+      "change": "The new provision explicitly includes on-farm sales, farm stands, farmers’ markets and direct delivery. The existing washed retail route is retained.",
+      "example": "A 50-hen farm could use the proposed route for its own eggs at a market, subject to all applicable permits and safety rules.",
+      "open": "Hens versus laying hens; aggregation and carrier delivery remain open.",
+      "sources": [
+        "AR203",
+        "ARrule"
+      ]
+    },
+    {
+      "id": "definitions",
+      "reference": "§ 20-58-203(b)(2)",
+      "title": "Definitions and scope",
+      "from": "(2) For purposes",
+      "to": "(3) Eggs sold",
+      "summary": "Defines unwashed as no wet washing, rinsing, immersion or liquid treatment; limits direct sales to producer/employee and chicken eggs.",
+      "current": "Current law does not establish an unwashed category; the existing consumer definition is broader than household sales.",
+      "change": "The draft defines the product and closes flock-splitting loopholes, without asserting that every dry-cleaning method qualifies.",
+      "example": "A producer cannot buy another farm’s eggs and resell them as their own under this route.",
+      "open": "Dry-cleaning protocols, common control and species scope need review.",
+      "sources": [
+        "AR203",
+        "AR202"
+      ]
+    },
+    {
+      "id": "safety",
+      "reference": "§ 20-58-203(b)(3)(A–B)",
+      "title": "Cleanliness and inspection",
+      "from": "(A) Be visibly clean",
+      "to": "(C) Be prepackaged",
+      "summary": "Eggs must be visibly clean and intact and screened for cracks, leakage and inedibility.",
+      "current": "Current law requires washing and cleanliness; §207 also contains a narrow visible-cleanliness provision for retail carton replacements.",
+      "change": "A clean-shell requirement replaces wet washing for the unwashed category; defect screening remains.",
+      "example": "A visibly soiled or cracked egg cannot be sold under the proposed unwashed route.",
+      "open": "Candling, microcracks and approved screening methods require expert review. Clean shells do not guarantee Salmonella absence.",
+      "sources": [
+        "AR203",
+        "AR207",
+        "FDA"
+      ]
+    },
+    {
+      "id": "packaging",
+      "reference": "§ 20-58-203(b)(3)(C–E)",
+      "title": "Packaging and disclosure",
+      "from": "(C) Be prepackaged",
+      "to": "(F) Be maintained",
+      "summary": "Packaging must show washing status, ungraded status where applicable, producer identity, quantity, pack date and applicable safety statements.",
+      "current": "The existing exemption requires ungraded packaging, producer name and address and removal of prior carton markings.",
+      "change": "The draft adds explicit unwashed disclosure and retains applicable state and federal label requirements.",
+      "example": "A carton would plainly identify unwashed eggs before purchase; the label would not promise superior shelf life or a grade.",
+      "open": "Label typography, mixed cartons and collection versus pack date need review.",
+      "sources": [
+        "AR203",
+        "AR207",
+        "FEDLABEL"
+      ]
+    },
+    {
+      "id": "refrigeration",
+      "reference": "§ 20-58-203(b)(3)(F)",
+      "title": "Refrigeration",
+      "from": "(F) Be maintained",
+      "to": "(4) A producer",
+      "summary": "Maintains refrigeration at an ambient 45°F or below from packing until transfer, and dry delivery.",
+      "current": "Arkansas §210 and FDA retail requirements govern refrigeration; consumer home guidance is 40°F or below.",
+      "change": "The proposed washing choice does not remove the cold chain; earlier applicable storage obligations still apply.",
+      "example": "A market stall must still follow applicable refrigeration and equipment requirements.",
+      "open": "Timing before packing, equipment and delivery details require agency review.",
+      "sources": [
+        "AR210",
+        "FEDCOLD",
+        "FDA"
+      ]
+    },
+    {
+      "id": "records",
+      "reference": "§ 20-58-203(b)(4)",
+      "title": "Traceability",
+      "from": "(4) A producer",
+      "to": "(5) Notwithstanding",
+      "summary": "Requires batch-level records for two years, without requiring individual household identities solely under this clause.",
+      "current": "Current law includes retailer/manufacturer invoice records; applicability to own-flock transactions needs review.",
+      "change": "The proposed records would identify affected batches in a food-safety investigation.",
+      "example": "A producer records packing date, quantity and sale date/channel rather than every household buyer.",
+      "open": "Two-year retention is provisional; assess costs and whether less burdensome records suffice.",
+      "sources": [
+        "AR211",
+        "AR203"
+      ]
+    },
+    {
+      "id": "grading",
+      "reference": "§ 20-58-203(b)(5)",
+      "title": "Grading and truthful labels",
+      "from": "(5) Notwithstanding",
+      "to": "(6) This subsection",
+      "summary": "Allows sale without grade or size assignment when labeled ungraded, with narrow cross-reference exceptions.",
+      "current": "Existing grading and descriptive terminology provisions can conflict with ungraded or unwashed labeling.",
+      "change": "The draft addresses these conflicts while retaining inedibility, misleading-label and fitness prohibitions.",
+      "example": "An ungraded carton could not claim Grade A or regulated freshness without meeting applicable standards.",
+      "open": "Legislative counsel must verify every cross-reference and grading exemption.",
+      "sources": [
+        "AR206",
+        "AR207",
+        "AR208",
+        "AR212"
+      ]
+    },
+    {
+      "id": "limits",
+      "reference": "§ 20-58-203(b)(6)",
+      "title": "What is excluded?",
+      "from": "(6) This subsection",
+      "to": "(c) The Arkansas",
+      "summary": "Excludes resale, food-service establishments, interstate sales and eggs from other producers; keeps applicable permits and enforcement.",
+      "current": "Existing law includes a producer-to-retailer pathway and a broader definition of consumer.",
+      "change": "This new direct household route does not change those other channels or create a blanket permit exemption.",
+      "example": "A restaurant or grocery store could not purchase eggs under the new direct-household exemption.",
+      "open": "A separate retail option remains under study; permit applicability must be clarified.",
+      "sources": [
+        "AR202",
+        "AR209",
+        "AR203"
+      ]
+    },
+    {
+      "id": "rules",
+      "reference": "§ 20-58-203(c)",
+      "title": "Rulemaking and enforcement",
+      "from": "(c) The Arkansas",
+      "to": "SECTION 2.",
+      "summary": "Requires conforming rules and prevents wet washing being mandated solely for compliant unwashed eggs in the new route.",
+      "current": "The Arkansas Egg Marketing Rule currently requires washing.",
+      "change": "The Board would implement the new option while retaining lawful disease-control and stop-sale authority.",
+      "example": "An actual contamination problem can still trigger a lawful stop-sale action.",
+      "open": "Rule authority and all conforming rules require agency and counsel review.",
+      "sources": [
+        "ARrule",
+        "ACT703"
+      ]
+    },
+    {
+      "id": "implementation",
+      "reference": "Section 2",
+      "title": "Implementation",
+      "from": "SECTION 2.",
+      "to": "SECTION 3.",
+      "summary": "Directs agencies to develop conforming rules and producer/consumer guidance before the new pathway operates.",
+      "current": "Existing rules and guidance remain effective until lawfully changed.",
+      "change": "Coordinates the Board of Animal Health, Agriculture and Health agencies.",
+      "example": "Producers would need clear official instructions before relying on the new route.",
+      "open": "Fiscal workload, guidance, training and rulemaking schedule remain unresolved.",
+      "sources": [
+        "ARrule",
+        "ACT703"
+      ]
+    },
+    {
+      "id": "effective-date",
+      "reference": "Section 3",
+      "title": "Effective date",
+      "from": "SECTION 3.",
+      "to": "## Alternative A",
+      "summary": "Uses January 1, 2028 as a provisional operative date for Section 1; Section 2 follows applicable effective-date law.",
+      "current": "No new unwashed sales pathway is enacted or in force.",
+      "change": "The draft gives time for rulemaking before sales begin; the date is not fixed.",
+      "example": "A producer must follow current law until an enacted change actually becomes operative.",
+      "open": "Earlier implementation and constitutional effective-date mechanics need counsel review.",
+      "sources": [
+        "SESSION",
+        "AR203"
+      ]
+    }
+  ]
+}
