@@ -25,7 +25,7 @@ for(const route of routes){
  const shareRoute=/^\/citizens\/share\/post-[1-6]\/$/.test(route);
  if(/data-published="true"/.test(body)&&!shareRoute)issue(route,'Unexpected sharing activation outside approved routes');
  if(shareRoute){
-  if(!body.includes('class="primary share-post" data-published="true"')||!body.includes('class="secondary copy-post" data-published="true"')||(body.match(/data-platform="/g)||[]).length!==6||!body.includes('property="og:image"')||!body.includes('name="twitter:card"'))issue(route,'Incomplete sharing resource');
+  if(!body.includes('class="primary share-post" data-published="true"')||!body.includes('class="secondary copy-post" data-published="true"')||(body.match(/data-platform="/g)||[]).length!==6||!body.includes('property="og:image"')||!body.includes('name="twitter:card"')||!body.includes('class="secondary share-image"')||!body.includes('-square.png'))issue(route,'Incomplete sharing resource');
   if(!body.includes('data-url="https://unwashed-eggs.netlify.app'+route+'"'))issue(route,'Unexpected share destination');
  }
 
