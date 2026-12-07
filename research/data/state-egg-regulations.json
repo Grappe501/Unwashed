@@ -1,27 +1,29 @@
 {
-  "schemaVersion": "1.1.0",
+  "schemaVersion": "1.2.0",
   "asOf": "2026-12-06",
   "disclaimer": "Preliminary research only; not legal advice. No complete legal review. Federal obligations apply independently. Washing categories describe scoped evidence, not blanket statewide permission. Null means unknown.",
   "stats": {
     "states": 50,
-    "screened": 22,
-    "classified": 7,
+    "screened": 42,
+    "classified": 8,
     "complete": 0
   },
   "states": [
     {
       "code": "AL",
       "name": "Alabama",
-      "researchStatus": "not_started",
+      "researchStatus": "screened",
       "washingModel": "unresolved",
-      "sourceType": null,
+      "sourceType": "official_rule",
       "threshold": null,
-      "channelScope": null,
+      "channelScope": "Farmers markets",
       "refrigeration": null,
-      "labeling": null,
-      "sources": [],
-      "notes": "No evidence reviewed. Unknown is not prohibited or permitted.",
-      "reviewDate": null,
+      "labeling": "Packer name/address, packing date and grade",
+      "sources": [
+        "https://admincode.legislature.state.al.us/administrative-code/80-7-1-.04"
+      ],
+      "notes": "Market-specific rule; washing and on-farm scope require review.",
+      "reviewDate": "2026-12-06",
       "legalReviewComplete": false
     },
     {
@@ -78,16 +80,18 @@
     {
       "code": "CA",
       "name": "California",
-      "researchStatus": "not_started",
+      "researchStatus": "screened",
       "washingModel": "unresolved",
-      "sourceType": null,
+      "sourceType": "agency_program",
       "threshold": null,
       "channelScope": null,
       "refrigeration": null,
       "labeling": null,
-      "sources": [],
-      "notes": "No evidence reviewed. Unknown is not prohibited or permitted.",
-      "reviewDate": null,
+      "sources": [
+        "https://www.cdfa.ca.gov/AHFSS/MPES/ESQM.html"
+      ],
+      "notes": "State egg safety/registration and small flock outreach program located; exact washing obligations unresolved.",
+      "reviewDate": "2026-12-06",
       "legalReviewComplete": false
     },
     {
@@ -125,76 +129,87 @@
     {
       "code": "DE",
       "name": "Delaware",
-      "researchStatus": "not_started",
+      "researchStatus": "screened",
       "washingModel": "unresolved",
-      "sourceType": null,
+      "sourceType": "statute",
       "threshold": null,
-      "channelScope": null,
+      "channelScope": "Own flock, subject to §3510 location and advertising conditions",
       "refrigeration": null,
-      "labeling": null,
-      "sources": [],
-      "notes": "No evidence reviewed. Unknown is not prohibited or permitted.",
-      "reviewDate": null,
+      "labeling": "Scoped grade/label exemption",
+      "sources": [
+        "https://delcode.delaware.gov/title3/c035/index.html"
+      ],
+      "notes": "§3510 exempts §§3503–3504 only; other sanitation laws remain.",
+      "reviewDate": "2026-12-06",
       "legalReviewComplete": false
     },
     {
       "code": "FL",
       "name": "Florida",
-      "researchStatus": "not_started",
+      "researchStatus": "screened",
       "washingModel": "unresolved",
-      "sourceType": null,
-      "threshold": null,
-      "channelScope": null,
+      "sourceType": "rule_reproduction",
+      "threshold": "<1,000 poultry under reviewed rule",
+      "channelScope": "Intrastate limited farm route; no wholesale or mail order",
       "refrigeration": null,
       "labeling": null,
-      "sources": [],
-      "notes": "No evidence reviewed. Unknown is not prohibited or permitted.",
-      "reviewDate": null,
+      "sources": [
+        "https://www.law.cornell.edu/regulations/florida/Fla-Admin-Code-Ann-R-5K-4-033"
+      ],
+      "notes": "Rule reproduction establishes permit pathway; official rule version and cleaning requirements need review.",
+      "reviewDate": "2026-12-06",
       "legalReviewComplete": false
     },
     {
       "code": "GA",
       "name": "Georgia",
-      "researchStatus": "not_started",
+      "researchStatus": "screened",
       "washingModel": "unresolved",
-      "sourceType": null,
+      "sourceType": "agency_guidance",
       "threshold": null,
-      "channelScope": null,
+      "channelScope": "Direct end consumer",
       "refrigeration": null,
       "labeling": null,
-      "sources": [],
-      "notes": "No evidence reviewed. Unknown is not prohibited or permitted.",
-      "reviewDate": null,
+      "sources": [
+        "https://agr.state.ga.us/egg-candling-certification"
+      ],
+      "notes": "Agency page has conflicting current candling language and repeal notice; verify SB551 and operative rules.",
+      "reviewDate": "2026-12-06",
       "legalReviewComplete": false
     },
     {
       "code": "HI",
       "name": "Hawaii",
-      "researchStatus": "not_started",
+      "researchStatus": "screened",
       "washingModel": "unresolved",
-      "sourceType": null,
+      "sourceType": "agency_program",
       "threshold": null,
-      "channelScope": null,
+      "channelScope": "Retail",
       "refrigeration": null,
       "labeling": null,
-      "sources": [],
-      "notes": "No evidence reviewed. Unknown is not prohibited or permitted.",
-      "reviewDate": null,
+      "sources": [
+        "https://dab.hawaii.gov/qad/commodities-branch/"
+      ],
+      "notes": "Agency retail egg guidance located; full washing rule and direct-sale exemption unresolved.",
+      "reviewDate": "2026-12-06",
       "legalReviewComplete": false
     },
     {
       "code": "ID",
       "name": "Idaho",
-      "researchStatus": "not_started",
+      "researchStatus": "screened",
       "washingModel": "unresolved",
-      "sourceType": null,
+      "sourceType": "statute_and_bill",
       "threshold": null,
-      "channelScope": null,
+      "channelScope": "In-state informed end consumer under applicable laws",
       "refrigeration": null,
       "labeling": null,
-      "sources": [],
-      "notes": "No evidence reviewed. Unknown is not prohibited or permitted.",
-      "reviewDate": null,
+      "sources": [
+        "https://legislature.idaho.gov/statutesrules/idstat/Title37/T37CH2/SECT37-205/",
+        "https://legislature.idaho.gov/bills/2026-S1342/"
+      ],
+      "notes": "Direct-to-consumer framework subject to other laws. S1342 household egg proposal passed Senate but official record shows House referral, not enactment.",
+      "reviewDate": "2026-12-06",
       "legalReviewComplete": false
     },
     {
@@ -217,46 +232,52 @@
     {
       "code": "IN",
       "name": "Indiana",
-      "researchStatus": "not_started",
+      "researchStatus": "screened",
       "washingModel": "unresolved",
-      "sourceType": null,
+      "sourceType": "agency_guidance",
       "threshold": null,
       "channelScope": null,
       "refrigeration": null,
       "labeling": null,
-      "sources": [],
-      "notes": "No evidence reviewed. Unknown is not prohibited or permitted.",
-      "reviewDate": null,
+      "sources": [
+        "https://www.in.gov/boah/species-information/avianbirds/small-flock-and-exhibition-poultry/"
+      ],
+      "notes": "Indiana Egg Board registration identified; shell egg cleaning scope not established.",
+      "reviewDate": "2026-12-06",
       "legalReviewComplete": false
     },
     {
       "code": "IA",
       "name": "Iowa",
-      "researchStatus": "not_started",
+      "researchStatus": "screened",
       "washingModel": "unresolved",
-      "sourceType": null,
+      "sourceType": "agency_guidance",
       "threshold": null,
-      "channelScope": null,
+      "channelScope": "Restaurant, bakery, grocery and transportation subject to handler rules",
       "refrigeration": null,
       "labeling": null,
-      "sources": [],
-      "notes": "No evidence reviewed. Unknown is not prohibited or permitted.",
-      "reviewDate": null,
+      "sources": [
+        "https://iowaagriculture.gov/commercial-feed-and-fertilizer-bureau/egg-program"
+      ],
+      "notes": "Registration and handler scope reviewed; wash requirement unresolved.",
+      "reviewDate": "2026-12-06",
       "legalReviewComplete": false
     },
     {
       "code": "KS",
       "name": "Kansas",
-      "researchStatus": "not_started",
+      "researchStatus": "screened",
       "washingModel": "unresolved",
-      "sourceType": null,
-      "threshold": null,
-      "channelScope": null,
+      "sourceType": "agency_guidance",
+      "threshold": "250 or fewer hens",
+      "channelScope": "Own ungraded eggs directly to end consumer",
       "refrigeration": null,
       "labeling": null,
-      "sources": [],
-      "notes": "No evidence reviewed. Unknown is not prohibited or permitted.",
-      "reviewDate": null,
+      "sources": [
+        "https://www.agriculture.ks.gov/licenses/egg-applications-and-licenses"
+      ],
+      "notes": "License exemption only; washing not established.",
+      "reviewDate": "2026-12-06",
       "legalReviewComplete": false
     },
     {
@@ -346,16 +367,18 @@
     {
       "code": "MI",
       "name": "Michigan",
-      "researchStatus": "not_started",
+      "researchStatus": "screened",
       "washingModel": "unresolved",
-      "sourceType": null,
-      "threshold": null,
-      "channelScope": null,
-      "refrigeration": null,
-      "labeling": null,
-      "sources": [],
-      "notes": "No evidence reviewed. Unknown is not prohibited or permitted.",
-      "reviewDate": null,
+      "sourceType": "agency_guidance",
+      "threshold": "<3,000 hens",
+      "channelScope": "Direct to consumers or first receivers; no online/mail/consignment",
+      "refrigeration": "Agency recommends ≤45°F; federal applicability separate",
+      "labeling": "Uninspected facility statement",
+      "sources": [
+        "https://www.michigan.gov/mdard/faqs/food/farmers-markets"
+      ],
+      "notes": "Specific agency licensing scope; no washing classification inferred.",
+      "reviewDate": "2026-12-06",
       "legalReviewComplete": false
     },
     {
@@ -416,61 +439,69 @@
     {
       "code": "MT",
       "name": "Montana",
-      "researchStatus": "not_started",
+      "researchStatus": "screened",
       "washingModel": "unresolved",
-      "sourceType": null,
-      "threshold": null,
-      "channelScope": null,
+      "sourceType": "agency_guidance",
+      "threshold": "Grading license above 25 cases/month or resale",
+      "channelScope": "Backyard flock farm/home direct",
       "refrigeration": null,
       "labeling": null,
-      "sources": [],
-      "notes": "No evidence reviewed. Unknown is not prohibited or permitted.",
-      "reviewDate": null,
+      "sources": [
+        "https://liv.mt.gov/meat-milk-inspection/milk-and-egg-bureau/FAQ"
+      ],
+      "notes": "On-farm direct license exception; washing unresolved.",
+      "reviewDate": "2026-12-06",
       "legalReviewComplete": false
     },
     {
       "code": "NE",
       "name": "Nebraska",
-      "researchStatus": "not_started",
+      "researchStatus": "screened",
       "washingModel": "unresolved",
-      "sourceType": null,
-      "threshold": null,
-      "channelScope": null,
+      "sourceType": "agency_guidance",
+      "threshold": "<3,000 hens",
+      "channelScope": "Own production",
       "refrigeration": null,
       "labeling": null,
-      "sources": [],
-      "notes": "No evidence reviewed. Unknown is not prohibited or permitted.",
-      "reviewDate": null,
+      "sources": [
+        "https://nda.nebraska.gov/fscp/foods/cottagefood"
+      ],
+      "notes": "Agency directs producers to obtain egg number; washing not established.",
+      "reviewDate": "2026-12-06",
       "legalReviewComplete": false
     },
     {
       "code": "NV",
       "name": "Nevada",
-      "researchStatus": "not_started",
+      "researchStatus": "screened",
       "washingModel": "unresolved",
-      "sourceType": null,
+      "sourceType": "agency_guidance",
       "threshold": null,
-      "channelScope": null,
+      "channelScope": "Own production under producer certification",
       "refrigeration": null,
       "labeling": null,
-      "sources": [],
-      "notes": "No evidence reviewed. Unknown is not prohibited or permitted.",
-      "reviewDate": null,
+      "sources": [
+        "https://agri.nv.gov/producer_certificate/"
+      ],
+      "notes": "Producer certificate requirement; cage-free exemptions are separate from washing.",
+      "reviewDate": "2026-12-06",
       "legalReviewComplete": false
     },
     {
       "code": "NH",
       "name": "New Hampshire",
-      "researchStatus": "not_started",
+      "researchStatus": "screened",
       "washingModel": "unresolved",
-      "sourceType": null,
+      "sourceType": "statute",
       "threshold": null,
-      "channelScope": null,
+      "channelScope": "Residence, farm store/stand or local stores/establishments",
       "refrigeration": null,
-      "labeling": null,
-      "sources": [],
-      "notes": "No evidence reviewed. Unknown is not prohibited or permitted.",
-      "reviewDate": null,
+      "labeling": "RSA 428:23",
+      "sources": [
+        "https://gc.nh.gov/rsa/html/XL/428/428-24-a.htm"
+      ],
+      "notes": "New exemption effective August 4, 2026; retains labeling. Other washing and federal obligations unresolved.",
+      "reviewDate": "2026-12-06",
       "legalReviewComplete": false
     },
     {
@@ -640,31 +671,35 @@
     {
       "code": "SC",
       "name": "South Carolina",
-      "researchStatus": "not_started",
-      "washingModel": "unresolved",
-      "sourceType": null,
+      "researchStatus": "screened",
+      "washingModel": "mandatory_wash",
+      "sourceType": "agency_guidance",
       "threshold": null,
-      "channelScope": null,
-      "refrigeration": null,
-      "labeling": null,
-      "sources": [],
-      "notes": "No evidence reviewed. Unknown is not prohibited or permitted.",
-      "reviewDate": null,
+      "channelScope": "Off grower's residence or farm",
+      "refrigeration": "≤45°F",
+      "labeling": "Grade, size, identity; new cartons",
+      "sources": [
+        "https://agriculture.sc.gov/permits-and-inspections/wholesale-food-safety/"
+      ],
+      "notes": "Explicit washing requirement for off-farm route only. On-farm washing status unresolved.",
+      "reviewDate": "2026-12-06",
       "legalReviewComplete": false
     },
     {
       "code": "SD",
       "name": "South Dakota",
-      "researchStatus": "not_started",
+      "researchStatus": "screened",
       "washingModel": "unresolved",
-      "sourceType": null,
+      "sourceType": "agency_guidance",
       "threshold": null,
       "channelScope": null,
       "refrigeration": null,
       "labeling": null,
-      "sources": [],
-      "notes": "No evidence reviewed. Unknown is not prohibited or permitted.",
-      "reviewDate": null,
+      "sources": [
+        "https://danr.sd.gov/Agriculture/Livestock/DairyEggs/eggs.aspx"
+      ],
+      "notes": "State egg program identified; small-producer exceptions and washing remain unresolved.",
+      "reviewDate": "2026-12-06",
       "legalReviewComplete": false
     },
     {
@@ -710,16 +745,18 @@
     {
       "code": "UT",
       "name": "Utah",
-      "researchStatus": "not_started",
+      "researchStatus": "screened",
       "washingModel": "unresolved",
-      "sourceType": null,
-      "threshold": null,
-      "channelScope": null,
-      "refrigeration": null,
-      "labeling": null,
-      "sources": [],
-      "notes": "No evidence reviewed. Unknown is not prohibited or permitted.",
-      "reviewDate": null,
+      "sourceType": "agency_guidance",
+      "threshold": "<3,000 egg-laying birds",
+      "channelScope": "Direct consumer and wholesale with different notification duties",
+      "refrigeration": "Keep refrigerated label",
+      "labeling": "Identity, quantity, refrigeration and safe handling; retail facility additions",
+      "sources": [
+        "https://ag.utah.gov/regulatory-services/eggs-and-poultry/"
+      ],
+      "notes": "Agency distinguishes voluntary direct notice and required wholesale notice; washing not established.",
+      "reviewDate": "2026-12-06",
       "legalReviewComplete": false
     },
     {
@@ -774,16 +811,18 @@
     {
       "code": "WV",
       "name": "West Virginia",
-      "researchStatus": "not_started",
+      "researchStatus": "screened",
       "washingModel": "unresolved",
-      "sourceType": null,
+      "sourceType": "agency_guidance",
       "threshold": null,
-      "channelScope": null,
-      "refrigeration": null,
-      "labeling": null,
-      "sources": [],
-      "notes": "No evidence reviewed. Unknown is not prohibited or permitted.",
-      "reviewDate": null,
+      "channelScope": "Small egg producer route",
+      "refrigeration": "Above freezing to 45°F ambient; state guidance describes transport exception, federal scope unresolved",
+      "labeling": "Ungraded, pack date, producer identity",
+      "sources": [
+        "https://agriculture.wv.gov/divisions/regulatory-and-environmental-affairs/food-products-aquaculture/"
+      ],
+      "notes": "State agency labeling and refrigeration conditions reviewed; cleaning scope unresolved.",
+      "reviewDate": "2026-12-06",
       "legalReviewComplete": false
     },
     {
@@ -806,16 +845,18 @@
     {
       "code": "WY",
       "name": "Wyoming",
-      "researchStatus": "not_started",
+      "researchStatus": "screened",
       "washingModel": "unresolved",
-      "sourceType": null,
+      "sourceType": "legislative_record",
       "threshold": null,
-      "channelScope": null,
+      "channelScope": "Food Freedom Act pathway",
       "refrigeration": null,
       "labeling": null,
-      "sources": [],
-      "notes": "No evidence reviewed. Unknown is not prohibited or permitted.",
-      "reviewDate": null,
+      "sources": [
+        "https://www.wyoleg.gov/Legislation/2021/HB0118"
+      ],
+      "notes": "Historical bill record identifies egg sales pathway; current consolidated statute and washing scope require review.",
+      "reviewDate": "2026-12-06",
       "legalReviewComplete": false
     }
   ]
