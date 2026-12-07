@@ -203,6 +203,12 @@ try{
  report.checks.push({name:'Pathway comparison distinguishes processor-only scope',pass:await page.locator('main a[href="/research/states/wi/"]').count()===1&&(await page.locator('main').innerText()).includes('not direct household permission')});
  await page.goto(origin+'/research/states/wi/');
  report.checks.push({name:'Wisconsin record explicitly preserves unresolved consumer washing status',pass:(await page.locator('main').innerText()).includes('direct consumer washing status unresolved')});
+ await page.goto(origin+'/legislators/papers/legal/');
+ report.checks.push({name:'Expanded paper index offers second section page',pass:await page.locator('main a[href="/legislators/papers/legal/page-2/"]').count()===1});
+ await page.goto(origin+'/legislators/papers/legal/page-2/');
+ report.checks.push({name:'New legal sections are reachable and bounded',pass:await page.locator('.brief-sections a.tile').count()===4&&await page.locator('main a[href="/legislators/papers/legal/section-9/"]').count()===1});
+ await page.goto(origin+'/legislators/papers/economics/section-8/');
+ report.checks.push({name:'Expanded economics paper distinguishes illustrative cash and time',pass:(await page.locator('main').innerText()).includes('$233.75')&&(await page.locator('main').innerText()).includes('not additional cash profit')});
  await page.close();
 }catch(e){report.critical.push({reason:'Browser or interaction test: '+e.message});}
 finally{
