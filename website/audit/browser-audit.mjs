@@ -218,6 +218,23 @@ try{
  }
  await page.goto(origin+'/safety/storage/');
  report.checks.push({name:'UE-076.2 distinct proposed and household temperatures',pass:(await page.locator('.science-temperature').innerText()).includes('45°F')&&(await page.locator('.science-temperature').innerText()).includes('40°F')&&(await page.locator('.science-subject-reading').innerText()).includes('not safe consumption periods')});
+ // UE-076.3 — article, local photo, evidence visual and contextual destinations.
+ for(const viewport of [{width:1440,height:900},{width:390,height:844},{width:320,height:568}]){
+  await page.setViewportSize(viewport);
+  for(const route of ['/research/claims/','/research/states/','/research/legal/','/research/discovery/','/legislators/review/']){
+   await page.goto(origin+route);
+   const article=page.locator('.evidence-subject-reading');
+   const metrics=await article.evaluate(el=>({words:el.innerText.trim().split(/\s+/).length,links:[...el.querySelectorAll('p a.reading-link')].map(a=>a.getAttribute('href')),visible:[...el.querySelectorAll('p')].every(p=>p.getBoundingClientRect().height>0),overflow:document.documentElement.scrollWidth>innerWidth+2}));
+   const header=page.locator('[data-header-photo] img').first();
+   report.checks.push({name:'UE-076.3 evidence narrative '+route+' '+viewport.width,pass:metrics.words>=350&&metrics.links.length>=8&&metrics.visible&&!metrics.overflow&&await page.locator('.evidence-subject-figure').isVisible()&&await header.evaluate(async im=>{await im.decode();return im.naturalWidth>0&&im.getBoundingClientRect().height>20;})});
+   if(viewport.width===1440)for(const href of new Set(metrics.links)){const response=await page.request.get(origin+href);report.checks.push({name:'UE-076.3 contextual link '+route+' → '+href,pass:response.ok()});}
+  }
+ }
+ for(const [route,total] of [['/research/claims/',13],['/research/states/',50],['/legislators/review/',98]]){
+  await page.goto(origin+route);
+  const tally=await page.locator('.evidence-bars progress').evaluateAll(es=>({sum:es.reduce((s,e)=>s+e.value,0),max:es.every(e=>e.max===Number(es[0].max))?Number(es[0].max):0}));
+  report.checks.push({name:'UE-076.3 evidence count reconciliation '+route,pass:tally.sum===total&&tally.max===total});
+ }
  // UE-070: every layer has substantive reading and contextual links.
  for(const viewport of [{width:1440,height:900},{width:390,height:844},{width:320,height:568}]){
   await page.setViewportSize(viewport);
