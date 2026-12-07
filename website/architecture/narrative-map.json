@@ -3605,7 +3605,7 @@
       "title": "Randolph County",
       "question": "What does this county's agricultural inventory measure?",
       "kind": "narrative",
-      "editorialStatus": "review_required"
+      "editorialStatus": "prepared_pending_acceptance"
     },
     {
       "id": "county_randolph_bands",
@@ -3623,7 +3623,7 @@
       "title": "St. Francis County",
       "question": "What does this county's agricultural inventory measure?",
       "kind": "narrative",
-      "editorialStatus": "review_required"
+      "editorialStatus": "prepared_pending_acceptance"
     },
     {
       "id": "county_st-francis_bands",
@@ -3641,7 +3641,7 @@
       "title": "Saline County",
       "question": "What does this county's agricultural inventory measure?",
       "kind": "narrative",
-      "editorialStatus": "review_required"
+      "editorialStatus": "prepared_pending_acceptance"
     },
     {
       "id": "county_saline_bands",
@@ -3659,7 +3659,7 @@
       "title": "Scott County",
       "question": "What does this county's agricultural inventory measure?",
       "kind": "narrative",
-      "editorialStatus": "review_required"
+      "editorialStatus": "prepared_pending_acceptance"
     },
     {
       "id": "county_scott_bands",
@@ -3677,7 +3677,7 @@
       "title": "Searcy County",
       "question": "What does this county's agricultural inventory measure?",
       "kind": "narrative",
-      "editorialStatus": "review_required"
+      "editorialStatus": "prepared_pending_acceptance"
     },
     {
       "id": "county_searcy_bands",
@@ -3695,7 +3695,7 @@
       "title": "Sebastian County",
       "question": "What does this county's agricultural inventory measure?",
       "kind": "narrative",
-      "editorialStatus": "review_required"
+      "editorialStatus": "prepared_pending_acceptance"
     },
     {
       "id": "county_sebastian_bands",
@@ -3713,7 +3713,7 @@
       "title": "Sevier County",
       "question": "What does this county's agricultural inventory measure?",
       "kind": "narrative",
-      "editorialStatus": "review_required"
+      "editorialStatus": "prepared_pending_acceptance"
     },
     {
       "id": "county_sevier_bands",
@@ -3731,7 +3731,7 @@
       "title": "Sharp County",
       "question": "What does this county's agricultural inventory measure?",
       "kind": "narrative",
-      "editorialStatus": "review_required"
+      "editorialStatus": "prepared_pending_acceptance"
     },
     {
       "id": "county_sharp_bands",
@@ -3749,7 +3749,7 @@
       "title": "Stone County",
       "question": "What does this county's agricultural inventory measure?",
       "kind": "narrative",
-      "editorialStatus": "review_required"
+      "editorialStatus": "prepared_pending_acceptance"
     },
     {
       "id": "county_stone_bands",
@@ -3767,7 +3767,7 @@
       "title": "Union County",
       "question": "What does this county's agricultural inventory measure?",
       "kind": "narrative",
-      "editorialStatus": "review_required"
+      "editorialStatus": "prepared_pending_acceptance"
     },
     {
       "id": "county_union_bands",
@@ -3785,7 +3785,7 @@
       "title": "Van Buren County",
       "question": "What does this county's agricultural inventory measure?",
       "kind": "narrative",
-      "editorialStatus": "review_required"
+      "editorialStatus": "prepared_pending_acceptance"
     },
     {
       "id": "county_van-buren_bands",
@@ -3803,7 +3803,7 @@
       "title": "Washington County",
       "question": "What does this county's agricultural inventory measure?",
       "kind": "narrative",
-      "editorialStatus": "review_required"
+      "editorialStatus": "prepared_pending_acceptance"
     },
     {
       "id": "county_washington_bands",
@@ -3821,7 +3821,7 @@
       "title": "White County",
       "question": "What does this county's agricultural inventory measure?",
       "kind": "narrative",
-      "editorialStatus": "review_required"
+      "editorialStatus": "prepared_pending_acceptance"
     },
     {
       "id": "county_white_bands",
@@ -3839,7 +3839,7 @@
       "title": "Woodruff County",
       "question": "What does this county's agricultural inventory measure?",
       "kind": "narrative",
-      "editorialStatus": "review_required"
+      "editorialStatus": "prepared_pending_acceptance"
     },
     {
       "id": "county_woodruff_bands",
@@ -3857,7 +3857,7 @@
       "title": "Yell County",
       "question": "What does this county's agricultural inventory measure?",
       "kind": "narrative",
-      "editorialStatus": "review_required"
+      "editorialStatus": "prepared_pending_acceptance"
     },
     {
       "id": "county_yell_bands",
@@ -14344,6 +14344,456 @@
     },
     {
       "from": "county_pulaski",
+      "to": "county_method",
+      "phrase": "county methodology",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "county_randolph",
+      "to": "county_randolph_bands",
+      "phrase": "county flock-size evidence",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "county_randolph",
+      "to": "p_eligibility_text",
+      "phrase": "exact eligibility provision",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "county_randolph",
+      "to": "econ_threshold",
+      "phrase": "statewide threshold analysis",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "county_randolph",
+      "to": "econ_measure_producer",
+      "phrase": "producer observation worksheet",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "county_randolph",
+      "to": "county_method",
+      "phrase": "county methodology",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "county_st-francis",
+      "to": "county_st-francis_bands",
+      "phrase": "county flock-size evidence",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "county_st-francis",
+      "to": "p_eligibility_text",
+      "phrase": "exact eligibility provision",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "county_st-francis",
+      "to": "econ_threshold",
+      "phrase": "statewide threshold analysis",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "county_st-francis",
+      "to": "econ_measure_producer",
+      "phrase": "producer observation worksheet",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "county_st-francis",
+      "to": "county_method",
+      "phrase": "county methodology",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "county_saline",
+      "to": "county_saline_bands",
+      "phrase": "county flock-size evidence",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "county_saline",
+      "to": "p_eligibility_text",
+      "phrase": "exact eligibility provision",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "county_saline",
+      "to": "econ_threshold",
+      "phrase": "statewide threshold analysis",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "county_saline",
+      "to": "econ_measure_producer",
+      "phrase": "producer observation worksheet",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "county_saline",
+      "to": "county_method",
+      "phrase": "county methodology",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "county_scott",
+      "to": "county_scott_bands",
+      "phrase": "county flock-size evidence",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "county_scott",
+      "to": "p_eligibility_text",
+      "phrase": "exact eligibility provision",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "county_scott",
+      "to": "econ_threshold",
+      "phrase": "statewide threshold analysis",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "county_scott",
+      "to": "econ_measure_producer",
+      "phrase": "producer observation worksheet",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "county_scott",
+      "to": "county_method",
+      "phrase": "county methodology",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "county_searcy",
+      "to": "county_searcy_bands",
+      "phrase": "county flock-size evidence",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "county_searcy",
+      "to": "p_eligibility_text",
+      "phrase": "exact eligibility provision",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "county_searcy",
+      "to": "econ_threshold",
+      "phrase": "statewide threshold analysis",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "county_searcy",
+      "to": "econ_measure_producer",
+      "phrase": "producer observation worksheet",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "county_searcy",
+      "to": "county_method",
+      "phrase": "county methodology",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "county_sebastian",
+      "to": "county_sebastian_bands",
+      "phrase": "county flock-size evidence",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "county_sebastian",
+      "to": "p_eligibility_text",
+      "phrase": "exact eligibility provision",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "county_sebastian",
+      "to": "econ_threshold",
+      "phrase": "statewide threshold analysis",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "county_sebastian",
+      "to": "econ_measure_producer",
+      "phrase": "producer observation worksheet",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "county_sebastian",
+      "to": "county_method",
+      "phrase": "county methodology",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "county_sevier",
+      "to": "county_sevier_bands",
+      "phrase": "county flock-size evidence",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "county_sevier",
+      "to": "p_eligibility_text",
+      "phrase": "exact eligibility provision",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "county_sevier",
+      "to": "econ_threshold",
+      "phrase": "statewide threshold analysis",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "county_sevier",
+      "to": "econ_measure_producer",
+      "phrase": "producer observation worksheet",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "county_sevier",
+      "to": "county_method",
+      "phrase": "county methodology",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "county_sharp",
+      "to": "county_sharp_bands",
+      "phrase": "county flock-size evidence",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "county_sharp",
+      "to": "p_eligibility_text",
+      "phrase": "exact eligibility provision",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "county_sharp",
+      "to": "econ_threshold",
+      "phrase": "statewide threshold analysis",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "county_sharp",
+      "to": "econ_measure_producer",
+      "phrase": "producer observation worksheet",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "county_sharp",
+      "to": "county_method",
+      "phrase": "county methodology",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "county_stone",
+      "to": "county_stone_bands",
+      "phrase": "county flock-size evidence",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "county_stone",
+      "to": "p_eligibility_text",
+      "phrase": "exact eligibility provision",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "county_stone",
+      "to": "econ_threshold",
+      "phrase": "statewide threshold analysis",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "county_stone",
+      "to": "econ_measure_producer",
+      "phrase": "producer observation worksheet",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "county_stone",
+      "to": "county_method",
+      "phrase": "county methodology",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "county_union",
+      "to": "county_union_bands",
+      "phrase": "county flock-size evidence",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "county_union",
+      "to": "p_eligibility_text",
+      "phrase": "exact eligibility provision",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "county_union",
+      "to": "econ_threshold",
+      "phrase": "statewide threshold analysis",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "county_union",
+      "to": "econ_measure_producer",
+      "phrase": "producer observation worksheet",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "county_union",
+      "to": "county_method",
+      "phrase": "county methodology",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "county_van-buren",
+      "to": "county_van-buren_bands",
+      "phrase": "county flock-size evidence",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "county_van-buren",
+      "to": "p_eligibility_text",
+      "phrase": "exact eligibility provision",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "county_van-buren",
+      "to": "econ_threshold",
+      "phrase": "statewide threshold analysis",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "county_van-buren",
+      "to": "econ_measure_producer",
+      "phrase": "producer observation worksheet",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "county_van-buren",
+      "to": "county_method",
+      "phrase": "county methodology",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "county_washington",
+      "to": "county_washington_bands",
+      "phrase": "county flock-size evidence",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "county_washington",
+      "to": "p_eligibility_text",
+      "phrase": "exact eligibility provision",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "county_washington",
+      "to": "econ_threshold",
+      "phrase": "statewide threshold analysis",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "county_washington",
+      "to": "econ_measure_producer",
+      "phrase": "producer observation worksheet",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "county_washington",
+      "to": "county_method",
+      "phrase": "county methodology",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "county_white",
+      "to": "county_white_bands",
+      "phrase": "county flock-size evidence",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "county_white",
+      "to": "p_eligibility_text",
+      "phrase": "exact eligibility provision",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "county_white",
+      "to": "econ_threshold",
+      "phrase": "statewide threshold analysis",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "county_white",
+      "to": "econ_measure_producer",
+      "phrase": "producer observation worksheet",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "county_white",
+      "to": "county_method",
+      "phrase": "county methodology",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "county_woodruff",
+      "to": "county_woodruff_bands",
+      "phrase": "county flock-size evidence",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "county_woodruff",
+      "to": "p_eligibility_text",
+      "phrase": "exact eligibility provision",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "county_woodruff",
+      "to": "econ_threshold",
+      "phrase": "statewide threshold analysis",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "county_woodruff",
+      "to": "econ_measure_producer",
+      "phrase": "producer observation worksheet",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "county_woodruff",
+      "to": "county_method",
+      "phrase": "county methodology",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "county_yell",
+      "to": "county_yell_bands",
+      "phrase": "county flock-size evidence",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "county_yell",
+      "to": "p_eligibility_text",
+      "phrase": "exact eligibility provision",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "county_yell",
+      "to": "econ_threshold",
+      "phrase": "statewide threshold analysis",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "county_yell",
+      "to": "econ_measure_producer",
+      "phrase": "producer observation worksheet",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "county_yell",
       "to": "county_method",
       "phrase": "county methodology",
       "kind": "optional_contextual_link"

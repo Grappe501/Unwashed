@@ -56,7 +56,7 @@
         "UE-078.12"
       ],
       "exitGate": "75 county profiles, statewide comparisons, transparent scenario assumptions.",
-      "status": "research_partially_prepared_pending_acceptance"
+      "status": "research_prepared_pending_acceptance"
     },
     {
       "id": "UE-084",
@@ -124,7 +124,8 @@
       "readiness": "skipped",
       "browserArtifact": 16100506542
     },
-    "browserRecoveryPlan": "website/architecture/UE-079_BROWSER_RECOVERY.md"
+    "browserRecoveryPlan": "website/architecture/UE-079_BROWSER_RECOVERY.md",
+    "countyReconciliation": "website/architecture/COUNTY_RESEARCH_RECONCILIATION.json"
   },
   "researchPriority": "Complete 500-ft and 5-ft expansion before visual implementation; isolated preparation permitted, no promotion without engineering gate."
 }

@@ -958,93 +958,112 @@
           "id": "county_randolph",
           "route": "/arkansas/counties/randolph/",
           "title": "Randolph County",
-          "question": "What does this county's agricultural inventory measure?"
+          "question": "What does this county's agricultural inventory measure?",
+          "status": "prepared_pending_acceptance"
         },
         {
           "id": "county_st-francis",
           "route": "/arkansas/counties/st-francis/",
           "title": "St. Francis County",
-          "question": "What does this county's agricultural inventory measure?"
+          "question": "What does this county's agricultural inventory measure?",
+          "status": "prepared_pending_acceptance"
         },
         {
           "id": "county_saline",
           "route": "/arkansas/counties/saline/",
           "title": "Saline County",
-          "question": "What does this county's agricultural inventory measure?"
+          "question": "What does this county's agricultural inventory measure?",
+          "status": "prepared_pending_acceptance"
         },
         {
           "id": "county_scott",
           "route": "/arkansas/counties/scott/",
           "title": "Scott County",
-          "question": "What does this county's agricultural inventory measure?"
+          "question": "What does this county's agricultural inventory measure?",
+          "status": "prepared_pending_acceptance"
         },
         {
           "id": "county_searcy",
           "route": "/arkansas/counties/searcy/",
           "title": "Searcy County",
-          "question": "What does this county's agricultural inventory measure?"
+          "question": "What does this county's agricultural inventory measure?",
+          "status": "prepared_pending_acceptance"
         },
         {
           "id": "county_sebastian",
           "route": "/arkansas/counties/sebastian/",
           "title": "Sebastian County",
-          "question": "What does this county's agricultural inventory measure?"
+          "question": "What does this county's agricultural inventory measure?",
+          "status": "prepared_pending_acceptance"
         },
         {
           "id": "county_sevier",
           "route": "/arkansas/counties/sevier/",
           "title": "Sevier County",
-          "question": "What does this county's agricultural inventory measure?"
+          "question": "What does this county's agricultural inventory measure?",
+          "status": "prepared_pending_acceptance"
         },
         {
           "id": "county_sharp",
           "route": "/arkansas/counties/sharp/",
           "title": "Sharp County",
-          "question": "What does this county's agricultural inventory measure?"
+          "question": "What does this county's agricultural inventory measure?",
+          "status": "prepared_pending_acceptance"
         },
         {
           "id": "county_stone",
           "route": "/arkansas/counties/stone/",
           "title": "Stone County",
-          "question": "What does this county's agricultural inventory measure?"
+          "question": "What does this county's agricultural inventory measure?",
+          "status": "prepared_pending_acceptance"
         },
         {
           "id": "county_union",
           "route": "/arkansas/counties/union/",
           "title": "Union County",
-          "question": "What does this county's agricultural inventory measure?"
+          "question": "What does this county's agricultural inventory measure?",
+          "status": "prepared_pending_acceptance"
         },
         {
           "id": "county_van-buren",
           "route": "/arkansas/counties/van-buren/",
           "title": "Van Buren County",
-          "question": "What does this county's agricultural inventory measure?"
+          "question": "What does this county's agricultural inventory measure?",
+          "status": "prepared_pending_acceptance"
         },
         {
           "id": "county_washington",
           "route": "/arkansas/counties/washington/",
           "title": "Washington County",
-          "question": "What does this county's agricultural inventory measure?"
+          "question": "What does this county's agricultural inventory measure?",
+          "status": "prepared_pending_acceptance"
         },
         {
           "id": "county_white",
           "route": "/arkansas/counties/white/",
           "title": "White County",
-          "question": "What does this county's agricultural inventory measure?"
+          "question": "What does this county's agricultural inventory measure?",
+          "status": "prepared_pending_acceptance"
         },
         {
           "id": "county_woodruff",
           "route": "/arkansas/counties/woodruff/",
           "title": "Woodruff County",
-          "question": "What does this county's agricultural inventory measure?"
+          "question": "What does this county's agricultural inventory measure?",
+          "status": "prepared_pending_acceptance"
         },
         {
           "id": "county_yell",
           "route": "/arkansas/counties/yell/",
           "title": "Yell County",
-          "question": "What does this county's agricultural inventory measure?"
+          "question": "What does this county's agricultural inventory measure?",
+          "status": "prepared_pending_acceptance"
         }
-      ]
+      ],
+      "status": "prepared_pending_critical_browser_acceptance",
+      "preparedArticles": 15,
+      "sourceModule": "website/county-analyses-05.mjs",
+      "sourceVerification": "2026-12-07 official USDA Table 19 extracted text pp424–426 matches 75 archived fields and 15 mixed-band counts; screenshot attempts failed. Washington bound 270–271; St. Francis and White D preserved."
     },
     {
       "id": "UE-078.13",

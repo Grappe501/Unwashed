@@ -1,0 +1,29 @@
+{
+  "status": "source_level_reconciled_pending_runtime",
+  "countyCount": 75,
+  "farmsWithLayers": 4525,
+  "smallFlockFarms": 4092,
+  "bands": [
+    3734,
+    265,
+    93
+  ],
+  "withheld": [
+    "Clark",
+    "Cleburne",
+    "Conway",
+    "Garland",
+    "Independence",
+    "Poinsett",
+    "St. Francis",
+    "White"
+  ],
+  "zeroDenominator": [
+    "Lee",
+    "Monroe"
+  ],
+  "countyNarrativeWords": 23229,
+  "contextualLinks": 375,
+  "source": "https://www.nass.usda.gov/sites/default/files/publications/agcensus/2022/Full_Report/Volume_1,_Chapter_2_County_Level/Arkansas/st05_2_019_019.pdf",
+  "scope": "Inventory only; no withheld values reconstructed. Prior group source appraisals retained. Not a fresh visual verification of all 75 rows."
+}
