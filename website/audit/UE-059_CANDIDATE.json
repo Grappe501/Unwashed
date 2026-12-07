@@ -1,0 +1,166 @@
+{
+  "schemaVersion": "1.1",
+  "revision": "fd2133545195e7deb4b4d74d60e4c41dce51565c",
+  "deployId": "6b16cd21dc2dc29ab852e374",
+  "immutableUrl": "https://6b16cd21dc2dc29ab852e374--unwashed-eggs.netlify.app",
+  "productionAuthorized": false,
+  "decision": "HOLD",
+  "supersedesEngineeringCandidate": "05103b6ffe8495b50ff9499058b0d50c61698cda",
+  "ci": {
+    "runId": 47851411267,
+    "validate": "success",
+    "browser": "success",
+    "readiness": "success",
+    "routes": 696,
+    "searchRecords": 695,
+    "links": 21113,
+    "external": 232,
+    "browserAssessments": 256,
+    "browserChecks": 162,
+    "critical": 0,
+    "detailScroll": 116
+  },
+  "publication": {
+    "edition": "1.6",
+    "artifactId": 16072829589,
+    "packetPages": 34,
+    "paragraphs": 136,
+    "uniqueSourceUrls": 126,
+    "bookmarks": 55,
+    "sparseFlags": 0,
+    "linkAnnotations": 473,
+    "paperWords": 8982,
+    "paperSourceEntries": 136,
+    "manifestAsOf": "2026-12-07",
+    "latestResearchDate": "2026-12-07",
+    "visualSample": "69 CI page renders reviewed in contact sheets; corrected fact-sheet first page inspected at original 100dpi. No obvious clipping; human full-size and assistive technology review outstanding.",
+    "accessibility": {
+      "taggedDocuments": 0,
+      "languageMetadataDocuments": 7,
+      "extractableTextDocuments": 7,
+      "certifiedAccessibleDocuments": 0
+    },
+    "documents": [
+      {
+        "file": "research-paper-legal.pdf",
+        "sha256": "fb2202db3c023bac8fe2a02b6db7a61ab3ec906cfc7e43956b23f694a7e7ca6a",
+        "bytes": 49457
+      },
+      {
+        "file": "research-paper-science.pdf",
+        "sha256": "65d1c49d28e5f16fe50b8d024c4a690a3b55af588b7f219b95eec2e6d2aecd70",
+        "bytes": 54768
+      },
+      {
+        "file": "research-paper-economics.pdf",
+        "sha256": "661ebf183ec0f9c2fe559efd504e6bf95cfbc5380b7db657990529f134237e91",
+        "bytes": 33953
+      },
+      {
+        "file": "research-paper-precedents.pdf",
+        "sha256": "82e431ac3cf8a84f24688bc5634b5cb2cc12f692de59cb7f053adf8fdd8b4305",
+        "bytes": 60666
+      },
+      {
+        "file": "research-paper-implementation.pdf",
+        "sha256": "2f6c5eaf289ae404c45402000aa0a7a907b9c76fbf2b16d8b5c37ee07f18945c",
+        "bytes": 30635
+      },
+      {
+        "file": "legislative-research-packet.pdf",
+        "sha256": "2db0b13ca60a7ece7ff68972165cac76408b2b059a43aeb24cde349c43c26fc8",
+        "bytes": 226412
+      },
+      {
+        "file": "public-fact-sheet.pdf",
+        "sha256": "a59dc8cb3ed1f8c25b46d9d17c22b2d912efef2e4e78b85b9da8298db3da17de",
+        "bytes": 8574
+      }
+    ]
+  },
+  "live": {
+    "status": "passed",
+    "revision": "fd2133545195e7deb4b4d74d60e4c41dce51565c",
+    "runId": 47853958844,
+    "jobId": 146749758999,
+    "checksPassed": 43,
+    "checksTotal": 43,
+    "publicationHashesMatched": 7,
+    "externalRequests": 0,
+    "nonReadRequests": 0,
+    "runtimeErrors": 0,
+    "loadMs": [
+      210,
+      224,
+      257,
+      253,
+      181,
+      370,
+      503,
+      329,
+      163,
+      222,
+      219,
+      176,
+      151
+    ]
+  },
+  "sourceTransport": {
+    "status": "success",
+    "revision": "fd2133545195e7deb4b4d74d60e4c41dce51565c",
+    "runId": 47851411302,
+    "artifactId": 16073317427,
+    "urls": 232,
+    "reviewQueue": 48,
+    "graphOnly": 0,
+    "totals": {
+      "reachable": 184,
+      "redirect_reachable": 6,
+      "access_limited": 32,
+      "network_unverified": 5,
+      "destination_mismatch": 1,
+      "access_block_destination": 3,
+      "not_found": 1
+    }
+  },
+  "research": {
+    "statesScreened": 50,
+    "statesClassified": 18,
+    "statesUnresolved": 32,
+    "independentLegalReviews": 0,
+    "scienceRecords": 24,
+    "selectedFullTextAppraisals": 7,
+    "claims": 13,
+    "independentSafetyReviews": 0,
+    "counties": 75,
+    "fiscalVerifiedTasks": 0,
+    "fiscalTasks": 8
+  },
+  "outstanding": [
+    "independent_legal",
+    "independent_safety",
+    "human_accessibility",
+    "substantive_sources",
+    "full_publication_visual",
+    "branch_governance",
+    "authorized_staging_rollback",
+    "owner_release"
+  ],
+  "editorialFindings": [
+    {
+      "id": "snapshot_date",
+      "status": "resolved",
+      "detail": "All seven publication compilation dates verified; original 2022 census year preserved."
+    },
+    {
+      "id": "pdf_language",
+      "status": "resolved",
+      "detail": "All seven PDF language catalogs en-US; no tagging certification."
+    },
+    {
+      "id": "usda_archive",
+      "status": "outstanding_on_frozen_revision",
+      "detail": "Original NASS report URL returns 404; corrected to same USDA NAL release in subsequent source revision; this record retains original publication bytes."
+    }
+  ]
+}

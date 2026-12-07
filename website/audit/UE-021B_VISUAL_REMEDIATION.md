@@ -1,0 +1,11 @@
+# UE-021B — Visual remediation
+Date: 2026-12-06 Central. Verified application commit a04d78ece0442afa0719870a871e87c48524e6c2. CI run 47739923486 both jobs successful. Netlify deploy 6b16226ffce9a0461e8d2d12 ready at same SHA. Production untouched; no merge or intake activation.
+## Changes
+Dashboard class and intrinsic grid row sizing; main dashboard alignment; compact national map and media gallery; compact registration preview, scenario and sensitivity presentation. Research hub evidence/claim counts derive from register (18/12); homepage describes working papers. Element-level geometry, screenshots of flagged routes and mandatory desktop fit gates for research, scientific intelligence and agriculture.
+## Verified results
+120 page/viewport assessments, 34 functional checks passed, 92/92 images loaded, no automated axe violations, zero critical. 25 -> 19 overflow observations. At 1440x900 research 1426 -> 0 px, scientific intelligence 1426 -> 0 px, agriculture 1527 -> 0 px; all three also zero at 1366x768. Screenshot contact sheet manually inspected for the three 1440x900 dashboards. Exact original cause not established because previous artifact lacks element geometry. New artifact 16024249773 records element sizes. Static validation passed. No claim of full-site visual acceptance.
+## Remaining observations
+Seven compact-page observations: national map 38 px at 1366 and 79 px at 320; support preview 24 px at 320; bill status 89 px at 320; scenarios 179 px at 320; sensitivity 109 px at 320; media index 28 px at 320.
+Twelve detailed reading-page observations: SCI-007 four viewports; spoilage FAQ two; media farms two; privacy two; redline and statutory record 203 at 320. Retain normal document flow or provide deliberate drill-downs; never conceal important caveats. 
+## Next UE-021C
+Address seven compact observations via mobile-appropriate controls and dedicated evidence pages, not unreadable type or clipping. Improve editorial polish of sparse dashboard grids; inspect new screenshots. Continue independent research, source review, durable image, publication, manual accessibility and rollback gates in UE-021 acceptance report. No merge until explicit approval and acceptance. 

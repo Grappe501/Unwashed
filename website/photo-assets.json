@@ -1,0 +1,56 @@
+{
+  "asOf": "2026-12-06",
+  "note": "Illustrative photos, not evidence of washing status or producer location. Display crops only; no endorsement implied. Barn image retired in UE-021F pending independent license provenance review; economics uses the existing egg photograph.",
+  "assets": [
+    {
+      "id": "eggs",
+      "title": "Brown and white eggs",
+      "credit": "Linsenhejhej",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Brown_and_white_eggs.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Brown_and_white_eggs.jpg/960px-Brown_and_white_eggs.jpg",
+      "alt": "Brown and white eggs in a molded paper carton"
+    },
+    {
+      "id": "capitol",
+      "title": "Arkansas State Capitol",
+      "credit": "Dsdugan",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:21-16-001-capitol.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/21-16-001-capitol.jpg/330px-21-16-001-capitol.jpg",
+      "alt": "Arkansas State Capitol exterior"
+    },
+    {
+      "id": "books",
+      "title": "Old Books 01",
+      "credit": "Ch. Maderthoner",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Old_Books_01.JPG",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Old_Books_01.JPG/250px-Old_Books_01.JPG",
+      "alt": "Stack of antique books"
+    },
+    {
+      "id": "hen",
+      "title": "Hen in grass",
+      "credit": "Mary and Andrew",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Hen_in_grass.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Hen_in_grass.jpg/330px-Hen_in_grass.jpg",
+      "alt": "Brown hen in grass"
+    },
+    {
+      "id": "river",
+      "title": "Buffalo National River BUFF4803",
+      "credit": "National Park Service Digital Image Archives",
+      "license": "Public domain (US government)",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Buffalo_National_River_BUFF4803.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b7/Buffalo_National_River_BUFF4803.jpg/330px-Buffalo_National_River_BUFF4803.jpg",
+      "alt": "Limestone bluff above the Buffalo National River"
+    }
+  ]
+}

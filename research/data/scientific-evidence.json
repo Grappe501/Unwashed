@@ -1,0 +1,795 @@
+{
+  "schemaVersion": "1.3.0",
+  "asOf": "2026-12-06",
+  "disclaimer": "Rapid evidence scan, not systematic review or expert risk assessment. Full text flag indicates selected methods/results reviewed, not independent review or exhaustive appraisal. No experimental duration is consumer advice.",
+  "evidence": [
+    {
+      "id": "SCI-001",
+      "year": 2022,
+      "title": "Properties, Genetics and Innate Immune Function of the Cuticle in Egg-Laying Species",
+      "type": "review",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/35281050/",
+      "design": "Cuticle structure and microbial penetration",
+      "finding": "Intact cuticle contributes physical and chemical protection, including pore plugs.",
+      "limitation": "Does not establish actual illness risk of a particular retail pathway.",
+      "reviewLevel": "abstract",
+      "direction": "mechanism",
+      "reviewDate": "2026-12-06",
+      "expertReviewed": false,
+      "fullTextVerified": false,
+      "additionalSources": []
+    },
+    {
+      "id": "SCI-002",
+      "year": 2016,
+      "title": "Effects of egg washing and storage temperature on the quality of eggshell cuticle and eggs",
+      "type": "controlled_quality",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/27283684/",
+      "design": "Four weeks; washed/unwashed at 7°C and 25°C",
+      "finding": "Refrigerated unwashed treatment performed best on several quality metrics; washing reduced cuticle coverage.",
+      "limitation": "Specific handling conditions; physical quality endpoints are not safety or consumer storage limits.",
+      "reviewLevel": "abstract",
+      "direction": "conditional_support",
+      "reviewDate": "2026-12-06",
+      "expertReviewed": false,
+      "fullTextVerified": false,
+      "additionalSources": []
+    },
+    {
+      "id": "SCI-003",
+      "year": 2018,
+      "title": "Impact of egg handling and conditions during extended storage on egg quality",
+      "type": "controlled_quality",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/29253282/",
+      "design": "Jones et al. 2018; 5,400 commercial white eggs collected across three days from one flock. Four handling/storage combinations; quality measurements over 15 weeks.",
+      "finding": "Refrigeration dominated physical-quality preservation. At week 15, refrigerated washed, washed/oiled and unwashed groups averaged Haugh scores of 64.5, 67.3 and 63.3. Refrigerated washed and unwashed groups had similar weight loss.",
+      "limitation": "Single commercial flock; cuticle integrity not measured. Ambient group was unwashed only, so washing and temperature effects cannot be fully separated. Physical quality is not pathogen safety. Selected methods/results extracted from university-hosted full text; screenshot service could not render PDF. Transport audit on 2026-12-06 could not resolve university PDF host. USDA ARS official summary reopened and confirms study identity and physical-quality conclusions; it does not replace the complete methods/results source. Publisher DOI is 10.3382/ps/pex351.",
+      "reviewLevel": "full_text_methods_results_reviewed",
+      "direction": "mixed",
+      "reviewDate": "2026-12-06",
+      "expertReviewed": false,
+      "fullTextVerified": true,
+      "additionalSources": [
+        "https://www.ars.usda.gov/research/publications/publication/?seqNo115=345597",
+        "https://avys.omu.edu.tr/storage/app/public/msarica/110428/Impact%20of%20egg%20handling%20and%20conditions%20during%20extended%20storage%20on%20egg%20quality%2C%20Poultry%20Sci%2C%202018.pdf",
+        "https://doi.org/10.3382/ps/pex351"
+      ],
+      "metrics": [
+        {
+          "endpoint": "Cumulative weight loss at week 15",
+          "unit": "%",
+          "groups": [
+            {
+              "label": "Washed 4°C",
+              "value": 1.51
+            },
+            {
+              "label": "Washed/oiled 4°C",
+              "value": 0.33
+            },
+            {
+              "label": "Unwashed 4°C",
+              "value": 1.59
+            },
+            {
+              "label": "Unwashed 22°C",
+              "value": 15.72
+            }
+          ],
+          "note": "Reported in conclusion, p. 723; weight loss only."
+        },
+        {
+          "endpoint": "Mean Haugh score at week 15",
+          "unit": "HU",
+          "groups": [
+            {
+              "label": "Washed 4°C",
+              "value": 64.5
+            },
+            {
+              "label": "Washed/oiled 4°C",
+              "value": 67.3
+            },
+            {
+              "label": "Unwashed 4°C",
+              "value": 63.3
+            }
+          ],
+          "note": "Conclusion, p. 723; physical quality, not safe storage duration."
+        }
+      ]
+    },
+    {
+      "id": "SCI-004",
+      "year": 2026,
+      "title": "The impact of egg handling and storage temperature on shell eggs stored for 27 weeks: Egg quality",
+      "type": "controlled_quality",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12799917/",
+      "design": "Commercial white eggs, four handling treatments at 4°C or 22°C; three 360-egg cases per treatment-temperature combination. Two trials after first-trial refrigeration failure at week 10. Selected methods and results, Table 1, Fig. 3 and Haugh-unit discussion reviewed.",
+      "finding": "At 4°C, unwashed and washed/oiled groups retained Grade A Haugh-unit scores through week 27; washed and delayed-washed groups through week 18. At week 1, ambient unwashed, washed and delayed-washed groups were Grade B by Haugh-unit score. Ambient physical-quality measurements ceased after week 8 as quality fell below measurable limits.",
+      "limitation": "Commercial egg setting, two trials with equipment failure and unequal sample availability (maximum 60 per treatment at weeks 0–8 and 30 at weeks 10–27). Measurements on broken or invalid samples excluded. Quality grades are not food-safety tests or safe storage durations. One results sentence refers to A-21 W in the refrigerated subsection; use the abstract and explicit treatment descriptions rather than resolving that label by assumption. No Arkansas illness-risk estimate.",
+      "reviewLevel": "full_text_methods_results_reviewed",
+      "direction": "temperature",
+      "reviewDate": "2026-12-06",
+      "expertReviewed": false,
+      "fullTextVerified": true,
+      "additionalSources": [
+        "https://www.ars.usda.gov/research/publications/publication/?seqNo115=429888",
+        "https://doi.org/10.1016/j.psj.2025.106264",
+        "https://pubmed.ncbi.nlm.nih.gov/41447765/"
+      ],
+      "metrics": [
+        {
+          "endpoint": "Last reported week retaining Grade A Haugh-unit score at 4°C",
+          "unit": "weeks",
+          "groups": [
+            {
+              "label": "Unwashed",
+              "value": 27
+            },
+            {
+              "label": "Washed/oiled",
+              "value": 27
+            },
+            {
+              "label": "Washed",
+              "value": 18
+            },
+            {
+              "label": "Delayed-washed",
+              "value": 18
+            }
+          ],
+          "note": "Paper abstract and refrigerated results. Observed physical quality only; not safe consumption duration or recommended storage."
+        }
+      ]
+    },
+    {
+      "id": "SCI-005",
+      "year": 2026,
+      "title": "Impact of egg handling and storage temperature on the growth of spoilage organisms in shell eggs stored for 27 weeks",
+      "type": "controlled_spoilage",
+      "url": "https://www.sciencedirect.com/science/article/pii/S105661712600067X",
+      "design": "Four handling treatments, 4°C/22°C, six eggs per treatment-temperature sampling point",
+      "finding": "USDA abstract reports no observed spoilage in refrigerated groups and onset of room-temperature spoilage at about eight weeks. Microbial communities differed by treatment.",
+      "limitation": "Agency record accepted April 20, 2026; publication date unavailable. Agency sampling ends week 26, whereas publisher listing references week 27; unresolved. Spoilage endpoints do not measure pathogen absence. USDA ARS abstract reopened in UE-043: week 26 final sample remains inconsistent with publisher indexed description of week 27. Publisher full text could not be accessed; no resolution claimed.",
+      "reviewLevel": "agency_abstract_reopened",
+      "direction": "temperature",
+      "reviewDate": "2026-12-06",
+      "expertReviewed": false,
+      "fullTextVerified": false,
+      "additionalSources": [
+        "https://www.ars.usda.gov/research/publications/publication/?seqNo115=419591"
+      ]
+    },
+    {
+      "id": "SCI-006",
+      "year": 2011,
+      "title": "Effect of egg washing on the cuticle quality of brown and white table eggs",
+      "type": "controlled_cuticle",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/22004811/",
+      "design": "400 eggs assessed for cuticle coverage; additional microscopy groups; standard Swedish washing",
+      "finding": "No detected irreversible cuticle damage under evaluated protocol.",
+      "limitation": "Specific washing method, older hens, cuticle endpoint; not proof all washing harmless.",
+      "reviewLevel": "abstract",
+      "direction": "counterevidence",
+      "reviewDate": "2026-12-06",
+      "expertReviewed": false,
+      "fullTextVerified": false,
+      "additionalSources": []
+    },
+    {
+      "id": "SCI-007",
+      "year": 2024,
+      "title": "Effect of Egg Washing and Hen Age on Cuticle Quality and Bacterial Adherence in Table Eggs",
+      "type": "controlled_adherence",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39458336/",
+      "design": "White Lohmann eggs across three hen age groups; graded washed vs ungraded",
+      "finding": "Confocal Salmonella adherence did not differ significantly; culture-based counts were significantly lower on unwashed than washed shells. Complete experimental cuticle removal increased adherence in several assays.",
+      "limitation": "Assay-dependent results; comparison involved graded/ungraded white eggs from one strain. Adherence is not penetration or illness.",
+      "reviewLevel": "full_text_methods_results_reviewed",
+      "direction": "mixed",
+      "reviewDate": "2026-12-06",
+      "expertReviewed": false,
+      "fullTextVerified": true,
+      "additionalSources": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC11509795/"
+      ],
+      "metrics": [
+        {
+          "endpoint": "Surface contact angle",
+          "unit": "degrees",
+          "groups": [
+            {
+              "label": "Ungraded",
+              "value": 97.11
+            },
+            {
+              "label": "Graded",
+              "value": 92.51
+            },
+            {
+              "label": "Experimental cuticle removal",
+              "value": 43.02
+            }
+          ],
+          "note": "Reported means; wettability, not safety risk."
+        }
+      ]
+    },
+    {
+      "id": "SCI-008",
+      "year": 2014,
+      "title": "Effect of egg washing and correlation between eggshell characteristics and egg penetration by various Salmonella Typhimurium strains",
+      "type": "challenge_study",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/24621821/",
+      "design": "Gole et al. 2014; five S. Typhimurium strains, whole-egg and agar-filled shell challenge approaches, with culture and PCR endpoints.",
+      "finding": "Wash effects varied by strain and assay. At 20°C, PCR detected internal contamination more often in washed eggs (74% vs 36%); direct culture reported 18% vs 16%. Agar-shell experiments also found greater penetration after the evaluated washing process.",
+      "limitation": "Artificial challenge rather than ordinary farm exposure; PCR may detect nonviable organisms. Agar-shell and whole-egg results are not interchangeable. Results cannot establish Arkansas comparative illness rates.",
+      "reviewLevel": "full_text_methods_results_reviewed",
+      "direction": "conditional_support",
+      "reviewDate": "2026-12-06",
+      "expertReviewed": false,
+      "fullTextVerified": true,
+      "additionalSources": [
+        "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0090987"
+      ],
+      "metrics": [
+        {
+          "endpoint": "Internal detection by direct culture at 20°C",
+          "unit": "%",
+          "groups": [
+            {
+              "label": "Washed",
+              "value": 18
+            },
+            {
+              "label": "Unwashed",
+              "value": 16
+            }
+          ],
+          "note": "Results: comparison of direct culture and enrichment PCR; artificial challenge."
+        },
+        {
+          "endpoint": "Internal detection by enrichment PCR at 20°C",
+          "unit": "%",
+          "groups": [
+            {
+              "label": "Washed",
+              "value": 74
+            },
+            {
+              "label": "Unwashed",
+              "value": 36
+            }
+          ],
+          "note": "Results; p=0.0003. PCR detection does not establish viability or illness."
+        }
+      ]
+    },
+    {
+      "id": "SCI-009",
+      "year": 2004,
+      "title": "An assessment of the microbiological risks involved with egg washing under commercial conditions",
+      "type": "challenge_study",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/14717344/",
+      "design": "Commercial spray-wash challenge study, 2004; abstract-level review of surface Salmonella recovery and internal contamination under differing processing conditions.",
+      "finding": "Under the evaluated optimum conditions, the authors reported a shell-surface Salmonella reduction exceeding five log units and no recovery from tested egg contents. Results depend on the processing conditions.",
+      "limitation": "Challenge experiment and selected optimum protocol; absence of recovery is not proof of zero risk. No full-text methods appraisal or Arkansas small-producer validation.",
+      "reviewLevel": "abstract_reopened",
+      "direction": "counterevidence",
+      "reviewDate": "2026-12-06",
+      "expertReviewed": false,
+      "fullTextVerified": false,
+      "additionalSources": [
+        "https://www.sciencedirect.com/science/article/pii/S0362028X22033944"
+      ]
+    },
+    {
+      "id": "SCI-010",
+      "year": 2005,
+      "title": "Impact of commercial processing on the microbiology of shell eggs",
+      "type": "processing_observation",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/16300075/",
+      "design": "Musgrove et al. (2005), commercial processing observation: three facilities, three visits each, 990 eggs, 5,220 microbiological samples at 12 processing positions; published abstract and related 2004 USDA conference abstract.",
+      "finding": "The associated USDA abstract reports lower microbial counts at packing than at accumulation and less frequent Salmonella recovery during and after processing. Commercial processing is a multi-stage intervention, not simply wet washing in isolation.",
+      "limitation": "Facility-level observation, multiple processing stages, not a randomized comparison of Arkansas direct household eggs. The 2004 conference abstract and 2005 journal paper describe the same sampling inventory and must not be counted as independent replications.",
+      "reviewLevel": "abstract_and_related_agency_abstract",
+      "direction": "counterevidence",
+      "reviewDate": "2026-12-06",
+      "expertReviewed": false,
+      "fullTextVerified": false,
+      "additionalSources": [
+        "https://www.ars.usda.gov/research/publications/publication/?seqNo115=162127"
+      ]
+    },
+    {
+      "id": "SCI-011",
+      "year": 2014,
+      "title": "Scientific Opinion on the public health risks of table eggs due to deterioration and development of pathogens",
+      "type": "risk_assessment",
+      "url": "https://www.efsa.europa.eu/en/press/news/140731",
+      "design": "EFSA assessment of storage and Salmonella risk",
+      "finding": "Longer storage at home or retail increases modeled food poisoning risk.",
+      "limitation": "EU assumptions and supply chains; not an Arkansas-specific assessment. UE-052 original opinion abstract rechecked; relative risk scenarios are modeled under 2014 EU assumptions, not measured Arkansas illness or safe-storage durations. No full-text methods reappraisal.",
+      "reviewLevel": "agency_summary",
+      "direction": "safety",
+      "reviewDate": "2026-12-07",
+      "expertReviewed": false,
+      "fullTextVerified": false,
+      "additionalSources": [
+        "https://efsa.onlinelibrary.wiley.com/doi/10.2903/j.efsa.2014.3782"
+      ]
+    },
+    {
+      "id": "SCI-012",
+      "year": 2025,
+      "title": "What You Need to Know About Egg Safety",
+      "type": "consumer_guidance",
+      "url": "https://www.fda.gov/food/buy-store-serve-safe-food/what-you-need-know-about-egg-safety",
+      "design": "FDA consumer advice",
+      "finding": "Even clean intact eggs can contain Salmonella; refrigerate at ≤40°F, use within three weeks for best quality, cook thoroughly or use pasteurized eggs for raw preparations.",
+      "limitation": "Guidance not an experimental comparison; year not verified precisely, use access date in public citation. Current FDA consumer guidance reopened 2026-12-07; legacy URL redirects to this document.",
+      "reviewLevel": "agency_guidance_rechecked",
+      "direction": "safety",
+      "reviewDate": "2026-12-07",
+      "expertReviewed": false,
+      "fullTextVerified": false,
+      "additionalSources": [
+        "https://www.fda.gov/Food/ResourcesForYou/Consumers/ucm077342.htm",
+        "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/small-entity-compliance-guide-safe-handling-statements-labeling-shell-eggs-and-refrigeration-shell"
+      ]
+    },
+    {
+      "id": "SCI-013",
+      "year": 2025,
+      "title": "Backyard Poultry",
+      "type": "producer_guidance",
+      "url": "https://www.cdc.gov/healthy-pets/about/backyard-poultry.html",
+      "design": "CDC backyard poultry hygiene and egg collection",
+      "finding": "CDC recommends clean nests, frequent collection, disposal of cracked eggs, prompt refrigeration and thorough cooking. Backyard guidance cautions against washing warm newly laid eggs with colder water.",
+      "limitation": "Household backyard guidance is not authorization to sell unwashed eggs or a validated commercial cleaning protocol. September 24, 2026 CDC backyard poultry advisory reopened: household advice is not a validated commercial protocol; contact with poultry or its environment is a separate exposure route.",
+      "reviewLevel": "agency_guidance_full_page_reviewed",
+      "direction": "safety",
+      "reviewDate": "2026-12-07",
+      "expertReviewed": false,
+      "fullTextVerified": false,
+      "additionalSources": [
+        "https://www.cdc.gov/salmonella/outbreaks/saintpaul-04-26/index.html"
+      ]
+    },
+    {
+      "id": "SCI-014",
+      "year": 2023,
+      "title": "Commission Delegated Regulation (EU) 2023/2465",
+      "type": "comparative_regulation",
+      "url": "https://eur-lex.europa.eu/eli/reg_del/2023/2465",
+      "design": "Article 4 Class A egg marketing; exceptions for historically authorized washing centers",
+      "finding": "EU generally prohibits washing Class A eggs subject to exceptions; recognizes potential cuticle damage and hygienically controlled washing.",
+      "limitation": "Different legal and production systems; does not establish safety equivalence or authorize US ambient retail sales.",
+      "reviewLevel": "primary_regulation",
+      "direction": "policy_context",
+      "reviewDate": "2026-12-06",
+      "expertReviewed": false,
+      "fullTextVerified": false,
+      "additionalSources": []
+    },
+    {
+      "id": "SCI-015",
+      "year": 2022,
+      "title": "Effects of genotype and age on eggshell cuticle coverage and color profile in modern laying hen strains",
+      "type": "controlled_cuticle",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8814822/",
+      "design": "4,320 brown eggs; three genotypes and three age groups; cuticle staining and visual scoring.",
+      "finding": "Impaired coverage was observed in 23%, 34% and 37% of eggs across increasing age groups. Genotype had a substantial effect.",
+      "limitation": "Commercial flocks; staining scores rather than pathogen or human illness endpoints.",
+      "reviewLevel": "full_text_methods_results_reviewed",
+      "direction": "mechanism",
+      "reviewDate": "2026-12-06",
+      "expertReviewed": false,
+      "fullTextVerified": true,
+      "additionalSources": [],
+      "metrics": [
+        {
+          "endpoint": "Impaired cuticle coverage",
+          "unit": "percent",
+          "groups": [
+            {
+              "label": "20–30 weeks",
+              "value": 23
+            },
+            {
+              "label": "40–50 weeks",
+              "value": 34
+            },
+            {
+              "label": "60–70 weeks",
+              "value": 37
+            }
+          ],
+          "note": "Study age-group percentages; not contamination rates."
+        }
+      ]
+    },
+    {
+      "id": "SCI-016",
+      "year": 2025,
+      "title": "Evaluation of Washing with Sodium Hypochlorite, Ultraviolet Irradiation, and Storage Temperature on Shell Egg Quality During Storage",
+      "type": "controlled_quality",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40646910/",
+      "design": "Yu, Chen and Tan (2025), Foods 14:2156. Six treatment-temperature groups from 600 visibly clean eggs of one flock; unwashed control, commercial hypochlorite washing, or washing plus UV-C; 7°C or 25°C for four weeks. Selected sections 2 and 3.1–3.2 reviewed.",
+      "finding": "Compared with unwashed controls, surface total aerobic counts fell by 1.23 log10 CFU/mL after washing and 1.48 after combined treatment. Unwashed groups retained greater shell strength after two weeks, while internal aerobic counts stayed below 10 CFU/g across treatments during the experiment. Microscopy showed treatment-associated cuticle erosion.",
+      "limitation": "Single flock, selected intact clean eggs, specific commercial process and four-week experiment. Total aerobic counts are not pathogen-specific tests; low internal counts do not establish pathogen absence or equivalent consumer illness risk. Experimental temperatures are not consumer storage advice. No Arkansas direct-sales validation.",
+      "reviewLevel": "full_text_methods_results_reviewed",
+      "direction": "counterevidence",
+      "reviewDate": "2026-12-06",
+      "expertReviewed": false,
+      "fullTextVerified": true,
+      "additionalSources": [
+        "https://www.mdpi.com/2304-8158/14/13/2156",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC12248953/"
+      ],
+      "metrics": [
+        {
+          "endpoint": "Reduction in eggshell total aerobic plate count versus unwashed control",
+          "unit": "log10 CFU/mL",
+          "groups": [
+            {
+              "label": "Hypochlorite washing",
+              "value": 1.23
+            },
+            {
+              "label": "Washing plus UV-C",
+              "value": 1.48
+            }
+          ],
+          "note": "Reported in section 3.1, Table 1. General aerobic counts, not Salmonella-specific reduction or illness risk."
+        }
+      ]
+    },
+    {
+      "id": "SCI-017",
+      "year": 2013,
+      "title": "Effects of egg shell quality and washing on Salmonella Infantis penetration",
+      "type": "challenge_study",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/23727650/",
+      "design": "Experimental shell quality, washing and Salmonella penetration comparison.",
+      "finding": "Indexed abstract describes both surface removal and subsequent penetration risk.",
+      "limitation": "Direct page blocked; indexed abstract only. Experimental challenge cannot establish illness incidence.",
+      "reviewLevel": "indexed_abstract",
+      "direction": "mixed",
+      "reviewDate": "2026-12-06",
+      "expertReviewed": false,
+      "fullTextVerified": false,
+      "additionalSources": []
+    },
+    {
+      "id": "SCI-018",
+      "year": 2026,
+      "title": "Salmonella outbreak linked to shell eggs — July 2026",
+      "type": "outbreak_record",
+      "url": "https://www.cdc.gov/salmonella/outbreaks/shell-eggs-07-26/index.html",
+      "design": "FDA final outbreak update September 3, 2026; epidemiology, traceback and whole-genome sequencing; CDC record retained.",
+      "finding": "FDA reported 134 cases in 18 states, 34 hospitalizations and no deaths. Three FDA environmental samples matched the outbreak strain. Arkansas appears in both case-state and product-distribution lists. Investigation closed September 3; July 22 recall.",
+      "limitation": "No washing-status comparison, denominator, Arkansas-specific small-flock estimate or attribution of illness to a washing protocol. Reported cases are not all infections; do not infer risk per dozen or use as proof for either sales model.",
+      "reviewLevel": "agency_final_update_rechecked",
+      "direction": "safety",
+      "reviewDate": "2026-12-07",
+      "expertReviewed": false,
+      "fullTextVerified": false,
+      "additionalSources": [
+        "https://www.cdc.gov/salmonella/outbreaks/shell-eggs-07-26/investigation.html",
+        "https://www.fda.gov/food/outbreaks-foodborne-illness/outbreak-investigation-salmonella-eggs-july-2026"
+      ]
+    },
+    {
+      "id": "SCI-019",
+      "year": 2006,
+      "title": "Eggshell factors influencing eggshell penetration and whole egg contamination by different bacteria, including Salmonella enteritidis",
+      "type": "controlled_penetration",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/16822571/",
+      "design": "De Reu et al.; seven bacterial strains tested using agar-filled and intact eggs.",
+      "finding": "Lower cuticle deposition was associated with penetrated shells across strains. Shell thickness and pore count were not significant predictors in the reported agar approach.",
+      "limitation": "Abstract review only; challenge-study endpoints and organisms differ. No direct comparison of commercial washing or consumer illness.",
+      "reviewLevel": "abstract_reviewed",
+      "direction": "mixed",
+      "reviewDate": "2026-12-06",
+      "expertReviewed": false,
+      "fullTextVerified": false,
+      "additionalSources": [],
+      "metrics": [
+        {
+          "endpoint": "Reported agar-shell penetration by organism",
+          "unit": "%",
+          "groups": [
+            {
+              "label": "Pseudomonas sp.",
+              "value": 60
+            },
+            {
+              "label": "Alcaligenes sp.",
+              "value": 58
+            },
+            {
+              "label": "S. Enteritidis",
+              "value": 43
+            }
+          ],
+          "note": "Abstract; selected organisms, not washed versus unwashed rates."
+        },
+        {
+          "endpoint": "Whole-egg membrane and/or content contamination",
+          "unit": "%",
+          "groups": [
+            {
+              "label": "S. Enteritidis",
+              "value": 32
+            }
+          ],
+          "note": "Abstract; experimental exposure, not retail prevalence."
+        }
+      ]
+    },
+    {
+      "id": "SCI-020",
+      "year": 2019,
+      "title": "Cuticle deposition improves the biosecurity of eggs through the laying cycle and can be measured on hatching eggs without compromising embryonic development",
+      "type": "controlled_penetration",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/30476345/",
+      "design": "Bain et al.; cuticle deposition and bacterial penetration in divergent genetic lines; hatching-egg measurement evaluated.",
+      "finding": "Better natural cuticle deposition was associated with reduced penetration susceptibility in the studied lines.",
+      "limitation": "Abstract-level evidence; genetic-line associations do not establish a wash-treatment effect or consumer illness risk.",
+      "reviewLevel": "abstract_reviewed",
+      "direction": "mixed",
+      "reviewDate": "2026-12-06",
+      "expertReviewed": false,
+      "fullTextVerified": false,
+      "additionalSources": [],
+      "metrics": []
+    },
+    {
+      "id": "SCI-021",
+      "year": 2014,
+      "title": "Effect of egg washing and correlation between cuticle and egg penetration by various Salmonella strains",
+      "type": "controlled_penetration",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/24859187/",
+      "design": "Gole et al.; a separate Salmonella challenge study of wash status, cuticle and penetration.",
+      "finding": "Tested isolates survived on shells during experimental incubation and had capacity for shell penetration.",
+      "limitation": "Abstract-level evidence; overlapping authors and laboratory context with SCI-008; not an independent replication of Arkansas sales conditions.",
+      "reviewLevel": "abstract_reviewed",
+      "direction": "mixed",
+      "reviewDate": "2026-12-06",
+      "expertReviewed": false,
+      "fullTextVerified": false,
+      "additionalSources": [],
+      "metrics": []
+    },
+    {
+      "id": "SCI-022",
+      "year": 2004,
+      "title": "Identification of Enterobacteriaceae from washed and unwashed commercial shell eggs",
+      "type": "comparative_storage_study",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15553650/",
+      "design": "Commercial washed versus unwashed eggs, three replicates, refrigerated at 4°C. Journal abstract plus related 2005 USDA trade-publication summary; isolates identified biochemically.",
+      "finding": "The refrigerated washed samples yielded fewer recoverable enteric bacteria than unwashed samples; several genera, including Salmonella, were identified in the unwashed samples.",
+      "limitation": "Abstract-level appraisal; commercial plant setting, surface recovery and isolate identification, not a measure of consumer illness. Related storage publications may use overlapping samples; do not pool as independent trials without verification.",
+      "reviewLevel": "abstract_and_related_agency_summary",
+      "direction": "counterevidence",
+      "reviewDate": "2026-12-06",
+      "expertReviewed": false,
+      "fullTextVerified": false,
+      "additionalSources": [
+        "https://www.ars.usda.gov/research/publications/publication/?seqNo115=180036"
+      ],
+      "metrics": []
+    },
+    {
+      "id": "SCI-023",
+      "year": 2008,
+      "title": "Enterobacteriaceae and related organisms isolated from shell eggs collected during commercial processing",
+      "type": "commercial_processing_observation",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/18493013/",
+      "design": "Journal abstract describes sampling eggs along 12 processing positions during repeated visits to three US commercial plants, with bacterial identification.",
+      "finding": "The authors reported that identified enteric genera and species were recovered less often after full commercial processing than from unwashed eggs.",
+      "limitation": "Abstract only; possible sampling overlap with other Musgrove commercial-processing papers must be resolved before synthesis. Multi-stage processing cannot isolate washing effects. Organism recovery does not establish comparative illness rates.",
+      "reviewLevel": "abstract_reviewed",
+      "direction": "counterevidence",
+      "reviewDate": "2026-12-06",
+      "expertReviewed": false,
+      "fullTextVerified": false,
+      "additionalSources": [],
+      "metrics": []
+    },
+    {
+      "id": "SCI-024",
+      "year": 2026,
+      "title": "A Comprehensive Study of Chicken Eggs Quality in Short- and Long-Term Storage Under Different Temperatures",
+      "type": "controlled_quality",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13512529/",
+      "design": "Bermudez-Aguirre et al., Foods 15(16):2850, August 15, 2026. Approximately 1,500 grade AA eggs from Pennsylvania supermarket and farm batches; short-term 24-day study at 10, 21 and 35°C, long-term 15-week study only at 10°C. Selected sections 2, 3.2 and 3.3 reviewed.",
+      "finding": "Elevated temperature accelerated deterioration in internal quality. At 35°C yolk index declined rapidly, approaching zero late in the short-term experiment; yolk pH rose from 6.18 to 7.48 by day 24. Shell strength showed no significant changes across tested conditions. Cooler storage preserved measured physical attributes.",
+      "limitation": "Separate supermarket and farm batches for short and long experiments; no controlled washed-versus-unwashed comparison, microbial safety endpoint or illness assessment. Authors explicitly identify 10°C as above ideal US refrigeration temperature; not storage advice. Results section mentions 25°C once despite methods listing 21°C; do not extract that temperature contrast. No extrapolation of fitted quality-decay models to food safety.",
+      "reviewLevel": "full_text_methods_results_reviewed",
+      "direction": "temperature",
+      "reviewDate": "2026-12-06",
+      "expertReviewed": false,
+      "fullTextVerified": true,
+      "additionalSources": [
+        "https://doi.org/10.3390/foods15162850",
+        "https://pubmed.ncbi.nlm.nih.gov/42650543/"
+      ],
+      "metrics": [
+        {
+          "endpoint": "Yolk pH at 35°C in short-term quality experiment",
+          "unit": "pH",
+          "groups": [
+            {
+              "label": "Initial",
+              "value": 6.18
+            },
+            {
+              "label": "Day 24",
+              "value": 7.48
+            }
+          ],
+          "note": "Section 3.3. Physicochemical quality endpoint, not pathogen absence or a safe time-temperature protocol."
+        }
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "id": "CL-01",
+      "claim": "The cuticle contributes to the shell's natural microbial barrier.",
+      "status": "supported_with_qualification",
+      "evidence": [
+        "SCI-001",
+        "SCI-007",
+        "SCI-019",
+        "SCI-020"
+      ],
+      "publicUse": "Explain mechanism; not a guarantee."
+    },
+    {
+      "id": "CL-02",
+      "claim": "Washing can reduce cuticle coverage, but effects are protocol dependent.",
+      "status": "supported_with_qualification",
+      "evidence": [
+        "SCI-002",
+        "SCI-006",
+        "SCI-007",
+        "SCI-008",
+        "SCI-021",
+        "SCI-016"
+      ],
+      "publicUse": "Present both results."
+    },
+    {
+      "id": "CL-03",
+      "claim": "Unwashed eggs always last longer than washed eggs.",
+      "status": "not_supported",
+      "evidence": [
+        "SCI-002",
+        "SCI-003",
+        "SCI-004"
+      ],
+      "publicUse": "Do not publish as fact."
+    },
+    {
+      "id": "CL-04",
+      "claim": "Refrigeration preserves egg quality across washing treatments.",
+      "status": "supported",
+      "evidence": [
+        "SCI-002",
+        "SCI-003",
+        "SCI-004",
+        "SCI-005",
+        "SCI-016",
+        "SCI-024"
+      ],
+      "publicUse": "Separate research temperature from consumer guidance."
+    },
+    {
+      "id": "CL-05",
+      "claim": "Proper commercial washing can reduce shell bacterial contamination.",
+      "status": "supported_with_qualification",
+      "evidence": [
+        "SCI-009",
+        "SCI-010",
+        "SCI-016",
+        "SCI-017",
+        "SCI-022",
+        "SCI-023"
+      ],
+      "publicUse": "Do not generalize to unvalidated wash procedures."
+    },
+    {
+      "id": "CL-06",
+      "claim": "Clean unwashed eggs are safer or equally safe than washed eggs in Arkansas direct sales.",
+      "status": "unresolved",
+      "evidence": [
+        "SCI-007",
+        "SCI-008",
+        "SCI-009",
+        "SCI-011",
+        "SCI-012",
+        "SCI-017",
+        "SCI-018",
+        "SCI-019",
+        "SCI-021",
+        "SCI-016",
+        "SCI-022",
+        "SCI-023"
+      ],
+      "publicUse": "No comparative illness-risk estimate available; expert review needed."
+    },
+    {
+      "id": "CL-07",
+      "claim": "An intact bloom makes unrefrigerated retail sale or extended household storage safe.",
+      "status": "not_supported",
+      "evidence": [
+        "SCI-003",
+        "SCI-004",
+        "SCI-005",
+        "SCI-011",
+        "SCI-012",
+        "SCI-024"
+      ],
+      "publicUse": "Reject; retain applicable cold chain and FDA home advice."
+    },
+    {
+      "id": "CL-08",
+      "claim": "Other regulatory systems recognize nonwashed eggs.",
+      "status": "supported_with_qualification",
+      "evidence": [
+        "SCI-014"
+      ],
+      "publicUse": "Describe jurisdiction, grade and exceptions; no inferred equivalence."
+    },
+    {
+      "id": "CL-09",
+      "claim": "Clean intact eggs can still contain Salmonella.",
+      "status": "supported",
+      "evidence": [
+        "SCI-012"
+      ],
+      "publicUse": "Explicit public safety warning."
+    },
+    {
+      "id": "CL-10",
+      "claim": "Small-farm customers want unwashed eggs and will pay a premium.",
+      "status": "unresolved",
+      "evidence": [],
+      "publicUse": "Demand hypothesis; voluntary surveys needed."
+    },
+    {
+      "id": "CL-11",
+      "claim": "Natural cuticle coverage varies by hen genotype and age.",
+      "status": "supported_with_qualification",
+      "evidence": [
+        "SCI-015",
+        "SCI-007"
+      ],
+      "publicUse": "Describe variability without equating coverage scores with illness risk."
+    },
+    {
+      "id": "CL-12",
+      "claim": "The 2026 spoilage experiment establishes safe storage for six months.",
+      "status": "not_supported",
+      "evidence": [
+        "SCI-005",
+        "SCI-012"
+      ],
+      "publicUse": "No experimental duration should replace consumer guidance."
+    },
+    {
+      "id": "CL-13",
+      "claim": "A positive PCR result establishes viable Salmonella and consumer illness risk.",
+      "status": "not_supported",
+      "evidence": [
+        "SCI-008"
+      ],
+      "publicUse": "Distinguish molecular detection from culture and actual illness outcomes."
+    }
+  ]
+}

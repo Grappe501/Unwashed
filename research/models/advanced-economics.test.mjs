@@ -1,0 +1,30 @@
+import assert from 'node:assert/strict';
+import {compare,sensitivity,batchCost,thresholdBandBounds,inventoryThresholdBounds,productionValueComparison,fiscalCompleteness} from './advanced-economics.mjs';
+const near=(a,b)=>assert.ok(Math.abs(a-b)<1e-7);
+const s=compare();assert.equal(s.length,3);near(s[1].combinedValue,233.75);assert.ok(s[0].combinedValue<0);assert.ok(s[2].combinedValue>s[1].combinedValue);
+const v=sensitivity();near(v.priceBreakEven,-.05);assert.equal(v.rows.length,5);near(v.rows[2].values[1].combined,194.7916666666667);assert.equal(sensitivity({unwashedShare:0}).priceBreakEven,null);
+const b=batchCost({dozens:10,minutes:20,waterGallons:5,waterPerGallon:.01,energyKwh:1,energyPerKwh:.15,supplies:.8,annualAvoidableEquipment:50,annualBatches:100});near(b.cashPerDozen,.15);near(b.minutesPerDozen,2);
+assert.throws(()=>batchCost({dozens:0,minutes:20,waterGallons:5,waterPerGallon:.01,energyKwh:1,energyPerKwh:.15,supplies:.8,annualAvoidableEquipment:50,annualBatches:100}),RangeError);
+console.log('UE-018 scenario, sensitivity, break-even and batch cost checks passed');
+
+const bound=thresholdBandBounds({farms:8,layers:6800,min:400,max:3199},700);
+assert.deepEqual(bound,{minimum:0,maximum:7,feasible:[0,1,2,3,4,5,6,7]});
+assert.deepEqual(thresholdBandBounds({farms:2,layers:800,min:400,max:3199},700),{minimum:2,maximum:2,feasible:[2]});
+assert.deepEqual(thresholdBandBounds({farms:2,layers:6398,min:400,max:3199},700),{minimum:0,maximum:0,feasible:[0]});
+assert.throws(()=>thresholdBandBounds({farms:2,layers:799,min:400,max:3199},700),RangeError);
+assert.deepEqual(inventoryThresholdBounds({bands:[{farms:4092,layers:93745,min:1,max:399},{farms:8,layers:6800,min:400,max:3199},{farms:31,layers:239833,min:3200,max:9999}]},700),{minimum:4092,maximum:4099});
+console.log('UE-044 anonymous aggregate threshold bounds passed');
+
+const prod=productionValueComparison([{year:2024,eggs:3979000000,dozens:331583400,valueUSD:840713000},{year:2025,eggs:4004800000,dozens:333733600,valueUSD:1058107000}]);
+assert.equal(prod.volumeChangePct.toFixed(2),'0.65');assert.equal(prod.valueChangePct.toFixed(1),'25.9');assert.equal(prod.rows[0].valuePerDozen.toFixed(2),'2.54');assert.equal(prod.rows[1].valuePerDozen.toFixed(2),'3.17');
+assert.throws(()=>productionValueComparison([{year:2024,eggs:1,dozens:0,valueUSD:1},{year:2025,eggs:1,dozens:1,valueUSD:1}]),RangeError);
+const unknown={id:'a',period:'one_time',incrementalHours:null,loadedHourlyCostUSD:null,otherCostUSD:null,verifiedOffsetsUSD:null,source:null,status:'unmeasured'};
+assert.deepEqual(fiscalCompleteness([unknown]),{one_time:{items:1,complete:0,netUSD:null},annual:{items:0,complete:0,netUSD:null}});
+const synthetic={...unknown,incrementalHours:10,loadedHourlyCostUSD:20,otherCostUSD:50,verifiedOffsetsUSD:10,source:'synthetic test only',status:'verified_inputs'};
+assert.equal(fiscalCompleteness([synthetic]).one_time.netUSD,240);
+assert.equal(fiscalCompleteness([synthetic,{...unknown,id:'b'}]).one_time.netUSD,null);
+assert.equal(fiscalCompleteness([{...synthetic,source:null}]).one_time.netUSD,null);
+assert.equal(fiscalCompleteness([{...synthetic,status:'unmeasured'}]).one_time.netUSD,null);
+assert.throws(()=>fiscalCompleteness([{...synthetic,verifiedOffsetsUSD:-1}]),RangeError);
+assert.throws(()=>fiscalCompleteness([unknown,unknown]),RangeError);
+console.log('UE-055 observed production arithmetic and unknown fiscal input checks passed');

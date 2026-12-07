@@ -1,0 +1,108 @@
+{
+  "schemaVersion": "1.0",
+  "revision": "392e6fd1d16e241f1471faa510fcad20f83b1b78",
+  "deployId": "6b16483d4def8474f14af3cd",
+  "immutableUrl": "https://6b16483d4def8474f14af3cd--unwashed-eggs.netlify.app",
+  "productionAuthorized": false,
+  "decision": "HOLD",
+  "ci": {
+    "runId": 47758792521,
+    "validate": "success",
+    "browser": "success",
+    "readiness": "success",
+    "routes": 668,
+    "searchRecords": 667,
+    "links": 20017,
+    "external": 203,
+    "browserAssessments": 224,
+    "browserChecks": 123,
+    "critical": 0,
+    "detailScroll": 91
+  },
+  "publication": {
+    "edition": "1.5",
+    "artifactId": 16032793625,
+    "packetPages": 31,
+    "paragraphs": 124,
+    "uniqueSourceUrls": 96,
+    "bookmarks": 55,
+    "sparseFlags": 0,
+    "documents": [
+      {
+        "file": "research-paper-legal.pdf",
+        "sha256": "bcfb3b82cae8c9e6189f2ba54c351469841c9eaeb930ba42921ad97f8013481a",
+        "bytes": 39771
+      },
+      {
+        "file": "research-paper-science.pdf",
+        "sha256": "cdf0d9987fea2a7fd0040ce8ea570233fb26e082b6c179bd115bc498e8b797a0",
+        "bytes": 48801
+      },
+      {
+        "file": "research-paper-economics.pdf",
+        "sha256": "6ebb46302064eea1e5f2be05aeb22951b69fe6945b4e047b024e52dc8a184f33",
+        "bytes": 31017
+      },
+      {
+        "file": "research-paper-precedents.pdf",
+        "sha256": "b3ad2949c654bcec3948efda80c9d3cbd15bc9153e0058cfbac1bfb31cc6e4c4",
+        "bytes": 51616
+      },
+      {
+        "file": "research-paper-implementation.pdf",
+        "sha256": "04da50284f527de73310fcdeca1f6b15bfe5d34ab819e5e8ef16c44ebf0e93c8",
+        "bytes": 29314
+      },
+      {
+        "file": "legislative-research-packet.pdf",
+        "sha256": "f5c64044deb159a6b2cff156abb48e0763968adace1e7f1e8bd9102dae87cc2e",
+        "bytes": 197503
+      },
+      {
+        "file": "public-fact-sheet.pdf",
+        "sha256": "56b872562affe97a559d04f701bb54b5d5e4d8d2ade9ac060c6822f3ef396470",
+        "bytes": 8535
+      }
+    ]
+  },
+  "live": {
+    "status": "passed",
+    "runId": 47759212506,
+    "jobId": 146429499288,
+    "revision": "392e6fd1d16e241f1471faa510fcad20f83b1b78",
+    "checksPassed": 35,
+    "checksTotal": 35,
+    "publicationHashesMatched": 7,
+    "externalRequests": 0,
+    "nonReadRequests": 0,
+    "runtimeErrors": 0,
+    "loadMs": [
+      434,
+      363,
+      213,
+      205,
+      199,
+      394,
+      587,
+      339,
+      207
+    ]
+  },
+  "sourceTransport": {
+    "status": "prior_revision_only",
+    "revision": "50ca75b0b99588dab47f9f6c5e9cd3cc53b6377d",
+    "runId": 47757841631,
+    "urls": 203,
+    "reviewQueue": 34
+  },
+  "outstanding": [
+    "independent_legal",
+    "independent_safety",
+    "human_accessibility",
+    "substantive_sources",
+    "full_publication_visual",
+    "branch_governance",
+    "authorized_staging_rollback",
+    "owner_release"
+  ]
+}

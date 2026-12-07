@@ -1,0 +1,495 @@
+{
+  "schemaVersion": "1.0",
+  "asOf": "2026-12-07",
+  "baselineRevision": "ccef907e24505869f3a9b587f0e4713f7f24b352",
+  "baselineRunId": 47793606643,
+  "baselineArtifactId": 16048342538,
+  "baselineTotal": 216,
+  "scope": "Historical 39-URL exception/redirect queue. Dispositions separate prior appraisal, rechecked content, alternate metadata, wrong destination and unresolved. No independent review, full inventory substantive verification or automatic closure.",
+  "counts": {
+    "unresolved": 13,
+    "prior_selected_appraisal": 13,
+    "alternate_abstract_only": 3,
+    "identity_metadata_only": 2,
+    "identity_confirmed": 3,
+    "destination_mismatch": 1,
+    "access_block_destination": 3,
+    "scoped_content_rechecked": 1
+  },
+  "items": [
+    {
+      "id": "SR-001",
+      "url": "https://law.justia.com/codes/arkansas/title-20/subtitle-4/chapter-58/subchapter-2/section-20-58-201/",
+      "baselineTransport": "access_limited",
+      "baselineFinalUrl": null,
+      "disposition": "unresolved",
+      "note": "Baseline HTTP 403. No new section-level substantive appraisal in UE-052. Official law portal reopened, but consolidated section text not retrieved. Retain secondary reproduction and counsel gate.",
+      "alternatives": [
+        "https://www.arkleg.state.ar.us/ArkansasLaw"
+      ],
+      "independentReview": false
+    },
+    {
+      "id": "SR-002",
+      "url": "https://law.justia.com/codes/arkansas/title-20/subtitle-4/chapter-58/subchapter-2/section-20-58-202/",
+      "baselineTransport": "access_limited",
+      "baselineFinalUrl": null,
+      "disposition": "prior_selected_appraisal",
+      "note": "Baseline HTTP 403. UE-049 selected appraisal: Act 598 §1 p1; secondary §202. Immediate container definition revised; consumer definition includes institutional and food-service channels. Official law portal reopened, but consolidated section text not retrieved. Retain secondary reproduction and counsel gate.",
+      "alternatives": [
+        "https://www.arkleg.state.ar.us/ArkansasLaw",
+        "https://www.arkleg.state.ar.us/Home/FTPDocument?path=%2FACTS%2F2023R%2FPublic%2FACT598.pdf"
+      ],
+      "independentReview": false
+    },
+    {
+      "id": "SR-003",
+      "url": "https://law.justia.com/codes/arkansas/title-20/subtitle-4/chapter-58/subchapter-2/section-20-58-203/",
+      "baselineTransport": "access_limited",
+      "baselineFinalUrl": null,
+      "disposition": "prior_selected_appraisal",
+      "note": "Baseline HTTP 403. UE-049 selected appraisal: Acts 467 and 598 pp1–2; §157-101. Both acts raise retailer-purchase threshold to fewer than 700 hens and retain washing; separate rule invoice requirement. Not a blanket ban on direct sales. Official law portal reopened, but consolidated section text not retrieved. Retain secondary reproduction and counsel gate.",
+      "alternatives": [
+        "https://www.arkleg.state.ar.us/ArkansasLaw",
+        "https://www.arkleg.state.ar.us/Home/FTPDocument?path=%2FACTS%2F2023R%2FPublic%2FACT467.pdf",
+        "https://www.arkleg.state.ar.us/Home/FTPDocument?path=%2FACTS%2F2023R%2FPublic%2FACT598.pdf",
+        "https://codeofarrules.arkansas.gov/Rules/Rule?chapterID=3&levelType=section&partID=211&sectionID=23265&subChapterID=9&subPartID=3794&titleID=2"
+      ],
+      "independentReview": false
+    },
+    {
+      "id": "SR-004",
+      "url": "https://law.justia.com/codes/arkansas/title-20/subtitle-4/chapter-58/subchapter-2/section-20-58-204/",
+      "baselineTransport": "access_limited",
+      "baselineFinalUrl": null,
+      "disposition": "unresolved",
+      "note": "Baseline HTTP 403. No new section-level substantive appraisal in UE-052. Official law portal reopened, but consolidated section text not retrieved. Retain secondary reproduction and counsel gate.",
+      "alternatives": [
+        "https://www.arkleg.state.ar.us/ArkansasLaw"
+      ],
+      "independentReview": false
+    },
+    {
+      "id": "SR-005",
+      "url": "https://law.justia.com/codes/arkansas/title-20/subtitle-4/chapter-58/subchapter-2/section-20-58-205/",
+      "baselineTransport": "access_limited",
+      "baselineFinalUrl": null,
+      "disposition": "prior_selected_appraisal",
+      "note": "Baseline HTTP 403. UE-049 selected appraisal: Act 598 §3 p2. Department and authorized employee duties; reconcile with Act 703, not reappraised here. Official law portal reopened, but consolidated section text not retrieved. Retain secondary reproduction and counsel gate.",
+      "alternatives": [
+        "https://www.arkleg.state.ar.us/ArkansasLaw",
+        "https://www.arkleg.state.ar.us/Home/FTPDocument?path=%2FACTS%2F2023R%2FPublic%2FACT598.pdf"
+      ],
+      "independentReview": false
+    },
+    {
+      "id": "SR-006",
+      "url": "https://law.justia.com/codes/arkansas/title-20/subtitle-4/chapter-58/subchapter-2/section-20-58-206/",
+      "baselineTransport": "access_limited",
+      "baselineFinalUrl": null,
+      "disposition": "prior_selected_appraisal",
+      "note": "Baseline HTTP 403. UE-049 selected appraisal: Secondary §206(a)–(c). Narrow grading exception to applicable subsections; preserve USDA quality and inedibility standards. Official law portal reopened, but consolidated section text not retrieved. Retain secondary reproduction and counsel gate.",
+      "alternatives": [
+        "https://www.arkleg.state.ar.us/ArkansasLaw"
+      ],
+      "independentReview": false
+    },
+    {
+      "id": "SR-007",
+      "url": "https://law.justia.com/codes/arkansas/title-20/subtitle-4/chapter-58/subchapter-2/section-20-58-207/",
+      "baselineTransport": "access_limited",
+      "baselineFinalUrl": null,
+      "disposition": "prior_selected_appraisal",
+      "note": "Baseline HTTP 403. UE-049 selected appraisal: Act 598 §§4–5 p2; Act 285 §1 pp1–2; secondary §207. Separate (b)(2) descriptive terminology from (b)(3) freshness. Reconcile minimum Grade B resale and narrow replacement rule. Official law portal reopened, but consolidated section text not retrieved. Retain secondary reproduction and counsel gate.",
+      "alternatives": [
+        "https://www.arkleg.state.ar.us/ArkansasLaw",
+        "https://www.arkleg.state.ar.us/Home/FTPDocument?path=%2FACTS%2F2023R%2FPublic%2FACT598.pdf",
+        "https://www.arkleg.state.ar.us/Home/FTPDocument?path=%2FACTS%2F2025R%2FPublic%2FACT285.pdf",
+        "https://codeofarrules.arkansas.gov/Rules/Rule?chapterID=3&levelType=section&partID=211&sectionID=23267&subChapterID=9&subPartID=3794&titleID=2"
+      ],
+      "independentReview": false
+    },
+    {
+      "id": "SR-008",
+      "url": "https://law.justia.com/codes/arkansas/title-20/subtitle-4/chapter-58/subchapter-2/section-20-58-208/",
+      "baselineTransport": "access_limited",
+      "baselineFinalUrl": null,
+      "disposition": "prior_selected_appraisal",
+      "note": "Baseline HTTP 403. UE-049 selected appraisal: Act 598 §6 pp2–3. Grade/size display distinct from food-service placards; draft excludes food service. Official law portal reopened, but consolidated section text not retrieved. Retain secondary reproduction and counsel gate.",
+      "alternatives": [
+        "https://www.arkleg.state.ar.us/ArkansasLaw",
+        "https://www.arkleg.state.ar.us/Home/FTPDocument?path=%2FACTS%2F2023R%2FPublic%2FACT598.pdf"
+      ],
+      "independentReview": false
+    },
+    {
+      "id": "SR-009",
+      "url": "https://law.justia.com/codes/arkansas/title-20/subtitle-4/chapter-58/subchapter-2/section-20-58-209/",
+      "baselineTransport": "access_limited",
+      "baselineFinalUrl": null,
+      "disposition": "prior_selected_appraisal",
+      "note": "Baseline HTTP 403. UE-049 selected appraisal: Act 598 §6 p3. Handler permit terminology; approval for specified plants/candling rooms. Ordinary farm packing unresolved. Official law portal reopened, but consolidated section text not retrieved. Retain secondary reproduction and counsel gate.",
+      "alternatives": [
+        "https://www.arkleg.state.ar.us/ArkansasLaw",
+        "https://www.arkleg.state.ar.us/Home/FTPDocument?path=%2FACTS%2F2023R%2FPublic%2FACT598.pdf"
+      ],
+      "independentReview": false
+    },
+    {
+      "id": "SR-010",
+      "url": "https://law.justia.com/codes/arkansas/title-20/subtitle-4/chapter-58/subchapter-2/section-20-58-210/",
+      "baselineTransport": "access_limited",
+      "baselineFinalUrl": null,
+      "disposition": "prior_selected_appraisal",
+      "note": "Baseline HTTP 403. UE-049 selected appraisal: Act 598 §6 pp3–4; §157-103. Separate resale and direct delivery; 45°F ambient during delivery and dry transfer. Earlier cooling duties unresolved. Official law portal reopened, but consolidated section text not retrieved. Retain secondary reproduction and counsel gate.",
+      "alternatives": [
+        "https://www.arkleg.state.ar.us/ArkansasLaw",
+        "https://www.arkleg.state.ar.us/Home/FTPDocument?path=%2FACTS%2F2023R%2FPublic%2FACT598.pdf",
+        "https://codeofarrules.arkansas.gov/Rules/Rule?chapterID=3&levelType=section&partID=211&sectionID=23267&subChapterID=9&subPartID=3794&titleID=2"
+      ],
+      "independentReview": false
+    },
+    {
+      "id": "SR-011",
+      "url": "https://law.justia.com/codes/arkansas/title-20/subtitle-4/chapter-58/subchapter-2/section-20-58-211/",
+      "baselineTransport": "access_limited",
+      "baselineFinalUrl": null,
+      "disposition": "unresolved",
+      "note": "Baseline HTTP 403. No new section-level substantive appraisal in UE-052. Official law portal reopened, but consolidated section text not retrieved. Retain secondary reproduction and counsel gate.",
+      "alternatives": [
+        "https://www.arkleg.state.ar.us/ArkansasLaw"
+      ],
+      "independentReview": false
+    },
+    {
+      "id": "SR-012",
+      "url": "https://law.justia.com/codes/arkansas/title-20/subtitle-4/chapter-58/subchapter-2/section-20-58-212/",
+      "baselineTransport": "access_limited",
+      "baselineFinalUrl": null,
+      "disposition": "prior_selected_appraisal",
+      "note": "Baseline HTTP 403. UE-049 selected appraisal: Secondary §212(b),(c). Grade/size and letter height distinct from packer identity and pack date. Official law portal reopened, but consolidated section text not retrieved. Retain secondary reproduction and counsel gate.",
+      "alternatives": [
+        "https://www.arkleg.state.ar.us/ArkansasLaw"
+      ],
+      "independentReview": false
+    },
+    {
+      "id": "SR-013",
+      "url": "https://law.justia.com/codes/arkansas/title-20/subtitle-4/chapter-58/subchapter-2/section-20-58-213/",
+      "baselineTransport": "access_limited",
+      "baselineFinalUrl": null,
+      "disposition": "unresolved",
+      "note": "Baseline HTTP 403. No new section-level substantive appraisal in UE-052. Official law portal reopened, but consolidated section text not retrieved. Retain secondary reproduction and counsel gate.",
+      "alternatives": [
+        "https://www.arkleg.state.ar.us/ArkansasLaw"
+      ],
+      "independentReview": false
+    },
+    {
+      "id": "SR-014",
+      "url": "https://law.justia.com/codes/arkansas/title-20/subtitle-4/chapter-58/subchapter-2/section-20-58-214/",
+      "baselineTransport": "access_limited",
+      "baselineFinalUrl": null,
+      "disposition": "prior_selected_appraisal",
+      "note": "Baseline HTTP 403. UE-049 selected appraisal: Act 598 §7 p4. Inspection, records, stop-sale/impound/retain/destroy authority; farm premises and ungraded procedure unresolved. Official law portal reopened, but consolidated section text not retrieved. Retain secondary reproduction and counsel gate.",
+      "alternatives": [
+        "https://www.arkleg.state.ar.us/ArkansasLaw",
+        "https://www.arkleg.state.ar.us/Home/FTPDocument?path=%2FACTS%2F2023R%2FPublic%2FACT598.pdf"
+      ],
+      "independentReview": false
+    },
+    {
+      "id": "SR-015",
+      "url": "https://law.justia.com/codes/arkansas/title-20/subtitle-4/chapter-58/subchapter-2/section-20-58-215/",
+      "baselineTransport": "access_limited",
+      "baselineFinalUrl": null,
+      "disposition": "prior_selected_appraisal",
+      "note": "Baseline HTTP 403. UE-049 selected appraisal: Act 598 §7 pp4–5. Fee language revised; agency interpretation required for own-flock producers. Official law portal reopened, but consolidated section text not retrieved. Retain secondary reproduction and counsel gate.",
+      "alternatives": [
+        "https://www.arkleg.state.ar.us/ArkansasLaw",
+        "https://www.arkleg.state.ar.us/Home/FTPDocument?path=%2FACTS%2F2023R%2FPublic%2FACT598.pdf"
+      ],
+      "independentReview": false
+    },
+    {
+      "id": "SR-016",
+      "url": "https://law.justia.com/codes/arkansas/title-20/subtitle-4/chapter-58/subchapter-2/section-20-58-216/",
+      "baselineTransport": "access_limited",
+      "baselineFinalUrl": null,
+      "disposition": "unresolved",
+      "note": "Baseline HTTP 403. No new section-level substantive appraisal in UE-052. Official law portal reopened, but consolidated section text not retrieved. Retain secondary reproduction and counsel gate.",
+      "alternatives": [
+        "https://www.arkleg.state.ar.us/ArkansasLaw"
+      ],
+      "independentReview": false
+    },
+    {
+      "id": "SR-017",
+      "url": "https://avys.omu.edu.tr/storage/app/public/msarica/110428/Impact%20of%20egg%20handling%20and%20conditions%20during%20extended%20storage%20on%20egg%20quality%2C%20Poultry%20Sci%2C%202018.pdf",
+      "baselineTransport": "network_unverified",
+      "baselineFinalUrl": null,
+      "disposition": "alternate_abstract_only",
+      "note": "University full-text host not reopened. PubMed and publisher indexed metadata match DOI and abstract; prior numerical results remain prior appraisal, not newly verified.",
+      "alternatives": [
+        "https://pubmed.ncbi.nlm.nih.gov/29253282/",
+        "https://www.ars.usda.gov/research/publications/publication/?seqNo115=345597"
+      ],
+      "independentReview": false
+    },
+    {
+      "id": "SR-018",
+      "url": "https://dec.alaska.gov/eh/fss/resources/selling-eggs",
+      "baselineTransport": "access_limited",
+      "baselineFinalUrl": null,
+      "disposition": "unresolved",
+      "note": "Not reappraised in this pass; preserve unresolved route and washing scope.",
+      "alternatives": [],
+      "independentReview": false
+    },
+    {
+      "id": "SR-019",
+      "url": "https://doi.org/10.3382/ps/pex351",
+      "baselineTransport": "redirect_reachable",
+      "baselineFinalUrl": "https://linkinghub.elsevier.com/retrieve/pii/S0032579119309265",
+      "disposition": "identity_metadata_only",
+      "note": "PubMed and indexed publisher metadata match DOI and 2018 title; destination article could not be opened. No new full-text appraisal.",
+      "alternatives": [
+        "https://pubmed.ncbi.nlm.nih.gov/29253282/"
+      ],
+      "independentReview": false
+    },
+    {
+      "id": "SR-020",
+      "url": "https://doi.org/10.3390/foods15162850",
+      "baselineTransport": "redirect_reachable",
+      "baselineFinalUrl": "https://www.mdpi.com/2304-8158/15/16/2850",
+      "disposition": "identity_confirmed",
+      "note": "MDPI HTML and PubMed identity match DOI, title and Foods 15(16):2850. Quality endpoint scope unchanged.",
+      "alternatives": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC13512529/"
+      ],
+      "independentReview": false
+    },
+    {
+      "id": "SR-021",
+      "url": "https://law.justia.com/codes/arkansas/title-20/subtitle-4/chapter-57/subchapter-5/section-20-57-503/",
+      "baselineTransport": "access_limited",
+      "baselineFinalUrl": null,
+      "disposition": "prior_selected_appraisal",
+      "note": "Prior UE-049 secondary definition review only. No consolidated text or egg-specific authorization established.",
+      "alternatives": [
+        "https://www.arkleg.state.ar.us/ArkansasLaw"
+      ],
+      "independentReview": false
+    },
+    {
+      "id": "SR-022",
+      "url": "https://regulations.justia.com/states/mississippi/title-2/part-1/subpart-4/chapter-01/egg-producers-selling-unclassified-eggs-of-their-own-production-off-the-farm-directly-to-consumers/section-2-1-4-01-108/",
+      "baselineTransport": "access_limited",
+      "baselineFinalUrl": null,
+      "disposition": "unresolved",
+      "note": "Not reappraised; no change in washing classification.",
+      "alternatives": [],
+      "independentReview": false
+    },
+    {
+      "id": "SR-023",
+      "url": "https://regulations.justia.com/states/south-dakota/title-12/article-12-26/chapter-12-26-12/section-12-26-12-01/",
+      "baselineTransport": "access_limited",
+      "baselineFinalUrl": null,
+      "disposition": "prior_selected_appraisal",
+      "note": "UE-042 secondary rule only; license exception is not washing exemption. Current official rule still outstanding.",
+      "alternatives": [
+        "https://sdlegislature.gov/api/Statutes/39-11-2.html"
+      ],
+      "independentReview": false
+    },
+    {
+      "id": "SR-024",
+      "url": "https://swnydlfc.cce.cornell.edu/submission.php?crumb=livestock%7C10&id=1117",
+      "baselineTransport": "redirect_reachable",
+      "baselineFinalUrl": "https://cce.cornell.edu/southwest-new-york-dairy-livestock-and-field-crops",
+      "disposition": "destination_mismatch",
+      "note": "Old article now opens general program homepage; not article text. New York statutory and secondary rule text rechecked; specific cleanliness standard remains scoped, no wet-washing exemption inferred.",
+      "alternatives": [
+        "https://www.nysenate.gov/legislation/laws/AGM/160-A",
+        "https://www.nysenate.gov/legislation/laws/AGM/160-C",
+        "https://www.law.cornell.edu/regulations/new-york/1-NYCRR-190.7",
+        "https://www.law.cornell.edu/regulations/new-york/1-NYCRR-271-2.2"
+      ],
+      "independentReview": false
+    },
+    {
+      "id": "SR-025",
+      "url": "https://www.ecfr.gov/current/title-21/chapter-I/subchapter-B/part-115/section-115.50",
+      "baselineTransport": "redirect_reachable",
+      "baselineFinalUrl": "https://unblock.federalregister.gov/",
+      "disposition": "access_block_destination",
+      "note": "Automated GET redirected to federal access-block page. FDA guidance rechecked for separate retail/labeling or production scope; guidance dates 2001/2010 do not prove current consolidated text or later amendments. GovInfo section HTML/XML retrieval unsuccessful.",
+      "alternatives": [
+        "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/small-entity-compliance-guide-safe-handling-statements-labeling-shell-eggs-and-refrigeration-shell",
+        "https://www.law.cornell.edu/cfr/text/21/115.50"
+      ],
+      "independentReview": false
+    },
+    {
+      "id": "SR-026",
+      "url": "https://www.ecfr.gov/current/title-21/chapter-I/subchapter-B/part-101/subpart-A/section-101.17",
+      "baselineTransport": "redirect_reachable",
+      "baselineFinalUrl": "https://unblock.federalregister.gov/",
+      "disposition": "access_block_destination",
+      "note": "Automated GET redirected to federal access-block page. FDA guidance rechecked for separate retail/labeling or production scope; guidance dates 2001/2010 do not prove current consolidated text or later amendments. GovInfo section HTML/XML retrieval unsuccessful.",
+      "alternatives": [
+        "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/small-entity-compliance-guide-safe-handling-statements-labeling-shell-eggs-and-refrigeration-shell",
+        "https://www.law.cornell.edu/cfr/text/21/101.17"
+      ],
+      "independentReview": false
+    },
+    {
+      "id": "SR-027",
+      "url": "https://www.ecfr.gov/current/title-21/chapter-I/subchapter-B/part-118/section-118.1",
+      "baselineTransport": "redirect_reachable",
+      "baselineFinalUrl": "https://unblock.federalregister.gov/",
+      "disposition": "access_block_destination",
+      "note": "Automated GET redirected to federal access-block page. FDA guidance rechecked for separate retail/labeling or production scope; guidance dates 2001/2010 do not prove current consolidated text or later amendments. GovInfo section HTML/XML retrieval unsuccessful.",
+      "alternatives": [
+        "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/small-entity-compliance-guide-prevention-salmonella-enteritidis-shell-eggs-during-production",
+        "https://www.law.cornell.edu/cfr/text/21/118.1"
+      ],
+      "independentReview": false
+    },
+    {
+      "id": "SR-028",
+      "url": "https://www.efsa.europa.eu/en/press/news/140731",
+      "baselineTransport": "access_limited",
+      "baselineFinalUrl": null,
+      "disposition": "scoped_content_rechecked",
+      "note": "EFSA press release and original opinion abstract reopened. Model projects higher relative illness risk with extended dates; refrigeration mitigates increases, EU assumptions not Arkansas-specific. Not new full-text appraisal.",
+      "alternatives": [
+        "https://efsa.onlinelibrary.wiley.com/doi/10.2903/j.efsa.2014.3782"
+      ],
+      "independentReview": false
+    },
+    {
+      "id": "SR-029",
+      "url": "https://www.fda.gov/Food/ResourcesForYou/Consumers/ucm077342.htm",
+      "baselineTransport": "redirect_reachable",
+      "baselineFinalUrl": "https://www.fda.gov/food/buy-store-serve-safe-food/what-you-need-know-about-egg-safety",
+      "disposition": "identity_confirmed",
+      "note": "Current FDA consumer guidance reopened; clean intact shells may contain Salmonella; household refrigeration and thorough cooking guidance remains.",
+      "alternatives": [
+        "https://www.fda.gov/food/buy-store-serve-safe-food/what-you-need-know-about-egg-safety"
+      ],
+      "independentReview": false
+    },
+    {
+      "id": "SR-030",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0362028X22033944",
+      "baselineTransport": "access_limited",
+      "baselineFinalUrl": null,
+      "disposition": "alternate_abstract_only",
+      "note": "PubMed abstract confirms commercial washing study identity and condition-dependent result. Publisher full text not newly assessed.",
+      "alternatives": [
+        "https://pubmed.ncbi.nlm.nih.gov/14717344/"
+      ],
+      "independentReview": false
+    },
+    {
+      "id": "SR-031",
+      "url": "https://www.sciencedirect.com/science/article/pii/S105661712600067X",
+      "baselineTransport": "access_limited",
+      "baselineFinalUrl": null,
+      "disposition": "alternate_abstract_only",
+      "note": "USDA ARS record identity located again; week 26/27 discrepancy remains; publisher full text not resolved.",
+      "alternatives": [
+        "https://www.ars.usda.gov/research/publications/publication/?seqNo115=419591"
+      ],
+      "independentReview": false
+    },
+    {
+      "id": "SR-032",
+      "url": "https://admincode.legislature.state.al.us/administrative-code/80-7-1-.04",
+      "baselineTransport": "redirect_reachable",
+      "baselineFinalUrl": "https://admincode.alaleg.gov/administrative-code/80-7-1-.04",
+      "disposition": "unresolved",
+      "note": "Host migration observed in baseline; final document not substantively rechecked.",
+      "alternatives": [],
+      "independentReview": false
+    },
+    {
+      "id": "SR-033",
+      "url": "https://app.midpage.ai/laws/ut-adc/t70/r410/s4-273774",
+      "baselineTransport": "access_limited",
+      "baselineFinalUrl": null,
+      "disposition": "unresolved",
+      "note": "Not reappraised; third-party reproduction.",
+      "alternatives": [],
+      "independentReview": false
+    },
+    {
+      "id": "SR-034",
+      "url": "https://doi.org/10.1016/j.psj.2025.106264",
+      "baselineTransport": "redirect_reachable",
+      "baselineFinalUrl": "https://linkinghub.elsevier.com/retrieve/pii/S0032579125015044",
+      "disposition": "identity_metadata_only",
+      "note": "PubMed and USDA ARS indexed metadata match DOI; publisher full text not newly reopened. Prior PMC appraisal remains.",
+      "alternatives": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC12799917/",
+        "https://pubmed.ncbi.nlm.nih.gov/41447765/"
+      ],
+      "independentReview": false
+    },
+    {
+      "id": "SR-035",
+      "url": "https://law.justia.com/codes/new-mexico/chapter-25/article-6/section-25-6-6/",
+      "baselineTransport": "access_limited",
+      "baselineFinalUrl": null,
+      "disposition": "unresolved",
+      "note": "New Mexico secondary rule/statute not reappraised; no classification change.",
+      "alternatives": [],
+      "independentReview": false
+    },
+    {
+      "id": "SR-036",
+      "url": "https://regulations.justia.com/states/louisiana/title-51/part-xxiii/chapter-11/section-xxiii-1119/",
+      "baselineTransport": "access_limited",
+      "baselineFinalUrl": null,
+      "disposition": "unresolved",
+      "note": "Louisiana secondary rule/statute not reappraised; no classification change.",
+      "alternatives": [],
+      "independentReview": false
+    },
+    {
+      "id": "SR-037",
+      "url": "https://regulations.justia.com/states/texas/title-25/part-1/chapter-228/subchapter-c/section-228-62/",
+      "baselineTransport": "access_limited",
+      "baselineFinalUrl": null,
+      "disposition": "unresolved",
+      "note": "Texas secondary rule/statute not reappraised; no classification change.",
+      "alternatives": [],
+      "independentReview": false
+    },
+    {
+      "id": "SR-038",
+      "url": "https://www.mdac.ms.gov/bureaus-departments/regulatory-services/consumer-protection/",
+      "baselineTransport": "network_unverified",
+      "baselineFinalUrl": null,
+      "disposition": "unresolved",
+      "note": "Agency timeout in baseline; no substantive recheck.",
+      "alternatives": [],
+      "independentReview": false
+    },
+    {
+      "id": "SR-039",
+      "url": "https://www.nass.usda.gov/Publications/AgCensus/2022/Online_Resources/County_Profiles/Arkansas/",
+      "baselineTransport": "redirect_reachable",
+      "baselineFinalUrl": "https://www.nass.usda.gov/publications/agcensus/2022/online-resources/county-profiles/arkansas",
+      "disposition": "identity_confirmed",
+      "note": "2022 Arkansas county profile index reopened at new lowercase URL; index identity only, not a fresh transcription of county PDFs.",
+      "alternatives": [
+        "https://www.nass.usda.gov/publications/agcensus/2022/online-resources/county-profiles/arkansas"
+      ],
+      "independentReview": false
+    }
+  ]
+}

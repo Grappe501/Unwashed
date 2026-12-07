@@ -1,0 +1,184 @@
+{
+  "asOf": "2026-12-06",
+  "faq": [
+    {
+      "id": "bloom",
+      "q": "What is the bloom?",
+      "a": "A natural outer coating with barrier functions. Its coverage varies, and it does not guarantee an uncontaminated egg.",
+      "evidence": [
+        "SCI-001",
+        "SCI-015"
+      ]
+    },
+    {
+      "id": "washing",
+      "q": "Does washing always destroy the bloom?",
+      "a": "No. The findings vary by washing method and measurement. Some protocols reduce coverage; others retain significant protective properties.",
+      "evidence": [
+        "SCI-002",
+        "SCI-006",
+        "SCI-007",
+        "SCI-008",
+        "SCI-021",
+        "SCI-016",
+        "SCI-022",
+        "SCI-023"
+      ]
+    },
+    {
+      "id": "quality",
+      "q": "Do unwashed eggs always last longer?",
+      "a": "No universal advantage is established. Some controlled studies favor refrigerated unwashed eggs on quality measures, while others find similar refrigerated quality across handling treatments.",
+      "evidence": [
+        "SCI-002",
+        "SCI-003",
+        "SCI-004",
+        "SCI-024"
+      ]
+    },
+    {
+      "id": "spoilage",
+      "q": "Does lack of spoilage prove an egg is safe?",
+      "a": "No. Spoilage, physical quality and pathogen risk are different outcomes. Experimental storage periods are not consumer recommendations.",
+      "evidence": [
+        "SCI-005",
+        "SCI-011",
+        "SCI-012"
+      ]
+    },
+    {
+      "id": "salmonella",
+      "q": "Can a clean egg contain Salmonella?",
+      "a": "Yes. Visible cleanliness and cuticle retention cannot establish that a shell or its contents are pathogen-free.",
+      "evidence": [
+        "SCI-012",
+        "SCI-018"
+      ]
+    },
+    {
+      "id": "temperature",
+      "q": "Would the draft eliminate refrigeration?",
+      "a": "No. Applicable retail refrigeration is retained. FDA household guidance recommends prompt refrigeration at 40°F or below and use within three weeks for best quality.",
+      "evidence": [
+        "SCI-012",
+        "SCI-024"
+      ]
+    },
+    {
+      "id": "backyard",
+      "q": "What does CDC advise backyard flock owners?",
+      "a": "CDC advises clean nests, frequent collection, discarding cracked eggs, refrigeration and thorough cooking. Its household guidance does not change Arkansas sales law.",
+      "evidence": [
+        "SCI-013"
+      ]
+    },
+    {
+      "id": "commercial",
+      "q": "Can controlled washing reduce contamination?",
+      "a": "Yes, under evaluated conditions. Those results should not be generalized to every wash process or converted into comparative illness rates.",
+      "evidence": [
+        "SCI-009",
+        "SCI-016",
+        "SCI-017",
+        "SCI-022",
+        "SCI-023"
+      ]
+    },
+    {
+      "id": "international",
+      "q": "Why do some countries use different washing rules?",
+      "a": "Regulatory systems make different choices about production and marketing. EU Class A rules generally prohibit washing subject to exceptions. This does not establish equivalent risk or permit ambient sales in Arkansas.",
+      "evidence": [
+        "SCI-014"
+      ]
+    },
+    {
+      "id": "research",
+      "q": "What remains unknown?",
+      "a": "An Arkansas-specific comparative illness-risk assessment, validated farm handling methods, complete study appraisal and independent expert review remain outstanding.",
+      "evidence": [
+        "SCI-007",
+        "SCI-011",
+        "SCI-017",
+        "SCI-018",
+        "SCI-019",
+        "SCI-020",
+        "SCI-016",
+        "SCI-022",
+        "SCI-023"
+      ]
+    }
+  ],
+  "topics": [
+    {
+      "id": "anatomy",
+      "title": "Eggshell anatomy",
+      "summary": "The cuticle, porous mineral shell and membranes form distinct protective structures. The cuticle is not a complete or uniform seal.",
+      "evidence": [
+        "SCI-001",
+        "SCI-015",
+        "SCI-007",
+        "SCI-019",
+        "SCI-020"
+      ]
+    },
+    {
+      "id": "methods",
+      "title": "Washing and measurement",
+      "summary": "Distinguish cuticle coverage, surface bacterial removal, adhesion and penetration. Comparisons depend on the studied process and endpoint.",
+      "evidence": [
+        "SCI-002",
+        "SCI-006",
+        "SCI-007",
+        "SCI-008",
+        "SCI-009",
+        "SCI-010",
+        "SCI-016",
+        "SCI-017",
+        "SCI-021",
+        "SCI-022",
+        "SCI-023"
+      ]
+    },
+    {
+      "id": "storage",
+      "title": "Storage experiments",
+      "summary": "Compare controlled physical-quality and spoilage studies, not purported safe expiration dates. Refrigeration remains important.",
+      "evidence": [
+        "SCI-002",
+        "SCI-003",
+        "SCI-004",
+        "SCI-005",
+        "SCI-016",
+        "SCI-022",
+        "SCI-024"
+      ]
+    },
+    {
+      "id": "risk",
+      "title": "Microbiological risk",
+      "summary": "Experimental challenges, outbreak investigations and risk models provide different forms of evidence. They do not establish relative illness rates for the proposed pathway.",
+      "evidence": [
+        "SCI-008",
+        "SCI-009",
+        "SCI-011",
+        "SCI-017",
+        "SCI-018",
+        "SCI-019",
+        "SCI-020",
+        "SCI-021",
+        "SCI-016",
+        "SCI-022",
+        "SCI-023"
+      ]
+    },
+    {
+      "id": "international",
+      "title": "International regulatory context",
+      "summary": "EU rules illustrate different policy choices. No transfer of safety outcomes or exemptions is inferred.",
+      "evidence": [
+        "SCI-014"
+      ]
+    }
+  ]
+}
