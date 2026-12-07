@@ -3,6 +3,7 @@ import {execFileSync} from 'node:child_process';
 import {createHash} from 'node:crypto';
 import path from 'node:path';
 import assert from 'node:assert/strict';
+import {createBillVisuals} from './bill-visuals.mjs';
 import {createReading,homeStory,overviewStory,billStory,topicStories,sectionContext,hubStories} from './reading-narratives.mjs';
 import {reviewCenter} from './review-center.mjs';
 import {discovery} from './discovery.mjs';
@@ -50,6 +51,8 @@ const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'
 const link=(url,label,cls='')=>'<a class="'+cls+'" href="'+esc(url)+'">'+esc(label)+'</a>';
 const photo=(id,cls='',decorative=false)=>{const p=photos[id];return '<img class="'+cls+'" src="'+esc(p.src)+'" alt="'+(decorative?'':esc(p.alt))+'" '+(id==='eggs'?'fetchpriority="high"':'loading="lazy"')+' decoding="async">';};
 const {article:reading,para:readingParagraph}=createReading({esc,link});
+execFileSync('python3',['website/render-bill-visuals.py',out],{stdio:'inherit'});
+const billVisuals=createBillVisuals({esc,link,manifest:JSON.parse(fs.readFileSync(path.join(out,'downloads','bill-visuals','manifest.json'),'utf8'))});
 const nav=[['/','Home'],['/bill/','The Bill'],['/research/','Research'],['/safety/','Safety'],['/economics/','Economics'],['/arkansas/','Arkansas'],['/legislators/','Legislators'],['/citizens/','Citizens']];
 function page(route,title,level,body,shareMeta=null){
  assert.ok(!routes.has(route),'Duplicate page '+route);
@@ -93,7 +96,7 @@ const ownerEditorial=(id,title,description)=>'<div class="owner-editorial"><div 
 const billGroups=[['access','Who can sell?','Eligibility, definitions and excluded sales channels.','hen',['eligibility','definitions','limits']],['standards','What safeguards apply?','Cleanliness, disclosure, refrigeration, grading and traceability.','owner-trays',['safety','packaging','refrigeration','records','grading']],['implementation','How would it take effect?','Rulemaking, implementation and effective date.','capitol',['rules','implementation','effective-date']]];
 page('/bill/','The Bill','15,000 FT / THE PROPOSED LAW',
  sectionHeader('capitol','What would the proposed law do?','A plain-language explanation of the preferred working draft, why its provisions are there and what they would mean in practice.')+
- reading(billStory,'bill-reading')+
+ reading(billStory,'bill-reading')+billVisuals.preview('b')+
  '<p class="narrative-utilities">'+link('/bill/full-text/','Read exact draft language')+' · '+link('/bill/options/','Compare policy alternatives')+' · '+link('/bill/status/','Check filing status')+'</p>');
 for(const [id,t,d,p,ids] of billGroups){
  const subset=ids.map(id=>data.sections.find(s=>s.id===id));assert.ok(subset.every(Boolean));assert.ok(topicStories[id]);
@@ -131,14 +134,14 @@ for(const s of data.sections){
 }
 page('/bill/full-text/','Full discussion draft','5 FT / COMPLETE DRAFT',back('/bill/','Bill narrative')+h('Complete working draft','Version '+data.draftVersion+' · Includes alternative approaches and unresolved decisions.')+reading([
  ['How to read the draft','The preferred working option adds a distinct direct-household pathway rather than replacing the entire egg marketing framework. For the meaning of the proposed sections, begin with [who could sell](/bill/topics/access/), [what safeguards would apply](/bill/topics/standards/) or [how implementation would work](/bill/topics/implementation/). The [alternative approaches](/bill/options/) are separate, not cumulative.']
- ],'legal-intro')+link('/downloads/working-bill.md','Download source Markdown','secondary')+'<pre class="legal">'+esc(draft)+'</pre>');
+ ],'legal-intro')+'<section class="bill-document-collection" aria-label="Formatted draft and alternative previews"><h2>See the proposal in legislative document format</h2><div class="bill-document-grid">'+['b','a','c'].map(id=>billVisuals.thumbnail(id)).join('')+'</div></section>'+link('/downloads/working-bill.md','Download source Markdown','secondary')+'<pre class="legal">'+esc(draft)+'</pre>');
 // UE-068: plain-language comparison, not a choice ballot or a set of enacted laws.
 const policyOptions=[
  {id:'b',label:'B · PREFERRED WORKING DRAFT',title:'Sell directly to households',summary:'Create a separate route for qualifying small farms to sell their own eggs, washed or unwashed, straight to consumers.',buyer:'Household customers at the farm, farm stand, farmers’ market or through direct delivery within Arkansas.',change:'Keep the existing retailer-purchase pathway; add a new direct-sales subsection for producers owning fewer than 700 hens.',limit:'No resale, restaurants, institutional food service, interstate sales or eggs from another producer under the new route.',status:'Full working bill text exists. Counsel and food-safety review remain outstanding.',url:'/bill/redline/direct/'},
  {id:'a',label:'A · ALTERNATIVE DRAFT',title:'Change the existing washing condition',summary:'Make a smaller amendment to the existing egg marketing provision rather than create a separate household-sales route.',buyer:'The existing retailer-purchase pathway would be affected; the alternative is not limited to household sales.',change:'Replace the washed-and-clean condition with clean eggs, allowing washed or unwashed eggs with disclosure and shell requirements.',limit:'Other provisions must be reconciled, including own-flock sales, grading and the Grade B resale requirement.',status:'Short alternative draft exists; distribution and legal questions remain unresolved.',url:'/bill/redline/minimum/'},
  {id:'c',label:'C · FUTURE POLICY CONCEPT',title:'Extend sales to independent retailers',summary:'Consider allowing producers to sell labeled unwashed eggs to retailers for resale in original containers.',buyer:'Retailers purchasing from producers for subsequent sale to consumers.',change:'Would require a separate amendment covering producer-to-retailer sales and related retail obligations.',limit:'Grading, invoices, labeling, permitted channels, batch records and recall rules must be resolved first.',status:'Concept only. No filing-ready bill language exists.',url:'/bill/redline/retail/'}
 ];
-page('/bill/options/','Compare proposed egg laws','POLICY COMPARISON / DISCUSSION DRAFT',back('/bill/','Bill overview')+h('Three ways to change the egg law','These are separate proposals, not three steps in one bill. None has been filed or enacted.')+'<section class="policy-intro"><h2>What is the difference?</h2><p>Option B focuses on sales straight from a qualifying farm to a household. Option A changes the existing washing condition, with potentially broader distribution. Option C considers a future retail extension.</p><p>The existing discussion draft develops Option B most fully; A is an alternative amendment and C is only a concept. Current law remains in effect.</p></section><div class="policy-compare">'+policyOptions.map(o=>'<article class="policy-option'+(o.id==='b'?' working-option':'')+'"><span class="kicker">'+esc(o.label)+'</span><h2>'+esc(o.title)+'</h2><p class="policy-summary">'+esc(o.summary)+'</p><dl><dt>Who could buy?</dt><dd>'+esc(o.buyer)+'</dd><dt>What would change?</dt><dd>'+esc(o.change)+'</dd><dt>Limits and open questions</dt><dd>'+esc(o.limit)+'</dd></dl><p class="policy-status">'+esc(o.status)+'</p>'+link(o.url,'Read Option '+o.id.toUpperCase()+' →',o.id==='b'?'primary':'secondary')+'</article>').join('')+'</div><div class="actions">'+link('/bill/redline/','Compare the statutory changes','secondary')+link('/bill/full-text/','Read the complete discussion draft','secondary')+'</div>');
+page('/bill/options/','Compare proposed egg laws','POLICY COMPARISON / DISCUSSION DRAFT',back('/bill/','Bill overview')+h('Three ways to change the egg law','These are separate proposals, not three steps in one bill. None has been filed or enacted.')+'<section class="policy-intro"><h2>What is the difference?</h2><p>Option B focuses on sales straight from a qualifying farm to a household. Option A changes the existing washing condition, with potentially broader distribution. Option C considers a future retail extension.</p><p>The existing discussion draft develops Option B most fully; A is an alternative amendment and C is only a concept. Current law remains in effect.</p></section><div class="policy-compare">'+policyOptions.map(o=>'<article class="policy-option'+(o.id==='b'?' working-option':'')+'"><span class="kicker">'+esc(o.label)+'</span><h2>'+esc(o.title)+'</h2><p class="policy-summary">'+esc(o.summary)+'</p>'+billVisuals.thumbnail(o.id)+'<dl><dt>Who could buy?</dt><dd>'+esc(o.buyer)+'</dd><dt>What would change?</dt><dd>'+esc(o.change)+'</dd><dt>Limits and open questions</dt><dd>'+esc(o.limit)+'</dd></dl><p class="policy-status">'+esc(o.status)+'</p>'+link(o.url,'Read Option '+o.id.toUpperCase()+' →',o.id==='b'?'primary':'secondary')+'</article>').join('')+'</div><div class="actions">'+link('/bill/redline/','Compare the statutory changes','secondary')+link('/bill/full-text/','Read the complete discussion draft','secondary')+'</div>');
 
 const base='https://github.com/Grappe501/Unwashed/blob/research/arkansas-egg-marketing/research';
 
@@ -193,7 +196,7 @@ page('/arkansas/markets/','Local markets','5,000 FT / USDA DIRECT FOOD SALES',ba
 page('/arkansas/production/','Egg production','5,000 FT / USDA ANNUAL REPORT',back('/arkansas/','Arkansas')+h('Statewide egg production','2025 total includes hatching and table eggs.')+ownerEditorial('owner-trays','Eggs in production trays','Photograph cropped for composition; not a representative measure of statewide production.')+box('Total production',fmt(econ.annualProduction.year2025.totalEggs)+' eggs')+link(econ.sources[2].url,'USDA annual report','secondary')+link('/economics/intelligence/evidence/production-value/','Compare annual production value','primary'));
 publicResources({page,h,link,cards,esc,out});
 execFileSync('python3',['website/share-graphics.py',out],{stdio:'inherit'});
-legalIntelligence({page,h,link,cards,esc,out});
+legalIntelligence({page,h,link,cards,esc,out,billVisuals});
 scienceCenter({page,h,link,cards,esc,sci,out});
 geography({page,h,link,cards,esc,states,out});
 economicsCenter({page,h,link,cards,esc,out});
