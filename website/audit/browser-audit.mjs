@@ -197,6 +197,12 @@ try{
  report.checks.push({name:'Storage quality record includes all four weight loss measurements',pass:await page.locator('main').innerText().then(t=>['1.51','0.33','1.59','15.72'].every(n=>t.includes(n)))});
  await page.goto(origin+'/research/studies/sci-008/');
  report.checks.push({name:'Culture and PCR measurements distinguished with viability caveat',pass:await page.locator('main').innerText().then(t=>['18','16','74','36','nonviable'].every(n=>t.includes(n)))});
+ await page.goto(origin+'/research/states/map/');
+ report.checks.push({name:'State map derives 12 classifications and 38 unresolved records',pass:(await page.locator('.state-map a:not(.unresolved)').count())===12&&await page.locator('.state-map a.unresolved').count()===38});
+ await page.goto(origin+'/research/states/pathways/');
+ report.checks.push({name:'Pathway comparison distinguishes processor-only scope',pass:await page.locator('main a[href="/research/states/wi/"]').count()===1&&(await page.locator('main').innerText()).includes('not direct household permission')});
+ await page.goto(origin+'/research/states/wi/');
+ report.checks.push({name:'Wisconsin record explicitly preserves unresolved consumer washing status',pass:(await page.locator('main').innerText()).includes('direct consumer washing status unresolved')});
  await page.close();
 }catch(e){report.critical.push({reason:'Browser or interaction test: '+e.message});}
 finally{
