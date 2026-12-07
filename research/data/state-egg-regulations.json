@@ -1,11 +1,11 @@
 {
-  "schemaVersion": "1.2.0",
+  "schemaVersion": "1.3.0",
   "asOf": "2026-12-06",
   "disclaimer": "Preliminary research only; not legal advice. No complete legal review. Federal obligations apply independently. Washing categories describe scoped evidence, not blanket statewide permission. Null means unknown.",
   "stats": {
     "states": 50,
     "screened": 50,
-    "classified": 8,
+    "classified": 12,
     "complete": 0
   },
   "states": [
@@ -638,16 +638,18 @@
       "code": "OR",
       "name": "Oregon",
       "researchStatus": "screened",
-      "washingModel": "unresolved",
-      "sourceType": "agency_and_extension",
+      "washingModel": "cleanliness_standard",
+      "sourceType": "official_rule_and_extension",
       "threshold": null,
-      "channelScope": "Own eggs directly to consumer including markets; license exemption",
-      "refrigeration": "Refrigerated at point of sale",
-      "labeling": "Label required; ungraded possible",
+      "channelScope": "Farm-direct shell eggs to consumers; separate rules for consignment and wholesale",
+      "refrigeration": "45°F or less in Extension guidance",
+      "labeling": "Uninspected establishment/not for resale statements under OAR 603-025-0265; other egg labeling applies",
       "sources": [
-        "https://extension.oregonstate.edu/catalog/em-9350-oregon-farm-direct-marketing-guidelines-selling-eggs"
+        "https://secure.sos.state.or.us/oard/displayDivisionRules.action?selectedDivision=2714",
+        "https://extension.oregonstate.edu/catalog/em-9350-oregon-farm-direct-marketing-guidelines-selling-eggs",
+        "https://www.oregon.gov/oda/Documents/Publications/FoodSafety/ShellEggProducerRulesRegs.pdf"
       ],
-      "notes": "Conditional washing instructions; do not classify without complete rule review.",
+      "notes": "OAR 603-025-0235(1)(d) establishes scoped license exemption. OSU guidance expressly allows visibly clean eggs needing no cleaning and recognizes dry cleaning; ODA producer guide p.3 visually reviewed and recognizes dry cleaning. No blanket exemption from egg grading, labeling, federal or other food safety duties.",
       "reviewDate": "2026-12-06",
       "legalReviewComplete": false
     },
@@ -655,16 +657,17 @@
       "code": "PA",
       "name": "Pennsylvania",
       "researchStatus": "screened",
-      "washingModel": "unresolved",
-      "sourceType": "agency",
-      "threshold": "<3000 hens; sale within 5 days; predominantly within 100 miles",
-      "channelScope": "Small-flock sales subject to conditions",
-      "refrigeration": null,
-      "labeling": null,
+      "washingModel": "cleanliness_standard",
+      "sourceType": "agency_guidance",
+      "threshold": "Fewer than 3,000 laying hens",
+      "channelScope": "Small-flock own production, on farm or within 100 miles; off-farm retail licensing and other conditions apply",
+      "refrigeration": "45°F ambient or less within 24 hours of lay through sale",
+      "labeling": "Producer name/address, lay date, identity, quantity, refrigeration, safe handling; unclassified if not graded",
       "sources": [
-        "https://www.pa.gov/agencies/pda/food/food-safety/eggs"
+        "https://www.pa.gov/agencies/pda/food/food-safety/eggs",
+        "https://www.pa.gov/content/dam/copapwp-pagov/en/pda/documents/consumer_protection/foodsafety/eggs/documents/eggs%20from%20small%20flock%20producers.pdf"
       ],
-      "notes": "Agency small-flock provisions identified; cleaning options and channel limits pending.",
+      "notes": "PDA Eggs from Small Flock Producers, May 2026, pp.1–2 visually reviewed. Reject dirty, leaking and loss eggs; washing and sanitizing described conditionally. Minimum Grade B applies. Off-farm retail license and establishment registration rules distinguished on p.2. Earlier five-day condition not stated in revised guidance; do not infer repeal without statute review. Full legal crosswalk pending.",
       "reviewDate": "2026-12-06",
       "legalReviewComplete": false
     },
@@ -770,9 +773,12 @@
       "refrigeration": "Keep refrigerated label",
       "labeling": "Identity, quantity, refrigeration and safe handling; retail facility additions",
       "sources": [
-        "https://ag.utah.gov/regulatory-services/eggs-and-poultry/"
+        "https://ag.utah.gov/regulatory-services/eggs-and-poultry/",
+        "https://www.law.cornell.edu/regulations/utah/Utah-Admin-Code-R70-410-5",
+        "https://rules.utah.gov/publicat/code/r070/r070-410.htm",
+        "https://app.midpage.ai/laws/ut-adc/t70/r410/s4-273774"
       ],
-      "notes": "Agency distinguishes voluntary direct notice and required wholesale notice; washing not established.",
+      "notes": "Agency notice framework reviewed. 2024 rule reproduction R70-410-5 recognized dry cleaning for restaurant sales, but later R70-410-4 reproduction (effective September 22, 2025) differs. Current official consolidated rule must be verified before classification. Do not rely on superseded rule.",
       "reviewDate": "2026-12-06",
       "legalReviewComplete": false
     },
@@ -814,16 +820,18 @@
       "code": "WA",
       "name": "Washington",
       "researchStatus": "screened",
-      "washingModel": "unresolved",
-      "sourceType": "agency",
+      "washingModel": "dry_cleaning_recognized",
+      "sourceType": "official_rule",
       "threshold": null,
-      "channelScope": "Markets and direct retail require license",
+      "channelScope": "Shell egg cleaning operations governed by WAC 16-104-350; direct-sale exemptions not fully reviewed",
       "refrigeration": null,
       "labeling": null,
       "sources": [
+        "https://app.leg.wa.gov/WAC/default.aspx?cite=16-104-350",
+        "https://lawfilesext.leg.wa.gov/law/wsr/2026/20/26-20-084.htm",
         "https://agr.wa.gov/departments/food-safety/food-safety/eggs"
       ],
-      "notes": "Off-farm guidance and on-farm treatment need rule review.",
+      "notes": "Current codified WAC 16-104-350(16) recognizes dry cleaning or washing. October 5, 2026 proposal WSR 26-20-084 also retains dry cleaning recognition; proposed revisions not treated as operative. Channel, license and temperature crosswalk pending. Not a claim that all untouched eggs may be sold.",
       "reviewDate": "2026-12-06",
       "legalReviewComplete": false
     },
@@ -848,16 +856,16 @@
       "code": "WI",
       "name": "Wisconsin",
       "researchStatus": "screened",
-      "washingModel": "unresolved",
-      "sourceType": "agency",
-      "threshold": null,
-      "channelScope": "Direct farm, markets, routes; conditional license exemption",
-      "refrigeration": "45°F within 36 hours under guidance",
-      "labeling": null,
+      "washingModel": "explicit_unwashed",
+      "sourceType": "agency_guidance",
+      "threshold": "Any flock size for nest-run sale to licensed processor; separate small-producer route",
+      "channelScope": "Nest-run eggs to a licensed egg handler only; direct consumer washing status unresolved",
+      "refrigeration": "45°F storage/transport producer to processor; 41°F retail per DATCP",
+      "labeling": "Nest-run labeling and registration per DATCP",
       "sources": [
         "https://datcp.wi.gov/Pages/Programs_Services/FSEggs.aspx"
       ],
-      "notes": "Separate nest-run and retail requirements; washing scope pending.",
+      "notes": "DATCP expressly defines nest-run eggs as not washed, graded or candled and describes a licensed-handler route. This is NOT permission for direct household sales of unwashed eggs. Separate small-flock retail exemption does not itself resolve washing. Primary ATCP 88 crosswalk pending.",
       "reviewDate": "2026-12-06",
       "legalReviewComplete": false
     },
