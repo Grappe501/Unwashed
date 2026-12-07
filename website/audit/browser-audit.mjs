@@ -91,6 +91,12 @@ try{
  report.checks.push({name:'Science FAQ links evidence and distinguishes spoilage from safety',pass:(await page.locator('main').innerText()).includes('different outcomes')&&await page.locator('main a[href="/research/studies/sci-005/"]').count()===1});
  await page.goto(origin+'/research/studies/sci-007/');
  report.checks.push({name:'Study record retains assay-specific correction',pass:(await page.locator('main').innerText()).includes('culture-based counts')&&(await page.locator('main').innerText()).includes('Selected full-text methods and results reviewed')});
+ await page.goto(origin+'/research/states/map/');
+ report.checks.push({name:'National tile map includes all 50 state links',pass:await page.locator('.state-map a.state-tile').count()===50});
+ await page.goto(origin+'/arkansas/counties/white/');
+ report.checks.push({name:'County inventory preserves withheld value and published small-flock count',pass:(await page.locator('main').innerText()).includes('Withheld (D)')&&(await page.locator('main').innerText()).includes('200')});
+ await page.goto(origin+'/arkansas/counties/pulaski/bands/');
+ report.checks.push({name:'County band detail links original USDA table',pass:await page.locator('main a[href*="st05_2_019_019.pdf"]').count()===1&&(await page.locator('main').innerText()).includes('77')});
  await page.close();
 }catch(e){report.critical.push({reason:'Browser or interaction test: '+e.message});}
 finally{
