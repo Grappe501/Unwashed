@@ -167,6 +167,19 @@ try{
  }
  await page.goto(origin+'/bill/full-text/');
  report.checks.push({name:'UE-073 full text and download preserved',pass:await page.locator('.bill-document-grid img').count()===3&&await page.locator('a[href="/downloads/working-bill.md"]').count()>=1&&(await page.locator('.legal').innerText()).includes('BE IT ENACTED')});
+ // UE-074: the 30,000 ft checkpoint must be readable without navigation.
+ for(const viewport of [{width:1440,height:900},{width:390,height:844},{width:320,height:568}]){
+  await page.setViewportSize(viewport);
+  for(const [route,cls] of [['/','home-reading'],['/overview/','overview-reading']]){
+   await page.goto(origin+route);
+   const article=page.locator('.'+cls);
+   const prose=(await article.innerText()).trim();
+   const links=await article.locator('p a.reading-link').evaluateAll(es=>es.map(e=>e.getAttribute('href')));
+   const required=['/bill/','/research/','/safety/','/economics/','/arkansas/','/legislators/','/citizens/','/bill/full-text/'];
+   const metrics=await article.evaluate(el=>({visible:[...el.querySelectorAll('p')].every(p=>p.getBoundingClientRect().height>0&&getComputedStyle(p).display!=='none'),overflow:document.documentElement.scrollWidth>innerWidth+2}));
+   report.checks.push({name:'UE-074 complete Grade 8 narrative checkpoint '+route+' '+viewport.width,pass:prose.split(/\s+/).length>=350&&required.every(u=>links.includes(u))&&prose.includes('Current law')&&metrics.visible&&!metrics.overflow});
+  }
+ }
  // UE-070: every layer has substantive reading and contextual links.
  for(const viewport of [{width:1440,height:900},{width:390,height:844},{width:320,height:568}]){
   await page.setViewportSize(viewport);
