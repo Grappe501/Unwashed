@@ -73,6 +73,19 @@ try{
  await page.locator('#library-search button[type=submit]').click();
  await page.waitForFunction(()=>document.querySelector('#search-status').textContent.includes('No matching'));
  report.checks.push({name:'Search empty state',pass:true});
+ // UE-071: the old stock path is an alias of the original owner image.
+ const ownerCapitolAudit=await page.evaluate(async()=>{
+  const manifest=await (await fetch('/photos/owner-manifest.json')).json();
+  const p=manifest.published.find(x=>x.id==='owner-capitol');
+  const [original,alias]=await Promise.all(['/photos/owner-capitol.jpg','/photos/capitol.jpg'].map(async u=>new Uint8Array(await (await fetch(u)).arrayBuffer())));
+  return {count:manifest.published.length,valid:!!p&&p.width>p.height&&p.crop===null&&original.length===p.bytes&&original.length===alias.length&&original.every((v,i)=>v===alias[i])};
+ });
+ report.checks.push({name:'UE-071 original Capitol replaces legacy stock bytes',pass:ownerCapitolAudit.count===14&&ownerCapitolAudit.valid});
+ for(const route of ['/bill/','/legislators/','/bill/history/','/legislators/legal/','/legislators/legal/state/','/legislators/papers/','/legislators/packet/','/research/legal/','/bill/status/']){
+  await page.goto(origin+route);
+  const img=page.locator('[data-header-photo="capitol"] img').first();
+  report.checks.push({name:'UE-071 full composition '+route,pass:await img.count()===1&&await img.evaluate(async i=>{await i.decode();return i.naturalWidth>i.naturalHeight&&getComputedStyle(i).objectFit==='contain';})});
+ }
  const headerTargets=[['/','owner-golden'],['/bill/','capitol'],['/research/','owner-bowl'],['/safety/','owner-washed-close'],['/economics/','owner-harvest'],['/arkansas/','owner-flock'],['/legislators/','capitol'],['/citizens/','owner-carton']];
  for(const viewport of [{width:1440,height:900},{width:390,height:844},{width:320,height:568}]){
   await page.setViewportSize(viewport);
