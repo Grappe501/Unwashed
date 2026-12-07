@@ -105,17 +105,43 @@
       "title": "The impact of egg handling and storage temperature on shell eggs stored for 27 weeks: Egg quality",
       "type": "controlled_quality",
       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12799917/",
-      "design": "Commercial white eggs, four handling treatments, 4°C/22°C, 27 weeks",
-      "finding": "Temperature strongly affected Haugh units; ambient measurements possible only through week 8.",
-      "limitation": "Commercial eggs; quality endpoints; full-text direct access blocked during pass, indexed extracts and USDA summary reviewed.",
-      "reviewLevel": "indexed_extract_and_agency_summary",
+      "design": "Commercial white eggs, four handling treatments at 4°C or 22°C; three 360-egg cases per treatment-temperature combination. Two trials after first-trial refrigeration failure at week 10. Selected methods and results, Table 1, Fig. 3 and Haugh-unit discussion reviewed.",
+      "finding": "At 4°C, unwashed and washed/oiled groups retained Grade A Haugh-unit scores through week 27; washed and delayed-washed groups through week 18. At week 1, ambient unwashed, washed and delayed-washed groups were Grade B by Haugh-unit score. Ambient physical-quality measurements ceased after week 8 as quality fell below measurable limits.",
+      "limitation": "Commercial egg setting, two trials with equipment failure and unequal sample availability (maximum 60 per treatment at weeks 0–8 and 30 at weeks 10–27). Measurements on broken or invalid samples excluded. Quality grades are not food-safety tests or safe storage durations. One results sentence refers to A-21 W in the refrigerated subsection; use the abstract and explicit treatment descriptions rather than resolving that label by assumption. No Arkansas illness-risk estimate.",
+      "reviewLevel": "full_text_methods_results_reviewed",
       "direction": "temperature",
       "reviewDate": "2026-12-06",
       "expertReviewed": false,
-      "fullTextVerified": false,
+      "fullTextVerified": true,
       "additionalSources": [
         "https://www.ars.usda.gov/research/publications/publication/?seqNo115=429888",
-        "https://doi.org/10.1016/j.psj.2025.106264"
+        "https://doi.org/10.1016/j.psj.2025.106264",
+        "https://pubmed.ncbi.nlm.nih.gov/41447765/"
+      ],
+      "metrics": [
+        {
+          "endpoint": "Last reported week retaining Grade A Haugh-unit score at 4°C",
+          "unit": "weeks",
+          "groups": [
+            {
+              "label": "Unwashed",
+              "value": 27
+            },
+            {
+              "label": "Washed/oiled",
+              "value": 27
+            },
+            {
+              "label": "Washed",
+              "value": 18
+            },
+            {
+              "label": "Delayed-washed",
+              "value": 18
+            }
+          ],
+          "note": "Paper abstract and refrigerated results. Observed physical quality only; not safe consumption duration or recommended storage."
+        }
       ]
     },
     {
@@ -126,7 +152,7 @@
       "url": "https://www.sciencedirect.com/science/article/pii/S105661712600067X",
       "design": "Four handling treatments, 4°C/22°C, six eggs per treatment-temperature sampling point",
       "finding": "USDA abstract reports no observed spoilage in refrigerated groups and onset of room-temperature spoilage at about eight weeks. Microbial communities differed by treatment.",
-      "limitation": "Agency record accepted April 20, 2026; publication date unavailable. Agency sampling ends week 26, whereas publisher listing references week 27; unresolved. Spoilage endpoints do not measure pathogen absence.",
+      "limitation": "Agency record accepted April 20, 2026; publication date unavailable. Agency sampling ends week 26, whereas publisher listing references week 27; unresolved. Spoilage endpoints do not measure pathogen absence. USDA ARS abstract reopened in UE-043: week 26 final sample remains inconsistent with publisher indexed description of week 27. Publisher full text could not be accessed; no resolution claimed.",
       "reviewLevel": "agency_abstract_reopened",
       "direction": "temperature",
       "reviewDate": "2026-12-06",
@@ -567,6 +593,42 @@
       "fullTextVerified": false,
       "additionalSources": [],
       "metrics": []
+    },
+    {
+      "id": "SCI-024",
+      "year": 2026,
+      "title": "A Comprehensive Study of Chicken Eggs Quality in Short- and Long-Term Storage Under Different Temperatures",
+      "type": "controlled_quality",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13512529/",
+      "design": "Bermudez-Aguirre et al., Foods 15(16):2850, August 15, 2026. Approximately 1,500 grade AA eggs from Pennsylvania supermarket and farm batches; short-term 24-day study at 10, 21 and 35°C, long-term 15-week study only at 10°C. Selected sections 2, 3.2 and 3.3 reviewed.",
+      "finding": "Elevated temperature accelerated deterioration in internal quality. At 35°C yolk index declined rapidly, approaching zero late in the short-term experiment; yolk pH rose from 6.18 to 7.48 by day 24. Shell strength showed no significant changes across tested conditions. Cooler storage preserved measured physical attributes.",
+      "limitation": "Separate supermarket and farm batches for short and long experiments; no controlled washed-versus-unwashed comparison, microbial safety endpoint or illness assessment. Authors explicitly identify 10°C as above ideal US refrigeration temperature; not storage advice. Results section mentions 25°C once despite methods listing 21°C; do not extract that temperature contrast. No extrapolation of fitted quality-decay models to food safety.",
+      "reviewLevel": "full_text_methods_results_reviewed",
+      "direction": "temperature",
+      "reviewDate": "2026-12-06",
+      "expertReviewed": false,
+      "fullTextVerified": true,
+      "additionalSources": [
+        "https://doi.org/10.3390/foods15162850",
+        "https://pubmed.ncbi.nlm.nih.gov/42650543/"
+      ],
+      "metrics": [
+        {
+          "endpoint": "Yolk pH at 35°C in short-term quality experiment",
+          "unit": "pH",
+          "groups": [
+            {
+              "label": "Initial",
+              "value": 6.18
+            },
+            {
+              "label": "Day 24",
+              "value": 7.48
+            }
+          ],
+          "note": "Section 3.3. Physicochemical quality endpoint, not pathogen absence or a safe time-temperature protocol."
+        }
+      ]
     }
   ],
   "claims": [
@@ -616,7 +678,8 @@
         "SCI-003",
         "SCI-004",
         "SCI-005",
-        "SCI-016"
+        "SCI-016",
+        "SCI-024"
       ],
       "publicUse": "Separate research temperature from consumer guidance."
     },
@@ -663,7 +726,8 @@
         "SCI-004",
         "SCI-005",
         "SCI-011",
-        "SCI-012"
+        "SCI-012",
+        "SCI-024"
       ],
       "publicUse": "Reject; retain applicable cold chain and FDA home advice."
     },

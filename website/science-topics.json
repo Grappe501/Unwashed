@@ -32,7 +32,8 @@
       "evidence": [
         "SCI-002",
         "SCI-003",
-        "SCI-004"
+        "SCI-004",
+        "SCI-024"
       ]
     },
     {
@@ -59,7 +60,8 @@
       "q": "Would the draft eliminate refrigeration?",
       "a": "No. Applicable retail refrigeration is retained. FDA household guidance recommends prompt refrigeration at 40°F or below and use within three weeks for best quality.",
       "evidence": [
-        "SCI-012"
+        "SCI-012",
+        "SCI-024"
       ]
     },
     {
@@ -148,7 +150,8 @@
         "SCI-004",
         "SCI-005",
         "SCI-016",
-        "SCI-022"
+        "SCI-022",
+        "SCI-024"
       ]
     },
     {

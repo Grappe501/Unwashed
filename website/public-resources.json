@@ -237,7 +237,7 @@
         ],
         [
           "Quality endpoints and storage",
-          "The 2016 Liu study compared washed and unwashed eggs stored at 7°C and 25°C over four weeks. The refrigerated unwashed group performed best on several quality measures; reduced cuticle coverage was associated with washing. The study’s ranking describes those particular conditions, not a universal shelf-life advantage.\n\nThe 2018 Jones study compared handling treatments over 15 weeks, including refrigerated washed, unwashed and washed-and-oiled eggs. Refrigerated groups retained average Grade A Haugh-unit scores at the end of the experiment. The ambient unwashed group deteriorated much sooner. Haugh units measure albumen quality, not the presence or absence of pathogens. A grade-related quality score is also not a complete grading certification. The newer extended-storage studies reinforce the importance of temperature, but direct full-text access and the reported sampling duration require further verification.\n\nA selected full-text review of Jones et al. provides important numerical context: at 15 weeks the three refrigerated groups had mean Haugh scores of 64.5 (washed), 67.3 (washed and oiled) and 63.3 (unwashed). Cumulative weight losses were 1.51%, 0.33% and 1.59%, respectively; the unwashed room-temperature group lost 15.72%. The study used one commercial flock and did not measure cuticle integrity. Its ambient group had no corresponding washed control, so the experiment cannot independently estimate every wash-temperature interaction. These are quality measurements, not validated storage advice.",
+          "The 2016 Liu study compared washed and unwashed eggs stored at 7°C and 25°C over four weeks. The refrigerated unwashed group performed best on several quality measures; reduced cuticle coverage was associated with washing. The study’s ranking describes those particular conditions, not a universal shelf-life advantage.\n\nThe 2018 Jones study compared handling treatments over 15 weeks, including refrigerated washed, unwashed and washed-and-oiled eggs. Refrigerated groups retained average Grade A Haugh-unit scores at the end of the experiment. The ambient unwashed group deteriorated much sooner. Haugh units measure albumen quality, not the presence or absence of pathogens. A grade-related quality score is also not a complete grading certification. The newer extended-storage studies reinforce the importance of temperature, but direct full-text access and the reported sampling duration require further verification.\n\nA selected full-text review of Jones et al. provides important numerical context: at 15 weeks the three refrigerated groups had mean Haugh scores of 64.5 (washed), 67.3 (washed and oiled) and 63.3 (unwashed). Cumulative weight losses were 1.51%, 0.33% and 1.59%, respectively; the unwashed room-temperature group lost 15.72%. The study used one commercial flock and did not measure cuticle integrity. Its ambient group had no corresponding washed control, so the experiment cannot independently estimate every wash-temperature interaction. These are quality measurements, not validated storage advice.\n\nThe 2026 extended-storage quality study is now appraised from its accessible methods and results. Its refrigerated unwashed and washed/oiled groups retained Grade A Haugh-unit scores at week 27, compared with week 18 for the washed and delayed-washed groups. The first trial lost refrigerated physical-quality samples at week 10 following equipment failure, so early and late sampling availability differed. The ambient groups could not be assessed for physical quality after week 8. These are laboratory quality outcomes, not evidence of a safe storage interval.\n\nAn August 2026 study of approximately 1,500 eggs examined short-term storage at three temperatures and longer storage at 10°C only. High temperature accelerated internal quality deterioration; yolk pH rose from 6.18 to 7.48 after 24 days at 35°C. The experiment did not compare washed and unwashed treatments or measure pathogens. Its 10°C experimental condition is above the recommended US home refrigeration temperature. Neither study changes the FDA-based household guidance.",
           [
             2,
             3,
@@ -245,7 +245,10 @@
             5,
             17,
             28,
-            29
+            29,
+            30,
+            31,
+            32
           ]
         ],
         [
@@ -288,7 +291,7 @@
         ],
         [
           "Evidence limitations and research needs",
-          "The register contains different study designs, including quality trials, laboratory challenge experiments, processing observations, a review, modeled risk analysis and agency guidance. They answer different questions and should not be pooled as if they measured the same endpoint. The 2026 spoilage study record has an unresolved final-sampling-week discrepancy; its refrigerated spoilage finding is not a pathogen finding.\n\nThe EU marketing framework provides a regulatory comparison with distinct production and distribution assumptions, not evidence that a proposed Arkansas program has equal risk. The next scientific review should verify original methods and numerical results, evaluate study transferability, identify missing evidence on small-farm practices, and obtain independent poultry microbiology input. Until then, the claim register should distinguish supported mechanisms, conditional results, contradictory evidence and unresolved comparative safety.\n\nThe expanded register has four selected full-text appraisals. The review remains purposive rather than systematic; no formal risk-of-bias tool, pooled effect size or independent expert endorsement is claimed. Distinguish within-study assay comparisons from between-study comparisons. Preserve the measured outcome, population, time, conditions, and source locator in any future quantitative synthesis.",
+          "The register contains different study designs, including quality trials, laboratory challenge experiments, processing observations, a review, modeled risk analysis and agency guidance. They answer different questions and should not be pooled as if they measured the same endpoint. The 2026 spoilage study record has an unresolved final-sampling-week discrepancy; its refrigerated spoilage finding is not a pathogen finding.\n\nThe EU marketing framework provides a regulatory comparison with distinct production and distribution assumptions, not evidence that a proposed Arkansas program has equal risk. The next scientific review should verify original methods and numerical results, evaluate study transferability, identify missing evidence on small-farm practices, and obtain independent poultry microbiology input. Until then, the claim register should distinguish supported mechanisms, conditional results, contradictory evidence and unresolved comparative safety.\n\nThe expanded register has seven selected full-text appraisals. The review remains purposive rather than systematic; no formal risk-of-bias tool, pooled effect size or independent expert endorsement is claimed. Distinguish within-study assay comparisons from between-study comparisons. Preserve the measured outcome, population, time, conditions, and source locator in any future quantitative synthesis.\n\nThe 2026 spoilage study's USDA summary lists week 26 as its final sampling time while the publisher index lists week 27. Full text was not available for reconciliation. Keep the discrepancy unresolved, distinguish study endpoints, and do not count the related quality and spoilage studies as independent replications without checking their sample provenance.",
           [
             4,
             5,
@@ -320,7 +323,7 @@
         ],
         [
           "Biological variability and transferability to small flocks",
-          "The natural cuticle varies by hen, genotype, age and egg. The register's 2022 genotype study documents variability within modern laying strains. Research on bacterial penetration and deposition adds support for the biological barrier mechanism, but it does not guarantee that an unwashed egg has complete coverage. A handling category is consequently not a measurement of cuticle condition. A visibly clean shell likewise is not evidence that either the shell or contents are free of a pathogen.\n\nTransferability is a separate question from internal study validity. Experimental eggs from a commercial flock, eggs from selected genetic lines, and eggs deliberately exposed to organisms under laboratory conditions do not necessarily represent Arkansas small-farm practices. Relevant differences may include collection frequency, housing, environmental exposure, sorting, transport, cold-chain performance and household handling. These are factors to evaluate, not established differences in contamination rates between producer types.\n\nA specialist review should compare how the studies measure the cuticle, how wash treatments were defined, whether comparison groups were otherwise comparable, and whether methods and results are available in the original paper. The current project records four selected full-text appraisals out of twenty-one heterogeneous evidence records. The three newer penetration records have abstract-level appraisals only. The selected review is not a systematic review, and it lacks independent risk-of-bias assessment.",
+          "The natural cuticle varies by hen, genotype, age and egg. The register's 2022 genotype study documents variability within modern laying strains. Research on bacterial penetration and deposition adds support for the biological barrier mechanism, but it does not guarantee that an unwashed egg has complete coverage. A handling category is consequently not a measurement of cuticle condition. A visibly clean shell likewise is not evidence that either the shell or contents are free of a pathogen.\n\nTransferability is a separate question from internal study validity. Experimental eggs from a commercial flock, eggs from selected genetic lines, and eggs deliberately exposed to organisms under laboratory conditions do not necessarily represent Arkansas small-farm practices. Relevant differences may include collection frequency, housing, environmental exposure, sorting, transport, cold-chain performance and household handling. These are factors to evaluate, not established differences in contamination rates between producer types.\n\nA specialist review should compare how the studies measure the cuticle, how wash treatments were defined, whether comparison groups were otherwise comparable, and whether methods and results are available in the original paper. The current project records seven selected full-text appraisals out of twenty-four heterogeneous evidence records. The three newer penetration records have abstract-level appraisals only. The selected review is not a systematic review, and it lacks independent risk-of-bias assessment.",
           [
             1,
             7,
@@ -461,6 +464,18 @@
         [
           "SCI-003 · Publisher DOI record",
           "https://doi.org/10.3382/ps/pex351"
+        ],
+        [
+          "SCI-004 · 2026 quality study PubMed record",
+          "https://pubmed.ncbi.nlm.nih.gov/41447765/"
+        ],
+        [
+          "SCI-024 · Bermudez-Aguirre et al. 2026 selected methods and results",
+          "https://pmc.ncbi.nlm.nih.gov/articles/PMC13512529/"
+        ],
+        [
+          "SCI-024 · Publisher DOI",
+          "https://doi.org/10.3390/foods15162850"
         ]
       ],
       "related": [
@@ -473,7 +488,7 @@
           "Claim register"
         ]
       ],
-      "version": "0.7",
+      "version": "0.8",
       "reviewStatus": "Expanded research synthesis; independent review outstanding"
     },
     {

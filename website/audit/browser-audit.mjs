@@ -189,7 +189,7 @@ try{
   report.checks.push({name:'Premium dashboard destinations and heading: '+route,pass:await page.locator('main.premium-dashboard h1').count()===1&&await page.locator('.premium-index a.premium-destination').count()===expected});
  }
  await page.goto(origin+'/safety/science/');
- report.checks.push({name:'Expanded science dashboard reflects 23 records, 13 claims, five selected full-text reviews',pass:await page.locator('.premium-metrics strong').allTextContents().then(a=>a.join(',')==='23,13,5,0')});
+ report.checks.push({name:'Expanded science dashboard reflects 24 records, 13 claims, seven selected full-text reviews',pass:await page.locator('.premium-metrics strong').allTextContents().then(a=>a.join(',')==='24,13,7,0')});
  await page.goto(origin+'/research/studies/sci-003/');
  report.checks.push({name:'Storage quality record includes all four weight loss measurements',pass:await page.locator('main').innerText().then(t=>['1.51','0.33','1.59','15.72'].every(n=>t.includes(n)))});
  await page.goto(origin+'/research/studies/sci-008/');
@@ -295,7 +295,7 @@ try{
  await page.setViewportSize({width:1366,height:768});
  await page.goto(origin+'/');
  report.checks.push({name:'Editorial homepage prioritizes two visible audience pathways',pass:await page.locator('.home-audiences a:visible').count()===2&&await page.locator('.home-audiences a[href="/legislators/"]').isVisible()&&await page.locator('.home-audiences a[href="/citizens/"]').isVisible()});
- report.checks.push({name:'Homepage research snapshot matches canonical inventories',pass:(await page.locator('.home-evidence-grid strong').allTextContents()).join(',')==='4,092,16 / 50,23,13'});
+ report.checks.push({name:'Homepage research snapshot matches canonical inventories',pass:(await page.locator('.home-evidence-grid strong').allTextContents()).join(',')==='4,092,16 / 50,24,13'});
  await page.setViewportSize({width:320,height:568});
  await page.goto(origin+'/');
  report.checks.push({name:'Compact homepage promotes legislative and citizen routes first',pass:await page.locator('.mobile-directory a:visible').nth(0).getAttribute('href')==='/legislators/'&&await page.locator('.mobile-directory a:visible').nth(1).getAttribute('href')==='/citizens/'});
@@ -316,6 +316,10 @@ try{
   await page.goto(origin+'/research/states/'+code+'/');
   report.checks.push({name:'UE-042 scoped state evidence: '+code,pass:(await page.locator('main').innerText()).includes(phrase)});
  }
+ await page.goto(origin+'/research/studies/sci-004/');
+ report.checks.push({name:'Extended quality study records first-trial failure and limits',pass:(await page.locator('main').innerText()).includes('equipment failure')&&(await page.locator('main').innerText()).includes('not food-safety tests')});
+ await page.goto(origin+'/research/studies/sci-024/');
+ report.checks.push({name:'New 2026 quality study distinguishes temperature experiments from safety and washing',pass:(await page.locator('main').innerText()).includes('1,500')&&(await page.locator('main').innerText()).includes('no controlled washed-versus-unwashed comparison')&&(await page.locator('main').innerText()).includes('not storage advice')});
  await page.close();
 }catch(e){report.critical.push({reason:'Browser or interaction test: '+e.message});}
 finally{
