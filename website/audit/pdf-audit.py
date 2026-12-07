@@ -35,6 +35,11 @@ for r in manifest["documents"]:
     elif r["file"]=="legislative-research-packet.pdf":papers=data["papers"]
     else:papers=[]
     reader=PdfReader(f)
+    root=reader.trailer['/Root']
+    # Structural observations only, not PDF/UA or screen-reader conformance.
+    mark_info=root.get('/MarkInfo')
+    marked=bool(mark_info and mark_info.get_object().get('/Marked',False))
+    accessibility={'hasStructureTree':'/StructTreeRoot' in root,'marked':marked,'documentLanguage':str(root.get('/Lang','')) or None,'hasExtractableText':bool(text),'certifiedAccessible':False}
     outlines=[x for x in reader.outline if not isinstance(x,list)]
     page_ids={pg.indirect_reference.idnum:i for i,pg in enumerate(reader.pages)}
     urls=set()
@@ -86,6 +91,6 @@ for r in manifest["documents"]:
         assert text.count("SECTION 01 / 09")>=len(papers)
     (audit/(f.stem+".txt")).write_text(content)
     subprocess.run(["pdftoppm","-png","-r","100",str(f),str(audit/f.stem)],check=True)
-    records.append({"file":f.name,"pages":pages,"bytes":f.stat().st_size,"sha256":r["sha256"],"pageWordCounts":body_counts,"sparsePagesForVisualReview":sparse,"completeParagraphsChecked":sum(len([t for t in re.split(r"\n\n+",section[1]) if t.strip()]) for paper in papers for section in paper["sections"]),"sourceUrlsVerified":len(expected_urls),"linkAnnotations":links,"paperBookmarks":len(outlines),"sectionBookmarks":sum(len(paper["sections"])+1 for paper in papers)})
+    records.append({"file":f.name,"pages":pages,"bytes":f.stat().st_size,"sha256":r["sha256"],"pageWordCounts":body_counts,"sparsePagesForVisualReview":sparse,"completeParagraphsChecked":sum(len([t for t in re.split(r"\n\n+",section[1]) if t.strip()]) for paper in papers for section in paper["sections"]),"sourceUrlsVerified":len(expected_urls),"linkAnnotations":links,"paperBookmarks":len(outlines),"sectionBookmarks":sum(len(paper["sections"])+1 for paper in papers),"accessibilityStructure":accessibility})
 (audit/"report.json").write_text(json.dumps({"commit":os.environ.get("GITHUB_SHA","local"),"documents":records},indent=2)+"\n")
 print(json.dumps(records,indent=2))

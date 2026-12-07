@@ -24,7 +24,7 @@ let browser;
 try{
  browser=await chromium.launch({headless:true});
  const viewports=[{width:1440,height:900},{width:1366,height:768},{width:390,height:844},{width:320,height:568}];
- const routes=['/','/bill/','/bill/topics/standards/','/research/','/research/discovery/','/research/discovery/explore/','/research/discovery/gaps/','/research/discovery/method/','/research/discovery/topics/science/','/research/discovery/topics/science/page-4/','/research/states/','/legislators/','/legislators/review/','/legislators/review/legal/','/legislators/review/states/','/legislators/review/assignment/ar-203/','/legislators/review/assignment/cl-06/','/legislators/review/method/','/legislators/papers/legal/','/citizens/','/citizens/learn/','/citizens/learn/law/','/citizens/learn/science/','/citizens/learn/handling/','/citizens/learn/farms/','/citizens/learn/economics/','/citizens/learn/evidence/','/citizens/participation/','/citizens/share/','/economics/calculator/','/search/','/bill/status/','/bill/redline/','/legislators/legal/','/legislators/legal/state/203/','/safety/','/safety/science/','/safety/science/faq/spoilage/','/research/studies/sci-007/','/research/states/map/','/arkansas/','/arkansas/counties/','/arkansas/counties/white/','/arkansas/atlas/','/arkansas/atlas/rankings/','/arkansas/atlas/compare/','/arkansas/atlas/history/','/arkansas/atlas/distribution/','/economics/intelligence/','/economics/intelligence/evidence/threshold/','/economics/intelligence/evidence/budget/','/economics/intelligence/evidence/markets/','/economics/intelligence/scenarios/','/economics/intelligence/sensitivity/','/citizens/media/','/citizens/media/farms/'];
+ const routes=['/','/bill/','/bill/topics/standards/','/research/','/research/discovery/','/research/discovery/explore/','/research/discovery/gaps/','/research/discovery/method/','/research/discovery/topics/science/','/research/discovery/topics/science/page-4/','/research/states/','/legislators/','/legislators/review/','/legislators/review/legal/','/legislators/review/states/','/legislators/review/assignment/ar-203/','/legislators/review/assignment/cl-06/','/legislators/review/method/','/legislators/papers/legal/','/citizens/','/citizens/learn/','/citizens/learn/law/','/citizens/learn/science/','/citizens/learn/handling/','/citizens/learn/farms/','/citizens/learn/economics/','/citizens/learn/evidence/','/citizens/participation/','/citizens/share/','/economics/calculator/','/search/','/bill/status/','/bill/redline/','/legislators/legal/','/legislators/legal/state/203/','/legislators/legal/findings/','/legislators/legal/findings/repackaging/','/legislators/legal/federal/590-50/','/safety/appraisal/','/safety/appraisal/washing/','/safety/appraisal/temperature/','/legislators/papers/science/read/','/legislators/packet/','/safety/','/safety/science/','/safety/science/faq/spoilage/','/research/studies/sci-007/','/research/states/map/','/arkansas/','/arkansas/counties/','/arkansas/counties/white/','/arkansas/atlas/','/arkansas/atlas/rankings/','/arkansas/atlas/compare/','/arkansas/atlas/history/','/arkansas/atlas/distribution/','/economics/intelligence/','/economics/intelligence/evidence/threshold/','/economics/intelligence/evidence/budget/','/economics/intelligence/evidence/markets/','/economics/intelligence/scenarios/','/economics/intelligence/sensitivity/','/citizens/media/','/citizens/media/farms/'];
  for(const viewport of viewports){
   const context=await browser.newContext({viewport,deviceScaleFactor:1,bypassCSP:true});
   const page=await context.newPage();
@@ -365,6 +365,27 @@ try{
  await op.locator('.research-pager').first().getByRole('link',{name:'Page 2',exact:true}).click();
  report.checks.push({name:'UE-045 static pathway works without JavaScript',pass:new URL(op.url()).pathname==='/research/discovery/topics/science/page-2/'&&(await op.locator('.pathway-count').innerText()).includes('4–6 of 10')});
  await offline.close();
+ // Reflow proxy: 320 CSS pixels equals a 1280px viewport at 400% browser zoom.
+ // Browser zoom and text spacing still require human confirmation.
+ const reflow=await browser.newContext({viewport:{width:320,height:800},bypassCSP:true});
+ const rp=await reflow.newPage();
+ const reflowRoutes=['/research/discovery/','/legislators/legal/findings/repackaging/','/safety/appraisal/washing/','/legislators/papers/science/read/','/economics/intelligence/evidence/budget/'];
+ for(const route of reflowRoutes){
+  await rp.goto(origin+route);
+  await rp.addStyleTag({content:'main p,main li,main a,main h1,main h2,main summary,main td,main th{line-height:1.5!important;letter-spacing:.12em!important;word-spacing:.16em!important}main p{margin-bottom:2em!important}'});
+  const detail=await rp.evaluate(()=>({width:innerWidth,documentWidth:document.documentElement.scrollWidth,heading:!!document.querySelector('h1'),overflows:[...document.querySelectorAll('main *')].filter(e=>{const r=e.getBoundingClientRect();return r.width>0&&r.right>innerWidth+2&&!e.closest('.table-wrap')}).slice(0,8).map(e=>({tag:e.tagName,cls:String(e.className).slice(0,100)}))}));
+  report.checks.push({name:'UE-051 320px spacing/reflow proxy '+route,pass:detail.heading&&detail.documentWidth<=detail.width+2,detail});
+ }
+ await rp.goto(origin+'/legislators/papers/science/read/');
+ await rp.locator('.paper-contents summary').focus();await rp.keyboard.press('Enter');
+ report.checks.push({name:'UE-051 reading-room section index opens by keyboard',pass:await rp.locator('.paper-contents[open] a').count()===10});
+ await rp.locator('.paper-contents a[href="#paper-section-9"]').focus();await rp.keyboard.press('Enter');
+ report.checks.push({name:'UE-051 reading-room section jump resolves and focuses heading',pass:new URL(rp.url()).hash==='#paper-section-9'&&await rp.locator('#paper-section-9:focus').count()===1});
+ for(const id of ['legal','science','economics','precedents','implementation']){
+  await rp.goto(origin+'/legislators/papers/'+id+'/read/');
+  report.checks.push({name:'UE-051 complete HTML reading alternative '+id,pass:await rp.locator('.reading-room article').count()===9&&await rp.locator('.reading-room .section-citations').count()===9&&await rp.locator('#paper-references').count()===1});
+ }
+ await reflow.close();
 }catch(e){report.critical.push({reason:'Browser or interaction test: '+e.message});}
 finally{
  if(browser)await browser.close();

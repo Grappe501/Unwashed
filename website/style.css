@@ -524,3 +524,17 @@ main:focus-visible{outline:2px solid #a04427;outline-offset:-2px}
 .table-wrap tr:last-child>*{border-bottom:0}
 @media(max-width:680px){.table-wrap table{min-width:430px}.table-wrap th,.table-wrap td{padding:7px 8px}}
 @media(prefers-reduced-motion:reduce){html:focus-within{scroll-behavior:auto}*,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important}}
+
+/* UE-051: allow long labels to wrap at narrow widths rather than widening the page. */
+.discovery-hub,.discovery-hub .learning-grid,.discovery-hub .learning-card,.discovery-hub .learning-card>div,.discovery-hub .intel-strip,.discovery-hub .intel-strip a{min-width:0;max-width:100%;overflow-wrap:anywhere}
+.discovery-hub .learning-card h2,.discovery-hub .intel-strip span,.discovery-hub h1{overflow-wrap:anywhere}
+.discovery-hub .actions>a{max-width:100%;min-width:0;white-space:normal;overflow-wrap:anywhere}
+.reading-room article,.reading-room .sources,.reading-room p,.reading-room a{min-width:0;overflow-wrap:anywhere}
+.paper-contents{border:1px solid var(--line);border-radius:4px;background:var(--white);padding:12px 16px;margin:12px 0;min-width:0}
+.paper-contents summary{cursor:pointer;font-weight:700;min-height:44px;align-content:center}
+.paper-contents ol{padding-left:22px;margin:6px 0}
+.paper-contents li{margin:5px 0}
+.paper-contents a{overflow-wrap:anywhere}
+.reading-room [id]{scroll-margin-top:12px}
+@media(max-width:680px){.discovery-hub .intel-strip{grid-template-columns:repeat(2,minmax(0,1fr))}.discovery-hub .learning-grid{grid-template-columns:minmax(0,1fr)}.discovery-hub .learning-card{grid-template-columns:36px minmax(0,1fr) 14px;gap:7px}.discovery-hub .actions{min-width:0}.paper-contents{padding:8px 12px}}
+@media print{.paper-contents{display:none}}
