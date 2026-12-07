@@ -696,6 +696,21 @@
         "title": "Small-farm data",
         "text": "The 2022 USDA Census of Agriculture recorded 4,092 Arkansas farms with 1–399 layers. That is a farm inventory count, not a count of egg sellers. See the original data and limitations:",
         "path": "/arkansas/flocks/"
+      },
+      {
+        "title": "National research coverage",
+        "text": "All 50 states have an initial source record in the project’s December 6, 2026 regulatory register. Only eight have scoped washing classifications; 42 remain unresolved. Licensing exemptions do not automatically establish washing permission.",
+        "path": "/citizens/media/states/"
+      },
+      {
+        "title": "Home refrigeration",
+        "text": "FDA recommends refrigerating shell eggs at 40°F or below and using them within three weeks for best quality. Experimental storage durations do not establish safe household storage periods.",
+        "path": "/citizens/media/safety/"
+      },
+      {
+        "title": "Economic research limits",
+        "text": "The farm economics tools compare hypothetical changes in labor and cash costs. They do not establish actual statewide savings, consumer demand or an official fiscal estimate.",
+        "path": "/economics/intelligence/"
       }
     ]
   },
