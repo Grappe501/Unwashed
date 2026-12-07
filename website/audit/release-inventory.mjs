@@ -18,6 +18,8 @@ for(const route of routes){
  if(!body.includes('id="main"')||!body.includes('name="robots" content="noindex,nofollow"'))issue(route,'Missing main or review indexing lock');
  if(/data-netlify\s*=|<form[^>]+name="bill-support"|<form[^>]+method="POST"/i.test(body))issue(route,'Unexpected live submission markup');
  if(/<script[^>]+src="https?:\/\//i.test(body))issue(route,'External script');
+ if(/data-published="true"/.test(body))issue(route,'Unexpected publication sharing activation');
+ if(/<button\b[^>]*class="[^"]*share-post[^"]*"[^>]*>/g.test(body)&&[...body.matchAll(/<button\b[^>]*class="[^"]*share-post[^"]*"[^>]*>/g)].some(m=>! /\sdisabled(?:\s|>|=)/.test(m[0])))issue(route,'Enabled external sharing button');
 }
 for(const [route,body] of html){
  for(const [,attribute,raw] of body.matchAll(/\b(href|src)="([^"]*)"/g)){
