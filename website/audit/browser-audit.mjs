@@ -28,7 +28,9 @@ let browser;
 try{
  browser=await chromium.launch({headless:true});
  const viewports=[{width:1440,height:900},{width:1366,height:768},{width:390,height:844},{width:320,height:568}];
+ const narrativeInventory=JSON.parse(fs.readFileSync(path.join(root,'downloads','narrative-acceptance-inventory.json'),'utf8'));
  const routes=['/','/overview/','/bill/','/bill/topics/access/','/bill/topics/standards/','/bill/topics/implementation/','/bill/eligibility/','/bill/eligibility/comparison/','/bill/eligibility/text/','/research/','/research/discovery/','/research/discovery/explore/','/research/discovery/gaps/','/research/discovery/method/','/research/discovery/topics/science/','/research/discovery/topics/science/page-4/','/research/states/','/legislators/','/legislators/review/','/legislators/review/legal/','/legislators/review/states/','/legislators/review/assignment/ar-203/','/legislators/review/assignment/cl-06/','/legislators/review/method/','/legislators/papers/legal/','/citizens/','/citizens/learn/','/citizens/learn/law/','/citizens/learn/science/','/citizens/learn/handling/','/citizens/learn/farms/','/citizens/learn/economics/','/citizens/learn/evidence/','/citizens/participation/','/citizens/share/','/economics/','/economics/calculator/','/search/','/bill/status/','/bill/options/','/bill/redline/','/bill/redline/direct/','/bill/redline/retail/','/legislators/legal/','/legislators/legal/state/203/','/legislators/legal/findings/','/legislators/legal/findings/repackaging/','/legislators/legal/federal/590-50/','/safety/appraisal/','/safety/appraisal/washing/','/safety/appraisal/temperature/','/legislators/papers/science/read/','/legislators/packet/','/safety/','/safety/science/','/safety/science/faq/spoilage/','/research/studies/sci-007/','/research/states/map/','/arkansas/','/arkansas/counties/','/arkansas/counties/white/','/arkansas/atlas/','/arkansas/atlas/rankings/','/arkansas/atlas/compare/','/arkansas/atlas/history/','/arkansas/atlas/distribution/','/economics/intelligence/','/economics/intelligence/evidence/threshold/','/economics/intelligence/evidence/budget/','/economics/intelligence/evidence/markets/','/economics/intelligence/scenarios/','/economics/intelligence/sensitivity/','/citizens/media/','/citizens/media/farms/'];
+ for(const r of narrativeInventory.narratives)if(!routes.includes(r.route))routes.push(r.route);
  for(const viewport of viewports){
   const context=await browser.newContext({viewport,deviceScaleFactor:1,bypassCSP:true});
   const page=await context.newPage();
@@ -61,6 +63,8 @@ try{
   }
   await context.close();
  }
+ report.checks.push({name:'UE-077 all 42 narratives covered by full browser geometry and accessibility scan at four widths',pass:narrativeInventory.narratives.length===42&&narrativeInventory.narratives.every(n=>viewports.every(v=>report.pages.some(p=>p.route===n.route&&p.viewport.width===v.width&&p.viewport.height===v.height)))});
+ report.checks.push({name:'UE-077 no unresolved mapped route mismatches',pass:narrativeInventory.missingMappedRoutes.length===0,details:narrativeInventory.missingMappedRoutes});
  const page=await browser.newPage({viewport:{width:1366,height:768}});
  await page.goto(origin+'/search/?q=refrigeration');
  await page.waitForFunction(()=>document.querySelectorAll('#search-results li').length>0);
@@ -661,7 +665,7 @@ try{
  const pm=await (await meta.request.get(origin+'/downloads/publication-manifest.json')).json();
  report.checks.push({name:'UE-057 publication manifest matches compilation date and language',pass:pm.asOf===canonical.asOf&&pm.edition==='1.6'&&pm.documentLanguage==='en-US'&&pm.documents.length===7});
  await pp.goto(origin+'/legislators/packet/');
- report.checks.push({name:'UE-057 collection shows compilation date and retains HTML alternatives',pass:(await pp.locator('.publication-snapshot').innerText()).includes(canonical.asOf)&&await pp.locator('main a[href$="/read/"]').count()===5});
+ report.checks.push({name:'UE-057 collection shows compilation date and retains HTML alternatives',pass:(await pp.locator('.publication-snapshot').innerText()).includes(canonical.asOf)&&await pp.locator('main a[href^="/legislators/papers/"][href$="/read/"]').evaluateAll(es=>new Set(es.map(e=>e.getAttribute('href'))).size)===5});
  await pp.goto(origin+'/citizens/media/fact-sheet/');
  const mm=await (await meta.request.get(origin+'/downloads/media-manifest.json')).json();
  report.checks.push({name:'UE-057 fact sheet and media compilation dates align, original census year preserved',pass:mm.asOf===canonical.asOf&&(await pp.locator('main').innerText()).includes('Research snapshot '+canonical.asOf)&&(await pp.locator('main').innerText()).includes('2022')});
