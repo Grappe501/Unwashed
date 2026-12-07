@@ -25,6 +25,18 @@ if(typeof document!=='undefined')for(const card of document.querySelectorAll('.s
   if(!navigator.share){await copy(full);return;}
   try{await navigator.share({title,text,url});status.textContent='Share dialog completed.';}catch(e){if(e.name!=='AbortError')status.textContent='Sharing unavailable. Choose a platform or copy the post.';}
  });
+ const imageButton=card.querySelector('.share-image');
+ if(imageButton){
+  let imageFile=null;
+  fetch(imageButton.dataset.image).then(response=>{if(!response.ok)throw Error('Image unavailable');return response.blob();}).then(blob=>{imageFile=new File([blob],imageButton.dataset.image.split('/').pop(),{type:'image/png'});}).catch(()=>{});
+  imageButton.addEventListener('click',async()=>{
+   if(imageFile&&navigator.share&&navigator.canShare?.({files:[imageFile]})){
+    try{await navigator.share({files:[imageFile],title,text,url});status.textContent='Share dialog completed.';return;}catch(e){if(e.name==='AbortError')return;}
+   }
+   const a=document.createElement('a');a.href=imageButton.dataset.image;a.download=imageButton.dataset.image.split('/').pop();a.click();
+   status.textContent='Save the graphic and attach it to your post.';
+  });
+ }
  for(const button of card.querySelectorAll('.social-platform'))button.addEventListener('click',()=>{
   const destination=shareIntent(button.dataset.platform,payload);
   if(button.dataset.platform==='email'){window.location.href=destination;return;}
