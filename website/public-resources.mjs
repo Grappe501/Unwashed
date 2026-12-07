@@ -1,3 +1,4 @@
+import {legislativeDashboard} from './premium-dashboards.mjs';
 import {policy,registrationGate} from './support-governance.mjs';
 import fs from 'node:fs';
 import path from 'node:path';
@@ -9,7 +10,7 @@ export function publicResources({page,h,link,cards,esc,out}){
  const official='https://arkleg.state.ar.us/Legislators/List';
  const paperWords=p=>p.sections.reduce((n,s)=>n+s[1].trim().split(/\s+/).length,0);
  const totalWords=data.papers.reduce((n,p)=>n+paperWords(p),0);
- page('/legislators/','Legislative research center','15,000 FT / POLICY RESEARCH',h('Legislative research center','Five working papers, draft language and independent-review questions. No official bill number or sponsor confirmed.')+cards([['/legislators/papers/','5 WORKING PAPERS','Policy research library','Legal, science, economics, precedents and implementation.'],['/bill/full-text/','DRAFT TEXT','Working legislation','Complete versioned language and alternatives.'],['/legislators/review/','REVIEW CHECKLIST','Independent review','Questions for counsel, agencies and specialists.'],['/legislators/legal/','LEGAL INTELLIGENCE','Statutes and legislative history','Source-linked legal records and dated bill status.'],['/legislators/packet/','RESEARCH PACKET','Complete research collection','Read or download the complete working-paper collection.']]));
+ page('/legislators/','Legislative research center','15,000 FT / POLICY RESEARCH',legislativeDashboard(data));
  page('/legislators/papers/','Legislative research papers','5,000 FT / WORKING PAPER LIBRARY',back('/legislators/','Legislative center')+h('Working research papers',totalWords.toLocaleString('en-US')+' words of analysis across five papers. Independent review outstanding.')+cards(data.papers.map(p=>['/legislators/papers/'+p.id+'/',p.subtitle,p.title,paperWords(p)+' words · '+p.sections.length+' sections · '+p.sources.length+' source entries'])));
  const downloadDir=path.join(out,'downloads');fs.mkdirSync(downloadDir,{recursive:true});
  const packet=[];
