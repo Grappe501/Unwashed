@@ -292,6 +292,13 @@ try{
   await page.goto(origin+route);
   report.checks.push({name:'No signup link or form: '+route,pass:await page.locator('a[href^="/citizens/support/"],a[href="/citizens/privacy/"],.support-form,form[name=bill-support]').count()===0});
  }
+ await page.setViewportSize({width:1366,height:768});
+ await page.goto(origin+'/');
+ report.checks.push({name:'Editorial homepage prioritizes two visible audience pathways',pass:await page.locator('.home-audiences a:visible').count()===2&&await page.locator('.home-audiences a[href="/legislators/"]').isVisible()&&await page.locator('.home-audiences a[href="/citizens/"]').isVisible()});
+ report.checks.push({name:'Homepage research snapshot matches canonical inventories',pass:(await page.locator('.home-evidence-grid strong').allTextContents()).join(',')==='4,092,15 / 50,23,13'});
+ await page.setViewportSize({width:320,height:568});
+ await page.goto(origin+'/');
+ report.checks.push({name:'Compact homepage promotes legislative and citizen routes first',pass:(await page.locator('.mobile-directory a:visible').evaluateAll(els=>els.map(e=>e.getAttribute('href')))).slice(0,2).join(',')==='/legislators/,/citizens/'});
  await page.close();
 }catch(e){report.critical.push({reason:'Browser or interaction test: '+e.message});}
 finally{
