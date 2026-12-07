@@ -3,6 +3,7 @@ import {execFileSync} from 'node:child_process';
 import {createHash} from 'node:crypto';
 import path from 'node:path';
 import assert from 'node:assert/strict';
+import {resourceSubjectStories} from './resource-subjects.mjs';
 import {agricultureSubjectStories} from './agriculture-subjects.mjs';
 import {economicsSubjectStories} from './economics-subjects.mjs';
 import {evidenceSubjectStories} from './evidence-subjects.mjs';
@@ -195,6 +196,35 @@ function page(route,title,level,body,shareMeta=null){
   }
   body=body.slice(0,end)+reading(agricultureSubjectStories[route],'agriculture-subject-reading')+visual+body.slice(end);
  }
+ // UE-076.6: six resource subjects; leave canonical papers and artwork intact.
+ if(resourceSubjectStories[route]){
+  const photoIds={'/legislators/papers/':'owner-capitol','/legislators/packet/':'owner-capitol','/citizens/learn/':'owner-carton','/citizens/facts/':'owner-bowl','/citizens/participation/':'owner-capitol','/citizens/media/':'owner-harvest'};
+  if(!capitolHeaders.has(route)){
+   const heading=body.match(/<h1>[\s\S]*?<\/h1><p class="lede">[\s\S]*?<\/p>/);
+   assert.ok(heading,'Missing resource subject heading '+route);
+   body=body.replace(heading[0],()=>'<div class="section-hero nav-photo-heading" data-header-photo="'+esc(photoIds[route])+'"><div>'+heading[0]+'</div><div class="section-photo">'+photo(photoIds[route],'',true)+'</div></div>');
+  }
+  const header=body.match(/<div class="section-hero nav-photo-heading"[\s\S]*?<div class="section-photo">[\s\S]*?<\/div><\/div>/);
+  assert.ok(header,'Missing resource subject photo header '+route);
+  const end=header.index+header[0].length;
+  const pub=JSON.parse(fs.readFileSync('website/public-resources.json','utf8'));
+  const words=p=>p.sections.reduce((n,s)=>n+s[1].trim().split(/\s+/).length,0);
+  const figure=(title,html,note)=>'<figure class="resource-subject-figure"><figcaption><strong>'+esc(title)+'</strong></figcaption>'+html+'<p>'+esc(note)+'</p></figure>';
+  const flow=items=>'<ol class="science-process">'+items.map(([t,d])=>'<li><strong>'+esc(t)+'</strong><span>'+esc(d)+'</span></li>').join('')+'</ol>';
+  const stats=items=>'<div class="resource-stats">'+items.map(([n,t])=>'<div><strong>'+esc(n)+'</strong><span>'+esc(t)+'</span></div>').join('')+'</div>';
+  let visual='';
+  if(route==='/legislators/papers/')visual=figure('Working-paper depth by discipline','<ul class="evidence-bars">'+pub.papers.map(p=>'<li><div><strong>'+link('/legislators/papers/'+p.id+'/read/',p.title)+'</strong><span>'+words(p).toLocaleString('en-US')+' words</span></div><progress value="'+words(p)+'" max="'+Math.max(...pub.papers.map(words))+'" aria-label="'+esc(p.title)+'"></progress></li>').join('')+'</ul>','Counts from the frozen working-paper text. Length measures content volume, not research quality or independent approval.');
+  if(route==='/legislators/packet/')visual=figure('Choose a reading format',flow([['Full HTML','All sections, references and section jumps'],['PDF collection','Printable edition 1.6; bookmarks and linked contents'],['Markdown','Plain-text paper collection and source links']]),'Same research content; different formats. PDF accessibility is not certified.');
+  if(route==='/citizens/learn/')visual=figure('Six subjects, no required sequence',stats([['6','Independent lessons'],['6','Local-only self-checks'],['0','Required registrations']]),'Read any lesson directly. No answers are submitted or stored.');
+  if(route==='/citizens/facts/')visual=figure('Keep the qualification with the number',flow([['Statement','4,092 farms with 1–399 layers'],['Source and date','2022 USDA agricultural census'],['Limit','Not a count of sellers or eligible producers']]),'Example of a properly scoped factual statement.');
+  if(route==='/citizens/participation/')visual=figure('Different document statuses',flow([['Discussion draft','Current project status; unofficial text'],['Official bill','Requires verified filing identity and actions'],['Enacted law','Requires verified enactment and applicable effective date']]),'Conceptual distinction, not a prediction or official schedule.');
+  if(route==='/citizens/media/'){
+   const posts=[...pub.citizen.posts,...JSON.parse(fs.readFileSync('website/owner-social-posts.json','utf8'))];
+   visual=figure('Available media resources',stats([['4','Factual graphics'],[String(posts.length),'Social resources'],['1','Printable fact sheet']]),'Dated educational material; examine accompanying sources and limitations.');
+   visual+='<section class="resource-direct-library"><h2>Open any prepared social resource</h2><ul>'+posts.map((p,i)=>'<li>'+link('/citizens/share/post-'+(i+1)+'/',p.title)+'</li>').join('')+'</ul><p>Original artwork and source-linked captions remain unchanged; nothing posts automatically.</p></section>';
+  }
+  body=body.slice(0,end)+reading(resourceSubjectStories[route],'resource-subject-reading')+visual+body.slice(end);
+ }
  const plain=s=>String(s).replace(/<script\b[^>]*>[\s\S]*?<\/script>/gi,' ').replace(/<[^>]+>/g,' ').replace(/&(?:amp|lt|gt|quot|#39);/g,m=>({'&amp;':'&','&lt;':'<','&gt;':'>','&quot;':'"','&#39;':"'"}[m])).replace(/\s+/g,' ').trim();
  const category=route.split('/')[1]||'home';
  if(!['/search/'].includes(route))searchRecords.push({route,title,level,category,summary:plain(body.match(/<p class="lede">([\s\S]*?)<\/p>/)?.[1]||body).slice(0,230),text:plain(body).slice(0,12000)});
@@ -202,7 +232,7 @@ function page(route,title,level,body,shareMeta=null){
  const dashboard=['/citizens/','/legislators/','/research/','/safety/science/','/arkansas/','/research/states/map/','/citizens/media/','/arkansas/counties/','/economics/intelligence/scenarios/','/economics/intelligence/sensitivity/','/bill/status/'].includes(route);
  const n=nav.map(([u,t])=>'<a href="'+u+'"'+((u==='/'?route===u:route.startsWith(u))?' aria-current="page"':'')+'>'+t+'</a>').join('');
  const socialHead=shareMeta?'<meta property="og:type" content="website"><meta property="og:site_name" content="Arkansas Unwashed Eggs"><meta property="og:title" content="'+esc(title)+' | Arkansas Unwashed Eggs"><meta property="og:description" content="'+esc(shareMeta.description)+'"><meta property="og:url" content="'+esc(shareMeta.canonical)+'"><meta property="og:image" content="https://unwashed-eggs.netlify.app'+esc(shareMeta.image)+'"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="'+esc(title)+' — discussion-draft research"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="'+esc(title)+'"><meta name="twitter:description" content="'+esc(shareMeta.description)+'"><meta name="twitter:image" content="https://unwashed-eggs.netlify.app'+esc(shareMeta.image)+'">':'';
- routes.set(route,'<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>'+esc(title)+' | Arkansas Unwashed Eggs</title><link rel="stylesheet" href="/style.css">'+socialHead+'</head><body><a class="skip" href="#main">Skip to content</a><header><a class="brand" href="/"><span class="mark" aria-hidden="true"><svg viewBox="0 0 45 48" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M22 3C15 3 5 20 5 30a17 17 0 0 0 34 0C39 20 29 3 22 3Z"/><path d="M9 31c0 7 5 12 12 13M14 21l2-4M29 15l2 4"/></svg></span><span>ARKANSAS<br><strong>UNWASHED EGGS</strong><small>CONSUMER CHOICE ACT</small></span></a><nav class="desktop-nav" aria-label="Primary">'+n+'</nav><details class="mobile-navigation"><summary>Menu</summary><nav aria-label="Mobile navigation">'+n+link("/search/","Search")+'</nav></details><span class="edition">RESEARCH EDITION · 2027</span></header><div class="notice">Discussion draft v'+esc(data.draftVersion)+' · Not filed or enacted · Current law remains in effect</div><main id="main" tabindex="-1" class="'+(route==='/'?'home':'interior'+(dashboard?' dashboard':'')+(premium?' premium-dashboard':'')+(route==='/research/discovery/'?' discovery-hub':'')+(hubStories[route]||legislativeSubjectStories[route]||scienceSubjectStories[route]||evidenceSubjectStories[route]||economicsSubjectStories[route]||agricultureSubjectStories[route]?' narrative-hub':'') )+'"><div class="eyebrow">'+esc(level)+'</div>'+body+'</main><footer>Independent legislative research · '+esc(data.asOf)+' · Not legal advice · '+link('/research/','Sources & limitations')+' · '+link('/photo-credits/','Photo credits')+' · '+link('/search/','Search the library')+'</footer></body></html>');
+ routes.set(route,'<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>'+esc(title)+' | Arkansas Unwashed Eggs</title><link rel="stylesheet" href="/style.css">'+socialHead+'</head><body><a class="skip" href="#main">Skip to content</a><header><a class="brand" href="/"><span class="mark" aria-hidden="true"><svg viewBox="0 0 45 48" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M22 3C15 3 5 20 5 30a17 17 0 0 0 34 0C39 20 29 3 22 3Z"/><path d="M9 31c0 7 5 12 12 13M14 21l2-4M29 15l2 4"/></svg></span><span>ARKANSAS<br><strong>UNWASHED EGGS</strong><small>CONSUMER CHOICE ACT</small></span></a><nav class="desktop-nav" aria-label="Primary">'+n+'</nav><details class="mobile-navigation"><summary>Menu</summary><nav aria-label="Mobile navigation">'+n+link("/search/","Search")+'</nav></details><span class="edition">RESEARCH EDITION · 2027</span></header><div class="notice">Discussion draft v'+esc(data.draftVersion)+' · Not filed or enacted · Current law remains in effect</div><main id="main" tabindex="-1" class="'+(route==='/'?'home':'interior'+(dashboard?' dashboard':'')+(premium?' premium-dashboard':'')+(route==='/research/discovery/'?' discovery-hub':'')+(hubStories[route]||legislativeSubjectStories[route]||scienceSubjectStories[route]||evidenceSubjectStories[route]||economicsSubjectStories[route]||agricultureSubjectStories[route]||resourceSubjectStories[route]?' narrative-hub':'') )+'"><div class="eyebrow">'+esc(level)+'</div>'+body+'</main><footer>Independent legislative research · '+esc(data.asOf)+' · Not legal advice · '+link('/research/','Sources & limitations')+' · '+link('/photo-credits/','Photo credits')+' · '+link('/search/','Search the library')+'</footer></body></html>');
 }
 const back=(u,t)=>'<div class="breadcrumbs">'+link(u,'← '+t)+'</div>';
 const h=(title,desc)=>'<h1>'+esc(title)+'</h1><p class="lede">'+esc(desc)+'</p>';
@@ -352,4 +382,26 @@ assert.equal(new Set(searchRecords.map(r=>r.route)).size,searchRecords.length);
 assert.ok(searchRecords.every(r=>routes.has(r.route)));
 assert.equal(new Set(data.sections.map(s=>s.id)).size,data.sections.length);
 assert.ok(routes.size>=190);assert.ok(routes.has('/legislators/')&&routes.has('/citizens/participation/')&&!routes.has('/citizens/support/'));assert.ok(billGroups.flatMap(g=>g[4]).length===data.sections.length);assert.equal(new Set(billGroups.flatMap(g=>g[4])).size,data.sections.length);
+// UE-076.6: prove that all 33 subject routes have one authored article and graph links.
+const narrativeGraph=JSON.parse(fs.readFileSync('website/architecture/narrative-map.json','utf8'));
+const subjectMaps=[legislativeSubjectStories,scienceSubjectStories,evidenceSubjectStories,economicsSubjectStories,agricultureSubjectStories,resourceSubjectStories];
+const subjects=subjectMaps.flatMap(m=>Object.entries(m));
+assert.equal(subjects.length,33);
+assert.equal(new Set(subjects.map(([route])=>route)).size,33);
+const subjectNodes=narrativeGraph.nodes.filter(n=>n.level===5000);
+assert.equal(subjectNodes.length,33);
+const subjectAudit=subjects.map(([route,story])=>{
+ const node=subjectNodes.find(n=>n.route===route);assert.ok(node,'Missing graph subject '+route);
+ const html=routes.get(route);assert.ok(html,'Missing built subject '+route);
+ assert.equal((html.match(/class="narrative-reading [^"]*subject-reading/g)||[]).length,1,'Expected exactly one subject article '+route);
+ const prose=story.flatMap(s=>s.slice(1)).join(' ');
+ const contextual=[...prose.matchAll(/\[([^\]]+)\]\((\/[^)]+)\)/g)];
+ for(const [,phrase,target] of contextual){
+  const dest=narrativeGraph.nodes.find(n=>n.route===target);assert.ok(dest&&routes.has(target),'Unmapped subject destination '+route+' → '+target);
+  assert.ok(narrativeGraph.edges.some(e=>e.from===node.id&&e.to===dest.id&&e.phrase===phrase),'Missing authored graph edge '+route+' → '+target);
+ }
+ return {route,words:prose.replace(/\[([^\]]+)\]\([^)]+\)/g,(_,label)=>label).trim().split(/\s+/).length,sections:story.length,contextualLinks:contextual.length,editorialStatus:node.editorialStatus};
+});
+fs.writeFileSync(path.join(out,'downloads','subject-narrative-inventory.json'),JSON.stringify({scope:'Build-time subject route and graph reconciliation; not human readability, scientific or browser acceptance.',subjects:subjectAudit},null,2)+'\n');
+console.log('UE-076.6 reconciled '+subjectAudit.length+' subject narratives.');
 console.log('Built and validated '+routes.size+' pages and '+data.sections.length+' provision anchors.');
