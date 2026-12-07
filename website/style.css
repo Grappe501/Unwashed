@@ -564,3 +564,6 @@ main:focus-visible{outline:2px solid #a04427;outline-offset:-2px}
  .home .home-evidence-grid b{font-size:10px;line-height:1.15;overflow-wrap:anywhere}
  .home .home-evidence-grid span{font-size:9px;line-height:1.1;color:var(--muted)}
 }
+
+/* UE-065 social resources */
+.social-layout{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:start;gap:16px}.social-layout figure{margin:0}.social-preview{display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:6px}.social-platforms{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:12px 0}.social-platforms button,.share-card .actions button,.share-card .actions a{min-height:44px;white-space:normal}.share-status{min-height:1.4em}.social-layout figcaption{font-size:12px;color:inherit;margin:5px 0}@media(max-width:680px){.social-layout{grid-template-columns:minmax(0,1fr);gap:10px}.social-platforms{grid-template-columns:repeat(2,minmax(0,1fr))}.share-card .actions{flex-wrap:wrap}}
