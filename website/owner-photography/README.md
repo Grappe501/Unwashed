@@ -1,6 +1,6 @@
 # Owner-supplied original photography
 
-All thirteen uploaded JPEGs were visually matched to the owner's original submissions. The photographer states copyright ownership and authorizes project use. Keep originals unchanged; generate separate web derivatives with metadata stripped. **No human faces. Hands are allowed.** No framed-wall staging. The production tray crop remains for composition. Original files are not copied directly into dist.
+All fourteen uploaded JPEGs were visually matched to the owner's original submissions. The photographer states copyright ownership and authorizes project use. Keep originals unchanged; generate separate web derivatives with metadata stripped. **No human faces. Hands are allowed.** No framed-wall staging. The production tray crop remains for composition. Original files are not copied directly into dist.
 
 | Asset | Actual uploaded filename | Placement |
 |---|---|---|
@@ -17,5 +17,6 @@ All thirteen uploaded JPEGs were visually matched to the owner's original submis
 | 011 | FB_IMG_1796658862972.jpg | Humorous graphic |
 | 012 | FB_IMG_1796658832467.jpg | Agriculture and group humor |
 | 013 | FB_IMG_1796658822368.jpg | Humorous graphic |
+| 014 | FB_IMG_1796662259599.jpg | Original monochrome Capitol; replaces stock Capitol site-wide |
 
 Photographs illustrate real farm activities. Do not infer microbiological safety, producer eligibility, location, or economic outcomes from appearance alone. Washing and collection context is attributed to the photographer.
