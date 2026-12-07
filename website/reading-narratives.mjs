@@ -10,26 +10,64 @@ export function createReading({esc,link}){
  const article=(sections,kind='')=>'<article class="narrative-reading '+esc(kind)+'" aria-label="Explanatory narrative">'+sections.map(([title,...paragraphs])=>(title?'<h2>'+esc(title)+'</h2>':'')+paragraphs.map(para).join('')).join('')+'</article>';
  return {inline,para,article};
 }
+// UE-074 — 30,000 ft: Grade 8 editorial target; human acceptance pending.
 export const homeStory=[
- ['What is the issue?',
- 'The Arkansas Unwashed Egg Consumer Choice Act is a working proposal to change the way qualifying small farms can sell shell eggs. The project’s legal research identifies a washing requirement in the existing retailer-purchase pathway. The preferred draft would create a separate [direct-to-household sales pathway](/bill/) for a producer’s own eggs, allowing washed or unwashed eggs under specified conditions. This is a discussion draft, not a filed or enacted bill.'],
- ['What would it mean at the farm and at the kitchen table?',
- 'A small producer might gather eggs, inspect them, package them and sell them directly to a household at a farm stand or market. Under the proposed route, the buyer would be told whether the eggs were unwashed. The producer would still have to meet [cleanliness, labeling, refrigeration and traceability requirements](/bill/topics/standards/). A clean shell is not proof of microbiological safety.',
- 'For a farm that washes eggs by hand, the time spent washing can be a meaningful part of the workday. One producer reports 30–60 seconds per egg. Our [hand-washing labor example](/economics/hand-washing/) lets readers examine the arithmetic without assuming that every farm has the same costs or that the proposal would produce a particular saving.'],
- ['Why look at this in Arkansas?',
- 'The 2022 agricultural census counted 4,092 Arkansas farms with 1–399 laying hens. That figure describes [small-flock farm inventories](/arkansas/flocks/), not the number of sellers or beneficiaries. It provides context for examining a policy intended for qualifying small producers.',
- 'The questions are broader than washing: how should food safety be protected, how can consumers make informed choices, and what requirements are proportionate to a direct sale? Explore [the science of shell eggs](/safety/science/), [the evidence and its limits](/research/), or read the [complete working draft](/bill/full-text/) at any point.']
+  [
+    "It starts with a carton of eggs.",
+    "Imagine stopping at a farm stand on your way home. You find a carton of eggs from chickens raised on a local farm. Some eggs have been washed. Others have not. You want to know what you are buying and whether it has been handled safely.",
+    "The proposed Arkansas Unwashed Egg Consumer Choice Act asks a simple question: Can small farms offer both kinds of eggs directly to their customers while protecting public health? The [proposed change to Arkansas law](/bill/) is meant to address that question. It is a draft for discussion, not a law that has passed."
+  ],
+  [
+    "Why does the law matter?",
+    "One part of Arkansas egg law sets conditions for stores that buy eggs from small farms. It says the eggs must be washed and clean. That is not the same as a ban on all farm sales. The draft would keep that part of the law and add a clear way for certain farms to sell washed or unwashed eggs straight to households.",
+    "A farmer who owns fewer than 700 hens could sell eggs from that farmer's own Arkansas flock under the new rules. The eggs could be sold at the farm, at a farm stand, at a farmers' market or by direct delivery within Arkansas. This part of the proposal would not cover sales to stores for resale or to restaurants. Our [research on the current law](/research/) explains what we know and what still needs to be checked."
+  ],
+  [
+    "What would this mean for my family?",
+    "The choice would be yours. Unwashed eggs would need a clear label before you buy them. Farmers would still need to check eggs for damage, use clean cartons, keep eggs cold and keep records of the eggs they sell.",
+    "Every egg has a thin outer coating called the cuticle, or bloom. It helps protect the shell. But even a clean egg can carry harmful germs such as Salmonella. Washing can also reduce germs when done properly. The [science of egg safety](/safety/) helps explain why neither washing nor the natural coating alone can guarantee a safe egg. Keep eggs cold at home and handle them safely."
+  ],
+  [
+    "What would this mean for a small farm?",
+    "Some farms wash eggs by hand. One farmer reports spending 30 to 60 seconds on each egg. At 200 eggs a day, that adds up to 100 to 200 minutes of washing alone. That is one example, not a study of all Arkansas farms. Learn more about [the time and cost of raising and selling eggs](/economics/).",
+    "In 2022, the farm census counted 4,092 Arkansas farms with 1 to 399 laying hens. Not all of them sell eggs. Even so, those figures help us understand the role of [small flocks in Arkansas agriculture](/arkansas/)."
+  ],
+  [
+    "Where do we go from here?",
+    "This proposal is still being studied. We do not yet know its full effect on farm costs or public health. It has not been filed or passed. Outside legal and food safety experts have not completed their reviews.",
+    "Anyone can read the [complete draft](/bill/full-text/). Our [guide for citizens](/citizens/) explains the issue in daily life. The [research for lawmakers](/legislators/) includes the sources and questions behind the draft. You can also [read more about how the issue fits together](/overview/). Current law remains in effect."
+  ]
 ];
 export const overviewStory=[
- ['Start with the everyday transaction',
- 'Imagine a household buying a carton of eggs directly from an Arkansas farm. A producer and a buyer need to understand what may be sold, what the carton must say, and how the eggs must be handled. The [preferred working proposal](/bill/) addresses that transaction by establishing an explicit route for qualifying producers to sell their own washed or unwashed eggs. It does not replace the entire Egg Marketing Act.'],
- ['Who and what are we talking about?',
- 'The proposal uses a [fewer-than-700-hens threshold](/bill/eligibility/) and limits the new pathway to direct household consumption within Arkansas. A grocery store buying for resale and a restaurant buying for food service are outside that route. The [three policy alternatives](/bill/options/) differ in how they would change the existing statute.',
- 'USDA data show 4,092 Arkansas farms reporting 1–399 layers in 2022. The next published size band crosses the proposed threshold, so the census cannot identify an exact number of qualifying sellers. The [Arkansas farm data](/arkansas/) help put the proposal in context.'],
- ['What would stay protected?',
- 'The proposed ability to choose unwashed eggs is not a removal of food-safety obligations. Clean, intact shells, defect screening, clear labeling, refrigeration and batch records are part of the [proposed safeguards](/bill/topics/standards/). Clean eggs can still carry Salmonella, and the [natural cuticle](/safety/bloom/) is not a guarantee of safety.'],
- ['What remains to be established?',
- 'The project examines [small-farm costs](/economics/), [scientific evidence](/safety/science/) and [current statutory and administrative requirements](/legislators/legal/). The costs and benefits have not been independently measured statewide; the draft has not been reviewed by independent counsel or food-safety specialists. Consult the [dated legislative status record](/bill/status/) before interpreting this proposal as current law.']
+  [
+    "From the farm to your table",
+    "A carton of eggs is the end of a long process. A farmer cares for the flock, gathers eggs, checks the shells, packs them and gets them to a buyer. Each step takes time. Each step can also affect food safety.",
+    "Arkansas farms and families need clear rules for that process. The [proposed law](/bill/) would add a way for certain small farms to sell their own washed or unwashed eggs to households. The goal is a choice within clear rules, not a choice between rules and no rules."
+  ],
+  [
+    "Why write a new part of the law?",
+    "The current law has a special section for stores buying eggs from farms with fewer than 700 hens. That section requires eggs to be washed and clean. Our project has not found that section to be a clear rule for every kind of sale straight to a household. It is not proof that all direct farm sales are banned.",
+    "The main draft would keep the existing section and add a new one for direct household sales. Other ideas under review would change the existing section or look at future sales to stores. Those are separate ideas. Read the [three ways the law could change](/bill/options/) and the [research behind them](/research/)."
+  ],
+  [
+    "Who could use the new rules?",
+    "The main draft sets a limit of fewer than 700 hens. A farmer would need to count hens across all places where that farmer raises chickens. The eggs would have to come from the farmer's own Arkansas flock. The buyer would need to be buying for personal or household use.",
+    "Arkansas has many farms with small flocks. The 2022 farm census found 4,092 farms with 1 to 399 laying hens. The census cannot tell us exactly how many farms meet the proposed limit or sell eggs. Explore [the Arkansas farm numbers](/arkansas/) to see what they do and do not tell us."
+  ],
+  [
+    "What would keep eggs safe?",
+    "The draft would require clean eggs with intact shells, checks for damaged eggs, clean cartons, clear labels and cold storage. The carton would tell you if the eggs were unwashed. Farmers would keep records so that affected batches of eggs could be found if a problem arose.",
+    "Eggs have a thin outer layer called the bloom. It helps protect the shell, but it cannot stop every germ. A clean egg can still carry Salmonella. The draft keeps food safety rules in place. Our [food safety research](/safety/) explains the evidence on washing, shell protection and cold storage."
+  ],
+  [
+    "Why does time matter on a farm?",
+    "If a farmer needs 30 to 60 seconds to wash each egg by hand, washing 100 eggs could take 50 to 100 minutes. The farmer still needs time to gather, check, pack and chill the eggs. Some farms use machines, and costs vary. Our [farm cost research](/economics/) looks at these differences without claiming a set amount of savings."
+  ],
+  [
+    "What happens before the law can change?",
+    "The draft has not been filed or passed. The people who write and review laws would need to check how it fits with other laws and rules. Food safety experts would need to review the risks and the proposed ways to address them. The draft calls for clear rules and guides for farms and buyers.",
+    "The [lawmakers' research center](/legislators/) brings those questions and sources together. The [citizen learning center](/citizens/) explains what they mean for families. Read the [actual draft language](/bill/full-text/) at any time. Current law still applies."
+  ]
 ];
 export const billStory=[
  ['Why a separate direct-sales pathway?',
