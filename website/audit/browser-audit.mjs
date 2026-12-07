@@ -316,12 +316,12 @@ try{
  // UE-078.01: every analytical article readable, linked and scrollable across narrow and desktop widths.
  for(const width of [1440,390,320]){
   await page.setViewportSize({width,height:width===1440?900:844});
-  for(const id of ['eligibility','definitions','limits'])for(const suffix of ['','comparison/']){
+  for(const id of ['eligibility','definitions','limits','safety','packaging','refrigeration','records','grading'])for(const suffix of ['','comparison/']){
    const route='/bill/'+id+'/'+suffix;await page.goto(origin+route);
    const article=page.locator(suffix?'.comparison-reading':'.provision-reading');
    const metrics=await article.evaluate(el=>({words:el.innerText.trim().split(/\s+/).length,links:[...el.querySelectorAll('p a.reading-link')].map(a=>a.getAttribute('href')),visible:[...el.querySelectorAll('p')].every(p=>p.getBoundingClientRect().height>0),overflow:document.documentElement.scrollWidth>innerWidth+2}));
-   report.checks.push({name:'UE-078.01 analytical narrative '+route+' '+width,pass:metrics.words>=500&&metrics.visible&&!metrics.overflow&&metrics.links.includes('/bill/'+id+'/text/')&&metrics.links.length>=7});
-   if(width===1440)for(const href of new Set(metrics.links)){const response=await page.request.get(origin+href);report.checks.push({name:'UE-078.01 contextual link '+route+' → '+href,pass:response.ok()});}
+   report.checks.push({name:'UE-078 analytical narrative '+route+' '+width,pass:metrics.words>=500&&metrics.visible&&!metrics.overflow&&metrics.links.includes('/bill/'+id+'/text/')&&metrics.links.length>=7});
+   if(width===1440)for(const href of new Set(metrics.links)){const response=await page.request.get(origin+href);report.checks.push({name:'UE-078 analytical contextual link '+route+' → '+href,pass:response.ok()});}
   }
  }
  // UE-070: every layer has substantive reading and contextual links.
