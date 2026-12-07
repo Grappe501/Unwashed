@@ -82,63 +82,77 @@
           "id": "p_safety",
           "route": "/bill/safety/",
           "title": "Cleanliness and inspection",
-          "question": "Why is § 20-58-203(b)(3)(A–B) included and how could it affect people?"
+          "question": "Why is § 20-58-203(b)(3)(A–B) included and how could it affect people?",
+          "status": "prepared_pending_acceptance"
         },
         {
           "id": "p_safety_compare",
           "route": "/bill/safety/comparison/",
           "title": "Cleanliness and inspection — current law and proposal",
-          "question": "What precisely changes and what still requires review?"
+          "question": "What precisely changes and what still requires review?",
+          "status": "prepared_pending_acceptance"
         },
         {
           "id": "p_packaging",
           "route": "/bill/packaging/",
           "title": "Packaging and disclosure",
-          "question": "Why is § 20-58-203(b)(3)(C–E) included and how could it affect people?"
+          "question": "Why is § 20-58-203(b)(3)(C–E) included and how could it affect people?",
+          "status": "prepared_pending_acceptance"
         },
         {
           "id": "p_packaging_compare",
           "route": "/bill/packaging/comparison/",
           "title": "Packaging and disclosure — current law and proposal",
-          "question": "What precisely changes and what still requires review?"
+          "question": "What precisely changes and what still requires review?",
+          "status": "prepared_pending_acceptance"
         },
         {
           "id": "p_refrigeration",
           "route": "/bill/refrigeration/",
           "title": "Refrigeration",
-          "question": "Why is § 20-58-203(b)(3)(F) included and how could it affect people?"
+          "question": "Why is § 20-58-203(b)(3)(F) included and how could it affect people?",
+          "status": "prepared_pending_acceptance"
         },
         {
           "id": "p_refrigeration_compare",
           "route": "/bill/refrigeration/comparison/",
           "title": "Refrigeration — current law and proposal",
-          "question": "What precisely changes and what still requires review?"
+          "question": "What precisely changes and what still requires review?",
+          "status": "prepared_pending_acceptance"
         },
         {
           "id": "p_records",
           "route": "/bill/records/",
           "title": "Traceability",
-          "question": "Why is § 20-58-203(b)(4) included and how could it affect people?"
+          "question": "Why is § 20-58-203(b)(4) included and how could it affect people?",
+          "status": "prepared_pending_acceptance"
         },
         {
           "id": "p_records_compare",
           "route": "/bill/records/comparison/",
           "title": "Traceability — current law and proposal",
-          "question": "What precisely changes and what still requires review?"
+          "question": "What precisely changes and what still requires review?",
+          "status": "prepared_pending_acceptance"
         },
         {
           "id": "p_grading",
           "route": "/bill/grading/",
           "title": "Grading and truthful labels",
-          "question": "Why is § 20-58-203(b)(5) included and how could it affect people?"
+          "question": "Why is § 20-58-203(b)(5) included and how could it affect people?",
+          "status": "prepared_pending_acceptance"
         },
         {
           "id": "p_grading_compare",
           "route": "/bill/grading/comparison/",
           "title": "Grading and truthful labels — current law and proposal",
-          "question": "What precisely changes and what still requires review?"
+          "question": "What precisely changes and what still requires review?",
+          "status": "prepared_pending_acceptance"
         }
-      ]
+      ],
+      "status": "prepared_pending_critical_browser_acceptance",
+      "preparedArticles": 10,
+      "sourceModule": "website/safeguard-analyses.mjs",
+      "sourceVerification": "2025 secondary Arkansas §§206,207,208,210,211,212 and 214; official 2 CAR §§157-101,157-103,157-106; FDA safe-handling and refrigeration guidance, GovInfo 21 CFR 115.50 and 9 CFR 590.50, CDC backyard poultry guidance rechecked 2026-12-07; authoritative consolidated-code and specialist review outstanding."
     },
     {
       "id": "UE-078.03",
