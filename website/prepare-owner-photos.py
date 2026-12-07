@@ -27,7 +27,7 @@ for a in data["assets"]:
     raw=dest.read_bytes()
     published.append({**a,"width":im.width,"height":im.height,"bytes":len(raw),"sha256":hashlib.sha256(raw).hexdigest()})
 # Compatibility aliases for pre-existing image slots.
-for alias,owner in {"eggs":"owner-bowl","hen":"owner-pasture"}.items():
+for alias,owner in {"eggs":"owner-bowl","hen":"owner-pasture","capitol":"owner-capitol"}.items():
     (out/(alias+".jpg")).write_bytes((out/(owner+".jpg")).read_bytes())
 (out/"owner-manifest.json").write_text(json.dumps({"published":published,"referenceOnly":[a["id"] for a in data["assets"] if not a["publish"]]},indent=2)+"\n",encoding="utf-8")
 print(f"Owner photography: {len(published)} published derivatives; original files remain outside dist.")
