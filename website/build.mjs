@@ -1,4 +1,5 @@
 import fs from 'node:fs';
+import {createHash} from 'node:crypto';
 import path from 'node:path';
 import assert from 'node:assert/strict';
 import {publicResources} from './public-resources.mjs';
@@ -17,18 +18,20 @@ const photoManifest=JSON.parse(fs.readFileSync('website/photo-assets.json','utf8
 const photos=Object.fromEntries(photoManifest.assets.map(p=>[p.id,p]));
 assert.equal(Object.keys(photos).length,6);
 fs.mkdirSync(path.join(out,'photos'),{recursive:true});
-// Keep builds deterministic in CI; mirror licensed photographs for Netlify previews when reachable.
-await Promise.all(photoManifest.assets.map(async p=>{
- p.src=p.url;
- if(!process.env.NETLIFY)return;
- try{
-  const response=await fetch(p.url,{signal:AbortSignal.timeout(9000),headers:{'User-Agent':'ArkansasUnwashedEggs/1.0 (public educational website; photo source credits retained)'}});
-  if(!response.ok||!response.headers.get('content-type')?.startsWith('image/'))throw Error('HTTP '+response.status);
-  const bytes=Buffer.from(await response.arrayBuffer());
-  if(bytes.length>2000000||bytes[0]!==255||bytes[1]!==216)throw Error('Unexpected image');
-  fs.writeFileSync(path.join(out,'photos',p.id+'.jpg'),bytes);p.src='/photos/'+p.id+'.jpg';
- }catch(e){console.warn('Photo mirror unavailable: '+p.id+'; using verified source URL');}
-}));
+// UE-021D: immutable local licensed JPEGs, no external image fetch or fallback.
+const photoBundle=JSON.parse(fs.readFileSync('website/photo-bundle.json','utf8'));
+assert.equal(photoBundle.assets.length,photoManifest.assets.length);
+assert.equal(new Set(photoBundle.assets.map(p=>p.id)).size,photoManifest.assets.length);
+for(const p of photoManifest.assets){
+ const asset=photoBundle.assets.find(a=>a.id===p.id);
+ assert.ok(asset,'Missing local photo: '+p.id);
+ const bytes=Buffer.from(asset.base64,'base64');
+ assert.equal(bytes.length,asset.bytes,'Photo length mismatch: '+p.id);
+ assert.equal(createHash('sha256').update(bytes).digest('hex'),asset.sha256,'Photo checksum mismatch: '+p.id);
+ assert.ok(bytes[0]===255&&bytes[1]===216&&bytes.at(-2)===255&&bytes.at(-1)===217,'Invalid JPEG: '+p.id);
+ fs.writeFileSync(path.join(out,'photos',p.id+'.jpg'),bytes);
+ p.src='/photos/'+p.id+'.jpg';
+}
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const link=(url,label,cls='')=>'<a class="'+cls+'" href="'+esc(url)+'">'+esc(label)+'</a>';
 const photo=(id,cls='',decorative=false)=>{const p=photos[id];return '<img class="'+cls+'" src="'+esc(p.src)+'" alt="'+(decorative?'':esc(p.alt))+'" '+(id==='eggs'?'fetchpriority="high"':'loading="lazy"')+' decoding="async">';};
