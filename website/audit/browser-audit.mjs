@@ -87,6 +87,10 @@ try{
  report.checks.push({name:'Legal record opens with source link',pass:await page.locator('main a[href*="section-20-58-203"]').count()===1});
  await page.goto(origin+'/bill/redline/minimum/');
  report.checks.push({name:'Exact alternative remains tied to draft',pass:(await page.locator('.legal').innerText()).includes('Amend §20-58-203(1)')});
+ await page.goto(origin+'/safety/science/faq/spoilage/');
+ report.checks.push({name:'Science FAQ links evidence and distinguishes spoilage from safety',pass:(await page.locator('main').innerText()).includes('different outcomes')&&await page.locator('main a[href="/research/studies/sci-005/"]').count()===1});
+ await page.goto(origin+'/research/studies/sci-007/');
+ report.checks.push({name:'Study record retains assay-specific correction',pass:(await page.locator('main').innerText()).includes('culture-based counts')&&(await page.locator('main').innerText()).includes('Selected full-text methods and results reviewed')});
  await page.close();
 }catch(e){report.critical.push({reason:'Browser or interaction test: '+e.message});}
 finally{
