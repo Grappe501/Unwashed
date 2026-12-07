@@ -5,7 +5,7 @@
   "stats": {
     "states": 50,
     "screened": 50,
-    "classified": 12,
+    "classified": 15,
     "complete": 0
   },
   "states": [
@@ -39,7 +39,7 @@
       "sources": [
         "https://dec.alaska.gov/eh/fss/resources/selling-eggs"
       ],
-      "notes": "Direct-sale exemption and washing guidance; exact legal treatment of unwashed eggs pending.",
+      "notes": "DEC distinguishes regulated producer-to-intermediary sales, direct producer sales and the AS 17.20.332 homemade-food route. Regulated sales require cleaning and storage controls; the agency describes wet washing in its recommended practices. The homemade-food route requires in-state production and sale, permitted sellers and direct consumer destination; these eggs cannot be used under a regulated food establishment permit. Neither the exemption nor the recommended washing procedure establishes the exact wet-washing obligation for exempt direct sales. Keep unresolved pending controlling rule and statute crosswalk.",
       "reviewDate": "2026-12-06",
       "legalReviewComplete": false
     },
@@ -220,16 +220,17 @@
       "code": "IL",
       "name": "Illinois",
       "researchStatus": "screened",
-      "washingModel": "unresolved",
+      "washingModel": "mandatory_wash",
       "sourceType": "agency",
       "threshold": null,
-      "channelScope": "Off-farm own-flock sales require egg license",
-      "refrigeration": null,
-      "labeling": null,
+      "channelScope": "Virtual retail marketing platform sales delivered or shipped to end consumer (off-premises retail)",
+      "refrigeration": "Agency identifies 45°F ceiling under egg act and 41°F under retail food code; verify applicability",
+      "labeling": "New consumer-size cartons; grade, size and applicable retail labels",
       "sources": [
-        "https://agr.illinois.gov/consumers/egginspection/selling-eggs.html"
+        "https://agr.illinois.gov/consumers/egginspection/selling-eggs.html",
+        "https://agr.illinois.gov/consumers/egginspection/illinois-egg-law.html"
       ],
-      "notes": "Washing procedure and licensing guidance; applicability to unwashed eggs pending.",
+      "notes": "Illinois Department of Agriculture explicitly lists washing among required retail conditions for virtual-platform eggs delivered or shipped to the end consumer. This classification is limited to that channel; on-premises direct household washing status is not established. Current controlling code and complete applicability review remain outstanding.",
       "reviewDate": "2026-12-06",
       "legalReviewComplete": false
     },
@@ -342,16 +343,16 @@
       "code": "MD",
       "name": "Maryland",
       "researchStatus": "screened",
-      "washingModel": "unresolved",
+      "washingModel": "dry_cleaning_recognized",
       "sourceType": "agency",
       "threshold": null,
-      "channelScope": "Small egg producers",
-      "refrigeration": null,
-      "labeling": "Grade and size required; registration and lot identification",
+      "channelScope": "Small producer/packer sales under MDA guidance, including markets and fairs",
+      "refrigeration": "Agency guidance: 45°F or below",
+      "labeling": "Grade A or AA, size, packer registration and lot identification; other required labels apply",
       "sources": [
         "https://mda.maryland.gov/food-quality-marketing/food-quality-assurance/egg-quality-assurance-inspections/guidelines-small-egg-producers"
       ],
-      "notes": "Agency describes wet washing and grade requirements; legal scope and exemptions pending.",
+      "notes": "Maryland Department of Agriculture small-producer guidance recognizes light sanding as an alternative to washing lightly soiled eggs; it expressly directs that sanded eggs not be washed. Clean eggs, minimum Grade A, new cartons, refrigeration and annual producer/packer registration remain part of the guidance. This is agency guidance, not a completed statutory exemption analysis or general unwashed-sales permission.",
       "reviewDate": "2026-12-06",
       "legalReviewComplete": false
     },
@@ -376,16 +377,17 @@
       "code": "MI",
       "name": "Michigan",
       "researchStatus": "screened",
-      "washingModel": "unresolved",
+      "washingModel": "cleanliness_standard",
       "sourceType": "agency_guidance",
-      "threshold": "<3,000 hens",
-      "channelScope": "Direct to consumers or first receivers; no online/mail/consignment",
-      "refrigeration": "Agency recommends ≤45°F; federal applicability separate",
-      "labeling": "Uninspected facility statement",
+      "threshold": "<3,000 hens for separate conditional licensing exemption, not the classified licensed route",
+      "channelScope": "Licensed shell egg processors under MDARD operational requirements; separate small-processor exemption",
+      "refrigeration": "Agency licensed-processor requirements: ambient 45°F or below",
+      "labeling": "Licensed-processor grade, size, responsible party and other labeling; exempt processors have separate uninspected-facility disclosure",
       "sources": [
-        "https://www.michigan.gov/mdard/faqs/food/farmers-markets"
+        "https://www.michigan.gov/mdard/faqs/food/farmers-markets",
+        "https://www.michigan.gov/mdard/licensing/food/shell-egg-processor"
       ],
-      "notes": "Specific agency licensing scope; no washing classification inferred.",
+      "notes": "MDARD licensed shell egg processor requirements specify clean eggs and describe washing as good practice. This establishes a cleanliness standard in the reviewed guidance, not an affirmative wet-washing exemption. Separate licensing exemption for qualifying small processors does not establish the washing rules for exempt direct-household sales. Verify controlling statutes and rules before concluding unwashed sales are permitted.",
       "reviewDate": "2026-12-06",
       "legalReviewComplete": false
     },

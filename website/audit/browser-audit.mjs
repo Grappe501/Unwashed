@@ -203,7 +203,7 @@ try{
  await page.goto(origin+'/research/studies/sci-008/');
  report.checks.push({name:'Culture and PCR measurements distinguished with viability caveat',pass:await page.locator('main').innerText().then(t=>['18','16','74','36','nonviable'].every(n=>t.includes(n)))});
  await page.goto(origin+'/research/states/map/');
- report.checks.push({name:'State map derives 12 classifications and 38 unresolved records',pass:(await page.locator('.state-map a:not(.unresolved)').count())===12&&await page.locator('.state-map a.unresolved').count()===38});
+ report.checks.push({name:'State map derives 15 classifications and 35 unresolved records',pass:(await page.locator('.state-map a:not(.unresolved)').count())===15&&await page.locator('.state-map a.unresolved').count()===35});
  await page.goto(origin+'/research/states/pathways/');
  report.checks.push({name:'Pathway comparison distinguishes processor-only scope',pass:await page.locator('main a[href="/research/states/wi/"]').count()===1&&(await page.locator('main').innerText()).includes('not direct household permission')});
  await page.goto(origin+'/research/states/wi/');
@@ -254,7 +254,7 @@ try{
  await page.locator('#discovery-filter').fill('White County');
  report.checks.push({name:'Graph search finds county and incoming dataset relationship',pass:await page.locator('#discovery-record option').count()===1&&(await page.locator('#discovery-related').innerText()).includes('Incoming')});
  await page.goto(origin+'/research/discovery/gaps/');
- report.checks.push({name:'Research gap register preserves 38 unresolved states',pass:await page.locator('.discovery-gap').count()===6&&(await page.locator('main').innerText()).includes('38 of 50')});
+ report.checks.push({name:'Research gap register preserves 35 unresolved states',pass:await page.locator('.discovery-gap').count()===6&&(await page.locator('main').innerText()).includes('35 of 50')});
  await page.goto(origin+'/research/studies/sci-007/');
  report.checks.push({name:'Study record links back to graph',pass:await page.locator('main a[href="/research/discovery/explore/?record=SCI-007"]').count()===1});
  await page.goto(origin+'/legislators/review/');
@@ -279,11 +279,15 @@ try{
  await page.locator('#discovery-next').click();
  report.checks.push({name:'Small mobile graph pagination retains next relationships',pass:(await page.locator('#discovery-status').innerText()).includes('showing 3–4')});
  await page.setViewportSize({width:390,height:844});
- await page.waitForFunction(()=>document.querySelectorAll('#discovery-related li').length===3);
- report.checks.push({name:'Standard mobile graph pagination shows three relationships',pass:true});
+ await page.locator('#discovery-related li').nth(2).waitFor({state:'visible'});
+ report.checks.push({name:'Standard mobile graph pagination shows three relationships',pass:await page.locator('#discovery-related li').count()===3});
  await page.setViewportSize({width:1366,height:768});
- await page.waitForFunction(()=>document.querySelectorAll('#discovery-related li').length===8);
- report.checks.push({name:'Desktop graph pagination preserves eight relationships',pass:true});
+ await page.locator('#discovery-related li').nth(7).waitFor({state:'visible'});
+ report.checks.push({name:'Desktop graph pagination preserves eight relationships',pass:await page.locator('#discovery-related li').count()===8});
+ for(const [code,phrase] of [['md','sanded eggs not be washed'],['il','virtual-platform eggs'],['mi','not an affirmative wet-washing exemption'],['ak','Keep unresolved']]){
+  await page.goto(origin+'/research/states/'+code+'/');
+  report.checks.push({name:'UE-033 state scope retained: '+code,pass:(await page.locator('main').innerText()).includes(phrase)});
+ }
  await page.close();
 }catch(e){report.critical.push({reason:'Browser or interaction test: '+e.message});}
 finally{
