@@ -603,15 +603,16 @@
       "name": "Ohio",
       "researchStatus": "screened",
       "washingModel": "unresolved",
-      "sourceType": "agency",
-      "threshold": null,
-      "channelScope": "Small producers approved source; local market licensing",
+      "sourceType": "statute_and_agency",
+      "threshold": "500 or fewer birds annually",
+      "channelScope": "Excluded from statutory food processing establishment definition; other sales requirements unresolved",
       "refrigeration": null,
-      "labeling": "Ungraded or unclassified",
+      "labeling": null,
       "sources": [
-        "https://agri.ohio.gov/divisions/food-safety/resources/small-egg-production/"
+        "https://codes.ohio.gov/ohio-revised-code/section-3715.021",
+        "https://agri.ohio.gov/divisions/food-safety/Retail"
       ],
-      "notes": "Registration change Oct 1 2025; washing requirement not resolved.",
+      "notes": "ORC 3715.021(A), effective September 30, 2025, excludes small egg producers maintaining 500 or fewer birds annually from the food processing establishment definition. Agency retail guidance indexed; old resource URL returned 404 to automated audit. No washing or blanket licensing exemption inferred.",
       "reviewDate": "2026-12-06",
       "legalReviewComplete": false
     },
