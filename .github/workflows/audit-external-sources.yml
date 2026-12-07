@@ -4,6 +4,9 @@ on:
     branches: [dev/citizen-website]
     paths:
       - 'website/audit/external-source-audit.mjs'
+      - 'research/data/state-egg-regulations.json'
+      - 'website/public-resources.json'
+      - 'website/photo-assets.json'
       - '.github/workflows/audit-external-sources.yml'
   workflow_dispatch:
 permissions:
