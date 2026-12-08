@@ -16,7 +16,7 @@
       "title": "Engineering stabilization and integration",
       "assignments": [],
       "exitGate": "Reproducible integrated candidate; static, exact text, frozen hashes, full/focused browser and exact-revision preview evidence; no promotion without gate.",
-      "status": "static_accepted_browser_matrix_in_progress"
+      "status": "integration_candidate_ci_pending_ancestry_conflict"
     },
     {
       "id": "UE-080",
@@ -168,6 +168,24 @@
         "Desktop and mobile home readable; research navigation and evidence discovery below long introductory prose; research article container has minimal interior padding."
       ],
       "acceptance": "partial; aggregation not yet established",
+      "productionAuthorized": false
+    },
+    "ue0793": {
+      "branch": "integration/ue-079-3-accepted-candidate",
+      "base": "9de7a2e084d5f20e7ac1ae5feb291084295d6fb2",
+      "mainReconciliationPR": 4,
+      "mainReconciliation": "conflict in workflow; no merge",
+      "originalRun": 47959937477,
+      "recoveryRun": 47960912686,
+      "acceptance": "pending",
+      "preview": "not deployed",
+      "visualWorklist": [
+        "Expose research search and primary research destinations before long introduction",
+        "Improve desktop hub layouts with evidence summaries and direct links",
+        "Add mobile research navigation and preserve full editorial reading",
+        "Improve research article container spacing",
+        "Review actual screenshots across representative routes and four viewport widths"
+      ],
       "productionAuthorized": false
     }
   },
