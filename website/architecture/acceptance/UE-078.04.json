@@ -7,7 +7,7 @@
       "id": "ar_statutes",
       "route": "/legislators/legal/state/",
       "title": "Arkansas statutory provisions",
-      "words": 605,
+      "words": 686,
       "minimum": 500,
       "wordGate": true,
       "sections": [
@@ -16,7 +16,8 @@
         "Scope of the proposed exception",
         "Preserving the protective framework",
         "Administrative and fiscal consequences",
-        "Counsel review protocol"
+        "Counsel review protocol",
+        "Reconstruct the statutory amendment chain"
       ],
       "contextualLinks": [
         "/legislators/legal/state/202/",
@@ -50,13 +51,27 @@
         "limitation": true,
         "method": true
       },
-      "disposition": "structural_review_only_primary_source_and_specialist_review_pending"
+      "disposition": "structural_review_only_primary_source_and_specialist_review_pending",
+      "baselineWords": 605,
+      "legalReview": {
+        "status": "targeted_primary_act_rule_and_federal_reconciliation_added",
+        "authorities": [
+          "Act 467 §1",
+          "Act 598 §§1–7",
+          "Act 285 §1",
+          "2 CAR 157-101,157-103",
+          "9 CFR 590.50,590.200",
+          "7 CFR 57.100",
+          "FDA guidance on 21 CFR parts 101,115,118"
+        ],
+        "limitations": "Official consolidated code, food-freedom text, operative dates and transaction-specific counsel determination outstanding"
+      }
     },
     {
       "id": "federal",
       "route": "/legislators/legal/federal/",
       "title": "Federal rules",
-      "words": 584,
+      "words": 668,
       "minimum": 500,
       "wordGate": true,
       "sections": [
@@ -65,7 +80,8 @@
         "Refrigeration and disclosure",
         "USDA exemptions and product classification",
         "A transaction-based method",
-        "Remaining decisions"
+        "Remaining decisions",
+        "Federal scope is provision-specific"
       ],
       "contextualLinks": [
         "/legislators/legal/federal/118-1/",
@@ -89,13 +105,27 @@
         "limitation": true,
         "method": true
       },
-      "disposition": "structural_review_only_primary_source_and_specialist_review_pending"
+      "disposition": "structural_review_only_primary_source_and_specialist_review_pending",
+      "baselineWords": 584,
+      "legalReview": {
+        "status": "targeted_primary_act_rule_and_federal_reconciliation_added",
+        "authorities": [
+          "Act 467 §1",
+          "Act 598 §§1–7",
+          "Act 285 §1",
+          "2 CAR 157-101,157-103",
+          "9 CFR 590.50,590.200",
+          "7 CFR 57.100",
+          "FDA guidance on 21 CFR parts 101,115,118"
+        ],
+        "limitations": "Official consolidated code, food-freedom text, operative dates and transaction-specific counsel determination outstanding"
+      }
     },
     {
       "id": "findings",
       "route": "/legislators/legal/findings/",
       "title": "Outstanding legal conflicts",
-      "words": 574,
+      "words": 652,
       "minimum": 500,
       "wordGate": true,
       "sections": [
@@ -104,7 +134,8 @@
         "Reconciling enactments and rules",
         "Separating grade, fitness and permits",
         "Federal constraints and alternative frameworks",
-        "Disposition and decision management"
+        "Disposition and decision management",
+        "Maintain a discrepancy and decision register"
       ],
       "contextualLinks": [
         "/legislators/legal/state/203/",
@@ -136,13 +167,27 @@
         "limitation": true,
         "method": true
       },
-      "disposition": "structural_review_only_primary_source_and_specialist_review_pending"
+      "disposition": "structural_review_only_primary_source_and_specialist_review_pending",
+      "baselineWords": 574,
+      "legalReview": {
+        "status": "targeted_primary_act_rule_and_federal_reconciliation_added",
+        "authorities": [
+          "Act 467 §1",
+          "Act 598 §§1–7",
+          "Act 285 §1",
+          "2 CAR 157-101,157-103",
+          "9 CFR 590.50,590.200",
+          "7 CFR 57.100",
+          "FDA guidance on 21 CFR parts 101,115,118"
+        ],
+        "limitations": "Official consolidated code, food-freedom text, operative dates and transaction-specific counsel determination outstanding"
+      }
     },
     {
       "id": "finding_retailer",
       "route": "/legislators/legal/findings/retailer/",
       "title": "Retailer pathway versus household route",
-      "words": 589,
+      "words": 675,
       "minimum": 500,
       "wordGate": true,
       "sections": [
@@ -151,7 +196,8 @@
         "Own-flock origin and aggregation",
         "Delivery and intermediaries",
         "Protective conditions survive",
-        "Counsel questions and practical test"
+        "Counsel questions and practical test",
+        "Identify the producer in the threshold test"
       ],
       "contextualLinks": [
         "/legislators/legal/state/203/",
@@ -177,13 +223,27 @@
         "limitation": true,
         "method": true
       },
-      "disposition": "structural_review_only_primary_source_and_specialist_review_pending"
+      "disposition": "structural_review_only_primary_source_and_specialist_review_pending",
+      "baselineWords": 589,
+      "legalReview": {
+        "status": "targeted_primary_act_rule_and_federal_reconciliation_added",
+        "authorities": [
+          "Act 467 §1",
+          "Act 598 §§1–7",
+          "Act 285 §1",
+          "2 CAR 157-101,157-103",
+          "9 CFR 590.50,590.200",
+          "7 CFR 57.100",
+          "FDA guidance on 21 CFR parts 101,115,118"
+        ],
+        "limitations": "Official consolidated code, food-freedom text, operative dates and transaction-specific counsel determination outstanding"
+      }
     },
     {
       "id": "finding_repackaging",
       "route": "/legislators/legal/findings/repackaging/",
       "title": "2025 statute and online rule discrepancy",
-      "words": 567,
+      "words": 647,
       "minimum": 500,
       "wordGate": true,
       "sections": [
@@ -192,7 +252,8 @@
         "Packaging as an information system",
         "Distinguishing replacement from a new channel",
         "Operational and evidentiary questions",
-        "Counsel reconciliation"
+        "Counsel reconciliation",
+        "Specify the discrepancy rather than assume implied repeal"
       ],
       "contextualLinks": [
         "/legislators/legal/state/207/",
@@ -216,13 +277,27 @@
         "limitation": true,
         "method": true
       },
-      "disposition": "structural_review_only_primary_source_and_specialist_review_pending"
+      "disposition": "structural_review_only_primary_source_and_specialist_review_pending",
+      "baselineWords": 567,
+      "legalReview": {
+        "status": "targeted_primary_act_rule_and_federal_reconciliation_added",
+        "authorities": [
+          "Act 467 §1",
+          "Act 598 §§1–7",
+          "Act 285 §1",
+          "2 CAR 157-101,157-103",
+          "9 CFR 590.50,590.200",
+          "7 CFR 57.100",
+          "FDA guidance on 21 CFR parts 101,115,118"
+        ],
+        "limitations": "Official consolidated code, food-freedom text, operative dates and transaction-specific counsel determination outstanding"
+      }
     },
     {
       "id": "finding_grading",
       "route": "/legislators/legal/findings/grading/",
       "title": "Grading exceptions and retained quality",
-      "words": 563,
+      "words": 636,
       "minimum": 500,
       "wordGate": true,
       "sections": [
@@ -231,7 +306,8 @@
         "A limited exception rather than a quality waiver",
         "Interaction with federal classifications",
         "Consumer comprehension and enforcement",
-        "Remaining drafting questions"
+        "Remaining drafting questions",
+        "Check freshness language independently of grade"
       ],
       "contextualLinks": [
         "/legislators/legal/state/206/",
@@ -257,13 +333,27 @@
         "limitation": true,
         "method": true
       },
-      "disposition": "structural_review_only_primary_source_and_specialist_review_pending"
+      "disposition": "structural_review_only_primary_source_and_specialist_review_pending",
+      "baselineWords": 563,
+      "legalReview": {
+        "status": "targeted_primary_act_rule_and_federal_reconciliation_added",
+        "authorities": [
+          "Act 467 §1",
+          "Act 598 §§1–7",
+          "Act 285 §1",
+          "2 CAR 157-101,157-103",
+          "9 CFR 590.50,590.200",
+          "7 CFR 57.100",
+          "FDA guidance on 21 CFR parts 101,115,118"
+        ],
+        "limitations": "Official consolidated code, food-freedom text, operative dates and transaction-specific counsel determination outstanding"
+      }
     },
     {
       "id": "finding_permit",
       "route": "/legislators/legal/findings/permit/",
       "title": "Permit, enforcement and fees",
-      "words": 568,
+      "words": 642,
       "minimum": 500,
       "wordGate": true,
       "sections": [
@@ -272,7 +362,8 @@
         "Inspection powers and lawful procedure",
         "Fees and fiscal modeling",
         "Implementation without unintended immunity",
-        "Independent review and administrative clarity"
+        "Independent review and administrative clarity",
+        "Separate permits from the flock-size exception"
       ],
       "contextualLinks": [
         "/legislators/legal/state/209/",
@@ -298,13 +389,27 @@
         "limitation": true,
         "method": true
       },
-      "disposition": "structural_review_only_primary_source_and_specialist_review_pending"
+      "disposition": "structural_review_only_primary_source_and_specialist_review_pending",
+      "baselineWords": 568,
+      "legalReview": {
+        "status": "targeted_primary_act_rule_and_federal_reconciliation_added",
+        "authorities": [
+          "Act 467 §1",
+          "Act 598 §§1–7",
+          "Act 285 §1",
+          "2 CAR 157-101,157-103",
+          "9 CFR 590.50,590.200",
+          "7 CFR 57.100",
+          "FDA guidance on 21 CFR parts 101,115,118"
+        ],
+        "limitations": "Official consolidated code, food-freedom text, operative dates and transaction-specific counsel determination outstanding"
+      }
     },
     {
       "id": "finding_federal",
       "route": "/legislators/legal/findings/federal/",
       "title": "Federal refrigeration and labeling floors",
-      "words": 553,
+      "words": 630,
       "minimum": 500,
       "wordGate": true,
       "sections": [
@@ -313,7 +418,8 @@
         "USDA producer-packer relief",
         "Temperature and timing",
         "Label composition and communication",
-        "Counsel and agency verification"
+        "Counsel and agency verification",
+        "Separate production and distribution tests"
       ],
       "contextualLinks": [
         "/legislators/legal/federal/115-50/",
@@ -339,13 +445,27 @@
         "limitation": true,
         "method": true
       },
-      "disposition": "structural_review_only_primary_source_and_specialist_review_pending"
+      "disposition": "structural_review_only_primary_source_and_specialist_review_pending",
+      "baselineWords": 553,
+      "legalReview": {
+        "status": "targeted_primary_act_rule_and_federal_reconciliation_added",
+        "authorities": [
+          "Act 467 §1",
+          "Act 598 §§1–7",
+          "Act 285 §1",
+          "2 CAR 157-101,157-103",
+          "9 CFR 590.50,590.200",
+          "7 CFR 57.100",
+          "FDA guidance on 21 CFR parts 101,115,118"
+        ],
+        "limitations": "Official consolidated code, food-freedom text, operative dates and transaction-specific counsel determination outstanding"
+      }
     },
     {
       "id": "finding_food-freedom",
       "route": "/legislators/legal/findings/food-freedom/",
       "title": "Food Freedom Act is separate",
-      "words": 565,
+      "words": 645,
       "minimum": 500,
       "wordGate": true,
       "sections": [
@@ -354,7 +474,8 @@
         "Similar values, different legal mechanisms",
         "Practical scope test",
         "Federal and state protective requirements",
-        "Counsel questions and legislative choice"
+        "Counsel questions and legislative choice",
+        "Require an express food-freedom crosswalk"
       ],
       "contextualLinks": [
         "/legislators/legal/state/203/",
@@ -378,7 +499,21 @@
         "limitation": true,
         "method": true
       },
-      "disposition": "structural_review_only_primary_source_and_specialist_review_pending"
+      "disposition": "structural_review_only_primary_source_and_specialist_review_pending",
+      "baselineWords": 565,
+      "legalReview": {
+        "status": "targeted_primary_act_rule_and_federal_reconciliation_added",
+        "authorities": [
+          "Act 467 §1",
+          "Act 598 §§1–7",
+          "Act 285 §1",
+          "2 CAR 157-101,157-103",
+          "9 CFR 590.50,590.200",
+          "7 CFR 57.100",
+          "FDA guidance on 21 CFR parts 101,115,118"
+        ],
+        "limitations": "Official consolidated code, food-freedom text, operative dates and transaction-specific counsel determination outstanding"
+      }
     }
   ],
   "duplicateParagraphs": []

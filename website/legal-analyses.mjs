@@ -24,6 +24,10 @@ export const legalAnalyses={
     [
       "Counsel review protocol",
       "A defensible final crosswalk should contain a row for every affected subsection, the operative text, amendment history, proposed effect, competing interpretation and responsible reviewer. Separate mandatory changes from optional conforming amendments and record the rationale for leaving other sections untouched. Verify the effective date of each act and distinguish statutory authority from informal agency practice. A particular concern is whether the new exception changes the application of neighboring sections without saying so explicitly. The consolidated code, subsequent enactments and administrative rule history remain necessary inputs. Independent legal review is outstanding; neither this analysis nor the discussion draft changes current obligations."
+    ],
+    [
+      "Reconstruct the statutory amendment chain",
+      "A reliable consolidated-code crosswalk needs separate entries for Act 467 section 1, Act 598 sections 1–7, and Act 285 section 1. The first two revise the threshold within the existing retailer pathway; the third modifies a retail container-transfer prohibition. Act 598 also changes definitions, administrative duties, permits and direct-delivery obligations. The current administrative text cannot substitute for a complete consolidated-code check. Record approval dates separately from operative dates and request counsel verification of subsequent amendments before treating this crosswalk as final."
     ]
   ],
   "/legislators/legal/federal/": [
@@ -50,6 +54,10 @@ export const legalAnalyses={
     [
       "Remaining decisions",
       "Counsel should verify the currently operative CFR text, including exceptions and any amendments after the annual edition consulted, and obtain agency clarification where channel boundaries are uncertain. The [preferred working draft](/bill/redline/direct/) does not purport to waive federal requirements. The final legislative record should identify applicable federal floors, independent recordkeeping obligations, treatment exceptions and the specific legal basis for any claimed exemption. This approach protects against both unnecessary compliance costs and unwarranted assumptions of immunity. The project has not obtained a binding federal applicability determination, and independent review remains outstanding. Current requirements remain operative regardless of the proposed state policy."
+    ],
+    [
+      "Federal scope is provision-specific",
+      "Under the 2026 annual CFR, section 590.50(b) of title 9 contains a producer-packer exemption for the section's temperature and labeling duties but expressly retains FDA safe-handling instructions. Section 590.200 has its own records scope. Title 7 section 57.100 concerns restricted eggs and preserves state prohibitions for specified exemptions. FDA guidance concerning part 118 describes the production-rule threshold and direct-consumer conditions. None of these findings proves that every small Arkansas producer is outside federal retail-distribution rules. Counsel should classify each transaction against each provision separately."
     ]
   ],
   "/legislators/legal/findings/": [
@@ -76,6 +84,10 @@ export const legalAnalyses={
     [
       "Disposition and decision management",
       "For each finding, assign a reviewer, identify the evidence required to close it and record whether the result calls for a bill amendment, conforming rule, interpretive guidance or no change. Maintain a dated decision history so that a later amendment does not silently invalidate earlier conclusions. Until independent counsel provides an interpretation, findings should remain expressly unresolved. The project can nevertheless identify practical implications and propose drafting alternatives for deliberation. This worklist is intended to improve the quality of legislative review, not substitute for it. Current law remains in effect and no official agency approval of the proposal has been established."
+    ],
+    [
+      "Maintain a discrepancy and decision register",
+      "The most concrete source discrepancy is between Act 285's limited replacement exception and the general prohibition still displayed in 2 CAR 157-103(c). Document the act, rule, affected actor and matching-product conditions without declaring the rule invalid. Obtain the agency's current interpretation and counsel's account of applicable legal hierarchy. Track this separately from the proposed household pathway so a resolution of one question cannot silently broaden the other. Mark the official consolidated-code review and historical operative-date determination as incomplete."
     ]
   ],
   "/legislators/legal/findings/retailer/": [
@@ -102,6 +114,10 @@ export const legalAnalyses={
     [
       "Counsel questions and practical test",
       "Counsel should obtain the authoritative consolidated version of section 203, reconcile the 2023 amendments and determine current agency practice for farm gate, market and delivery transactions. Test the proposal against a fixed set of examples involving household buyers, restaurants, stores, cooperatives and agents. For each case, record the seller, buyer, ownership of eggs, purpose, applicable conditions and unresolved interpretation. Determine whether definitions or conforming amendments elsewhere are required. The statutory threshold and washing status should not be analyzed in isolation. Independent counsel and agency clarification remain outstanding; this article does not establish present permission for any hypothetical transaction."
+    ],
+    [
+      "Identify the producer in the threshold test",
+      "The enacted language of Act 467 section 1 and Act 598 section 2 attaches the flock-size limit to the supplying producer, despite the phrasing of the SB338 title. Under the current retailer rule, acquisition directly from a qualifying producer is accompanied by an origin invoice and other conditions. The proposed household exception instead evaluates the seller and household purchaser. Counsel should assess the present direct-sale framework on its own terms and avoid treating the historic retailer exception as evidence that the proposed route is already available."
     ]
   ],
   "/legislators/legal/findings/repackaging/": [
@@ -128,6 +144,10 @@ export const legalAnalyses={
     [
       "Counsel reconciliation",
       "Request a dated interpretation from the responsible agency identifying the current rule, any pending amendment and the precise conditions under which retailer replacement is lawful. Counsel should verify the consolidated subsection and determine whether a conforming rule change is needed. If a later retail extension is considered, draft its packaging and traceability provisions explicitly rather than relying on the 2025 amendment to supply missing authority. Preserve the distinction between statutory change, administrative implementation and legislative concept. Independent legal review remains outstanding, and nothing in this discussion establishes permission to sell unwashed eggs through the existing retailer pathway."
+    ],
+    [
+      "Specify the discrepancy rather than assume implied repeal",
+      "Act 285, approved March 12, 2025, amended section 20-58-207(e) to allow replacement of missing or broken eggs subject to matching packer, grade, size, date or lot identifier, brand and visible cleanliness. The official rule retrieved for this review still states a general transfer prohibition. A retailer's proposed action should be evaluated against the precise statutory conditions, not a broad paraphrase of the act. Obtain the operative date and agency reconciliation; neither unrestricted repacking nor unwashed acquisition follows from the amendment."
     ]
   ],
   "/legislators/legal/findings/grading/": [
@@ -154,6 +174,10 @@ export const legalAnalyses={
     [
       "Remaining drafting questions",
       "Independent counsel should examine the exact grading exceptions, retained quality provisions, restrictions on freshness claims and grade or size display requirements. Particular attention should be given to whether an exception drafted in section 203 operates coherently with sections 206 through 212, and whether any implications for Grade B resale are unintended. Obtain an agency interpretation and compare actual packaging examples against the operative requirements. The legislative record should document which protections are preserved and why. The purpose is to establish a transparent and enforceable category rather than eliminate meaningful product standards. Current law remains applicable until an authorized change takes effect."
+    ],
+    [
+      "Check freshness language independently of grade",
+      "Act 598 section 4 modifies section 20-58-207(b)(3), retaining the restriction on representing eggs as fresh unless the required grade standard is met. Section 6 restates grade and size display in section 20-58-208(a). The draft names specific cross-references for the household exception. Review whether these references cover all intended truthful washing and grading descriptions without changing freshness claims. A processing-history label is not an assertion about measured grade, microbiological safety or time since laying."
     ]
   ],
   "/legislators/legal/findings/permit/": [
@@ -180,6 +204,10 @@ export const legalAnalyses={
     [
       "Independent review and administrative clarity",
       "Request the agency's interpretation of ordinary farm packing, current permit triggers, applicable fee schedules and inspection procedures. Counsel should reconcile the enrolled 2023 act with the current consolidated code and rules and identify whether any conforming amendments are required. The legislature should receive a matrix distinguishing established obligations from unresolved questions and contingent fiscal assumptions. Where an interpretation depends on a particular facility or activity, the decision should state those facts rather than be generalized to every producer. No official exemption, fiscal finding or inspection procedure is established by this article. Current law remains in effect pending legislative and administrative action."
+    ],
+    [
+      "Separate permits from the flock-size exception",
+      "Act 598 section 6 changed the permit terminology in section 20-58-209, while subsection (d) refers to specified processing and candling facilities. The text also addresses permit posting, annual permit periods and relocation with departmental consent. These features do not resolve whether an ordinary farm packing arrangement falls within a permit category. Request a written classification of actual operations and distinguish facility approval from transaction eligibility. The proposed household exception expressly preserves otherwise applicable permits."
     ]
   ],
   "/legislators/legal/findings/federal/": [
@@ -206,6 +234,10 @@ export const legalAnalyses={
     [
       "Counsel and agency verification",
       "Construct a transaction-by-transaction compliance matrix covering farm size, egg source, treatment, buyer, packing, transportation, storage and label obligations. For each requirement, identify the operative regulation, claimed exemption and supporting facts. Verify current text and seek agency clarification where the distribution boundary is uncertain. The [preferred working draft](/bill/redline/direct/) cannot authorize violations of applicable federal law, and the proposed category should not be marketed as exempt from federal safeguards. Independent review remains outstanding. This analysis identifies the legal questions and an evidentiary method for resolving them; it is not a binding federal applicability determination or advice to disregard existing requirements."
+    ],
+    [
+      "Separate production and distribution tests",
+      "A farm's exclusion from the scope of 21 CFR part 118 is not sufficient to establish exclusion from 21 CFR 115.50 or 101.17(h). The FDA retail guidance describes refrigerated holding and applicable package safe-handling statements. The USDA producer-packer exemption under 9 CFR 590.50(b) does not eliminate the expressly retained FDA labeling requirement. Document whether each operation involves production, packing, retail distribution or transport before applying a threshold; do not substitute a single flock-size answer for this analysis."
     ]
   ],
   "/legislators/legal/findings/food-freedom/": [
@@ -232,6 +264,10 @@ export const legalAnalyses={
     [
       "Counsel questions and legislative choice",
       "Obtain the currently operative text of the Food Freedom Act, subsequent amendments and relevant agency interpretation. Determine whether shell eggs meet any applicable product definition or exception, and whether a specific exclusion or cross-reference controls. Counsel should then compare amendment of the existing egg marketing statute with any alternative approach under the food-freedom framework. Document the trade-offs, including scope clarity, regulatory overlap and enforceability. No conclusion that the Food Freedom Act already authorizes the proposed transactions is warranted on the existing record. Independent review remains outstanding, and current legal obligations are not altered by this research."
+    ],
+    [
+      "Require an express food-freedom crosswalk",
+      "The egg-specific 2023 and 2025 amendments demonstrate that changes to particular transactions have been addressed through precise provisions of the Egg Marketing Act. They do not establish that a general food-freedom framework overrides that act. Counsel should retrieve the current food-freedom provisions, examine product exclusions, definitions, preemption and cross-references, and identify any agency guidance addressing shell eggs. Until that separate inquiry is complete, neither the existing general law nor the proposed household exception should be represented as a blanket exemption."
     ]
   ]
 };
