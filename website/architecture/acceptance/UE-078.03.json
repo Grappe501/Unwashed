@@ -1,0 +1,358 @@
+{
+  "pass": "UE-078.03",
+  "sourceModule": "website/implementation-analyses.mjs",
+  "baseline": "4efdb547fba0f89a7279e9ed1e1006352aaae4ca",
+  "rows": [
+    {
+      "id": "p_rules",
+      "route": "/bill/rules/",
+      "title": "Rulemaking and enforcement",
+      "words": 639,
+      "minimum": 500,
+      "wordGate": true,
+      "sections": [
+        "Three functions of the proposed clause",
+        "Delegated power and institutional authority",
+        "Illustrative enforcement decision",
+        "Evidence, remedies and accountability",
+        "Federal and permit boundaries",
+        "Review protocol and unresolved questions",
+        "Additional review consideration"
+      ],
+      "contextualLinks": [
+        "/bill/rules/text/",
+        "/legislators/legal/state/214/",
+        "/legislators/legal/rule/",
+        "/bill/refrigeration/text/",
+        "/bill/safety/text/",
+        "/legislators/legal/state/209/",
+        "/legislators/legal/federal/118-1/",
+        "/bill/redline/direct/"
+      ],
+      "deepSourceIds": [
+        "p_rules_text",
+        "ar_214",
+        "rule",
+        "p_refrigeration_text",
+        "p_safety_text",
+        "ar_209",
+        "fed_118-1",
+        "option_b"
+      ],
+      "unmappedLinks": [],
+      "missingGraphEdges": [],
+      "signals": {
+        "limitation": true,
+        "method": true
+      },
+      "disposition": "structural_review_only_primary_source_and_specialist_review_pending"
+    },
+    {
+      "id": "p_rules_compare",
+      "route": "/bill/rules/comparison/",
+      "title": "Rulemaking and enforcement — current law and proposal",
+      "words": 637,
+      "minimum": 500,
+      "wordGate": true,
+      "sections": [
+        "Existing authority and proposed constraint",
+        "Competing readings of the limitation",
+        "Federal overlay and scope",
+        "Comparison through a transaction example",
+        "Conforming rule inventory",
+        "Remaining questions",
+        "Additional review consideration"
+      ],
+      "contextualLinks": [
+        "/legislators/legal/state/214/",
+        "/bill/rules/text/",
+        "/legislators/legal/rule/",
+        "/legislators/legal/federal/118-1/",
+        "/legislators/legal/federal/115-50/",
+        "/bill/safety/text/",
+        "/bill/grading/text/",
+        "/bill/records/text/",
+        "/bill/full-text/"
+      ],
+      "deepSourceIds": [
+        "ar_214",
+        "p_rules_text",
+        "rule",
+        "fed_118-1",
+        "fed_115-50",
+        "p_safety_text",
+        "p_grading_text",
+        "p_records_text",
+        "draft"
+      ],
+      "unmappedLinks": [],
+      "missingGraphEdges": [],
+      "signals": {
+        "limitation": true,
+        "method": true
+      },
+      "disposition": "structural_review_only_primary_source_and_specialist_review_pending"
+    },
+    {
+      "id": "p_implementation",
+      "route": "/bill/implementation/",
+      "title": "Implementation",
+      "words": 604,
+      "minimum": 500,
+      "wordGate": true,
+      "sections": [
+        "Administrative purpose of Section 2",
+        "Sequence and legal dependencies",
+        "Producer-facing instructions",
+        "Consumer-facing instructions",
+        "Readiness and evaluation",
+        "Dependencies and unresolved decisions",
+        "Additional review consideration"
+      ],
+      "contextualLinks": [
+        "/bill/implementation/text/",
+        "/bill/rules/text/",
+        "/bill/eligibility/text/",
+        "/legislators/legal/state/209/",
+        "/bill/packaging/text/",
+        "/bill/effective-date/text/",
+        "/legislators/legal/state/214/"
+      ],
+      "deepSourceIds": [
+        "p_implementation_text",
+        "p_rules_text",
+        "p_eligibility_text",
+        "ar_209",
+        "p_packaging_text",
+        "p_effective_date_text",
+        "ar_214"
+      ],
+      "unmappedLinks": [],
+      "missingGraphEdges": [],
+      "signals": {
+        "limitation": true,
+        "method": true
+      },
+      "disposition": "structural_review_only_primary_source_and_specialist_review_pending"
+    },
+    {
+      "id": "p_implementation_compare",
+      "route": "/bill/implementation/comparison/",
+      "title": "Implementation — current law and proposal",
+      "words": 592,
+      "minimum": 500,
+      "wordGate": true,
+      "sections": [
+        "Existing system and incremental work",
+        "Rules and guidance are different instruments",
+        "A hypothetical transition",
+        "Estimate incremental workload",
+        "Coordination and legal responsibilities",
+        "Criteria for review and unresolved issues",
+        "Additional review consideration"
+      ],
+      "contextualLinks": [
+        "/legislators/legal/rule/",
+        "/legislators/legal/state/214/",
+        "/bill/implementation/text/",
+        "/bill/effective-date/text/",
+        "/bill/records/text/",
+        "/legislators/legal/state/209/",
+        "/bill/full-text/",
+        "/legislators/legal/federal/118-1/"
+      ],
+      "deepSourceIds": [
+        "rule",
+        "ar_214",
+        "p_implementation_text",
+        "p_effective_date_text",
+        "p_records_text",
+        "ar_209",
+        "draft",
+        "fed_118-1"
+      ],
+      "unmappedLinks": [],
+      "missingGraphEdges": [],
+      "signals": {
+        "limitation": true,
+        "method": true
+      },
+      "disposition": "structural_review_only_primary_source_and_specialist_review_pending"
+    },
+    {
+      "id": "p_effective_date",
+      "route": "/bill/effective-date/",
+      "title": "Effective date",
+      "words": 617,
+      "minimum": 500,
+      "wordGate": true,
+      "sections": [
+        "Effective date and operative date",
+        "Historical constitutional context",
+        "Authority during the preparation period",
+        "A hypothetical timeline",
+        "What if administrative preparation is delayed?",
+        "Verification and public communication",
+        "Additional review consideration"
+      ],
+      "contextualLinks": [
+        "/bill/effective-date/text/",
+        "/bill/full-text/",
+        "/bill/implementation/text/",
+        "/bill/rules/text/",
+        "/bill/eligibility/text/",
+        "/legislators/legal/rule/"
+      ],
+      "deepSourceIds": [
+        "p_effective_date_text",
+        "draft",
+        "p_implementation_text",
+        "p_rules_text",
+        "p_eligibility_text",
+        "rule"
+      ],
+      "unmappedLinks": [],
+      "missingGraphEdges": [],
+      "signals": {
+        "limitation": true,
+        "method": true
+      },
+      "disposition": "structural_review_only_primary_source_and_specialist_review_pending"
+    },
+    {
+      "id": "p_effective_date_compare",
+      "route": "/bill/effective-date/comparison/",
+      "title": "Effective date — current law and proposal",
+      "words": 607,
+      "minimum": 500,
+      "wordGate": true,
+      "sections": [
+        "Compare current obligations with a conditional future",
+        "Constitutional timing and historical authority",
+        "Administrative commencement",
+        "Evaluate competing transition mechanisms",
+        "Inventory crossing a commencement date",
+        "Status evidence and counsel questions",
+        "Additional review consideration"
+      ],
+      "contextualLinks": [
+        "/legislators/legal/state/203/",
+        "/bill/effective-date/text/",
+        "/bill/implementation/text/",
+        "/legislators/legal/rule/",
+        "/bill/packaging/text/",
+        "/bill/records/text/",
+        "/bill/redline/direct/",
+        "/bill/rules/text/"
+      ],
+      "deepSourceIds": [
+        "ar_203",
+        "p_effective_date_text",
+        "p_implementation_text",
+        "rule",
+        "p_packaging_text",
+        "p_records_text",
+        "option_b",
+        "p_rules_text"
+      ],
+      "unmappedLinks": [],
+      "missingGraphEdges": [],
+      "signals": {
+        "limitation": true,
+        "method": true
+      },
+      "disposition": "structural_review_only_primary_source_and_specialist_review_pending"
+    },
+    {
+      "id": "option_redline",
+      "route": "/bill/redline/",
+      "title": "Statutory structure comparison",
+      "words": 605,
+      "minimum": 500,
+      "wordGate": true,
+      "sections": [
+        "Three distinct statutory mechanisms",
+        "Option A: minimum amendment",
+        "Option B: separate direct pathway",
+        "Option C: future retail concept",
+        "Test actual transaction scenarios",
+        "Policy decision framework",
+        "Additional review consideration"
+      ],
+      "contextualLinks": [
+        "/legislators/legal/state/203/",
+        "/bill/redline/minimum/",
+        "/bill/redline/direct/",
+        "/legislators/legal/state/211/",
+        "/legislators/legal/state/212/",
+        "/bill/limits/text/",
+        "/legislators/legal/state/206/",
+        "/legislators/legal/state/214/"
+      ],
+      "deepSourceIds": [
+        "ar_203",
+        "option_a",
+        "option_b",
+        "ar_211",
+        "ar_212",
+        "p_limits_text",
+        "ar_206",
+        "ar_214"
+      ],
+      "unmappedLinks": [],
+      "missingGraphEdges": [],
+      "signals": {
+        "limitation": true,
+        "method": true
+      },
+      "disposition": "structural_review_only_primary_source_and_specialist_review_pending"
+    },
+    {
+      "id": "option_c",
+      "route": "/bill/redline/retail/",
+      "title": "Option C — retail concept, not bill text",
+      "words": 617,
+      "minimum": 500,
+      "wordGate": true,
+      "sections": [
+        "Concept status and legal scope",
+        "Resale grade and product fitness",
+        "Invoices and chain of custody",
+        "Original containers and repackaging",
+        "Temperature, handoffs and enforcement",
+        "Prerequisites before drafting",
+        "Additional review consideration"
+      ],
+      "contextualLinks": [
+        "/bill/full-text/",
+        "/bill/redline/direct/",
+        "/legislators/legal/state/207/",
+        "/legislators/legal/state/206/",
+        "/legislators/legal/state/211/",
+        "/legislators/legal/state/212/",
+        "/legislators/legal/state/210/",
+        "/legislators/legal/federal/115-50/",
+        "/legislators/legal/state/209/"
+      ],
+      "deepSourceIds": [
+        "draft",
+        "option_b",
+        "ar_207",
+        "ar_206",
+        "ar_211",
+        "ar_212",
+        "ar_210",
+        "fed_115-50",
+        "ar_209"
+      ],
+      "unmappedLinks": [],
+      "missingGraphEdges": [],
+      "signals": {
+        "limitation": true,
+        "method": true
+      },
+      "disposition": "structural_review_only_primary_source_and_specialist_review_pending"
+    }
+  ],
+  "duplicateParagraphs": []
+}

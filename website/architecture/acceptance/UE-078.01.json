@@ -1,0 +1,266 @@
+{
+  "pass": "UE-078.01",
+  "sourceModule": "website/transaction-analyses.mjs",
+  "baseline": "4efdb547fba0f89a7279e9ed1e1006352aaae4ca",
+  "rows": [
+    {
+      "id": "p_eligibility",
+      "route": "/bill/eligibility/",
+      "title": "Who qualifies?",
+      "words": 570,
+      "minimum": 500,
+      "wordGate": true,
+      "sections": [
+        "Eligibility is a transaction-specific legal test",
+        "The numerical threshold and aggregation",
+        "Product origin and identity",
+        "Buyer and channel",
+        "The inventory evidence cannot establish participation",
+        "Counsel's acceptance question"
+      ],
+      "contextualLinks": [
+        "/bill/eligibility/text/",
+        "/bill/definitions/text/",
+        "/bill/limits/text/",
+        "/bill/definitions/",
+        "/legislators/legal/state/210/",
+        "/economics/intelligence/evidence/threshold/",
+        "/bill/eligibility/comparison/"
+      ],
+      "deepSourceIds": [
+        "p_eligibility_text",
+        "p_definitions_text",
+        "p_limits_text",
+        "ar_210"
+      ],
+      "unmappedLinks": [],
+      "missingGraphEdges": [],
+      "signals": {
+        "limitation": true,
+        "method": true
+      },
+      "disposition": "structural_review_only_primary_source_and_specialist_review_pending"
+    },
+    {
+      "id": "p_eligibility_compare",
+      "route": "/bill/eligibility/comparison/",
+      "title": "Who qualifies? — current law and proposal",
+      "words": 551,
+      "minimum": 500,
+      "wordGate": true,
+      "sections": [
+        "Compare the legal predicates, not simply the number 700",
+        "Existing retailer-purchase framework",
+        "Legislative history and continuity",
+        "Compare three concrete transactions",
+        "The nature of a new exception",
+        "Compare alternative A and the remaining legal questions"
+      ],
+      "contextualLinks": [
+        "/legislators/legal/state/203/",
+        "/bill/eligibility/text/",
+        "/legislators/legal/rule/",
+        "/legislators/legal/findings/retailer/",
+        "/bill/history/2023-467/",
+        "/bill/history/2023-598/",
+        "/bill/grading/text/",
+        "/bill/limits/text/",
+        "/bill/redline/minimum/",
+        "/bill/redline/direct/"
+      ],
+      "deepSourceIds": [
+        "ar_203",
+        "p_eligibility_text",
+        "rule",
+        "history_2023-467",
+        "history_2023-598",
+        "p_grading_text",
+        "p_limits_text",
+        "option_a",
+        "option_b"
+      ],
+      "unmappedLinks": [],
+      "missingGraphEdges": [],
+      "signals": {
+        "limitation": true,
+        "method": true
+      },
+      "disposition": "structural_review_only_primary_source_and_specialist_review_pending"
+    },
+    {
+      "id": "p_definitions",
+      "route": "/bill/definitions/",
+      "title": "Definitions and scope",
+      "words": 569,
+      "minimum": 500,
+      "wordGate": true,
+      "sections": [
+        "Definitions control the scope of the permission",
+        "Subdivision (A): a process-based definition",
+        "Subdivision (B): identify the seller and buyer",
+        "Subdivision (C): species and aggregation",
+        "Administrative clarity and proportionality"
+      ],
+      "contextualLinks": [
+        "/bill/definitions/text/",
+        "/research/studies/sci-001/",
+        "/research/studies/sci-002/",
+        "/bill/limits/text/",
+        "/bill/eligibility/text/",
+        "/legislators/legal/state/202/",
+        "/bill/records/text/",
+        "/bill/definitions/comparison/"
+      ],
+      "deepSourceIds": [
+        "p_definitions_text",
+        "study_sci-001",
+        "study_sci-002",
+        "p_limits_text",
+        "p_eligibility_text",
+        "ar_202",
+        "p_records_text"
+      ],
+      "unmappedLinks": [],
+      "missingGraphEdges": [],
+      "signals": {
+        "limitation": true,
+        "method": true
+      },
+      "disposition": "structural_review_only_primary_source_and_specialist_review_pending"
+    },
+    {
+      "id": "p_definitions_compare",
+      "route": "/bill/definitions/comparison/",
+      "title": "Definitions and scope — current law and proposal",
+      "words": 563,
+      "minimum": 500,
+      "wordGate": true,
+      "sections": [
+        "A narrow definition can coexist with a broader statute",
+        "Buyer classification",
+        "Product classification and washing status",
+        "Producer identity and commercial roles",
+        "Scope of the aggregation rule",
+        "Resolve the boundary cases before implementation"
+      ],
+      "contextualLinks": [
+        "/legislators/legal/state/202/",
+        "/bill/definitions/text/",
+        "/bill/limits/comparison/",
+        "/legislators/legal/rule/",
+        "/bill/packaging/text/",
+        "/bill/grading/text/",
+        "/legislators/legal/state/203/",
+        "/legislators/legal/findings/permit/",
+        "/legislators/legal/findings/retailer/"
+      ],
+      "deepSourceIds": [
+        "ar_202",
+        "p_definitions_text",
+        "rule",
+        "p_packaging_text",
+        "p_grading_text",
+        "ar_203"
+      ],
+      "unmappedLinks": [],
+      "missingGraphEdges": [],
+      "signals": {
+        "limitation": true,
+        "method": true
+      },
+      "disposition": "structural_review_only_primary_source_and_specialist_review_pending"
+    },
+    {
+      "id": "p_limits",
+      "route": "/bill/limits/",
+      "title": "What is excluded?",
+      "words": 576,
+      "minimum": 500,
+      "wordGate": true,
+      "sections": [
+        "The exclusion clause defines what the proposal does not do",
+        "Resale and downstream distribution",
+        "Food service and institutions",
+        "Interstate sales and another producer's eggs",
+        "Preserved law and narrow relief",
+        "How to apply the exclusions"
+      ],
+      "contextualLinks": [
+        "/bill/limits/text/",
+        "/legislators/legal/state/203/",
+        "/legislators/legal/rule/",
+        "/legislators/legal/state/202/",
+        "/bill/grading/text/",
+        "/legislators/legal/state/209/",
+        "/legislators/legal/federal/",
+        "/bill/limits/comparison/"
+      ],
+      "deepSourceIds": [
+        "p_limits_text",
+        "ar_203",
+        "rule",
+        "ar_202",
+        "p_grading_text",
+        "ar_209"
+      ],
+      "unmappedLinks": [],
+      "missingGraphEdges": [],
+      "signals": {
+        "limitation": true,
+        "method": true
+      },
+      "disposition": "structural_review_only_primary_source_and_specialist_review_pending"
+    },
+    {
+      "id": "p_limits_compare",
+      "route": "/bill/limits/comparison/",
+      "title": "What is excluded? — current law and proposal",
+      "words": 535,
+      "minimum": 500,
+      "wordGate": true,
+      "sections": [
+        "Distinguish the scope of an exception from the legality of a transaction",
+        "Resale and existing commercial requirements",
+        "Food service under the existing framework",
+        "Permits, inspection and other laws",
+        "Federal and separate state pathways",
+        "What counsel must verify"
+      ],
+      "contextualLinks": [
+        "/bill/limits/text/",
+        "/legislators/legal/state/203/",
+        "/legislators/legal/rule/",
+        "/legislators/legal/state/207/",
+        "/legislators/legal/state/211/",
+        "/bill/redline/retail/",
+        "/legislators/legal/state/202/",
+        "/legislators/legal/state/210/",
+        "/legislators/legal/state/209/",
+        "/legislators/legal/findings/permit/",
+        "/legislators/legal/findings/federal/",
+        "/legislators/legal/findings/food-freedom/",
+        "/bill/full-text/",
+        "/legislators/review/legal/"
+      ],
+      "deepSourceIds": [
+        "p_limits_text",
+        "ar_203",
+        "rule",
+        "ar_207",
+        "ar_211",
+        "ar_202",
+        "ar_210",
+        "ar_209",
+        "draft"
+      ],
+      "unmappedLinks": [],
+      "missingGraphEdges": [],
+      "signals": {
+        "limitation": true,
+        "method": true
+      },
+      "disposition": "structural_review_only_primary_source_and_specialist_review_pending"
+    }
+  ],
+  "duplicateParagraphs": []
+}

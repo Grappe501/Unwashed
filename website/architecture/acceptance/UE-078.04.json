@@ -1,0 +1,385 @@
+{
+  "pass": "UE-078.04",
+  "sourceModule": "website/legal-analyses.mjs",
+  "baseline": "4efdb547fba0f89a7279e9ed1e1006352aaae4ca",
+  "rows": [
+    {
+      "id": "ar_statutes",
+      "route": "/legislators/legal/state/",
+      "title": "Arkansas statutory provisions",
+      "words": 605,
+      "minimum": 500,
+      "wordGate": true,
+      "sections": [
+        "The structure of the Arkansas statute",
+        "Reading amendments together",
+        "Scope of the proposed exception",
+        "Preserving the protective framework",
+        "Administrative and fiscal consequences",
+        "Counsel review protocol"
+      ],
+      "contextualLinks": [
+        "/legislators/legal/state/202/",
+        "/legislators/legal/state/203/",
+        "/legislators/legal/rule/",
+        "/bill/redline/direct/",
+        "/legislators/legal/state/206/",
+        "/legislators/legal/state/207/",
+        "/legislators/legal/state/208/",
+        "/legislators/legal/state/210/",
+        "/legislators/legal/state/209/",
+        "/legislators/legal/state/214/",
+        "/legislators/legal/state/215/"
+      ],
+      "deepSourceIds": [
+        "ar_202",
+        "ar_203",
+        "rule",
+        "option_b",
+        "ar_206",
+        "ar_207",
+        "ar_208",
+        "ar_210",
+        "ar_209",
+        "ar_214",
+        "ar_215"
+      ],
+      "unmappedLinks": [],
+      "missingGraphEdges": [],
+      "signals": {
+        "limitation": true,
+        "method": true
+      },
+      "disposition": "structural_review_only_primary_source_and_specialist_review_pending"
+    },
+    {
+      "id": "federal",
+      "route": "/legislators/legal/federal/",
+      "title": "Federal rules",
+      "words": 584,
+      "minimum": 500,
+      "wordGate": true,
+      "sections": [
+        "Federal jurisdiction is layered",
+        "Production scope and borderline farms",
+        "Refrigeration and disclosure",
+        "USDA exemptions and product classification",
+        "A transaction-based method",
+        "Remaining decisions"
+      ],
+      "contextualLinks": [
+        "/legislators/legal/federal/118-1/",
+        "/legislators/legal/federal/115-50/",
+        "/legislators/legal/federal/101-17/",
+        "/legislators/legal/federal/57-100/",
+        "/legislators/legal/federal/590-50/",
+        "/bill/redline/direct/"
+      ],
+      "deepSourceIds": [
+        "fed_118-1",
+        "fed_115-50",
+        "fed_101-17",
+        "fed_57-100",
+        "fed_590-50",
+        "option_b"
+      ],
+      "unmappedLinks": [],
+      "missingGraphEdges": [],
+      "signals": {
+        "limitation": true,
+        "method": true
+      },
+      "disposition": "structural_review_only_primary_source_and_specialist_review_pending"
+    },
+    {
+      "id": "findings",
+      "route": "/legislators/legal/findings/",
+      "title": "Outstanding legal conflicts",
+      "words": 574,
+      "minimum": 500,
+      "wordGate": true,
+      "sections": [
+        "Purpose of the legal findings register",
+        "Transaction boundaries and retail exposure",
+        "Reconciling enactments and rules",
+        "Separating grade, fitness and permits",
+        "Federal constraints and alternative frameworks",
+        "Disposition and decision management"
+      ],
+      "contextualLinks": [
+        "/legislators/legal/state/203/",
+        "/legislators/legal/rule/",
+        "/legislators/legal/state/202/",
+        "/bill/redline/direct/",
+        "/legislators/legal/state/207/",
+        "/legislators/legal/state/206/",
+        "/legislators/legal/state/212/",
+        "/legislators/legal/state/209/",
+        "/legislators/legal/federal/115-50/",
+        "/legislators/legal/federal/101-17/"
+      ],
+      "deepSourceIds": [
+        "ar_203",
+        "rule",
+        "ar_202",
+        "option_b",
+        "ar_207",
+        "ar_206",
+        "ar_212",
+        "ar_209",
+        "fed_115-50",
+        "fed_101-17"
+      ],
+      "unmappedLinks": [],
+      "missingGraphEdges": [],
+      "signals": {
+        "limitation": true,
+        "method": true
+      },
+      "disposition": "structural_review_only_primary_source_and_specialist_review_pending"
+    },
+    {
+      "id": "finding_retailer",
+      "route": "/legislators/legal/findings/retailer/",
+      "title": "Retailer pathway versus household route",
+      "words": 589,
+      "minimum": 500,
+      "wordGate": true,
+      "sections": [
+        "Two transaction structures",
+        "The significance of buyer identity",
+        "Own-flock origin and aggregation",
+        "Delivery and intermediaries",
+        "Protective conditions survive",
+        "Counsel questions and practical test"
+      ],
+      "contextualLinks": [
+        "/legislators/legal/state/203/",
+        "/legislators/legal/rule/",
+        "/bill/redline/direct/",
+        "/legislators/legal/state/202/",
+        "/legislators/legal/state/211/",
+        "/legislators/legal/state/210/",
+        "/legislators/legal/federal/101-17/"
+      ],
+      "deepSourceIds": [
+        "ar_203",
+        "rule",
+        "option_b",
+        "ar_202",
+        "ar_211",
+        "ar_210",
+        "fed_101-17"
+      ],
+      "unmappedLinks": [],
+      "missingGraphEdges": [],
+      "signals": {
+        "limitation": true,
+        "method": true
+      },
+      "disposition": "structural_review_only_primary_source_and_specialist_review_pending"
+    },
+    {
+      "id": "finding_repackaging",
+      "route": "/legislators/legal/findings/repackaging/",
+      "title": "2025 statute and online rule discrepancy",
+      "words": 567,
+      "minimum": 500,
+      "wordGate": true,
+      "sections": [
+        "The apparent statute-rule discrepancy",
+        "Why hierarchy alone is insufficient",
+        "Packaging as an information system",
+        "Distinguishing replacement from a new channel",
+        "Operational and evidentiary questions",
+        "Counsel reconciliation"
+      ],
+      "contextualLinks": [
+        "/legislators/legal/state/207/",
+        "/legislators/legal/rule/",
+        "/legislators/legal/state/212/",
+        "/legislators/legal/state/211/",
+        "/bill/redline/direct/",
+        "/legislators/legal/federal/101-17/"
+      ],
+      "deepSourceIds": [
+        "ar_207",
+        "rule",
+        "ar_212",
+        "ar_211",
+        "option_b",
+        "fed_101-17"
+      ],
+      "unmappedLinks": [],
+      "missingGraphEdges": [],
+      "signals": {
+        "limitation": true,
+        "method": true
+      },
+      "disposition": "structural_review_only_primary_source_and_specialist_review_pending"
+    },
+    {
+      "id": "finding_grading",
+      "route": "/legislators/legal/findings/grading/",
+      "title": "Grading exceptions and retained quality",
+      "words": 563,
+      "minimum": 500,
+      "wordGate": true,
+      "sections": [
+        "Grade is not the same as fitness",
+        "The legal consequences of labels",
+        "A limited exception rather than a quality waiver",
+        "Interaction with federal classifications",
+        "Consumer comprehension and enforcement",
+        "Remaining drafting questions"
+      ],
+      "contextualLinks": [
+        "/legislators/legal/state/206/",
+        "/legislators/legal/state/207/",
+        "/legislators/legal/state/208/",
+        "/legislators/legal/state/212/",
+        "/bill/redline/direct/",
+        "/legislators/legal/federal/57-100/",
+        "/legislators/legal/federal/101-17/"
+      ],
+      "deepSourceIds": [
+        "ar_206",
+        "ar_207",
+        "ar_208",
+        "ar_212",
+        "option_b",
+        "fed_57-100",
+        "fed_101-17"
+      ],
+      "unmappedLinks": [],
+      "missingGraphEdges": [],
+      "signals": {
+        "limitation": true,
+        "method": true
+      },
+      "disposition": "structural_review_only_primary_source_and_specialist_review_pending"
+    },
+    {
+      "id": "finding_permit",
+      "route": "/legislators/legal/findings/permit/",
+      "title": "Permit, enforcement and fees",
+      "words": 568,
+      "minimum": 500,
+      "wordGate": true,
+      "sections": [
+        "Regulated activity before regulatory cost",
+        "Ordinary packing and processing facilities",
+        "Inspection powers and lawful procedure",
+        "Fees and fiscal modeling",
+        "Implementation without unintended immunity",
+        "Independent review and administrative clarity"
+      ],
+      "contextualLinks": [
+        "/legislators/legal/state/209/",
+        "/legislators/legal/state/202/",
+        "/legislators/legal/state/214/",
+        "/legislators/legal/state/216/",
+        "/legislators/legal/state/215/",
+        "/bill/redline/direct/",
+        "/legislators/legal/state/204/"
+      ],
+      "deepSourceIds": [
+        "ar_209",
+        "ar_202",
+        "ar_214",
+        "ar_216",
+        "ar_215",
+        "option_b",
+        "ar_204"
+      ],
+      "unmappedLinks": [],
+      "missingGraphEdges": [],
+      "signals": {
+        "limitation": true,
+        "method": true
+      },
+      "disposition": "structural_review_only_primary_source_and_specialist_review_pending"
+    },
+    {
+      "id": "finding_federal",
+      "route": "/legislators/legal/findings/federal/",
+      "title": "Federal refrigeration and labeling floors",
+      "words": 553,
+      "minimum": 500,
+      "wordGate": true,
+      "sections": [
+        "Separate federal floors",
+        "Production-rule exclusions",
+        "USDA producer-packer relief",
+        "Temperature and timing",
+        "Label composition and communication",
+        "Counsel and agency verification"
+      ],
+      "contextualLinks": [
+        "/legislators/legal/federal/115-50/",
+        "/legislators/legal/federal/101-17/",
+        "/legislators/legal/federal/118-1/",
+        "/legislators/legal/federal/590-50/",
+        "/legislators/legal/federal/57-100/",
+        "/legislators/legal/state/210/",
+        "/bill/redline/direct/"
+      ],
+      "deepSourceIds": [
+        "fed_115-50",
+        "fed_101-17",
+        "fed_118-1",
+        "fed_590-50",
+        "fed_57-100",
+        "ar_210",
+        "option_b"
+      ],
+      "unmappedLinks": [],
+      "missingGraphEdges": [],
+      "signals": {
+        "limitation": true,
+        "method": true
+      },
+      "disposition": "structural_review_only_primary_source_and_specialist_review_pending"
+    },
+    {
+      "id": "finding_food-freedom",
+      "route": "/legislators/legal/findings/food-freedom/",
+      "title": "Food Freedom Act is separate",
+      "words": 565,
+      "minimum": 500,
+      "wordGate": true,
+      "sections": [
+        "Separate statutory frameworks",
+        "Product definition and processing",
+        "Similar values, different legal mechanisms",
+        "Practical scope test",
+        "Federal and state protective requirements",
+        "Counsel questions and legislative choice"
+      ],
+      "contextualLinks": [
+        "/legislators/legal/state/203/",
+        "/legislators/legal/state/202/",
+        "/bill/redline/direct/",
+        "/legislators/legal/rule/",
+        "/legislators/legal/federal/115-50/",
+        "/legislators/legal/federal/101-17/"
+      ],
+      "deepSourceIds": [
+        "ar_203",
+        "ar_202",
+        "option_b",
+        "rule",
+        "fed_115-50",
+        "fed_101-17"
+      ],
+      "unmappedLinks": [],
+      "missingGraphEdges": [],
+      "signals": {
+        "limitation": true,
+        "method": true
+      },
+      "disposition": "structural_review_only_primary_source_and_specialist_review_pending"
+    }
+  ],
+  "duplicateParagraphs": []
+}

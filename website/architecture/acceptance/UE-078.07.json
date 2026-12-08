@@ -1,0 +1,294 @@
+{
+  "pass": "UE-078.07",
+  "sourceModule": "website/economic-method-analyses.mjs",
+  "baseline": "4efdb547fba0f89a7279e9ed1e1006352aaae4ca",
+  "rows": [
+    {
+      "id": "econ_threshold",
+      "route": "/economics/intelligence/evidence/threshold/",
+      "title": "Inventory threshold bounds",
+      "words": 626,
+      "minimum": 500,
+      "wordGate": true,
+      "sections": [
+        "Define the population before counting",
+        "Reproduce the unambiguous count",
+        "Derive the feasible range",
+        "Interpret bounds rather than estimate probability",
+        "Implications for legislative modeling",
+        "Reproducibility and review"
+      ],
+      "contextualLinks": [
+        "/bill/eligibility/text/",
+        "/legislators/papers/economics/sources/",
+        "/arkansas/counties/method/",
+        "/economics/intelligence/measurement/producer/"
+      ],
+      "deepSourceIds": [
+        "p_eligibility_text",
+        "paper_economics_sources",
+        "county_method",
+        "econ_measure_producer"
+      ],
+      "unmappedLinks": [],
+      "missingGraphEdges": [],
+      "signals": {
+        "limitation": true,
+        "method": true
+      },
+      "disposition": "structural_review_only_primary_source_and_specialist_review_pending"
+    },
+    {
+      "id": "econ_markets",
+      "route": "/economics/intelligence/evidence/markets/",
+      "title": "Historical food sales",
+      "words": 572,
+      "minimum": 500,
+      "wordGate": true,
+      "sections": [
+        "The market measure is broader than eggs",
+        "Direct consumer channel",
+        "Regional retail and institutional channel",
+        "Nominal values and composition",
+        "A measurement pathway",
+        "Policy interpretation"
+      ],
+      "contextualLinks": [
+        "/legislators/papers/economics/sources/",
+        "/bill/limits/text/",
+        "/economics/intelligence/measurement/consumer/"
+      ],
+      "deepSourceIds": [
+        "paper_economics_sources",
+        "p_limits_text",
+        "econ_measure_consumer"
+      ],
+      "unmappedLinks": [],
+      "missingGraphEdges": [],
+      "signals": {
+        "limitation": true,
+        "method": true
+      },
+      "disposition": "structural_review_only_primary_source_and_specialist_review_pending"
+    },
+    {
+      "id": "econ_budget",
+      "route": "/economics/intelligence/evidence/budget/",
+      "title": "Regional enterprise budget",
+      "words": 584,
+      "minimum": 500,
+      "wordGate": true,
+      "sections": [
+        "Enterprise budgets are conditional models",
+        "Reported cost and return",
+        "Labor intensity and attribution",
+        "Capital costs and retained obligations",
+        "Source inconsistencies and uncertainty",
+        "Using the budget responsibly"
+      ],
+      "contextualLinks": [
+        "/legislators/papers/economics/sources/",
+        "/economics/intelligence/measurement/producer/",
+        "/bill/refrigeration/text/",
+        "/economics/intelligence/batch/"
+      ],
+      "deepSourceIds": [
+        "paper_economics_sources",
+        "econ_measure_producer",
+        "p_refrigeration_text"
+      ],
+      "unmappedLinks": [],
+      "missingGraphEdges": [],
+      "signals": {
+        "limitation": true,
+        "method": true
+      },
+      "disposition": "structural_review_only_primary_source_and_specialist_review_pending"
+    },
+    {
+      "id": "econ_production",
+      "route": "/economics/intelligence/evidence/production-value/",
+      "title": "Egg production value",
+      "words": 542,
+      "minimum": 500,
+      "wordGate": true,
+      "sections": [
+        "The annual production series",
+        "Arkansas volume and value",
+        "Derived unit values",
+        "National comparison",
+        "Avoid a misleading statewide multiplier",
+        "Reproducible use and review"
+      ],
+      "contextualLinks": [
+        "/legislators/papers/economics/sources/",
+        "/bill/eligibility/text/",
+        "/arkansas/counties/method/",
+        "/economics/intelligence/measurement/producer/",
+        "/economics/intelligence/measurement/consumer/"
+      ],
+      "deepSourceIds": [
+        "paper_economics_sources",
+        "p_eligibility_text",
+        "county_method",
+        "econ_measure_producer",
+        "econ_measure_consumer"
+      ],
+      "unmappedLinks": [],
+      "missingGraphEdges": [],
+      "signals": {
+        "limitation": true,
+        "method": true
+      },
+      "disposition": "structural_review_only_primary_source_and_specialist_review_pending"
+    },
+    {
+      "id": "econ_measurement",
+      "route": "/economics/intelligence/measurement/",
+      "title": "Empirical measurement protocol",
+      "words": 579,
+      "minimum": 500,
+      "wordGate": true,
+      "sections": [
+        "Define the estimand before collecting data",
+        "Sampling and observation units",
+        "Reproducible cost identity",
+        "Separate output, sales and waste",
+        "Consumer evidence",
+        "Analysis and publication protocol"
+      ],
+      "contextualLinks": [
+        "/economics/intelligence/measurement/producer/",
+        "/arkansas/counties/method/",
+        "/economics/intelligence/batch/",
+        "/bill/safety/text/",
+        "/economics/intelligence/measurement/consumer/",
+        "/legislators/papers/economics/sources/"
+      ],
+      "deepSourceIds": [
+        "econ_measure_producer",
+        "county_method",
+        "p_safety_text",
+        "econ_measure_consumer",
+        "paper_economics_sources"
+      ],
+      "unmappedLinks": [],
+      "missingGraphEdges": [],
+      "signals": {
+        "limitation": true,
+        "method": true
+      },
+      "disposition": "structural_review_only_primary_source_and_specialist_review_pending"
+    },
+    {
+      "id": "econ_fiscal",
+      "route": "/economics/intelligence/fiscal/",
+      "title": "Fiscal impact and uncertainties",
+      "words": 566,
+      "minimum": 500,
+      "wordGate": true,
+      "sections": [
+        "Fiscal impact is a different question",
+        "Separate initial and recurring activity",
+        "Reproducible cost equation",
+        "Legal scope and workload",
+        "Uncertainty and incident response",
+        "Current disposition"
+      ],
+      "contextualLinks": [
+        "/legislators/papers/economics/sources/",
+        "/bill/rules/text/",
+        "/legislators/legal/state/209/",
+        "/legislators/legal/state/215/",
+        "/legislators/legal/state/214/",
+        "/research/studies/sci-018/",
+        "/economics/intelligence/measurement/producer/"
+      ],
+      "deepSourceIds": [
+        "paper_economics_sources",
+        "p_rules_text",
+        "ar_209",
+        "ar_215",
+        "ar_214",
+        "study_sci-018",
+        "econ_measure_producer"
+      ],
+      "unmappedLinks": [],
+      "missingGraphEdges": [],
+      "signals": {
+        "limitation": true,
+        "method": true
+      },
+      "disposition": "structural_review_only_primary_source_and_specialist_review_pending"
+    },
+    {
+      "id": "atlas_distribution",
+      "route": "/arkansas/atlas/distribution/",
+      "title": "Statewide flock-size distribution",
+      "words": 546,
+      "minimum": 500,
+      "wordGate": true,
+      "sections": [
+        "Two denominators describe different structures",
+        "Reproduce the band aggregation",
+        "Concentration and the upper bands",
+        "The mixed threshold band",
+        "County composition and aggregation",
+        "Policy interpretation and limits"
+      ],
+      "contextualLinks": [
+        "/arkansas/counties/method/",
+        "/economics/intelligence/evidence/threshold/",
+        "/bill/eligibility/text/",
+        "/economics/intelligence/measurement/producer/"
+      ],
+      "deepSourceIds": [
+        "county_method",
+        "p_eligibility_text",
+        "econ_measure_producer"
+      ],
+      "unmappedLinks": [],
+      "missingGraphEdges": [],
+      "signals": {
+        "limitation": true,
+        "method": true
+      },
+      "disposition": "structural_review_only_primary_source_and_specialist_review_pending"
+    },
+    {
+      "id": "atlas_history",
+      "route": "/arkansas/atlas/history/",
+      "title": "Historical statewide inventory",
+      "words": 559,
+      "minimum": 500,
+      "wordGate": true,
+      "sections": [
+        "Two snapshots, not an annual time series",
+        "Changes in farm counts",
+        "Composition within smaller bands",
+        "Changes in layer inventory",
+        "Limits of geographic interpretation",
+        "Legislative relevance and reproducibility"
+      ],
+      "contextualLinks": [
+        "/legislators/papers/economics/sources/",
+        "/arkansas/atlas/distribution/",
+        "/arkansas/counties/method/",
+        "/bill/eligibility/text/"
+      ],
+      "deepSourceIds": [
+        "paper_economics_sources",
+        "county_method",
+        "p_eligibility_text"
+      ],
+      "unmappedLinks": [],
+      "missingGraphEdges": [],
+      "signals": {
+        "limitation": true,
+        "method": true
+      },
+      "disposition": "structural_review_only_primary_source_and_specialist_review_pending"
+    }
+  ],
+  "duplicateParagraphs": []
+}

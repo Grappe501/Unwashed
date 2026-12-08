@@ -1,0 +1,464 @@
+{
+  "pass": "UE-078.02",
+  "sourceModule": "website/safeguard-analyses.mjs",
+  "baseline": "4efdb547fba0f89a7279e9ed1e1006352aaae4ca",
+  "rows": [
+    {
+      "id": "p_safety",
+      "route": "/bill/safety/",
+      "title": "Cleanliness and inspection",
+      "words": 532,
+      "minimum": 500,
+      "wordGate": true,
+      "sections": [
+        "Two complementary controls",
+        "Biological hazards and process boundaries",
+        "Washing status is not a screening result",
+        "Operational alternatives and verification",
+        "Design a repeatable assessment",
+        "What the provision does not settle"
+      ],
+      "contextualLinks": [
+        "/bill/safety/text/",
+        "/safety/appraisal/flock/",
+        "/research/studies/sci-013/",
+        "/bill/definitions/text/",
+        "/research/studies/sci-001/",
+        "/research/studies/sci-009/",
+        "/safety/appraisal/collection/",
+        "/legislators/legal/state/209/",
+        "/legislators/legal/state/206/",
+        "/bill/safety/comparison/",
+        "/safety/appraisal/verification/"
+      ],
+      "deepSourceIds": [
+        "p_safety_text",
+        "study_sci-013",
+        "p_definitions_text",
+        "study_sci-001",
+        "study_sci-009",
+        "ar_209",
+        "ar_206"
+      ],
+      "unmappedLinks": [],
+      "missingGraphEdges": [],
+      "signals": {
+        "limitation": true,
+        "method": true
+      },
+      "disposition": "structural_review_only_primary_source_and_specialist_review_pending"
+    },
+    {
+      "id": "p_safety_compare",
+      "route": "/bill/safety/comparison/",
+      "title": "Cleanliness and inspection — current law and proposal",
+      "words": 524,
+      "minimum": 500,
+      "wordGate": true,
+      "sections": [
+        "Existing law already controls fitness",
+        "Identify each legal mechanism",
+        "Washing and cleanliness have different legal functions",
+        "Compare safeguards against actual outcomes",
+        "Apply the distinction to enforcement",
+        "Regulatory implementation and residual risk"
+      ],
+      "contextualLinks": [
+        "/legislators/legal/state/203/",
+        "/legislators/legal/rule/",
+        "/bill/safety/text/",
+        "/legislators/legal/state/206/",
+        "/legislators/legal/state/207/",
+        "/bill/redline/minimum/",
+        "/bill/redline/direct/",
+        "/research/studies/sci-007/",
+        "/research/studies/sci-008/",
+        "/safety/appraisal/washing/",
+        "/legislators/legal/findings/permit/",
+        "/bill/rules/text/",
+        "/safety/appraisal/verification/"
+      ],
+      "deepSourceIds": [
+        "ar_203",
+        "rule",
+        "p_safety_text",
+        "ar_206",
+        "ar_207",
+        "option_a",
+        "option_b",
+        "study_sci-007",
+        "study_sci-008",
+        "p_rules_text"
+      ],
+      "unmappedLinks": [],
+      "missingGraphEdges": [],
+      "signals": {
+        "limitation": true,
+        "method": true
+      },
+      "disposition": "structural_review_only_primary_source_and_specialist_review_pending"
+    },
+    {
+      "id": "p_packaging",
+      "route": "/bill/packaging/",
+      "title": "Packaging and disclosure",
+      "words": 536,
+      "minimum": 500,
+      "wordGate": true,
+      "sections": [
+        "Packaging is a physical and informational control",
+        "Subdivision (C): suitability and reused cartons",
+        "Subdivision (D): two independent attributes",
+        "Subdivision (E): connect the carton to the producer",
+        "Test competing disclosure designs",
+        "Evaluate whether disclosure works"
+      ],
+      "contextualLinks": [
+        "/bill/packaging/text/",
+        "/safety/appraisal/packaging/",
+        "/bill/definitions/text/",
+        "/bill/grading/text/",
+        "/legislators/legal/federal/101-17/",
+        "/legislators/legal/state/210/",
+        "/safety/appraisal/consumer/",
+        "/bill/records/text/",
+        "/bill/packaging/comparison/"
+      ],
+      "deepSourceIds": [
+        "p_packaging_text",
+        "p_definitions_text",
+        "p_grading_text",
+        "fed_101-17",
+        "ar_210",
+        "p_records_text"
+      ],
+      "unmappedLinks": [],
+      "missingGraphEdges": [],
+      "signals": {
+        "limitation": true,
+        "method": true
+      },
+      "disposition": "structural_review_only_primary_source_and_specialist_review_pending"
+    },
+    {
+      "id": "p_packaging_compare",
+      "route": "/bill/packaging/comparison/",
+      "title": "Packaging and disclosure — current law and proposal",
+      "words": 519,
+      "minimum": 500,
+      "wordGate": true,
+      "sections": [
+        "Separate the original packing event from retailer replacement",
+        "The 2025 replacement exception is narrow",
+        "What would change for the covered transaction",
+        "Existing federal and state statements remain distinct",
+        "Distinguish identity from provenance",
+        "Assess alternative container policies without inventing a rule"
+      ],
+      "contextualLinks": [
+        "/legislators/legal/state/212/",
+        "/legislators/legal/rule/",
+        "/bill/packaging/text/",
+        "/bill/history/2025-285/",
+        "/legislators/legal/findings/repackaging/",
+        "/bill/grading/text/",
+        "/legislators/legal/federal/101-17/",
+        "/legislators/legal/state/210/",
+        "/legislators/legal/federal/590-50/",
+        "/bill/records/text/",
+        "/safety/appraisal/packaging/",
+        "/economics/intelligence/"
+      ],
+      "deepSourceIds": [
+        "ar_212",
+        "rule",
+        "p_packaging_text",
+        "history_2025-285",
+        "p_grading_text",
+        "fed_101-17",
+        "ar_210",
+        "fed_590-50",
+        "p_records_text"
+      ],
+      "unmappedLinks": [],
+      "missingGraphEdges": [],
+      "signals": {
+        "limitation": true,
+        "method": true
+      },
+      "disposition": "structural_review_only_primary_source_and_specialist_review_pending"
+    },
+    {
+      "id": "p_refrigeration",
+      "route": "/bill/refrigeration/",
+      "title": "Refrigeration",
+      "words": 524,
+      "minimum": 500,
+      "wordGate": true,
+      "sections": [
+        "Read the temperature as a legal condition, not a safety guarantee",
+        "Cooling and storage are different physical processes",
+        "What the experimental record shows",
+        "A cold chain has several handoffs",
+        "A measurement plan needs a defined question",
+        "Household advice remains separate"
+      ],
+      "contextualLinks": [
+        "/bill/refrigeration/text/",
+        "/safety/appraisal/temperature/",
+        "/research/studies/sci-003/",
+        "/research/studies/sci-004/",
+        "/research/studies/sci-011/",
+        "/legislators/legal/state/210/",
+        "/legislators/legal/federal/115-50/",
+        "/research/studies/sci-012/",
+        "/bill/refrigeration/comparison/"
+      ],
+      "deepSourceIds": [
+        "p_refrigeration_text",
+        "study_sci-003",
+        "study_sci-004",
+        "study_sci-011",
+        "ar_210",
+        "fed_115-50",
+        "study_sci-012"
+      ],
+      "unmappedLinks": [],
+      "missingGraphEdges": [],
+      "signals": {
+        "limitation": true,
+        "method": true
+      },
+      "disposition": "structural_review_only_primary_source_and_specialist_review_pending"
+    },
+    {
+      "id": "p_refrigeration_compare",
+      "route": "/bill/refrigeration/comparison/",
+      "title": "Refrigeration — current law and proposal",
+      "words": 536,
+      "minimum": 500,
+      "wordGate": true,
+      "sections": [
+        "The proposed limit builds on existing requirements",
+        "FDA retail scope is independent of state eligibility",
+        "Do not combine different federal exemptions",
+        "The meaning of the proposed starting point",
+        "Evaluate responsibilities at transfer",
+        "Measurement, labels and the limits of equivalence"
+      ],
+      "contextualLinks": [
+        "/legislators/legal/state/210/",
+        "/legislators/legal/rule/",
+        "/bill/refrigeration/text/",
+        "/legislators/legal/federal/115-50/",
+        "/legislators/legal/federal/118-1/",
+        "/legislators/legal/federal/590-50/",
+        "/legislators/legal/findings/federal/",
+        "/bill/eligibility/text/",
+        "/safety/appraisal/temperature/",
+        "/legislators/legal/federal/101-17/",
+        "/research/studies/sci-012/"
+      ],
+      "deepSourceIds": [
+        "ar_210",
+        "rule",
+        "p_refrigeration_text",
+        "fed_115-50",
+        "fed_118-1",
+        "fed_590-50",
+        "p_eligibility_text",
+        "fed_101-17",
+        "study_sci-012"
+      ],
+      "unmappedLinks": [],
+      "missingGraphEdges": [],
+      "signals": {
+        "limitation": true,
+        "method": true
+      },
+      "disposition": "structural_review_only_primary_source_and_specialist_review_pending"
+    },
+    {
+      "id": "p_records",
+      "route": "/bill/records/",
+      "title": "Traceability",
+      "words": 533,
+      "minimum": 500,
+      "wordGate": true,
+      "sections": [
+        "Traceability is a response capability",
+        "From a carton to an affected batch",
+        "Illustrative offline trace exercise",
+        "Retention, privacy and lawful access",
+        "Record quality is not the same as record volume",
+        "What the evidence does and does not establish"
+      ],
+      "contextualLinks": [
+        "/bill/records/text/",
+        "/bill/packaging/text/",
+        "/safety/appraisal/traceability/",
+        "/legislators/legal/findings/permit/",
+        "/bill/limits/text/",
+        "/research/studies/sci-018/",
+        "/bill/records/comparison/",
+        "/safety/appraisal/verification/"
+      ],
+      "deepSourceIds": [
+        "p_records_text",
+        "p_packaging_text",
+        "p_limits_text",
+        "study_sci-018"
+      ],
+      "unmappedLinks": [],
+      "missingGraphEdges": [],
+      "signals": {
+        "limitation": true,
+        "method": true
+      },
+      "disposition": "structural_review_only_primary_source_and_specialist_review_pending"
+    },
+    {
+      "id": "p_records_compare",
+      "route": "/bill/records/comparison/",
+      "title": "Traceability — current law and proposal",
+      "words": 538,
+      "minimum": 500,
+      "wordGate": true,
+      "sections": [
+        "Distinguish invoice duties from proposed batch records",
+        "The existing origin record is not repealed",
+        "Compare the identification systems",
+        "Investigation and access authority",
+        "Define what a successful trace exercise means",
+        "A proportionality assessment requires evidence"
+      ],
+      "contextualLinks": [
+        "/legislators/legal/state/211/",
+        "/legislators/legal/rule/",
+        "/bill/records/text/",
+        "/legislators/legal/state/203/",
+        "/bill/limits/text/",
+        "/bill/packaging/text/",
+        "/legislators/legal/state/214/",
+        "/legislators/legal/findings/federal/",
+        "/economics/intelligence/measurement/producer/",
+        "/safety/appraisal/traceability/",
+        "/research/studies/sci-018/"
+      ],
+      "deepSourceIds": [
+        "ar_211",
+        "rule",
+        "p_records_text",
+        "ar_203",
+        "p_limits_text",
+        "p_packaging_text",
+        "ar_214",
+        "econ_measure_producer",
+        "study_sci-018"
+      ],
+      "unmappedLinks": [],
+      "missingGraphEdges": [],
+      "signals": {
+        "limitation": true,
+        "method": true
+      },
+      "disposition": "structural_review_only_primary_source_and_specialist_review_pending"
+    },
+    {
+      "id": "p_grading",
+      "route": "/bill/grading/",
+      "title": "Grading and truthful labels",
+      "words": 522,
+      "minimum": 500,
+      "wordGate": true,
+      "sections": [
+        "A classification exception is not a fitness exception",
+        "Grade, size and washing status answer different questions",
+        "The cited statutory cross-references",
+        "Examples reveal the boundary of the exception",
+        "Separate evidence of burden from assumptions",
+        "Measure burdens without overstating relief"
+      ],
+      "contextualLinks": [
+        "/bill/grading/text/",
+        "/bill/definitions/text/",
+        "/bill/packaging/text/",
+        "/research/studies/sci-012/",
+        "/legislators/legal/state/206/",
+        "/legislators/legal/state/207/",
+        "/legislators/legal/state/208/",
+        "/legislators/legal/state/212/",
+        "/bill/safety/text/",
+        "/economics/costs/",
+        "/bill/grading/comparison/",
+        "/legislators/legal/findings/grading/"
+      ],
+      "deepSourceIds": [
+        "p_grading_text",
+        "p_definitions_text",
+        "p_packaging_text",
+        "study_sci-012",
+        "ar_206",
+        "ar_207",
+        "ar_208",
+        "ar_212",
+        "p_safety_text"
+      ],
+      "unmappedLinks": [],
+      "missingGraphEdges": [],
+      "signals": {
+        "limitation": true,
+        "method": true
+      },
+      "disposition": "structural_review_only_primary_source_and_specialist_review_pending"
+    },
+    {
+      "id": "p_grading_compare",
+      "route": "/bill/grading/comparison/",
+      "title": "Grading and truthful labels — current law and proposal",
+      "words": 509,
+      "minimum": 500,
+      "wordGate": true,
+      "sections": [
+        "Start with the exact scope of the proposed exception",
+        "Section 206: general authority and adopted standards",
+        "Section 207: several different prohibitions",
+        "Sections 208 and 212: display and packaging",
+        "Review an ungraded designation on its own terms",
+        "Compare actual sales channels and review remaining conflicts"
+      ],
+      "contextualLinks": [
+        "/bill/grading/text/",
+        "/legislators/legal/state/206/",
+        "/legislators/legal/state/207/",
+        "/legislators/legal/state/208/",
+        "/legislators/legal/state/212/",
+        "/legislators/legal/federal/101-17/",
+        "/bill/packaging/text/",
+        "/legislators/legal/rule/",
+        "/bill/redline/minimum/",
+        "/legislators/legal/findings/grading/",
+        "/legislators/legal/findings/permit/"
+      ],
+      "deepSourceIds": [
+        "p_grading_text",
+        "ar_206",
+        "ar_207",
+        "ar_208",
+        "ar_212",
+        "fed_101-17",
+        "p_packaging_text",
+        "rule",
+        "option_a"
+      ],
+      "unmappedLinks": [],
+      "missingGraphEdges": [],
+      "signals": {
+        "limitation": true,
+        "method": true
+      },
+      "disposition": "structural_review_only_primary_source_and_specialist_review_pending"
+    }
+  ],
+  "duplicateParagraphs": []
+}

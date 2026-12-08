@@ -1,0 +1,354 @@
+{
+  "pass": "UE-078.06",
+  "sourceModule": "website/safety-appraisal-analyses.mjs",
+  "baseline": "4efdb547fba0f89a7279e9ed1e1006352aaae4ca",
+  "rows": [
+    {
+      "id": "appraisal_flock",
+      "route": "/safety/appraisal/flock/",
+      "title": "Flock environment and internal contamination",
+      "words": 580,
+      "minimum": 500,
+      "wordGate": true,
+      "sections": [
+        "The upstream hazard",
+        "Production controls and scope",
+        "Sources of evidence and inference",
+        "Proportionate control appraisal",
+        "Illustrative regulatory decision",
+        "Residual risk and verification"
+      ],
+      "contextualLinks": [
+        "/bill/safety/text/",
+        "/research/studies/sci-012/",
+        "/research/studies/sci-013/",
+        "/legislators/legal/federal/118-1/",
+        "/research/studies/sci-018/",
+        "/research/studies/sci-019/",
+        "/legislators/legal/state/214/",
+        "/research/claims/cl-09/"
+      ],
+      "deepSourceIds": [
+        "p_safety_text",
+        "study_sci-012",
+        "study_sci-013",
+        "fed_118-1",
+        "study_sci-018",
+        "study_sci-019",
+        "ar_214",
+        "claim_cl-09"
+      ],
+      "unmappedLinks": [],
+      "missingGraphEdges": [],
+      "signals": {
+        "limitation": true,
+        "method": true
+      },
+      "disposition": "structural_review_only_primary_source_and_specialist_review_pending"
+    },
+    {
+      "id": "appraisal_collection",
+      "route": "/safety/appraisal/collection/",
+      "title": "Collection and screening",
+      "words": 574,
+      "minimum": 500,
+      "wordGate": true,
+      "sections": [
+        "Collection is not a complete safety determination",
+        "Observable defects and hidden conditions",
+        "Defining the acceptance decision",
+        "Rejected product and segregation",
+        "Method performance and feasibility",
+        "Review requirements"
+      ],
+      "contextualLinks": [
+        "/bill/safety/text/",
+        "/research/studies/sci-013/",
+        "/research/studies/sci-019/",
+        "/research/studies/sci-012/",
+        "/legislators/legal/state/206/",
+        "/bill/limits/text/",
+        "/research/claims/cl-01/"
+      ],
+      "deepSourceIds": [
+        "p_safety_text",
+        "study_sci-013",
+        "study_sci-019",
+        "study_sci-012",
+        "ar_206",
+        "p_limits_text",
+        "claim_cl-01"
+      ],
+      "unmappedLinks": [],
+      "missingGraphEdges": [],
+      "signals": {
+        "limitation": true,
+        "method": true
+      },
+      "disposition": "structural_review_only_primary_source_and_specialist_review_pending"
+    },
+    {
+      "id": "appraisal_washing",
+      "route": "/safety/appraisal/washing/",
+      "title": "Washing and cuticle tradeoffs",
+      "words": 576,
+      "minimum": 500,
+      "wordGate": true,
+      "sections": [
+        "Competing mechanisms",
+        "Penetration evidence",
+        "Commercial-process counterevidence",
+        "Distinguishing the proposed pathway",
+        "Evidence necessary for comparison",
+        "Regulatory and residual-risk assessment"
+      ],
+      "contextualLinks": [
+        "/bill/definitions/text/",
+        "/bill/rules/text/",
+        "/research/studies/sci-008/",
+        "/research/studies/sci-009/",
+        "/research/studies/sci-016/",
+        "/research/studies/sci-017/",
+        "/research/claims/cl-05/",
+        "/research/claims/cl-02/",
+        "/bill/safety/text/",
+        "/research/claims/cl-06/"
+      ],
+      "deepSourceIds": [
+        "p_definitions_text",
+        "p_rules_text",
+        "study_sci-008",
+        "study_sci-009",
+        "study_sci-016",
+        "study_sci-017",
+        "claim_cl-05",
+        "claim_cl-02",
+        "p_safety_text",
+        "claim_cl-06"
+      ],
+      "unmappedLinks": [],
+      "missingGraphEdges": [],
+      "signals": {
+        "limitation": true,
+        "method": true
+      },
+      "disposition": "structural_review_only_primary_source_and_specialist_review_pending"
+    },
+    {
+      "id": "appraisal_packaging",
+      "route": "/safety/appraisal/packaging/",
+      "title": "Packaging and cross-contamination",
+      "words": 572,
+      "minimum": 500,
+      "wordGate": true,
+      "sections": [
+        "Packaging as a control interface",
+        "Reuse and residual contamination",
+        "Evidence from product tracing",
+        "Information continuity",
+        "Assessing consumer-facing information",
+        "Validation and unresolved decisions"
+      ],
+      "contextualLinks": [
+        "/bill/packaging/text/",
+        "/research/studies/sci-012/",
+        "/research/studies/sci-018/",
+        "/legislators/legal/state/212/",
+        "/bill/records/text/",
+        "/legislators/legal/federal/101-17/",
+        "/bill/rules/text/"
+      ],
+      "deepSourceIds": [
+        "p_packaging_text",
+        "study_sci-012",
+        "study_sci-018",
+        "ar_212",
+        "p_records_text",
+        "fed_101-17",
+        "p_rules_text"
+      ],
+      "unmappedLinks": [],
+      "missingGraphEdges": [],
+      "signals": {
+        "limitation": true,
+        "method": true
+      },
+      "disposition": "structural_review_only_primary_source_and_specialist_review_pending"
+    },
+    {
+      "id": "appraisal_temperature",
+      "route": "/safety/appraisal/temperature/",
+      "title": "Cold chain and cooling",
+      "words": 550,
+      "minimum": 500,
+      "wordGate": true,
+      "sections": [
+        "The scope of the temperature condition",
+        "Physical quality and microbial risk",
+        "The distinction between ambient and product conditions",
+        "Earlier cooling and transition boundaries",
+        "Excursions and corrective decisions",
+        "Remaining evidence requirements"
+      ],
+      "contextualLinks": [
+        "/bill/refrigeration/text/",
+        "/legislators/legal/federal/115-50/",
+        "/research/studies/sci-004/",
+        "/research/studies/sci-024/",
+        "/research/studies/sci-011/",
+        "/legislators/legal/federal/118-1/",
+        "/legislators/legal/state/210/",
+        "/research/studies/sci-012/",
+        "/research/claims/cl-07/"
+      ],
+      "deepSourceIds": [
+        "p_refrigeration_text",
+        "fed_115-50",
+        "study_sci-004",
+        "study_sci-024",
+        "study_sci-011",
+        "fed_118-1",
+        "ar_210",
+        "study_sci-012",
+        "claim_cl-07"
+      ],
+      "unmappedLinks": [],
+      "missingGraphEdges": [],
+      "signals": {
+        "limitation": true,
+        "method": true
+      },
+      "disposition": "structural_review_only_primary_source_and_specialist_review_pending"
+    },
+    {
+      "id": "appraisal_consumer",
+      "route": "/safety/appraisal/consumer/",
+      "title": "Household disclosure and use",
+      "words": 570,
+      "minimum": 500,
+      "wordGate": true,
+      "sections": [
+        "Disclosure is an informational safeguard",
+        "Federal requirements and additional information",
+        "Household guidance and susceptible consumers",
+        "Comprehension as a measurable question",
+        "Distribution of responsibilities",
+        "Independent verification and residual risk"
+      ],
+      "contextualLinks": [
+        "/bill/packaging/text/",
+        "/research/studies/sci-012/",
+        "/legislators/legal/federal/101-17/",
+        "/research/studies/sci-013/",
+        "/research/claims/cl-07/",
+        "/bill/refrigeration/text/",
+        "/research/claims/cl-06/"
+      ],
+      "deepSourceIds": [
+        "p_packaging_text",
+        "study_sci-012",
+        "fed_101-17",
+        "study_sci-013",
+        "claim_cl-07",
+        "p_refrigeration_text",
+        "claim_cl-06"
+      ],
+      "unmappedLinks": [],
+      "missingGraphEdges": [],
+      "signals": {
+        "limitation": true,
+        "method": true
+      },
+      "disposition": "structural_review_only_primary_source_and_specialist_review_pending"
+    },
+    {
+      "id": "appraisal_traceability",
+      "route": "/safety/appraisal/traceability/",
+      "title": "Batch identity and recall readiness",
+      "words": 582,
+      "minimum": 500,
+      "wordGate": true,
+      "sections": [
+        "Traceability is an incident-response control",
+        "Batch boundaries and information integrity",
+        "Hypothetical offline reconstruction",
+        "Notification without unnecessary personal data",
+        "Retention and enforcement",
+        "Verification and remaining uncertainty"
+      ],
+      "contextualLinks": [
+        "/bill/records/text/",
+        "/research/studies/sci-018/",
+        "/legislators/legal/state/211/",
+        "/bill/limits/text/",
+        "/legislators/legal/state/214/",
+        "/legislators/legal/state/216/",
+        "/bill/packaging/text/"
+      ],
+      "deepSourceIds": [
+        "p_records_text",
+        "study_sci-018",
+        "ar_211",
+        "p_limits_text",
+        "ar_214",
+        "ar_216",
+        "p_packaging_text"
+      ],
+      "unmappedLinks": [],
+      "missingGraphEdges": [],
+      "signals": {
+        "limitation": true,
+        "method": true
+      },
+      "disposition": "structural_review_only_primary_source_and_specialist_review_pending"
+    },
+    {
+      "id": "appraisal_verification",
+      "route": "/safety/appraisal/verification/",
+      "title": "Independent validation and residual risk",
+      "words": 580,
+      "minimum": 500,
+      "wordGate": true,
+      "sections": [
+        "Validation differs from verification",
+        "Evidence hierarchy and endpoint alignment",
+        "Comparator systems and study design",
+        "Control interactions and residual risk",
+        "Independent decision process",
+        "Acceptance boundaries"
+      ],
+      "contextualLinks": [
+        "/bill/rules/text/",
+        "/research/studies/sci-008/",
+        "/research/studies/sci-009/",
+        "/research/studies/sci-016/",
+        "/research/studies/sci-018/",
+        "/research/claims/cl-06/",
+        "/bill/safety/text/",
+        "/bill/refrigeration/text/",
+        "/legislators/legal/federal/118-1/",
+        "/research/studies/sci-012/"
+      ],
+      "deepSourceIds": [
+        "p_rules_text",
+        "study_sci-008",
+        "study_sci-009",
+        "study_sci-016",
+        "study_sci-018",
+        "claim_cl-06",
+        "p_safety_text",
+        "p_refrigeration_text",
+        "fed_118-1",
+        "study_sci-012"
+      ],
+      "unmappedLinks": [],
+      "missingGraphEdges": [],
+      "signals": {
+        "limitation": true,
+        "method": true
+      },
+      "disposition": "structural_review_only_primary_source_and_specialist_review_pending"
+    }
+  ],
+  "duplicateParagraphs": []
+}
