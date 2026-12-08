@@ -728,6 +728,17 @@ try{
  const mm=await (await meta.request.get(origin+'/downloads/media-manifest.json')).json();
  report.checks.push({name:'UE-057 fact sheet and media compilation dates align, original census year preserved',pass:mm.asOf===canonical.asOf&&(await pp.locator('main').innerText()).includes('Research snapshot '+canonical.asOf)&&(await pp.locator('main').innerText()).includes('2022')});
  report.checks.push({name:'UE-057 full fact sheet HTML alternative matches four canonical media records',pass:await pp.locator('.reading-room article').count()===4&&await pp.locator('.reading-room article .sources').count()===4&&mm.records.length===4&&mm.records.every(x=>x.title)&&(await pp.locator('main').innerText()).includes('Full HTML alternative to the PDF')});
+ // UE-080.2: source-backed visual panels and immediate discovery, across four viewports.
+ for(const width of [1440,1366,390,320]){
+  await pp.setViewportSize({width,height:width>=1366?900:844});
+  for(const [route,selector,count] of [['/','.command-pathways a',6],['/research/','.command-pathways a',6],['/legislators/','.discipline-law .discipline-paper-grid a',5],['/safety/science/','.discipline-science .intel-bar',4],['/arkansas/','.discipline-agriculture .intel-bar',2],['/economics/','.discipline-economics .intel-bar',2]]){
+   await pp.goto(origin+route,{waitUntil:'domcontentloaded'});
+   const items=pp.locator(selector);
+   const pass=await items.count()===count&&await items.evaluateAll(es=>es.every(e=>e.getBoundingClientRect().height>0))&&await pp.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2);
+   report.checks.push({name:'UE-080.2 visual inventory '+route+' '+width,pass});
+   await pp.screenshot({path:path.join(out,'ue-080-2-'+width+'-'+(route==='/'?'home':route.replaceAll('/','-').replace(/^-|-$/g,''))+'.png'),fullPage:true,timeout:15000});
+  }
+ }
  await meta.close();
  });
 }catch(e){report.critical.push({reason:'Browser or interaction test: '+e.message});}
