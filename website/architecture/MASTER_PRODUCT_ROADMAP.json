@@ -349,6 +349,51 @@
       "focusedAndTargetedAcceptance": "pending",
       "preview": "not deployed",
       "productionAuthorized": false
+    },
+    "ue0804e": {
+      "verifiedRevision": "c689a7ee35aa35218693ad5223db64604ae6ccf4",
+      "run": 47964720703,
+      "artifacts": {
+        "static": 16125975122,
+        "focused": 16124932706,
+        "geometry": 16125571524,
+        "interactionB": 16124704849
+      },
+      "static": {
+        "routes": 707,
+        "reachable": 707,
+        "searchRecords": 706,
+        "cssBytes": 98829,
+        "searchBytes": 1717886,
+        "errors": 0
+      },
+      "focused": {
+        "checks": 35,
+        "passed": 35,
+        "screenshots": 32,
+        "home390Overflow": 0,
+        "research390Overflow": 0,
+        "parseNormalizeMs": 15.186512,
+        "meanQueryMs": 0.7662101
+      },
+      "geometry": {
+        "tasks": 24,
+        "complete": true,
+        "critical": 0
+      },
+      "interactionB": {
+        "checks": 154,
+        "passed": 149,
+        "failed": 5,
+        "photoPassed": true,
+        "wisconsinPassed": true
+      },
+      "manifestHash": "0765cade20127c867abb908ee69055d8f24b611b5731a8156807fb86df0add28",
+      "distinctBuildHashes": true,
+      "correction": "e51b923a74aff9408a7175df56102c9950451dfa",
+      "fullAcceptance": "pending",
+      "preview": "not deployed",
+      "productionAuthorized": false
     }
   },
   "researchPriority": "Completion-first: prioritize consequential source verification and integrated product acceptance; remaining nonessential 5-ft expansion may be post-release, subject to owner approval."
