@@ -29,10 +29,13 @@
       "id": "UE-081",
       "title": "Legislative intelligence command center",
       "assignments": [
+        "UE-078.01",
+        "UE-078.02",
+        "UE-078.03",
         "UE-078.04"
       ],
       "exitGate": "Nine legal narratives, decision dashboard, primary-source scope and counsel worklist.",
-      "status": "research_prepared_pending_acceptance"
+      "status": "primary_source_reconciliation_in_progress"
     },
     {
       "id": "UE-082",
@@ -774,6 +777,21 @@
       "previousCandidate": "597848febe6d285b0878903e7db39e870803b8cc",
       "method": "two-parent merge preserving candidate content with owner editorial approval",
       "productionAuthorized": false
+    },
+    "ue0810a": {
+      "auditRevision": "2aae250e0b405eb77895971035cd7807cdac215c",
+      "ledger": "website/architecture/UE-081_RESEARCH_ACCEPTANCE_LEDGER.json",
+      "narratives": 162,
+      "originalWords": 74398,
+      "correctedWords": 74466,
+      "graphNodes": 499,
+      "researchNodes": 475,
+      "edges": 1875,
+      "sourceRecords": 271,
+      "batches": 7,
+      "disciplinaryFiles": 15,
+      "roundingCorrections": 8,
+      "scope": "structural audit only; primary source and specialist verification pending"
     }
   },
   "researchPriority": "Completion-first: prioritize consequential source verification and integrated product acceptance; remaining nonessential 5-ft expansion may be post-release, subject to owner approval."
