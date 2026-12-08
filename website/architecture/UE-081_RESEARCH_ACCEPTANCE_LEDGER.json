@@ -6,7 +6,7 @@
   "graph": {
     "nodes": 499,
     "researchNodes": 475,
-    "relationships": 1906,
+    "relationships": 1910,
     "duplicateNodeIds": 0,
     "duplicateExactEdges": 0,
     "missingEndpoints": 0,
@@ -437,7 +437,18 @@
       ],
       "incomingEdges": 33,
       "status": "pending_primary_source_verification",
-      "reviewGate": "Original study, endpoint, comparator, methods, limitations, competing evidence"
+      "reviewGate": "Original study, endpoint, comparator, methods, limitations, competing evidence",
+      "review": {
+        "date": "2026-12-07",
+        "status": "source_record_retrieved_limited_appraisal",
+        "access": "FDA official guidance retrieved",
+        "source": "https://www.fda.gov/food/buy-store-serve-safe-food/what-you-need-know-about-egg-safety",
+        "endpoint": "consumer_guidance",
+        "existingFinding": "Even clean intact eggs can contain Salmonella; refrigerate at ≤40°F, use within three weeks for best quality, cook thoroughly or use pasteurized eggs for raw preparations.",
+        "limitations": "Guidance not an experimental comparison; year not verified precisely, use access date in public citation. Current FDA consumer guidance reopened 2026-12-07; legacy URL redirects to this document.",
+        "independentReview": false,
+        "fullMethodsReappraisal": false
+      }
     },
     {
       "id": "fed_101-17",
@@ -583,7 +594,29 @@
       ],
       "incomingEdges": 19,
       "status": "pending_primary_source_verification",
-      "reviewGate": "Original study, endpoint, comparator, methods, limitations, competing evidence"
+      "reviewGate": "Original study, endpoint, comparator, methods, limitations, competing evidence",
+      "review": {
+        "date": "2026-12-07",
+        "status": "existing_claim_disposition_retained_pending_specialist_review",
+        "claim": "Clean unwashed eggs are safer or equally safe than washed eggs in Arkansas direct sales.",
+        "disposition": "unresolved",
+        "evidence": [
+          "SCI-007",
+          "SCI-008",
+          "SCI-009",
+          "SCI-011",
+          "SCI-012",
+          "SCI-017",
+          "SCI-018",
+          "SCI-019",
+          "SCI-021",
+          "SCI-016",
+          "SCI-022",
+          "SCI-023"
+        ],
+        "publicUse": "No comparative illness-risk estimate available; expert review needed.",
+        "independentReview": false
+      }
     },
     {
       "id": "fed_115-50",
@@ -864,7 +897,18 @@
       ],
       "incomingEdges": 19,
       "status": "pending_primary_source_verification",
-      "reviewGate": "Original study, endpoint, comparator, methods, limitations, competing evidence"
+      "reviewGate": "Original study, endpoint, comparator, methods, limitations, competing evidence",
+      "review": {
+        "date": "2026-12-07",
+        "status": "source_record_retrieved_limited_appraisal",
+        "access": "Indexed abstract retrieved",
+        "source": "https://pubmed.ncbi.nlm.nih.gov/24621821/",
+        "endpoint": "challenge_study",
+        "existingFinding": "Wash effects varied by strain and assay. At 20°C, PCR detected internal contamination more often in washed eggs (74% vs 36%); direct culture reported 18% vs 16%. Agar-shell experiments also found greater penetration after the evaluated washing process.",
+        "limitations": "Artificial challenge rather than ordinary farm exposure; PCR may detect nonviable organisms. Agar-shell and whole-egg results are not interchangeable. Results cannot establish Arkansas comparative illness rates.",
+        "independentReview": false,
+        "fullMethodsReappraisal": false
+      }
     },
     {
       "id": "ar_206",
@@ -1072,7 +1116,18 @@
       ],
       "incomingEdges": 14,
       "status": "pending_primary_source_verification",
-      "reviewGate": "Original study, endpoint, comparator, methods, limitations, competing evidence"
+      "reviewGate": "Original study, endpoint, comparator, methods, limitations, competing evidence",
+      "review": {
+        "date": "2026-12-07",
+        "status": "source_record_retrieved_limited_appraisal",
+        "access": "CDC final report reopened and FDA indexed report retrieved",
+        "source": "https://www.cdc.gov/salmonella/outbreaks/shell-eggs-07-26/index.html",
+        "endpoint": "outbreak_record",
+        "existingFinding": "FDA reported 134 cases in 18 states, 34 hospitalizations and no deaths. Three FDA environmental samples matched the outbreak strain. Arkansas appears in both case-state and product-distribution lists. Investigation closed September 3; July 22 recall.",
+        "limitations": "No washing-status comparison, denominator, Arkansas-specific small-flock estimate or attribution of illness to a washing protocol. Reported cases are not all infections; do not infer risk per dozen or use as proof for either sales model.",
+        "independentReview": false,
+        "fullMethodsReappraisal": false
+      }
     },
     {
       "id": "ar_207",
@@ -1122,7 +1177,18 @@
       ],
       "incomingEdges": 14,
       "status": "pending_primary_source_verification",
-      "reviewGate": "Original study, endpoint, comparator, methods, limitations, competing evidence"
+      "reviewGate": "Original study, endpoint, comparator, methods, limitations, competing evidence",
+      "review": {
+        "date": "2026-12-07",
+        "status": "source_record_retrieved_limited_appraisal",
+        "access": "Indexed abstract retrieved",
+        "source": "https://pubmed.ncbi.nlm.nih.gov/29253282/",
+        "endpoint": "controlled_quality",
+        "existingFinding": "Refrigeration dominated physical-quality preservation. At week 15, refrigerated washed, washed/oiled and unwashed groups averaged Haugh scores of 64.5, 67.3 and 63.3. Refrigerated washed and unwashed groups had similar weight loss.",
+        "limitations": "Single commercial flock; cuticle integrity not measured. Ambient group was unwashed only, so washing and temperature effects cannot be fully separated. Physical quality is not pathogen safety. Selected methods/results extracted from university-hosted full text; screenshot service could not render PDF. Transport audit on 2026-12-06 could not resolve university PDF host. USDA ARS official summary reopened and confirms study identity and physical-quality conclusions; it does not replace the complete methods/results source. Publisher DOI is 10.3382/ps/pex351.",
+        "independentReview": false,
+        "fullMethodsReappraisal": false
+      }
     },
     {
       "id": "ar_211",
@@ -1220,7 +1286,18 @@
       ],
       "incomingEdges": 14,
       "status": "pending_primary_source_verification",
-      "reviewGate": "Original study, endpoint, comparator, methods, limitations, competing evidence"
+      "reviewGate": "Original study, endpoint, comparator, methods, limitations, competing evidence",
+      "review": {
+        "date": "2026-12-07",
+        "status": "source_record_retrieved_limited_appraisal",
+        "access": "Indexed abstract retrieved",
+        "source": "https://pubmed.ncbi.nlm.nih.gov/40646910/",
+        "endpoint": "controlled_quality",
+        "existingFinding": "Compared with unwashed controls, surface total aerobic counts fell by 1.23 log10 CFU/mL after washing and 1.48 after combined treatment. Unwashed groups retained greater shell strength after two weeks, while internal aerobic counts stayed below 10 CFU/g across treatments during the experiment. Microscopy showed treatment-associated cuticle erosion.",
+        "limitations": "Single flock, selected intact clean eggs, specific commercial process and four-week experiment. Total aerobic counts are not pathogen-specific tests; low internal counts do not establish pathogen absence or equivalent consumer illness risk. Experimental temperatures are not consumer storage advice. No Arkansas direct-sales validation.",
+        "independentReview": false,
+        "fullMethodsReappraisal": false
+      }
     },
     {
       "id": "draft",
@@ -1258,11 +1335,23 @@
         "p_safety_compare",
         "discovery_topic_science",
         "review_group_science",
-        "media_safety"
+        "media_safety",
+        "appraisal_washing"
       ],
-      "incomingEdges": 14,
+      "incomingEdges": 15,
       "status": "pending_primary_source_verification",
-      "reviewGate": "Original study, endpoint, comparator, methods, limitations, competing evidence"
+      "reviewGate": "Original study, endpoint, comparator, methods, limitations, competing evidence",
+      "review": {
+        "date": "2026-12-07",
+        "status": "source_record_retrieved_limited_appraisal",
+        "access": "Indexed abstract retrieved",
+        "source": "https://pubmed.ncbi.nlm.nih.gov/39458336/",
+        "endpoint": "controlled_adherence",
+        "existingFinding": "Confocal Salmonella adherence did not differ significantly; culture-based counts were significantly lower on unwashed than washed shells. Complete experimental cuticle removal increased adherence in several assays.",
+        "limitations": "Assay-dependent results; comparison involved graded/ungraded white eggs from one strain. Adherence is not penetration or illness.",
+        "independentReview": false,
+        "fullMethodsReappraisal": false
+      }
     },
     {
       "id": "study_sci-009",
@@ -1280,7 +1369,18 @@
       ],
       "incomingEdges": 12,
       "status": "pending_primary_source_verification",
-      "reviewGate": "Original study, endpoint, comparator, methods, limitations, competing evidence"
+      "reviewGate": "Original study, endpoint, comparator, methods, limitations, competing evidence",
+      "review": {
+        "date": "2026-12-07",
+        "status": "source_record_retrieved_limited_appraisal",
+        "access": "Indexed abstract retrieved",
+        "source": "https://pubmed.ncbi.nlm.nih.gov/14717344/",
+        "endpoint": "challenge_study",
+        "existingFinding": "Under the evaluated optimum conditions, the authors reported a shell-surface Salmonella reduction exceeding five log units and no recovery from tested egg contents. Results depend on the processing conditions.",
+        "limitations": "Challenge experiment and selected optimum protocol; absence of recovery is not proof of zero risk. No full-text methods appraisal or Arkansas small-producer validation.",
+        "independentReview": false,
+        "fullMethodsReappraisal": false
+      }
     },
     {
       "id": "study_sci-011",
@@ -1298,7 +1398,18 @@
       ],
       "incomingEdges": 10,
       "status": "pending_primary_source_verification",
-      "reviewGate": "Original study, endpoint, comparator, methods, limitations, competing evidence"
+      "reviewGate": "Original study, endpoint, comparator, methods, limitations, competing evidence",
+      "review": {
+        "date": "2026-12-07",
+        "status": "source_record_retrieved_limited_appraisal",
+        "access": "EFSA official summary reopened",
+        "source": "https://www.efsa.europa.eu/en/press/news/140731",
+        "endpoint": "risk_assessment",
+        "existingFinding": "Longer storage at home or retail increases modeled food poisoning risk.",
+        "limitations": "EU assumptions and supply chains; not an Arkansas-specific assessment. UE-052 original opinion abstract rechecked; relative risk scenarios are modeled under 2014 EU assumptions, not measured Arkansas illness or safe-storage durations. No full-text methods reappraisal.",
+        "independentReview": false,
+        "fullMethodsReappraisal": false
+      }
     },
     {
       "id": "study_sci-013",
@@ -1316,7 +1427,18 @@
       ],
       "incomingEdges": 7,
       "status": "pending_primary_source_verification",
-      "reviewGate": "Original study, endpoint, comparator, methods, limitations, competing evidence"
+      "reviewGate": "Original study, endpoint, comparator, methods, limitations, competing evidence",
+      "review": {
+        "date": "2026-12-07",
+        "status": "source_record_retrieved_limited_appraisal",
+        "access": "CDC official guidance reopened",
+        "source": "https://www.cdc.gov/healthy-pets/about/backyard-poultry.html",
+        "endpoint": "producer_guidance",
+        "existingFinding": "CDC recommends clean nests, frequent collection, disposal of cracked eggs, prompt refrigeration and thorough cooking. Backyard guidance cautions against washing warm newly laid eggs with colder water.",
+        "limitations": "Household backyard guidance is not authorization to sell unwashed eggs or a validated commercial cleaning protocol. September 24, 2026 CDC backyard poultry advisory reopened: household advice is not a validated commercial protocol; contact with poultry or its environment is a separate exposure route.",
+        "independentReview": false,
+        "fullMethodsReappraisal": false
+      }
     },
     {
       "id": "claim_cl-01",
@@ -1333,7 +1455,21 @@
       ],
       "incomingEdges": 7,
       "status": "pending_primary_source_verification",
-      "reviewGate": "Original study, endpoint, comparator, methods, limitations, competing evidence"
+      "reviewGate": "Original study, endpoint, comparator, methods, limitations, competing evidence",
+      "review": {
+        "date": "2026-12-07",
+        "status": "existing_claim_disposition_retained_pending_specialist_review",
+        "claim": "The cuticle contributes to the shell's natural microbial barrier.",
+        "disposition": "supported_with_qualification",
+        "evidence": [
+          "SCI-001",
+          "SCI-007",
+          "SCI-019",
+          "SCI-020"
+        ],
+        "publicUse": "Explain mechanism; not a guarantee.",
+        "independentReview": false
+      }
     },
     {
       "id": "fed_590-50",
@@ -1444,7 +1580,20 @@
       ],
       "incomingEdges": 5,
       "status": "pending_primary_source_verification",
-      "reviewGate": "Original study, endpoint, comparator, methods, limitations, competing evidence"
+      "reviewGate": "Original study, endpoint, comparator, methods, limitations, competing evidence",
+      "review": {
+        "date": "2026-12-07",
+        "status": "existing_claim_disposition_retained_pending_specialist_review",
+        "claim": "Unwashed eggs always last longer than washed eggs.",
+        "disposition": "not_supported",
+        "evidence": [
+          "SCI-002",
+          "SCI-003",
+          "SCI-004"
+        ],
+        "publicUse": "Do not publish as fact.",
+        "independentReview": false
+      }
     },
     {
       "id": "option_a",
@@ -1502,7 +1651,18 @@
       ],
       "incomingEdges": 10,
       "status": "pending_primary_source_verification",
-      "reviewGate": "Original study, endpoint, comparator, methods, limitations, competing evidence"
+      "reviewGate": "Original study, endpoint, comparator, methods, limitations, competing evidence",
+      "review": {
+        "date": "2026-12-07",
+        "status": "source_record_retrieved_limited_appraisal",
+        "access": "Indexed abstract retrieved",
+        "source": "https://pubmed.ncbi.nlm.nih.gov/27283684/",
+        "endpoint": "controlled_quality",
+        "existingFinding": "Refrigerated unwashed treatment performed best on several quality metrics; washing reduced cuticle coverage.",
+        "limitations": "Specific handling conditions; physical quality endpoints are not safety or consumer storage limits.",
+        "independentReview": false,
+        "fullMethodsReappraisal": false
+      }
     },
     {
       "id": "study_sci-004",
@@ -1518,7 +1678,18 @@
       ],
       "incomingEdges": 11,
       "status": "pending_primary_source_verification",
-      "reviewGate": "Original study, endpoint, comparator, methods, limitations, competing evidence"
+      "reviewGate": "Original study, endpoint, comparator, methods, limitations, competing evidence",
+      "review": {
+        "date": "2026-12-07",
+        "status": "source_record_retrieved_limited_appraisal",
+        "access": "PMC full-text page retrieved; selected quality results",
+        "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12799917/",
+        "endpoint": "controlled_quality",
+        "existingFinding": "At 4°C, unwashed and washed/oiled groups retained Grade A Haugh-unit scores through week 27; washed and delayed-washed groups through week 18. At week 1, ambient unwashed, washed and delayed-washed groups were Grade B by Haugh-unit score. Ambient physical-quality measurements ceased after week 8 as quality fell below measurable limits.",
+        "limitations": "Commercial egg setting, two trials with equipment failure and unequal sample availability (maximum 60 per treatment at weeks 0–8 and 30 at weeks 10–27). Measurements on broken or invalid samples excluded. Quality grades are not food-safety tests or safe storage durations. One results sentence refers to A-21 W in the refrigerated subsection; use the abstract and explicit treatment descriptions rather than resolving that label by assumption. No Arkansas illness-risk estimate.",
+        "independentReview": false,
+        "fullMethodsReappraisal": false
+      }
     },
     {
       "id": "study_sci-019",
@@ -1534,7 +1705,18 @@
       ],
       "incomingEdges": 8,
       "status": "pending_primary_source_verification",
-      "reviewGate": "Original study, endpoint, comparator, methods, limitations, competing evidence"
+      "reviewGate": "Original study, endpoint, comparator, methods, limitations, competing evidence",
+      "review": {
+        "date": "2026-12-07",
+        "status": "source_record_retrieved_limited_appraisal",
+        "access": "PubMed record reopened",
+        "source": "https://pubmed.ncbi.nlm.nih.gov/16822571/",
+        "endpoint": "controlled_penetration",
+        "existingFinding": "Lower cuticle deposition was associated with penetrated shells across strains. Shell thickness and pore count were not significant predictors in the reported agar approach.",
+        "limitations": "Abstract review only; challenge-study endpoints and organisms differ. No direct comparison of commercial washing or consumer illness.",
+        "independentReview": false,
+        "fullMethodsReappraisal": false
+      }
     },
     {
       "id": "ar_216",
@@ -1572,7 +1754,23 @@
       ],
       "incomingEdges": 4,
       "status": "pending_primary_source_verification",
-      "reviewGate": "Original study, endpoint, comparator, methods, limitations, competing evidence"
+      "reviewGate": "Original study, endpoint, comparator, methods, limitations, competing evidence",
+      "review": {
+        "date": "2026-12-07",
+        "status": "existing_claim_disposition_retained_pending_specialist_review",
+        "claim": "Proper commercial washing can reduce shell bacterial contamination.",
+        "disposition": "supported_with_qualification",
+        "evidence": [
+          "SCI-009",
+          "SCI-010",
+          "SCI-016",
+          "SCI-017",
+          "SCI-022",
+          "SCI-023"
+        ],
+        "publicUse": "Do not generalize to unvalidated wash procedures.",
+        "independentReview": false
+      }
     },
     {
       "id": "claim_cl-07",
@@ -1587,7 +1785,23 @@
       ],
       "incomingEdges": 3,
       "status": "pending_primary_source_verification",
-      "reviewGate": "Original study, endpoint, comparator, methods, limitations, competing evidence"
+      "reviewGate": "Original study, endpoint, comparator, methods, limitations, competing evidence",
+      "review": {
+        "date": "2026-12-07",
+        "status": "existing_claim_disposition_retained_pending_specialist_review",
+        "claim": "An intact bloom makes unrefrigerated retail sale or extended household storage safe.",
+        "disposition": "not_supported",
+        "evidence": [
+          "SCI-003",
+          "SCI-004",
+          "SCI-005",
+          "SCI-011",
+          "SCI-012",
+          "SCI-024"
+        ],
+        "publicUse": "Reject; retain applicable cold chain and FDA home advice.",
+        "independentReview": false
+      }
     },
     {
       "id": "fed_57-100",
@@ -1625,7 +1839,18 @@
       ],
       "incomingEdges": 7,
       "status": "pending_primary_source_verification",
-      "reviewGate": "Original study, endpoint, comparator, methods, limitations, competing evidence"
+      "reviewGate": "Original study, endpoint, comparator, methods, limitations, competing evidence",
+      "review": {
+        "date": "2026-12-07",
+        "status": "source_record_retrieved_limited_appraisal",
+        "access": "PubMed record reopened",
+        "source": "https://pubmed.ncbi.nlm.nih.gov/35281050/",
+        "endpoint": "review",
+        "existingFinding": "Intact cuticle contributes physical and chemical protection, including pore plugs.",
+        "limitations": "Does not establish actual illness risk of a particular retail pathway.",
+        "independentReview": false,
+        "fullMethodsReappraisal": false
+      }
     },
     {
       "id": "study_sci-005",
@@ -1640,7 +1865,18 @@
       ],
       "incomingEdges": 8,
       "status": "pending_primary_source_verification",
-      "reviewGate": "Original study, endpoint, comparator, methods, limitations, competing evidence"
+      "reviewGate": "Original study, endpoint, comparator, methods, limitations, competing evidence",
+      "review": {
+        "date": "2026-12-07",
+        "status": "access_blocked_prior_disposition_retained",
+        "access": "Publisher inaccessible",
+        "source": "https://www.sciencedirect.com/science/article/pii/S105661712600067X",
+        "endpoint": "controlled_spoilage",
+        "existingFinding": "USDA abstract reports no observed spoilage in refrigerated groups and onset of room-temperature spoilage at about eight weeks. Microbial communities differed by treatment.",
+        "limitations": "Agency record accepted April 20, 2026; publication date unavailable. Agency sampling ends week 26, whereas publisher listing references week 27; unresolved. Spoilage endpoints do not measure pathogen absence. USDA ARS abstract reopened in UE-043: week 26 final sample remains inconsistent with publisher indexed description of week 27. Publisher full text could not be accessed; no resolution claimed.",
+        "independentReview": false,
+        "fullMethodsReappraisal": false
+      }
     },
     {
       "id": "study_sci-017",
@@ -1655,7 +1891,18 @@
       ],
       "incomingEdges": 7,
       "status": "pending_primary_source_verification",
-      "reviewGate": "Original study, endpoint, comparator, methods, limitations, competing evidence"
+      "reviewGate": "Original study, endpoint, comparator, methods, limitations, competing evidence",
+      "review": {
+        "date": "2026-12-07",
+        "status": "source_record_retrieved_limited_appraisal",
+        "access": "PubMed record reopened",
+        "source": "https://pubmed.ncbi.nlm.nih.gov/23727650/",
+        "endpoint": "challenge_study",
+        "existingFinding": "Indexed abstract describes both surface removal and subsequent penetration risk.",
+        "limitations": "Direct page blocked; indexed abstract only. Experimental challenge cannot establish illness incidence.",
+        "independentReview": false,
+        "fullMethodsReappraisal": false
+      }
     },
     {
       "id": "study_sci-022",
@@ -1670,7 +1917,18 @@
       ],
       "incomingEdges": 6,
       "status": "pending_primary_source_verification",
-      "reviewGate": "Original study, endpoint, comparator, methods, limitations, competing evidence"
+      "reviewGate": "Original study, endpoint, comparator, methods, limitations, competing evidence",
+      "review": {
+        "date": "2026-12-07",
+        "status": "access_blocked_prior_disposition_retained",
+        "access": "No readable lines",
+        "source": "https://pubmed.ncbi.nlm.nih.gov/15553650/",
+        "endpoint": "comparative_storage_study",
+        "existingFinding": "The refrigerated washed samples yielded fewer recoverable enteric bacteria than unwashed samples; several genera, including Salmonella, were identified in the unwashed samples.",
+        "limitations": "Abstract-level appraisal; commercial plant setting, surface recovery and isolate identification, not a measure of consumer illness. Related storage publications may use overlapping samples; do not pool as independent trials without verification.",
+        "independentReview": false,
+        "fullMethodsReappraisal": false
+      }
     },
     {
       "id": "ar_204",
@@ -1706,7 +1964,23 @@
       ],
       "incomingEdges": 3,
       "status": "pending_primary_source_verification",
-      "reviewGate": "Original study, endpoint, comparator, methods, limitations, competing evidence"
+      "reviewGate": "Original study, endpoint, comparator, methods, limitations, competing evidence",
+      "review": {
+        "date": "2026-12-07",
+        "status": "existing_claim_disposition_retained_pending_specialist_review",
+        "claim": "Washing can reduce cuticle coverage, but effects are protocol dependent.",
+        "disposition": "supported_with_qualification",
+        "evidence": [
+          "SCI-002",
+          "SCI-006",
+          "SCI-007",
+          "SCI-008",
+          "SCI-021",
+          "SCI-016"
+        ],
+        "publicUse": "Present both results.",
+        "independentReview": false
+      }
     },
     {
       "id": "claim_cl-08",
@@ -1720,7 +1994,18 @@
       ],
       "incomingEdges": 3,
       "status": "pending_primary_source_verification",
-      "reviewGate": "Original study, endpoint, comparator, methods, limitations, competing evidence"
+      "reviewGate": "Original study, endpoint, comparator, methods, limitations, competing evidence",
+      "review": {
+        "date": "2026-12-07",
+        "status": "existing_claim_disposition_retained_pending_specialist_review",
+        "claim": "Other regulatory systems recognize nonwashed eggs.",
+        "disposition": "supported_with_qualification",
+        "evidence": [
+          "SCI-014"
+        ],
+        "publicUse": "Describe jurisdiction, grade and exceptions; no inferred equivalence.",
+        "independentReview": false
+      }
     },
     {
       "id": "study_sci-006",
@@ -1734,7 +2019,18 @@
       ],
       "incomingEdges": 5,
       "status": "pending_primary_source_verification",
-      "reviewGate": "Original study, endpoint, comparator, methods, limitations, competing evidence"
+      "reviewGate": "Original study, endpoint, comparator, methods, limitations, competing evidence",
+      "review": {
+        "date": "2026-12-07",
+        "status": "access_blocked_prior_disposition_retained",
+        "access": "Browser challenge",
+        "source": "https://pubmed.ncbi.nlm.nih.gov/22004811/",
+        "endpoint": "controlled_cuticle",
+        "existingFinding": "No detected irreversible cuticle damage under evaluated protocol.",
+        "limitations": "Specific washing method, older hens, cuticle endpoint; not proof all washing harmless.",
+        "independentReview": false,
+        "fullMethodsReappraisal": false
+      }
     },
     {
       "id": "study_sci-015",
@@ -1748,7 +2044,18 @@
       ],
       "incomingEdges": 5,
       "status": "pending_primary_source_verification",
-      "reviewGate": "Original study, endpoint, comparator, methods, limitations, competing evidence"
+      "reviewGate": "Original study, endpoint, comparator, methods, limitations, competing evidence",
+      "review": {
+        "date": "2026-12-07",
+        "status": "source_record_retrieved_limited_appraisal",
+        "access": "PMC full-text page reopened",
+        "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8814822/",
+        "endpoint": "controlled_cuticle",
+        "existingFinding": "Impaired coverage was observed in 23%, 34% and 37% of eggs across increasing age groups. Genotype had a substantial effect.",
+        "limitations": "Commercial flocks; staining scores rather than pathogen or human illness endpoints.",
+        "independentReview": false,
+        "fullMethodsReappraisal": false
+      }
     },
     {
       "id": "study_sci-020",
@@ -1762,7 +2069,18 @@
       ],
       "incomingEdges": 4,
       "status": "pending_primary_source_verification",
-      "reviewGate": "Original study, endpoint, comparator, methods, limitations, competing evidence"
+      "reviewGate": "Original study, endpoint, comparator, methods, limitations, competing evidence",
+      "review": {
+        "date": "2026-12-07",
+        "status": "access_blocked_prior_disposition_retained",
+        "access": "Browser challenge",
+        "source": "https://pubmed.ncbi.nlm.nih.gov/30476345/",
+        "endpoint": "controlled_penetration",
+        "existingFinding": "Better natural cuticle deposition was associated with reduced penetration susceptibility in the studied lines.",
+        "limitations": "Abstract-level evidence; genetic-line associations do not establish a wash-treatment effect or consumer illness risk.",
+        "independentReview": false,
+        "fullMethodsReappraisal": false
+      }
     },
     {
       "id": "study_sci-021",
@@ -1776,7 +2094,18 @@
       ],
       "incomingEdges": 6,
       "status": "pending_primary_source_verification",
-      "reviewGate": "Original study, endpoint, comparator, methods, limitations, competing evidence"
+      "reviewGate": "Original study, endpoint, comparator, methods, limitations, competing evidence",
+      "review": {
+        "date": "2026-12-07",
+        "status": "source_record_retrieved_limited_appraisal",
+        "access": "Indexed abstract retrieved",
+        "source": "https://pubmed.ncbi.nlm.nih.gov/24859187/",
+        "endpoint": "controlled_penetration",
+        "existingFinding": "Tested isolates survived on shells during experimental incubation and had capacity for shell penetration.",
+        "limitations": "Abstract-level evidence; overlapping authors and laboratory context with SCI-008; not an independent replication of Arkansas sales conditions.",
+        "independentReview": false,
+        "fullMethodsReappraisal": false
+      }
     },
     {
       "id": "study_sci-023",
@@ -1790,7 +2119,18 @@
       ],
       "incomingEdges": 5,
       "status": "pending_primary_source_verification",
-      "reviewGate": "Original study, endpoint, comparator, methods, limitations, competing evidence"
+      "reviewGate": "Original study, endpoint, comparator, methods, limitations, competing evidence",
+      "review": {
+        "date": "2026-12-07",
+        "status": "access_blocked_prior_disposition_retained",
+        "access": "No readable article",
+        "source": "https://pubmed.ncbi.nlm.nih.gov/18493013/",
+        "endpoint": "commercial_processing_observation",
+        "existingFinding": "The authors reported that identified enteric genera and species were recovered less often after full commercial processing than from unwashed eggs.",
+        "limitations": "Abstract only; possible sampling overlap with other Musgrove commercial-processing papers must be resolved before synthesis. Multi-stage processing cannot isolate washing effects. Organism recovery does not establish comparative illness rates.",
+        "independentReview": false,
+        "fullMethodsReappraisal": false
+      }
     },
     {
       "id": "study_sci-024",
@@ -1804,7 +2144,18 @@
       ],
       "incomingEdges": 5,
       "status": "pending_primary_source_verification",
-      "reviewGate": "Original study, endpoint, comparator, methods, limitations, competing evidence"
+      "reviewGate": "Original study, endpoint, comparator, methods, limitations, competing evidence",
+      "review": {
+        "date": "2026-12-07",
+        "status": "source_record_retrieved_limited_appraisal",
+        "access": "PMC full-text indexed results retrieved",
+        "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13512529/",
+        "endpoint": "controlled_quality",
+        "existingFinding": "Elevated temperature accelerated deterioration in internal quality. At 35°C yolk index declined rapidly, approaching zero late in the short-term experiment; yolk pH rose from 6.18 to 7.48 by day 24. Shell strength showed no significant changes across tested conditions. Cooler storage preserved measured physical attributes.",
+        "limitations": "Separate supermarket and farm batches for short and long experiments; no controlled washed-versus-unwashed comparison, microbial safety endpoint or illness assessment. Authors explicitly identify 10°C as above ideal US refrigeration temperature; not storage advice. Results section mentions 25°C once despite methods listing 21°C; do not extract that temperature contrast. No extrapolation of fitted quality-decay models to food safety.",
+        "independentReview": false,
+        "fullMethodsReappraisal": false
+      }
     },
     {
       "id": "ar_201",
@@ -1876,11 +2227,23 @@
       "category": "science",
       "priority": 1,
       "dependentNarrativeIds": [
-        "appraisal_flock"
+        "appraisal_flock",
+        "appraisal_collection"
       ],
-      "incomingEdges": 2,
+      "incomingEdges": 3,
       "status": "pending_primary_source_verification",
-      "reviewGate": "Original study, endpoint, comparator, methods, limitations, competing evidence"
+      "reviewGate": "Original study, endpoint, comparator, methods, limitations, competing evidence",
+      "review": {
+        "date": "2026-12-07",
+        "status": "existing_claim_disposition_retained_pending_specialist_review",
+        "claim": "Clean intact eggs can still contain Salmonella.",
+        "disposition": "supported",
+        "evidence": [
+          "SCI-012"
+        ],
+        "publicUse": "Explicit public safety warning.",
+        "independentReview": false
+      }
     },
     {
       "id": "claim_cl-10",
@@ -1893,7 +2256,16 @@
       ],
       "incomingEdges": 3,
       "status": "pending_primary_source_verification",
-      "reviewGate": "Original study, endpoint, comparator, methods, limitations, competing evidence"
+      "reviewGate": "Original study, endpoint, comparator, methods, limitations, competing evidence",
+      "review": {
+        "date": "2026-12-07",
+        "status": "existing_claim_disposition_retained_pending_specialist_review",
+        "claim": "Small-farm customers want unwashed eggs and will pay a premium.",
+        "disposition": "unresolved",
+        "evidence": [],
+        "publicUse": "Demand hypothesis; voluntary surveys needed.",
+        "independentReview": false
+      }
     },
     {
       "id": "claim_cl-11",
@@ -1906,7 +2278,19 @@
       ],
       "incomingEdges": 1,
       "status": "pending_primary_source_verification",
-      "reviewGate": "Original study, endpoint, comparator, methods, limitations, competing evidence"
+      "reviewGate": "Original study, endpoint, comparator, methods, limitations, competing evidence",
+      "review": {
+        "date": "2026-12-07",
+        "status": "existing_claim_disposition_retained_pending_specialist_review",
+        "claim": "Natural cuticle coverage varies by hen genotype and age.",
+        "disposition": "supported_with_qualification",
+        "evidence": [
+          "SCI-015",
+          "SCI-007"
+        ],
+        "publicUse": "Describe variability without equating coverage scores with illness risk.",
+        "independentReview": false
+      }
     },
     {
       "id": "claim_cl-13",
@@ -1915,11 +2299,23 @@
       "category": "science",
       "priority": 1,
       "dependentNarrativeIds": [
-        "science_risk"
+        "science_risk",
+        "appraisal_verification"
       ],
-      "incomingEdges": 2,
+      "incomingEdges": 3,
       "status": "pending_primary_source_verification",
-      "reviewGate": "Original study, endpoint, comparator, methods, limitations, competing evidence"
+      "reviewGate": "Original study, endpoint, comparator, methods, limitations, competing evidence",
+      "review": {
+        "date": "2026-12-07",
+        "status": "existing_claim_disposition_retained_pending_specialist_review",
+        "claim": "A positive PCR result establishes viable Salmonella and consumer illness risk.",
+        "disposition": "not_supported",
+        "evidence": [
+          "SCI-008"
+        ],
+        "publicUse": "Distinguish molecular detection from culture and actual illness outcomes.",
+        "independentReview": false
+      }
     },
     {
       "id": "history_2023-467",
@@ -2026,11 +2422,23 @@
       "category": "science",
       "priority": 1,
       "dependentNarrativeIds": [
-        "science_methods"
+        "science_methods",
+        "appraisal_washing"
       ],
-      "incomingEdges": 4,
+      "incomingEdges": 5,
       "status": "pending_primary_source_verification",
-      "reviewGate": "Original study, endpoint, comparator, methods, limitations, competing evidence"
+      "reviewGate": "Original study, endpoint, comparator, methods, limitations, competing evidence",
+      "review": {
+        "date": "2026-12-07",
+        "status": "source_record_retrieved_limited_appraisal",
+        "access": "Indexed abstract retrieved",
+        "source": "https://pubmed.ncbi.nlm.nih.gov/16300075/",
+        "endpoint": "processing_observation",
+        "existingFinding": "The associated USDA abstract reports lower microbial counts at packing than at accumulation and less frequent Salmonella recovery during and after processing. Commercial processing is a multi-stage intervention, not simply wet washing in isolation.",
+        "limitations": "Facility-level observation, multiple processing stages, not a randomized comparison of Arkansas direct household eggs. The 2004 conference abstract and 2005 journal paper describe the same sampling inventory and must not be counted as independent replications.",
+        "independentReview": false,
+        "fullMethodsReappraisal": false
+      }
     },
     {
       "id": "study_sci-014",
@@ -2043,7 +2451,18 @@
       ],
       "incomingEdges": 3,
       "status": "pending_primary_source_verification",
-      "reviewGate": "Original study, endpoint, comparator, methods, limitations, competing evidence"
+      "reviewGate": "Original study, endpoint, comparator, methods, limitations, competing evidence",
+      "review": {
+        "date": "2026-12-07",
+        "status": "source_record_retrieved_limited_appraisal",
+        "access": "EUR-Lex consolidated text reopened",
+        "source": "https://eur-lex.europa.eu/eli/reg_del/2023/2465",
+        "endpoint": "comparative_regulation",
+        "existingFinding": "EU generally prohibits washing Class A eggs subject to exceptions; recognizes potential cuticle damage and hygienically controlled washing.",
+        "limitations": "Different legal and production systems; does not establish safety equivalence or authorize US ambient retail sales.",
+        "independentReview": false,
+        "fullMethodsReappraisal": false
+      }
     },
     {
       "id": "claim_cl-04",
@@ -2054,7 +2473,23 @@
       "dependentNarrativeIds": [],
       "incomingEdges": 2,
       "status": "pending_primary_source_verification",
-      "reviewGate": "Original study, endpoint, comparator, methods, limitations, competing evidence"
+      "reviewGate": "Original study, endpoint, comparator, methods, limitations, competing evidence",
+      "review": {
+        "date": "2026-12-07",
+        "status": "existing_claim_disposition_retained_pending_specialist_review",
+        "claim": "Refrigeration preserves egg quality across washing treatments.",
+        "disposition": "supported",
+        "evidence": [
+          "SCI-002",
+          "SCI-003",
+          "SCI-004",
+          "SCI-005",
+          "SCI-016",
+          "SCI-024"
+        ],
+        "publicUse": "Separate research temperature from consumer guidance.",
+        "independentReview": false
+      }
     },
     {
       "id": "claim_cl-12",
@@ -2065,7 +2500,19 @@
       "dependentNarrativeIds": [],
       "incomingEdges": 1,
       "status": "pending_primary_source_verification",
-      "reviewGate": "Original study, endpoint, comparator, methods, limitations, competing evidence"
+      "reviewGate": "Original study, endpoint, comparator, methods, limitations, competing evidence",
+      "review": {
+        "date": "2026-12-07",
+        "status": "existing_claim_disposition_retained_pending_specialist_review",
+        "claim": "The 2026 spoilage experiment establishes safe storage for six months.",
+        "disposition": "not_supported",
+        "evidence": [
+          "SCI-005",
+          "SCI-012"
+        ],
+        "publicUse": "No experimental duration should replace consumer guidance.",
+        "independentReview": false
+      }
     },
     {
       "id": "history_1969-220",
@@ -4939,5 +5386,18 @@
     "contextualLinksAdded": 43,
     "graphRelationshipsAdded": 31,
     "status": "contextual integration complete; owner editorial review, static build, consolidated-code and counsel review outstanding"
+  },
+  "scienceIntegration": {
+    "revision": "c4e45ce3eea2791e8d7510726e1a84e65968d0ba",
+    "narratives": 13,
+    "originalWords": 7493,
+    "bodyWords": 8428,
+    "totalAnalyticalWords": 78025,
+    "sourceRecords": 24,
+    "claimRecords": 13,
+    "blockedRecords": 5,
+    "independentApproval": false,
+    "comparativeIllnessRisk": "unresolved",
+    "scope": "Registry-level disposition and targeted source retrieval, not exhaustive full-text appraisal"
   }
 }

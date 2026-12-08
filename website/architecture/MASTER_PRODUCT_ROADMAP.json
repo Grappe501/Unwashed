@@ -45,7 +45,7 @@
         "UE-078.06"
       ],
       "exitGate": "Method and safeguard synthesis, competing evidence, transparent limits.",
-      "status": "research_prepared_pending_acceptance"
+      "status": "expanded_source_dispositions_recorded_specialist_and_static_review_pending"
     },
     {
       "id": "UE-083",
@@ -811,6 +811,29 @@
         "approvedUpper": 42
       },
       "legalSourceDispositions": 43,
+      "productionAuthorized": false
+    },
+    "ue082": {
+      "revision": "c4e45ce3eea2791e8d7510726e1a84e65968d0ba",
+      "narratives": 13,
+      "originalWords": 7493,
+      "bodyWords": 8428,
+      "totalAnalyticalWords": 78025,
+      "sourceRecords": 24,
+      "claimRecords": 13,
+      "blockedRecords": 5,
+      "independentApproval": false,
+      "comparativeIllnessRisk": "unresolved",
+      "scope": "Registry-level disposition and targeted source retrieval, not exhaustive full-text appraisal",
+      "graph": {
+        "nodes": 499,
+        "researchNodes": 475,
+        "relationships": 1910,
+        "duplicateNodeIds": 0,
+        "duplicateExactEdges": 0,
+        "missingEndpoints": 0,
+        "approvedUpper": 42
+      },
       "productionAuthorized": false
     }
   },
