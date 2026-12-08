@@ -587,6 +587,193 @@
       "fullAcceptance": "outstanding",
       "preview": "not deployed",
       "productionAuthorized": false
+    },
+    "ownerUpperElevationApproval": {
+      "approvalDate": "2026-12-07",
+      "scope": "Editorial owner approval of 42 upper-elevation narratives; not independent expert, legal, safety, engineering or production approval",
+      "counts": {
+        "5000": 33,
+        "15000": 7,
+        "30000": 2
+      },
+      "previousStatuses": [
+        {
+          "id": "home",
+          "previous": "owner_approved_prose"
+        },
+        {
+          "id": "overview",
+          "previous": "owner_approved_prose"
+        },
+        {
+          "id": "bill",
+          "previous": "owner_advanced_to_subject_review"
+        },
+        {
+          "id": "research",
+          "previous": "owner_advanced_to_subject_review"
+        },
+        {
+          "id": "safety",
+          "previous": "owner_advanced_to_subject_review"
+        },
+        {
+          "id": "economics",
+          "previous": "owner_advanced_to_subject_review"
+        },
+        {
+          "id": "arkansas",
+          "previous": "owner_advanced_to_subject_review"
+        },
+        {
+          "id": "legislators",
+          "previous": "owner_advanced_to_subject_review"
+        },
+        {
+          "id": "citizens",
+          "previous": "owner_advanced_to_subject_review"
+        },
+        {
+          "id": "access",
+          "previous": "owner_advanced_to_next_pass"
+        },
+        {
+          "id": "standards",
+          "previous": "owner_advanced_to_next_pass"
+        },
+        {
+          "id": "implementation",
+          "previous": "owner_advanced_to_next_pass"
+        },
+        {
+          "id": "options",
+          "previous": "owner_advanced_to_next_pass"
+        },
+        {
+          "id": "status",
+          "previous": "owner_advanced_to_next_pass"
+        },
+        {
+          "id": "studies",
+          "previous": "owner_advanced_to_next_pass"
+        },
+        {
+          "id": "claims",
+          "previous": "owner_advanced_to_next_pass"
+        },
+        {
+          "id": "states",
+          "previous": "owner_advanced_to_next_pass"
+        },
+        {
+          "id": "legal_sources",
+          "previous": "owner_advanced_to_next_pass"
+        },
+        {
+          "id": "discovery",
+          "previous": "owner_advanced_to_next_pass"
+        },
+        {
+          "id": "bloom",
+          "previous": "owner_advanced_to_next_pass"
+        },
+        {
+          "id": "storage",
+          "previous": "owner_advanced_to_next_pass"
+        },
+        {
+          "id": "handling",
+          "previous": "owner_advanced_to_next_pass"
+        },
+        {
+          "id": "science",
+          "previous": "owner_advanced_to_next_pass"
+        },
+        {
+          "id": "appraisal",
+          "previous": "owner_advanced_to_next_pass"
+        },
+        {
+          "id": "washing",
+          "previous": "owner_advanced_to_next_pass"
+        },
+        {
+          "id": "costs",
+          "previous": "owner_advanced_to_next_pass"
+        },
+        {
+          "id": "demand",
+          "previous": "owner_advanced_to_next_pass"
+        },
+        {
+          "id": "econ_intel",
+          "previous": "owner_advanced_to_next_pass"
+        },
+        {
+          "id": "flocks",
+          "previous": "owner_advanced_to_next_pass"
+        },
+        {
+          "id": "markets",
+          "previous": "owner_advanced_to_next_pass"
+        },
+        {
+          "id": "production",
+          "previous": "owner_advanced_to_next_pass"
+        },
+        {
+          "id": "atlas",
+          "previous": "owner_advanced_to_next_pass"
+        },
+        {
+          "id": "counties",
+          "previous": "owner_advanced_to_next_pass"
+        },
+        {
+          "id": "legal",
+          "previous": "owner_advanced_to_next_pass"
+        },
+        {
+          "id": "history",
+          "previous": "owner_advanced_to_next_pass"
+        },
+        {
+          "id": "papers",
+          "previous": "written_owner_review_pending"
+        },
+        {
+          "id": "packet",
+          "previous": "written_owner_review_pending"
+        },
+        {
+          "id": "review",
+          "previous": "owner_advanced_to_next_pass"
+        },
+        {
+          "id": "learn",
+          "previous": "written_owner_review_pending"
+        },
+        {
+          "id": "facts",
+          "previous": "written_owner_review_pending"
+        },
+        {
+          "id": "participation",
+          "previous": "written_owner_review_pending"
+        },
+        {
+          "id": "media",
+          "previous": "written_owner_review_pending"
+        }
+      ],
+      "mainResearchMerge": "1fa3d48d7aa7cf821b1a2ddc0fdd4ad0db52030a",
+      "mainApprovalRevision": "9f842796d30319f749d2f4a2bc40c55fcd8c3f74"
+    },
+    "mainReconciliationAfterResearchMerge": {
+      "main": "9f842796d30319f749d2f4a2bc40c55fcd8c3f74",
+      "previousCandidate": "597848febe6d285b0878903e7db39e870803b8cc",
+      "method": "two-parent merge preserving candidate content with owner editorial approval",
+      "productionAuthorized": false
     }
   },
   "researchPriority": "Completion-first: prioritize consequential source verification and integrated product acceptance; remaining nonessential 5-ft expansion may be post-release, subject to owner approval."
