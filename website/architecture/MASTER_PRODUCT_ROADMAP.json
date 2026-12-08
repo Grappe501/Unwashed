@@ -35,7 +35,7 @@
         "UE-078.04"
       ],
       "exitGate": "Nine legal narratives, decision dashboard, primary-source scope and counsel worklist.",
-      "status": "primary_source_reconciliation_in_progress"
+      "status": "contextual_integration_complete_owner_and_validation_pending"
     },
     {
       "id": "UE-082",
@@ -792,6 +792,26 @@
       "disciplinaryFiles": 15,
       "roundingCorrections": 8,
       "scope": "structural audit only; primary source and specialist verification pending"
+    },
+    "ue0811c": {
+      "revision": "5695e0b39f2fbce41f6ca80df28e8c5ba29e5ae9",
+      "narratives": 33,
+      "bodyWords": 21347,
+      "totalAnalyticalWords": 77090,
+      "contextualLinksAdded": 43,
+      "graphRelationshipsAdded": 31,
+      "status": "contextual integration complete; owner editorial review, static build, consolidated-code and counsel review outstanding",
+      "graph": {
+        "nodes": 499,
+        "researchNodes": 475,
+        "relationships": 1906,
+        "duplicateNodeIds": 0,
+        "duplicateExactEdges": 0,
+        "missingEndpoints": 0,
+        "approvedUpper": 42
+      },
+      "legalSourceDispositions": 43,
+      "productionAuthorized": false
     }
   },
   "researchPriority": "Completion-first: prioritize consequential source verification and integrated product acceptance; remaining nonessential 5-ft expansion may be post-release, subject to owner approval."

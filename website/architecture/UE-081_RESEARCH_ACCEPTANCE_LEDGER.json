@@ -6,7 +6,7 @@
   "graph": {
     "nodes": 499,
     "researchNodes": 475,
-    "relationships": 1875,
+    "relationships": 1906,
     "duplicateNodeIds": 0,
     "duplicateExactEdges": 0,
     "missingEndpoints": 0,
@@ -386,9 +386,11 @@
         "discovery_topic_law",
         "discovery_topic_precedents",
         "learn_law",
-        "media_law"
+        "media_law",
+        "p_refrigeration",
+        "option_c"
       ],
-      "incomingEdges": 27,
+      "incomingEdges": 29,
       "status": "pending_primary_source_verification",
       "reviewGate": "Official operative text, effective date, scope, jurisdiction, exact citation",
       "review": {
@@ -1926,9 +1928,13 @@
       "category": "legal",
       "priority": 1,
       "dependentNarrativeIds": [
-        "p_eligibility_compare"
+        "p_eligibility_compare",
+        "p_eligibility",
+        "p_effective_date",
+        "ar_statutes",
+        "finding_retailer"
       ],
-      "incomingEdges": 2,
+      "incomingEdges": 6,
       "status": "pending_primary_source_verification",
       "reviewGate": "Official operative text, effective date, scope, jurisdiction, exact citation",
       "review": {
@@ -1949,9 +1955,22 @@
       "category": "legal",
       "priority": 1,
       "dependentNarrativeIds": [
-        "p_eligibility_compare"
+        "p_eligibility_compare",
+        "p_eligibility",
+        "p_definitions",
+        "p_definitions_compare",
+        "p_limits",
+        "p_refrigeration",
+        "p_grading",
+        "p_rules",
+        "p_rules_compare",
+        "p_effective_date",
+        "ar_statutes",
+        "finding_retailer",
+        "finding_grading",
+        "finding_permit"
       ],
-      "incomingEdges": 2,
+      "incomingEdges": 15,
       "status": "pending_primary_source_verification",
       "reviewGate": "Official operative text, effective date, scope, jurisdiction, exact citation",
       "review": {
@@ -1972,9 +1991,21 @@
       "category": "legal",
       "priority": 1,
       "dependentNarrativeIds": [
-        "p_packaging_compare"
+        "p_packaging_compare",
+        "p_limits_compare",
+        "p_safety",
+        "p_safety_compare",
+        "p_packaging",
+        "p_grading_compare",
+        "p_implementation",
+        "p_effective_date",
+        "option_redline",
+        "option_c",
+        "ar_statutes",
+        "findings",
+        "finding_repackaging"
       ],
-      "incomingEdges": 2,
+      "incomingEdges": 14,
       "status": "pending_primary_source_verification",
       "reviewGate": "Official operative text, effective date, scope, jurisdiction, exact citation",
       "review": {
@@ -4899,5 +4930,14 @@
       "finding": "Non-TCS product condition; raw animal foods included in TCS definition, subject to statutory exclusions. Qualifying third-party seller permitted. Do not infer shell-egg exemption.",
       "limitation": "Official current consolidated code and agency classification not obtained"
     }
+  },
+  "legislativeIntegration": {
+    "revision": "5695e0b39f2fbce41f6ca80df28e8c5ba29e5ae9",
+    "narratives": 33,
+    "bodyWords": 21347,
+    "totalAnalyticalWords": 77090,
+    "contextualLinksAdded": 43,
+    "graphRelationshipsAdded": 31,
+    "status": "contextual integration complete; owner editorial review, static build, consolidated-code and counsel review outstanding"
   }
 }
