@@ -16729,6 +16729,396 @@
       "to": "claim_cl-13",
       "phrase": "safeguard evidence and limitation",
       "kind": "optional_contextual_link"
+    },
+    {
+      "from": "p_eligibility",
+      "to": "history_2023-467",
+      "phrase": "Act 467 of 2023",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "p_eligibility",
+      "to": "history_2023-598",
+      "phrase": "Act 598",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "p_eligibility_compare",
+      "to": "history_2023-467",
+      "phrase": "Act 467",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "p_eligibility_compare",
+      "to": "history_2023-598",
+      "phrase": "Act 598",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "p_definitions",
+      "to": "history_2023-598",
+      "phrase": "Act 598",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "p_definitions_compare",
+      "to": "history_2023-598",
+      "phrase": "Act 598",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "p_limits",
+      "to": "history_2023-598",
+      "phrase": "Act 598",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "p_limits_compare",
+      "to": "history_2025-285",
+      "phrase": "Act 285 of 2025",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "p_safety",
+      "to": "history_2025-285",
+      "phrase": "Act 285",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "p_safety_compare",
+      "to": "rule",
+      "phrase": "2 CAR 157-101",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "p_safety_compare",
+      "to": "history_2025-285",
+      "phrase": "Act 285",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "p_packaging",
+      "to": "history_2025-285",
+      "phrase": "Act 285",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "p_packaging_compare",
+      "to": "rule",
+      "phrase": "2 CAR 157-103",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "p_packaging_compare",
+      "to": "history_2025-285",
+      "phrase": "Act 285",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "p_packaging_compare",
+      "to": "fed_101-17",
+      "phrase": "21 CFR 101.17(h)",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "p_refrigeration",
+      "to": "history_2023-598",
+      "phrase": "Act 598",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "p_refrigeration",
+      "to": "rule",
+      "phrase": "2 CAR 157-103",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "p_refrigeration_compare",
+      "to": "fed_590-50",
+      "phrase": "9 CFR 590.50(b)",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "p_refrigeration_compare",
+      "to": "fed_115-50",
+      "phrase": "21 CFR 115.50",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "p_grading",
+      "to": "history_2023-598",
+      "phrase": "Act 598",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "p_grading_compare",
+      "to": "history_2025-285",
+      "phrase": "Act 285",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "p_rules",
+      "to": "history_2023-598",
+      "phrase": "Act 598",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "p_rules_compare",
+      "to": "history_2023-598",
+      "phrase": "Act 598",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "p_implementation",
+      "to": "history_2025-285",
+      "phrase": "Act 285",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "p_effective_date",
+      "to": "history_2023-467",
+      "phrase": "Act 467",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "p_effective_date",
+      "to": "history_2023-598",
+      "phrase": "Act 598",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "p_effective_date",
+      "to": "history_2025-285",
+      "phrase": "Act 285",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "option_redline",
+      "to": "history_2025-285",
+      "phrase": "Act 285",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "option_c",
+      "to": "history_2025-285",
+      "phrase": "Act 285",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "option_c",
+      "to": "rule",
+      "phrase": "2 CAR 157-101",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "ar_statutes",
+      "to": "history_2023-467",
+      "phrase": "Act 467",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "ar_statutes",
+      "to": "history_2023-598",
+      "phrase": "Act 598",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "ar_statutes",
+      "to": "history_2025-285",
+      "phrase": "Act 285",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "findings",
+      "to": "history_2025-285",
+      "phrase": "Act 285",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "findings",
+      "to": "rule",
+      "phrase": "2 CAR 157-103",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "finding_retailer",
+      "to": "history_2023-467",
+      "phrase": "Act 467",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "finding_retailer",
+      "to": "history_2023-598",
+      "phrase": "Act 598",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "finding_repackaging",
+      "to": "history_2025-285",
+      "phrase": "Act 285",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "finding_grading",
+      "to": "history_2023-598",
+      "phrase": "Act 598",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "finding_permit",
+      "to": "history_2023-598",
+      "phrase": "Act 598",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "finding_federal",
+      "to": "fed_118-1",
+      "phrase": "21 CFR part 118",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "finding_federal",
+      "to": "fed_115-50",
+      "phrase": "21 CFR 115.50",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "finding_federal",
+      "to": "fed_590-50",
+      "phrase": "9 CFR 590.50(b)",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "science_anatomy",
+      "to": "study_sci-019",
+      "phrase": "penetration study",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "science_methods",
+      "to": "study_sci-010",
+      "phrase": "commercial processing observation",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "science_methods",
+      "to": "study_sci-008",
+      "phrase": "strain-specific challenge",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "science_storage",
+      "to": "study_sci-003",
+      "phrase": "2018 quality study",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "science_storage",
+      "to": "study_sci-004",
+      "phrase": "27-week quality experiment",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "science_storage",
+      "to": "study_sci-024",
+      "phrase": "2026 temperature study",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "science_risk",
+      "to": "study_sci-008",
+      "phrase": "strain challenge",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "science_risk",
+      "to": "study_sci-018",
+      "phrase": "outbreak investigation",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "science_international",
+      "to": "study_sci-012",
+      "phrase": "FDA consumer guidance",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "appraisal_flock",
+      "to": "study_sci-013",
+      "phrase": "CDC backyard poultry record",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "appraisal_flock",
+      "to": "study_sci-012",
+      "phrase": "FDA egg safety record",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "appraisal_collection",
+      "to": "study_sci-019",
+      "phrase": "shell penetration study",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "appraisal_collection",
+      "to": "claim_cl-09",
+      "phrase": "clean-shell claim",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "appraisal_washing",
+      "to": "study_sci-010",
+      "phrase": "commercial process observation",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "appraisal_washing",
+      "to": "study_sci-007",
+      "phrase": "cuticle and adherence study",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "appraisal_packaging",
+      "to": "study_sci-018",
+      "phrase": "outbreak record",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "appraisal_packaging",
+      "to": "study_sci-012",
+      "phrase": "FDA safety guidance",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "appraisal_temperature",
+      "to": "study_sci-004",
+      "phrase": "extended quality study",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "appraisal_temperature",
+      "to": "study_sci-011",
+      "phrase": "EFSA risk assessment",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "appraisal_traceability",
+      "to": "study_sci-018",
+      "phrase": "2026 outbreak record",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "appraisal_verification",
+      "to": "claim_cl-13",
+      "phrase": "PCR interpretation claim",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "appraisal_verification",
+      "to": "claim_cl-06",
+      "phrase": "comparative-risk claim",
+      "kind": "optional_contextual_link"
     }
   ],
   "coveragePolicy": "All remaining generated routes must be classified by the build inventory before narrative conversion; utilities and record-pagination may remain non-narrative.",
