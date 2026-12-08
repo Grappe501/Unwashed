@@ -365,7 +365,7 @@ try{
   await page.goto(origin+'/bill/'+id+'/');
   const story=page.locator('.provision-reading');
   const exactLink=story.locator('a[href="/bill/'+id+'/text/"]:visible').first();
-  const comparison=story.locator('a[href="/bill/'+id+'/comparison/"]:visible').first();
+  const comparison=page.locator('main a[href="/bill/'+id+'/comparison/"]:visible').first();
   const provisionWords=(await story.innerText()).trim().split(/\s+/).length;
   const visibleExact=await exactLink.isVisible(),visibleComparison=await comparison.isVisible();const ok=provisionWords>=100&&visibleExact&&visibleComparison;
   await exactLink.click();
