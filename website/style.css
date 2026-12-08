@@ -639,3 +639,5 @@ pre.legal:focus-visible{outline:3px solid #a04427;outline-offset:3px}pre.legal{m
 @media(max-width:680px){.research-trail{font-size:11px}.research-orientation{padding:12px}.research-levels span{font-size:11px}#library-search{display:grid;grid-template-columns:1fr}.search-result-status{font-size:11px}}
 
 @media(max-width:680px){main.interior{min-width:0;max-width:100%;box-sizing:border-box;overflow-wrap:anywhere}main.interior article,main.interior .pair>*{min-width:0;max-width:100%;box-sizing:border-box}main.interior pre{max-width:100%;overflow:auto}}
+
+@media(max-width:680px){.command-entry nav.command-pathways{display:grid;text-align:left;min-width:0;margin:0}.command-entry nav.command-pathways a{white-space:normal;min-width:0;max-width:100%;overflow-wrap:anywhere;text-align:left}.command-entry nav.command-pathways a>span{min-width:0}.command-entry nav.command-pathways small{white-space:normal}}
