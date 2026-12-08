@@ -323,6 +323,32 @@
       "fullMatrixAcceptance": "outstanding",
       "preview": "not deployed",
       "productionAuthorized": false
+    },
+    "ue0804d": {
+      "candidate": "c689a7ee35aa35218693ad5223db64604ae6ccf4",
+      "run": 47964720703,
+      "verifiedStaticRevision": "ca45c450cb648bf7ee7a5b1de583ff1a5bb59972",
+      "verifiedStaticRun": 47964636075,
+      "artifact": 16125437444,
+      "static": {
+        "routes": 707,
+        "reachable": 707,
+        "searchRecords": 706,
+        "cssBytes": 98829,
+        "searchBytes": 1717886,
+        "errors": 0,
+        "frozenPublications": 7,
+        "exactProvisions": 11
+      },
+      "strengthenedEngineeringRun": 47960912686,
+      "engineeringJobSnapshot": {
+        "success": 53,
+        "inProgress": 4,
+        "queued": 12
+      },
+      "focusedAndTargetedAcceptance": "pending",
+      "preview": "not deployed",
+      "productionAuthorized": false
     }
   },
   "researchPriority": "Completion-first: prioritize consequential source verification and integrated product acceptance; remaining nonessential 5-ft expansion may be post-release, subject to owner approval."
