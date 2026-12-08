@@ -189,15 +189,10 @@ jobs:
           path: audit-output/focused/
           if-no-files-found: error
 
-  targeted-regression:
+  targeted-build:
     if: github.ref_name == 'integration/ue-080-4a-closeout'
     needs: validate
     runs-on: ubuntu-24.04
-    timeout-minutes: 40
-    strategy:
-      fail-fast: false
-      matrix:
-        shard: [geometry-320-0, interaction-a, interaction-b]
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -209,11 +204,38 @@ jobs:
       - run: python3 -m pip install -r website/requirements-pdf.txt
       - run: node website/build.mjs
       - run: npm install --no-save --no-package-lock playwright@1.51.1 axe-core@4.10.3
-      - run: npx playwright install --with-deps chromium
       - run: UE_BROWSER_SHARD=manifest node website/audit/browser-audit.mjs
+      - run: tar -cf targeted-dist.tar dist && sha256sum targeted-dist.tar > targeted-dist.sha256
+      - uses: actions/upload-artifact@v4
+        with:
+          name: targeted-build
+          path: |
+            targeted-dist.tar
+            targeted-dist.sha256
+            audit-output/task-manifest.json
+
+  targeted-regression:
+    if: github.ref_name == 'integration/ue-080-4a-closeout'
+    needs: targeted-build
+    runs-on: ubuntu-24.04
+    timeout-minutes: 40
+    strategy:
+      fail-fast: false
+      matrix:
+        shard: [geometry-320-0, interaction-a, interaction-b]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - uses: actions/download-artifact@v4
+        with:
+          name: targeted-build
+      - run: sha256sum -c targeted-dist.sha256 && tar -xf targeted-dist.tar
+      - run: npm install --no-save --no-package-lock playwright@1.51.1 axe-core@4.10.3
+      - run: npx playwright install --with-deps chromium
       - run: |
-          tar -cf browser-dist.tar dist
-          export UE_BROWSER_BUILD_HASH=$(sha256sum browser-dist.tar | cut -d ' ' -f1)
+          export UE_BROWSER_BUILD_HASH=$(cut -d ' ' -f1 targeted-dist.sha256)
           timeout --signal=TERM --kill-after=15s 30m node website/audit/browser-audit.mjs
         env:
           UE_BROWSER_SHARD: ${{ matrix.shard }}
