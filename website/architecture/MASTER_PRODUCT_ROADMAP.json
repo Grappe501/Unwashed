@@ -16,14 +16,14 @@
       "title": "Engineering stabilization and integration",
       "assignments": [],
       "exitGate": "Reproducible integrated candidate; static, exact text, frozen hashes, full/focused browser and exact-revision preview evidence; no promotion without gate.",
-      "status": "integration_candidate_ci_pending_ancestry_conflict"
+      "status": "ancestry_reconciled_full_browser_acceptance_pending"
     },
     {
       "id": "UE-080",
       "title": "Visual experience forensic review",
       "assignments": [],
       "exitGate": "Real desktop/laptop/tablet/mobile screenshots and owner-approved differentiated editorial design; verify accessibility and usability.",
-      "status": "isolated_visual_implementation_pending_acceptance"
+      "status": "focused_visual_closeout_pending"
     },
     {
       "id": "UE-081",
@@ -206,6 +206,29 @@
         320
       ],
       "acceptance": "pending",
+      "productionAuthorized": false
+    },
+    "ue0804a": {
+      "branch": "integration/ue-080-4a-closeout",
+      "merge": "e45deb1a98be263a8d89373568c37fa633853903",
+      "mainBehind": 0,
+      "mergeTreeDifferences": 0,
+      "verifiedVisualRevision": "e40de5547d12eb20906e7a4fdbe339626072d4eb",
+      "staticArtifact": 16123342714,
+      "desktopArtifact": 16122309892,
+      "buildArtifact": 16124725472,
+      "routes": 707,
+      "reachable": 707,
+      "searchRecords": 706,
+      "staticErrors": 0,
+      "frozenProvisionsPassed": 11,
+      "desktopTasks": 24,
+      "desktopCritical": 0,
+      "correctedRevision": "2fd035df51937c61e865af4b7a1deea08dd03056",
+      "correctedRun": 47963008572,
+      "focusedViewportChecks": 28,
+      "fullMatrixAcceptance": "not established",
+      "preview": "not deployed",
       "productionAuthorized": false
     }
   },
