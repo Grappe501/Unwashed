@@ -16,7 +16,7 @@
       "title": "Engineering stabilization and integration",
       "assignments": [],
       "exitGate": "Reproducible integrated candidate; static, exact text, frozen hashes, full/focused browser and exact-revision preview evidence; no promotion without gate.",
-      "status": "recovery_implementation_pending_ci"
+      "status": "static_accepted_browser_matrix_in_progress"
     },
     {
       "id": "UE-080",
@@ -144,6 +144,30 @@
         "prepared_pending_engineering_and_specialist_review": 10
       },
       "runtimeAcceptance": "pending",
+      "productionAuthorized": false
+    },
+    "ue0792": {
+      "verifiedRevision": "b50b9cee92fafa13e8cbae1a52f8e2efa3c292c9",
+      "run": 47959937477,
+      "staticArtifact": 16122163144,
+      "buildArtifact": 16123616379,
+      "buildSha256": "ade77fcb5d25a756ca6cace3e61e89036d7520dc0ce47490516aea09969b7c61",
+      "manifestSha256": "0765cade20127c867abb908ee69055d8f24b611b5731a8156807fb86df0add28",
+      "tasks": 1392,
+      "shards": 67,
+      "routes": 707,
+      "reachable": 707,
+      "searchRecords": 706,
+      "internalLinks": 23689,
+      "staticErrors": 0,
+      "screenshotArtifacts": [
+        16122049308,
+        16123796128
+      ],
+      "observations": [
+        "Desktop and mobile home readable; research navigation and evidence discovery below long introductory prose; research article container has minimal interior padding."
+      ],
+      "acceptance": "partial; aggregation not yet established",
       "productionAuthorized": false
     }
   },
