@@ -7,7 +7,7 @@
       "id": "p_safety",
       "route": "/bill/safety/",
       "title": "Cleanliness and inspection",
-      "words": 532,
+      "words": 597,
       "minimum": 500,
       "wordGate": true,
       "sections": [
@@ -16,7 +16,8 @@
         "Washing status is not a screening result",
         "Operational alternatives and verification",
         "Design a repeatable assessment",
-        "What the provision does not settle"
+        "What the provision does not settle",
+        "Visible cleanliness is not microbiological clearance"
       ],
       "contextualLinks": [
         "/bill/safety/text/",
@@ -46,13 +47,25 @@
         "limitation": true,
         "method": true
       },
-      "disposition": "structural_review_only_primary_source_and_specialist_review_pending"
+      "disposition": "structural_review_only_primary_source_and_specialist_review_pending",
+      "baselineWords": 532,
+      "legalReview": {
+        "status": "targeted_primary_act_and_rule_reconciliation_added",
+        "authorities": [
+          "Act 598 §§4–6",
+          "Act 285 §1",
+          "2 CAR 157-101,157-103",
+          "9 CFR 590.50,590.200",
+          "21 CFR 115.50,101.17(h)"
+        ],
+        "limitations": "Consolidated code, operative dates, transaction-specific applicability and specialist validation outstanding"
+      }
     },
     {
       "id": "p_safety_compare",
       "route": "/bill/safety/comparison/",
       "title": "Cleanliness and inspection — current law and proposal",
-      "words": 524,
+      "words": 594,
       "minimum": 500,
       "wordGate": true,
       "sections": [
@@ -61,7 +74,8 @@
         "Washing and cleanliness have different legal functions",
         "Compare safeguards against actual outcomes",
         "Apply the distinction to enforcement",
-        "Regulatory implementation and residual risk"
+        "Regulatory implementation and residual risk",
+        "Keep the statutory settings separate"
       ],
       "contextualLinks": [
         "/legislators/legal/state/203/",
@@ -96,13 +110,25 @@
         "limitation": true,
         "method": true
       },
-      "disposition": "structural_review_only_primary_source_and_specialist_review_pending"
+      "disposition": "structural_review_only_primary_source_and_specialist_review_pending",
+      "baselineWords": 524,
+      "legalReview": {
+        "status": "targeted_primary_act_and_rule_reconciliation_added",
+        "authorities": [
+          "Act 598 §§4–6",
+          "Act 285 §1",
+          "2 CAR 157-101,157-103",
+          "9 CFR 590.50,590.200",
+          "21 CFR 115.50,101.17(h)"
+        ],
+        "limitations": "Consolidated code, operative dates, transaction-specific applicability and specialist validation outstanding"
+      }
     },
     {
       "id": "p_packaging",
       "route": "/bill/packaging/",
       "title": "Packaging and disclosure",
-      "words": 536,
+      "words": 614,
       "minimum": 500,
       "wordGate": true,
       "sections": [
@@ -111,7 +137,8 @@
         "Subdivision (D): two independent attributes",
         "Subdivision (E): connect the carton to the producer",
         "Test competing disclosure designs",
-        "Evaluate whether disclosure works"
+        "Evaluate whether disclosure works",
+        "Producer carton reuse versus retailer replacement"
       ],
       "contextualLinks": [
         "/bill/packaging/text/",
@@ -138,13 +165,25 @@
         "limitation": true,
         "method": true
       },
-      "disposition": "structural_review_only_primary_source_and_specialist_review_pending"
+      "disposition": "structural_review_only_primary_source_and_specialist_review_pending",
+      "baselineWords": 536,
+      "legalReview": {
+        "status": "targeted_primary_act_and_rule_reconciliation_added",
+        "authorities": [
+          "Act 598 §§4–6",
+          "Act 285 §1",
+          "2 CAR 157-101,157-103",
+          "9 CFR 590.50,590.200",
+          "21 CFR 115.50,101.17(h)"
+        ],
+        "limitations": "Consolidated code, operative dates, transaction-specific applicability and specialist validation outstanding"
+      }
     },
     {
       "id": "p_packaging_compare",
       "route": "/bill/packaging/comparison/",
       "title": "Packaging and disclosure — current law and proposal",
-      "words": 519,
+      "words": 590,
       "minimum": 500,
       "wordGate": true,
       "sections": [
@@ -153,7 +192,8 @@
         "What would change for the covered transaction",
         "Existing federal and state statements remain distinct",
         "Distinguish identity from provenance",
-        "Assess alternative container policies without inventing a rule"
+        "Assess alternative container policies without inventing a rule",
+        "Resolve the container-transfer discrepancy"
       ],
       "contextualLinks": [
         "/legislators/legal/state/212/",
@@ -186,13 +226,25 @@
         "limitation": true,
         "method": true
       },
-      "disposition": "structural_review_only_primary_source_and_specialist_review_pending"
+      "disposition": "structural_review_only_primary_source_and_specialist_review_pending",
+      "baselineWords": 519,
+      "legalReview": {
+        "status": "targeted_primary_act_and_rule_reconciliation_added",
+        "authorities": [
+          "Act 598 §§4–6",
+          "Act 285 §1",
+          "2 CAR 157-101,157-103",
+          "9 CFR 590.50,590.200",
+          "21 CFR 115.50,101.17(h)"
+        ],
+        "limitations": "Consolidated code, operative dates, transaction-specific applicability and specialist validation outstanding"
+      }
     },
     {
       "id": "p_refrigeration",
       "route": "/bill/refrigeration/",
       "title": "Refrigeration",
-      "words": 524,
+      "words": 589,
       "minimum": 500,
       "wordGate": true,
       "sections": [
@@ -201,7 +253,8 @@
         "What the experimental record shows",
         "A cold chain has several handoffs",
         "A measurement plan needs a defined question",
-        "Household advice remains separate"
+        "Household advice remains separate",
+        "Measure the delivery condition separately"
       ],
       "contextualLinks": [
         "/bill/refrigeration/text/",
@@ -229,13 +282,25 @@
         "limitation": true,
         "method": true
       },
-      "disposition": "structural_review_only_primary_source_and_specialist_review_pending"
+      "disposition": "structural_review_only_primary_source_and_specialist_review_pending",
+      "baselineWords": 524,
+      "legalReview": {
+        "status": "targeted_primary_act_and_rule_reconciliation_added",
+        "authorities": [
+          "Act 598 §§4–6",
+          "Act 285 §1",
+          "2 CAR 157-101,157-103",
+          "9 CFR 590.50,590.200",
+          "21 CFR 115.50,101.17(h)"
+        ],
+        "limitations": "Consolidated code, operative dates, transaction-specific applicability and specialist validation outstanding"
+      }
     },
     {
       "id": "p_refrigeration_compare",
       "route": "/bill/refrigeration/comparison/",
       "title": "Refrigeration — current law and proposal",
-      "words": 536,
+      "words": 602,
       "minimum": 500,
       "wordGate": true,
       "sections": [
@@ -244,7 +309,8 @@
         "Do not combine different federal exemptions",
         "The meaning of the proposed starting point",
         "Evaluate responsibilities at transfer",
-        "Measurement, labels and the limits of equivalence"
+        "Measurement, labels and the limits of equivalence",
+        "Do not equate state and federal exemptions"
       ],
       "contextualLinks": [
         "/legislators/legal/state/210/",
@@ -276,13 +342,25 @@
         "limitation": true,
         "method": true
       },
-      "disposition": "structural_review_only_primary_source_and_specialist_review_pending"
+      "disposition": "structural_review_only_primary_source_and_specialist_review_pending",
+      "baselineWords": 536,
+      "legalReview": {
+        "status": "targeted_primary_act_and_rule_reconciliation_added",
+        "authorities": [
+          "Act 598 §§4–6",
+          "Act 285 §1",
+          "2 CAR 157-101,157-103",
+          "9 CFR 590.50,590.200",
+          "21 CFR 115.50,101.17(h)"
+        ],
+        "limitations": "Consolidated code, operative dates, transaction-specific applicability and specialist validation outstanding"
+      }
     },
     {
       "id": "p_records",
       "route": "/bill/records/",
       "title": "Traceability",
-      "words": 533,
+      "words": 605,
       "minimum": 500,
       "wordGate": true,
       "sections": [
@@ -291,7 +369,8 @@
         "Illustrative offline trace exercise",
         "Retention, privacy and lawful access",
         "Record quality is not the same as record volume",
-        "What the evidence does and does not establish"
+        "What the evidence does and does not establish",
+        "Distinguish proposed batch records from existing invoices"
       ],
       "contextualLinks": [
         "/bill/records/text/",
@@ -315,13 +394,25 @@
         "limitation": true,
         "method": true
       },
-      "disposition": "structural_review_only_primary_source_and_specialist_review_pending"
+      "disposition": "structural_review_only_primary_source_and_specialist_review_pending",
+      "baselineWords": 533,
+      "legalReview": {
+        "status": "targeted_primary_act_and_rule_reconciliation_added",
+        "authorities": [
+          "Act 598 §§4–6",
+          "Act 285 §1",
+          "2 CAR 157-101,157-103",
+          "9 CFR 590.50,590.200",
+          "21 CFR 115.50,101.17(h)"
+        ],
+        "limitations": "Consolidated code, operative dates, transaction-specific applicability and specialist validation outstanding"
+      }
     },
     {
       "id": "p_records_compare",
       "route": "/bill/records/comparison/",
       "title": "Traceability — current law and proposal",
-      "words": 538,
+      "words": 610,
       "minimum": 500,
       "wordGate": true,
       "sections": [
@@ -330,7 +421,8 @@
         "Compare the identification systems",
         "Investigation and access authority",
         "Define what a successful trace exercise means",
-        "A proportionality assessment requires evidence"
+        "A proportionality assessment requires evidence",
+        "Separate retention periods and regulatory coverage"
       ],
       "contextualLinks": [
         "/legislators/legal/state/211/",
@@ -362,13 +454,25 @@
         "limitation": true,
         "method": true
       },
-      "disposition": "structural_review_only_primary_source_and_specialist_review_pending"
+      "disposition": "structural_review_only_primary_source_and_specialist_review_pending",
+      "baselineWords": 538,
+      "legalReview": {
+        "status": "targeted_primary_act_and_rule_reconciliation_added",
+        "authorities": [
+          "Act 598 §§4–6",
+          "Act 285 §1",
+          "2 CAR 157-101,157-103",
+          "9 CFR 590.50,590.200",
+          "21 CFR 115.50,101.17(h)"
+        ],
+        "limitations": "Consolidated code, operative dates, transaction-specific applicability and specialist validation outstanding"
+      }
     },
     {
       "id": "p_grading",
       "route": "/bill/grading/",
       "title": "Grading and truthful labels",
-      "words": 522,
+      "words": 590,
       "minimum": 500,
       "wordGate": true,
       "sections": [
@@ -377,7 +481,8 @@
         "The cited statutory cross-references",
         "Examples reveal the boundary of the exception",
         "Separate evidence of burden from assumptions",
-        "Measure burdens without overstating relief"
+        "Measure burdens without overstating relief",
+        "Audit the exact grading cross-references"
       ],
       "contextualLinks": [
         "/bill/grading/text/",
@@ -410,13 +515,25 @@
         "limitation": true,
         "method": true
       },
-      "disposition": "structural_review_only_primary_source_and_specialist_review_pending"
+      "disposition": "structural_review_only_primary_source_and_specialist_review_pending",
+      "baselineWords": 522,
+      "legalReview": {
+        "status": "targeted_primary_act_and_rule_reconciliation_added",
+        "authorities": [
+          "Act 598 §§4–6",
+          "Act 285 §1",
+          "2 CAR 157-101,157-103",
+          "9 CFR 590.50,590.200",
+          "21 CFR 115.50,101.17(h)"
+        ],
+        "limitations": "Consolidated code, operative dates, transaction-specific applicability and specialist validation outstanding"
+      }
     },
     {
       "id": "p_grading_compare",
       "route": "/bill/grading/comparison/",
       "title": "Grading and truthful labels — current law and proposal",
-      "words": 509,
+      "words": 588,
       "minimum": 500,
       "wordGate": true,
       "sections": [
@@ -425,7 +542,8 @@
         "Section 207: several different prohibitions",
         "Sections 208 and 212: display and packaging",
         "Review an ungraded designation on its own terms",
-        "Compare actual sales channels and review remaining conflicts"
+        "Compare actual sales channels and review remaining conflicts",
+        "Retain the retail grading conditions"
       ],
       "contextualLinks": [
         "/bill/grading/text/",
@@ -457,7 +575,19 @@
         "limitation": true,
         "method": true
       },
-      "disposition": "structural_review_only_primary_source_and_specialist_review_pending"
+      "disposition": "structural_review_only_primary_source_and_specialist_review_pending",
+      "baselineWords": 509,
+      "legalReview": {
+        "status": "targeted_primary_act_and_rule_reconciliation_added",
+        "authorities": [
+          "Act 598 §§4–6",
+          "Act 285 §1",
+          "2 CAR 157-101,157-103",
+          "9 CFR 590.50,590.200",
+          "21 CFR 115.50,101.17(h)"
+        ],
+        "limitations": "Consolidated code, operative dates, transaction-specific applicability and specialist validation outstanding"
+      }
     }
   ],
   "duplicateParagraphs": []

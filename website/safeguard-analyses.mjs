@@ -24,6 +24,10 @@ export const safeguardAnalyses={
     [
       "What the provision does not settle",
       "The [existing permit record](/legislators/legal/state/209/) raises questions about processing and candling facilities, while the [quality standards record](/legislators/legal/state/206/) preserves fitness standards. Counsel should resolve how those duties apply to small producers using this route. A qualified safety reviewer should determine how screening performs in realistic conditions and whether additional flock or sanitation controls are necessary. The [comparison with current law](/bill/safety/comparison/) identifies where the proposed acceptance criteria supplement rather than eliminate existing requirements. The [independent validation appraisal](/safety/appraisal/verification/) remains unresolved. None of these provisions is an approved commercial handling protocol, and current law remains in effect."
+    ],
+    [
+      "Visible cleanliness is not microbiological clearance",
+      "Act 285 section 1(e)(2)(E) establishes a visible-cleanliness condition for replacement eggs in a retail container. It does not establish a validated microbiological endpoint or remove the washing condition in section 20-58-203. The draft uses observable shell condition as one screening layer rather than proof of pathogen absence. Counsel and food-safety reviewers should separately establish acceptable inspection methods, reject criteria and procedures when contamination is suspected."
     ]
   ],
   "/bill/safety/comparison/": [
@@ -50,6 +54,10 @@ export const safeguardAnalyses={
     [
       "Regulatory implementation and residual risk",
       "The existing [permit finding](/legislators/legal/findings/permit/) distinguishes specified processing and candling obligations from unresolved ordinary farm packing questions. Option B does not create a blanket exemption. The proposed rulemaking limitation would prevent wet washing from being required solely on the basis of this route when its conditions are met, but would preserve lawful contamination and disease-control actions. Reviewers should determine whether the screening standard is sufficiently definite, how fitness standards apply to ungraded eggs, and whether the absence of an approved dry-cleaning protocol warrants clarification. The [exact rulemaking clause](/bill/rules/text/) and [independent verification appraisal](/safety/appraisal/verification/) preserve these separate duties and questions. No comparative illness-risk estimate, legally approved method or completed specialist review exists. The comparison is a research interpretation rather than legal advice."
+    ],
+    [
+      "Keep the statutory settings separate",
+      "The current rule, 2 CAR 157-101(a)(1), retains washing and cleanliness as distinct requirements for the covered retailer purchase. Act 285's later visible-cleanliness criterion addresses replacement of missing or broken retail eggs, not the initial supply transaction. The presence of that criterion in another subsection cannot be used to imply that washing is optional. Any proposed exemption should identify its exact statutory scope while preserving fitness requirements and independent disease-control authority."
     ]
   ],
   "/bill/packaging/": [
@@ -76,6 +84,10 @@ export const safeguardAnalyses={
     [
       "Evaluate whether disclosure works",
       "A useful evaluation would test whether customers notice and correctly understand washing status, grade status, producer identity, dates and storage instructions before buying. It should examine legibility under actual market conditions, not merely whether text is technically present. The [consumer disclosure appraisal](/safety/appraisal/consumer/) identifies outstanding comprehension questions. The [traceability text](/bill/records/text/) addresses batch records separately, and the [current-law comparison](/bill/packaging/comparison/) explains retained carton duties and the retailer-repacking issue. Counsel and safety specialists must settle these points before implementation. No mock carton constitutes an approved label, and the proposal has not been enacted."
+    ],
+    [
+      "Producer carton reuse versus retailer replacement",
+      "The proposed carton rule concerns a producer packing its own eggs before sale. The 2025 amendment concerns a retailer replacing missing or broken eggs after receipt. Those actions differ in actor, timing and traceability. Under Act 285 section 1, the replacement conditions include product identity and matching date or lot information. A producer's removal of prior carton identification should not be interpreted as permission for a retailer to combine mismatched inventory. Establish separate review criteria for each operation."
     ]
   ],
   "/bill/packaging/comparison/": [
@@ -102,6 +114,10 @@ export const safeguardAnalyses={
     [
       "Assess alternative container policies without inventing a rule",
       "Three policy approaches could be evaluated: new cartons only, reuse subject to specified validated controls, or the current draft's clean-suitable-container condition with removal of earlier identifiers and any retained requirements. Their costs, waste, sanitation feasibility and verification burden would differ. The [packaging appraisal](/safety/appraisal/packaging/) raises these questions but does not resolve them. The [economic research center](/economics/intelligence/) does not provide measured statewide carton costs for the proposal. A useful specialist review would examine suitable materials, contamination control, label legibility, lot identification and overlapping legal obligations. The original text remains unchanged until the relevant questions are settled. Neither Act 285 nor this discussion draft authorizes broader retail distribution of unwashed eggs."
+    ],
+    [
+      "Resolve the container-transfer discrepancy",
+      "The official online 2 CAR 157-103(c) still states the general retail container-transfer prohibition. Act 285, approved March 12, 2025, amended section 20-58-207(e) to add a narrow exception. Counsel should record the operative date, determine whether subsequent rulemaking exists and request an authoritative agency reconciliation. The apparent mismatch is not itself permission for unrestricted repacking. Preserve the distinction between state refrigeration labels and the applicable federal safe-handling statement under 21 CFR 101.17(h)."
     ]
   ],
   "/bill/refrigeration/": [
@@ -128,6 +144,10 @@ export const safeguardAnalyses={
     [
       "Household advice remains separate",
       "The [FDA consumer guidance record](/research/studies/sci-012/) recommends household refrigeration at 40°F or below, thorough cooking and pasteurized eggs for recipes served raw or undercooked. The proposed 45°F sales condition does not change that advice. A label and a cold chain communicate or control specific risks; they do not eliminate all contamination. The [statutory comparison](/bill/refrigeration/comparison/) explains existing obligations and the distinct federal scopes. Qualified review is required to settle cooling timing, equipment verification and corrective action. No new safe shelf life or approved commercial protocol is established."
+    ],
+    [
+      "Measure the delivery condition separately",
+      "Act 598 section 6 added section 20-58-210(e), imposing ambient-temperature and dry-delivery duties during direct delivery. The current 2 CAR 157-103(d) reiterates both. Option B additionally specifies a packing-to-transfer interval. A validation plan should distinguish time of packing, departure, arrival and transfer, including the method of measuring ambient conditions. This analysis identifies regulatory checkpoints rather than establishing a validated cooling protocol or a permissible prepacking interval."
     ]
   ],
   "/bill/refrigeration/comparison/": [
@@ -154,6 +174,10 @@ export const safeguardAnalyses={
     [
       "Measurement, labels and the limits of equivalence",
       "An ambient measurement can verify one condition but cannot demonstrate the complete thermal history or microbiological safety of the eggs. The [temperature appraisal](/safety/appraisal/temperature/) identifies monitoring and corrective-action questions. The [federal safe-handling label](/legislators/legal/federal/101-17/) and [FDA household guidance](/research/studies/sci-012/) must be distinguished from the seller's applicable temperature requirements. The 40°F household recommendation is not a substitute for determining applicable law; likewise, a 45°F retail ceiling does not establish a household storage recommendation. Counsel should confirm earlier cooling obligations, label language and enforcement authority; independent safety reviewers should examine actual cold-chain performance. The draft does not establish safe shelf life or comparative illness risk. No change in present legal duties is asserted."
+    ],
+    [
+      "Do not equate state and federal exemptions",
+      "The USDA producer-packer exemption in 9 CFR 590.50(b) is limited to the requirements of that section and retains FDA safe-handling labeling expressly. The separate FDA retail-distribution rule at 21 CFR 115.50 has its own scope. A qualifying flock size does not by itself remove the Arkansas direct-delivery duty. The comparison should document the authority, actor and interval for each requirement before estimating any incremental refrigeration expense."
     ]
   ],
   "/bill/records/": [
@@ -180,6 +204,10 @@ export const safeguardAnalyses={
     [
       "What the evidence does and does not establish",
       "The [2026 outbreak record](/research/studies/sci-018/) illustrates how traceback can be considered with epidemiological and environmental evidence. It does not validate the proposed record design. A trace exercise can measure whether affected product can be located, not whether contamination was prevented. The [existing invoice comparison](/bill/records/comparison/) explains why wholesale documentation and household records should not be conflated. The [independent verification appraisal](/safety/appraisal/verification/) remains open. No actual recall exercise has occurred, no household data are collected by this website, and current legal requirements remain applicable."
+    ],
+    [
+      "Distinguish proposed batch records from existing invoices",
+      "Section 157-101(a)(5) of the Arkansas rule requires the retailer to be able to produce an origin invoice for eggs bought under the existing pathway. Option B's producer batch record is a different record with a different custodian. A hypothetical lot sold through several channels should remain traceable without assuming that individual household purchaser identities are required solely by the proposed subsection. Counsel should establish how applicable invoice and other record obligations coexist."
     ]
   ],
   "/bill/records/comparison/": [
@@ -206,6 +234,10 @@ export const safeguardAnalyses={
     [
       "A proportionality assessment requires evidence",
       "The two-year period may be compared with the existing invoice period, but similarity does not prove proportionality. The number of packing events, frequency of sales, administrative time, storage method, ability to retrieve a record and investigation requirements should inform the choice. The [producer measurement instrument](/economics/intelligence/measurement/producer/) provides a research starting point, not measured recordkeeping costs. The [traceability appraisal](/safety/appraisal/traceability/) calls for a hypothetical offline exercise without collecting personal information. The [2026 outbreak record](/research/studies/sci-018/) demonstrates the importance of multiple evidence streams in an investigation, not the sufficiency of this proposed ledger. Counsel and specialists must review the actual design. Existing requirements remain in effect and no official fiscal estimate or validated recall procedure exists."
+    ],
+    [
+      "Separate retention periods and regulatory coverage",
+      "The 2026 annual edition of 9 CFR part 590 contains a separate records provision at section 590.200, including a producer-packer exclusion for annual production from a flock of 3,000 layers or fewer. That is not a universal recordkeeping exemption. The proposed two-year retention period must be justified for the covered Arkansas transaction independently of federal record provisions. Identify which applicable state or federal records remain mandatory before designing a minimum producer form."
     ]
   ],
   "/bill/grading/": [
@@ -232,6 +264,10 @@ export const safeguardAnalyses={
     [
       "Measure burdens without overstating relief",
       "Classification work may entail labor and equipment, but the incremental economic effect depends on actual existing practices and remaining screening obligations. The [production-cost research](/economics/costs/) distinguishes whole-enterprise budgets from measured changes attributable to individual tasks. No statewide cost reduction has been established. Counsel should verify how the proposed exception interacts with optional grading, weight statements, label letter heights, retained fitness standards and agency inspection. The [current-law comparison](/bill/grading/comparison/) addresses the cited provisions individually. The [grading legal finding](/legislators/legal/findings/grading/) is still open. A truthful designation is not an assurance of safety, and the draft is not a present exemption."
+    ],
+    [
+      "Audit the exact grading cross-references",
+      "Act 598 section 4 amended section 20-58-207(b)(3) concerning freshness terminology, while section 6 restated grade and size display duties in section 20-58-208(a). The draft's targeted notwithstanding language names several provisions and does not eliminate all prohibited descriptions. Counsel should check whether the proposed unwashed and ungraded designations are adequately distinguished from claims about freshness or grade. A truthful processing designation must not be treated as a quality certification."
     ]
   ],
   "/bill/grading/comparison/": [
@@ -258,6 +294,10 @@ export const safeguardAnalyses={
     [
       "Compare actual sales channels and review remaining conflicts",
       "The [official retailer rule](/legislators/legal/rule/) already identifies ungraded producer eggs in a limited retailer-purchase pathway. It also retains other applicable requirements. That pathway should not be confused with the proposed direct-household exception or the [minimum amendment alternative](/bill/redline/minimum/). The latter would alter the retailer-purchase provision and needs separate reconciliation of resale grade, invoice and packaging duties. The [grading finding](/legislators/legal/findings/grading/) and [permit finding](/legislators/legal/findings/permit/) preserve the unresolved issues. Counsel should assess the exact scope of retained authority and whether conforming amendments are needed. Independent safety review should evaluate screening and residual risk separately from grading. No new grading exemption is currently enacted, and no claim of equivalent illness risk is supported."
+    ],
+    [
+      "Retain the retail grading conditions",
+      "Act 285's replacement exception requires matching grade and size among its conditions. That is evidence of the continuing importance of grade information in that retail setting, not authority to remove grading obligations across channels. The existing retailer purchase pathway uses an ungraded designation under section 20-58-203. The proposed household pathway requires its own precise relationship to grade, size, fitness and prohibited acts. Counsel should resolve the remaining cross-references rather than infer a broad exemption from an unrelated retail amendment."
     ]
   ]
 };
