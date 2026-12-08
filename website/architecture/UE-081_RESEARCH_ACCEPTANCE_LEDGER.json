@@ -350,7 +350,12 @@
       ],
       "incomingEdges": 93,
       "status": "pending_primary_source_verification",
-      "reviewGate": "Official operative text, effective date, scope, jurisdiction, exact citation"
+      "reviewGate": "Official operative text, effective date, scope, jurisdiction, exact citation",
+      "review": {
+        "status": "canonical_draft_record_not_enacted",
+        "source": "research/legislation/UE-007_WORKING_BILL_v0.1.md",
+        "limitation": "Owner, counsel and enactment status separate"
+      }
     },
     {
       "id": "rule",
@@ -385,7 +390,17 @@
       ],
       "incomingEdges": 27,
       "status": "pending_primary_source_verification",
-      "reviewGate": "Official operative text, effective date, scope, jurisdiction, exact citation"
+      "reviewGate": "Official operative text, effective date, scope, jurisdiction, exact citation",
+      "review": {
+        "status": "official_rule_reopened",
+        "sources": [
+          "https://codeofarrules.arkansas.gov/Rules/Rule?chapterID=3&levelType=section&partID=211&sectionID=23265&subChapterID=9&subPartID=3794&titleID=2",
+          "https://codeofarrules.arkansas.gov/Rules/Rule?chapterID=3&levelType=section&partID=211&sectionID=23267&subChapterID=9&subPartID=3794&titleID=2",
+          "https://www.arkleg.state.ar.us/Home/FTPDocument?path=%2FACTS%2F2025R%2FPublic%2FACT285.pdf"
+        ],
+        "finding": "157-101(a) retailer purchase conditions; 157-103(d) direct delivery; 157-103(c) apparent discrepancy with Act 285",
+        "limitation": "Agency interpretation outstanding"
+      }
     },
     {
       "id": "study_sci-012",
@@ -454,7 +469,15 @@
       ],
       "incomingEdges": 23,
       "status": "pending_primary_source_verification",
-      "reviewGate": "Official operative text, effective date, scope, jurisdiction, exact citation"
+      "reviewGate": "Official operative text, effective date, scope, jurisdiction, exact citation",
+      "review": {
+        "status": "prior_review_carried_forward_not_reopened_in_this_pass",
+        "sources": [
+          "https://www.ecfr.gov/current/title-21/chapter-I/subchapter-B/part-101/subpart-A/section-101.17",
+          "https://www.law.cornell.edu/cfr/text/21/101.17"
+        ],
+        "limitation": "State unwashed disclosure cannot replace federal safe-handling instructions."
+      }
     },
     {
       "id": "ar_203",
@@ -486,7 +509,15 @@
       ],
       "incomingEdges": 24,
       "status": "pending_primary_source_verification",
-      "reviewGate": "Official operative text, effective date, scope, jurisdiction, exact citation"
+      "reviewGate": "Official operative text, effective date, scope, jurisdiction, exact citation",
+      "review": {
+        "status": "secondary_code_record_primary_consolidation_pending",
+        "sources": [
+          "https://law.justia.com/codes/arkansas/title-20/subtitle-4/chapter-58/subchapter-2/section-20-58-203/",
+          "https://www.arkleg.state.ar.us/ArkansasLaw"
+        ],
+        "limitation": "2025 statutory reproduction and official rule freshly checked. Neither establishes the proposed new pathway."
+      }
     },
     {
       "id": "ar_209",
@@ -515,7 +546,15 @@
       ],
       "incomingEdges": 18,
       "status": "pending_primary_source_verification",
-      "reviewGate": "Official operative text, effective date, scope, jurisdiction, exact citation"
+      "reviewGate": "Official operative text, effective date, scope, jurisdiction, exact citation",
+      "review": {
+        "status": "secondary_code_record_primary_consolidation_pending",
+        "sources": [
+          "https://law.justia.com/codes/arkansas/title-20/subtitle-4/chapter-58/subchapter-2/section-20-58-209/",
+          "https://www.arkleg.state.ar.us/ArkansasLaw"
+        ],
+        "limitation": "Published subsection (d) addresses processing plants and candling rooms. Obtain agency interpretation for ordinary farm packing."
+      }
     },
     {
       "id": "claim_cl-06",
@@ -569,7 +608,15 @@
       ],
       "incomingEdges": 16,
       "status": "pending_primary_source_verification",
-      "reviewGate": "Official operative text, effective date, scope, jurisdiction, exact citation"
+      "reviewGate": "Official operative text, effective date, scope, jurisdiction, exact citation",
+      "review": {
+        "status": "prior_review_carried_forward_not_reopened_in_this_pass",
+        "sources": [
+          "https://www.ecfr.gov/current/title-21/chapter-I/subchapter-B/part-115/section-115.50",
+          "https://www.law.cornell.edu/cfr/text/21/115.50"
+        ],
+        "limitation": "Retail rule is distinct from the production threshold. Retain applicable requirements."
+      }
     },
     {
       "id": "option_b",
@@ -596,7 +643,12 @@
       ],
       "incomingEdges": 16,
       "status": "pending_primary_source_verification",
-      "reviewGate": "Official operative text, effective date, scope, jurisdiction, exact citation"
+      "reviewGate": "Official operative text, effective date, scope, jurisdiction, exact citation",
+      "review": {
+        "status": "canonical_draft_record_not_enacted",
+        "source": "research/legislation/UE-007_WORKING_BILL_v0.1.md",
+        "limitation": "Owner, counsel and enactment status separate"
+      }
     },
     {
       "id": "ar_214",
@@ -622,7 +674,15 @@
       ],
       "incomingEdges": 15,
       "status": "pending_primary_source_verification",
-      "reviewGate": "Official operative text, effective date, scope, jurisdiction, exact citation"
+      "reviewGate": "Official operative text, effective date, scope, jurisdiction, exact citation",
+      "review": {
+        "status": "secondary_code_record_primary_consolidation_pending",
+        "sources": [
+          "https://law.justia.com/codes/arkansas/title-20/subtitle-4/chapter-58/subchapter-2/section-20-58-214/",
+          "https://www.arkleg.state.ar.us/ArkansasLaw"
+        ],
+        "limitation": "Confirm scope and procedure for farm/home premises."
+      }
     },
     {
       "id": "p_limits_text",
@@ -648,7 +708,12 @@
       ],
       "incomingEdges": 14,
       "status": "pending_primary_source_verification",
-      "reviewGate": "Official operative text, effective date, scope, jurisdiction, exact citation"
+      "reviewGate": "Official operative text, effective date, scope, jurisdiction, exact citation",
+      "review": {
+        "status": "canonical_draft_record_not_enacted",
+        "source": "research/legislation/UE-007_WORKING_BILL_v0.1.md",
+        "limitation": "Owner, counsel and enactment status separate"
+      }
     },
     {
       "id": "p_safety_text",
@@ -674,7 +739,12 @@
       ],
       "incomingEdges": 14,
       "status": "pending_primary_source_verification",
-      "reviewGate": "Official operative text, effective date, scope, jurisdiction, exact citation"
+      "reviewGate": "Official operative text, effective date, scope, jurisdiction, exact citation",
+      "review": {
+        "status": "canonical_draft_record_not_enacted",
+        "source": "research/legislation/UE-007_WORKING_BILL_v0.1.md",
+        "limitation": "Owner, counsel and enactment status separate"
+      }
     },
     {
       "id": "ar_202",
@@ -699,7 +769,15 @@
       ],
       "incomingEdges": 14,
       "status": "pending_primary_source_verification",
-      "reviewGate": "Official operative text, effective date, scope, jurisdiction, exact citation"
+      "reviewGate": "Official operative text, effective date, scope, jurisdiction, exact citation",
+      "review": {
+        "status": "secondary_code_record_primary_consolidation_pending",
+        "sources": [
+          "https://law.justia.com/codes/arkansas/title-20/subtitle-4/chapter-58/subchapter-2/section-20-58-202/",
+          "https://www.arkleg.state.ar.us/ArkansasLaw"
+        ],
+        "limitation": "Consumer includes additional channels; species and aggregation require counsel review."
+      }
     },
     {
       "id": "p_packaging_text",
@@ -724,7 +802,12 @@
       ],
       "incomingEdges": 13,
       "status": "pending_primary_source_verification",
-      "reviewGate": "Official operative text, effective date, scope, jurisdiction, exact citation"
+      "reviewGate": "Official operative text, effective date, scope, jurisdiction, exact citation",
+      "review": {
+        "status": "canonical_draft_record_not_enacted",
+        "source": "research/legislation/UE-007_WORKING_BILL_v0.1.md",
+        "limitation": "Owner, counsel and enactment status separate"
+      }
     },
     {
       "id": "p_refrigeration_text",
@@ -749,7 +832,12 @@
       ],
       "incomingEdges": 13,
       "status": "pending_primary_source_verification",
-      "reviewGate": "Official operative text, effective date, scope, jurisdiction, exact citation"
+      "reviewGate": "Official operative text, effective date, scope, jurisdiction, exact citation",
+      "review": {
+        "status": "canonical_draft_record_not_enacted",
+        "source": "research/legislation/UE-007_WORKING_BILL_v0.1.md",
+        "limitation": "Owner, counsel and enactment status separate"
+      }
     },
     {
       "id": "study_sci-008",
@@ -798,7 +886,15 @@
       ],
       "incomingEdges": 13,
       "status": "pending_primary_source_verification",
-      "reviewGate": "Official operative text, effective date, scope, jurisdiction, exact citation"
+      "reviewGate": "Official operative text, effective date, scope, jurisdiction, exact citation",
+      "review": {
+        "status": "secondary_code_record_primary_consolidation_pending",
+        "sources": [
+          "https://law.justia.com/codes/arkansas/title-20/subtitle-4/chapter-58/subchapter-2/section-20-58-206/",
+          "https://www.arkleg.state.ar.us/ArkansasLaw"
+        ],
+        "limitation": "Counsel to check exact reach of proposed exception."
+      }
     },
     {
       "id": "ar_210",
@@ -822,7 +918,15 @@
       ],
       "incomingEdges": 13,
       "status": "pending_primary_source_verification",
-      "reviewGate": "Official operative text, effective date, scope, jurisdiction, exact citation"
+      "reviewGate": "Official operative text, effective date, scope, jurisdiction, exact citation",
+      "review": {
+        "status": "secondary_code_record_primary_consolidation_pending",
+        "sources": [
+          "https://law.justia.com/codes/arkansas/title-20/subtitle-4/chapter-58/subchapter-2/section-20-58-210/",
+          "https://www.arkleg.state.ar.us/ArkansasLaw"
+        ],
+        "limitation": "Check cooling timing before packing and exact applicable label statement."
+      }
     },
     {
       "id": "ar_212",
@@ -846,7 +950,15 @@
       ],
       "incomingEdges": 12,
       "status": "pending_primary_source_verification",
-      "reviewGate": "Official operative text, effective date, scope, jurisdiction, exact citation"
+      "reviewGate": "Official operative text, effective date, scope, jurisdiction, exact citation",
+      "review": {
+        "status": "secondary_code_record_primary_consolidation_pending",
+        "sources": [
+          "https://law.justia.com/codes/arkansas/title-20/subtitle-4/chapter-58/subchapter-2/section-20-58-212/",
+          "https://www.arkleg.state.ar.us/ArkansasLaw"
+        ],
+        "limitation": "Verify subsection cross-references and packing labels."
+      }
     },
     {
       "id": "fed_118-1",
@@ -870,7 +982,15 @@
       ],
       "incomingEdges": 13,
       "status": "pending_primary_source_verification",
-      "reviewGate": "Official operative text, effective date, scope, jurisdiction, exact citation"
+      "reviewGate": "Official operative text, effective date, scope, jurisdiction, exact citation",
+      "review": {
+        "status": "prior_review_carried_forward_not_reopened_in_this_pass",
+        "sources": [
+          "https://www.ecfr.gov/current/title-21/chapter-I/subchapter-B/part-118/section-118.1",
+          "https://www.law.cornell.edu/cfr/text/21/118.1"
+        ],
+        "limitation": "Exclusion from this part does not waive retail refrigeration or labeling."
+      }
     },
     {
       "id": "p_records_text",
@@ -894,7 +1014,12 @@
       ],
       "incomingEdges": 12,
       "status": "pending_primary_source_verification",
-      "reviewGate": "Official operative text, effective date, scope, jurisdiction, exact citation"
+      "reviewGate": "Official operative text, effective date, scope, jurisdiction, exact citation",
+      "review": {
+        "status": "canonical_draft_record_not_enacted",
+        "source": "research/legislation/UE-007_WORKING_BILL_v0.1.md",
+        "limitation": "Owner, counsel and enactment status separate"
+      }
     },
     {
       "id": "p_rules_text",
@@ -918,7 +1043,12 @@
       ],
       "incomingEdges": 14,
       "status": "pending_primary_source_verification",
-      "reviewGate": "Official operative text, effective date, scope, jurisdiction, exact citation"
+      "reviewGate": "Official operative text, effective date, scope, jurisdiction, exact citation",
+      "review": {
+        "status": "canonical_draft_record_not_enacted",
+        "source": "research/legislation/UE-007_WORKING_BILL_v0.1.md",
+        "limitation": "Owner, counsel and enactment status separate"
+      }
     },
     {
       "id": "study_sci-018",
@@ -961,7 +1091,15 @@
       ],
       "incomingEdges": 10,
       "status": "pending_primary_source_verification",
-      "reviewGate": "Official operative text, effective date, scope, jurisdiction, exact citation"
+      "reviewGate": "Official operative text, effective date, scope, jurisdiction, exact citation",
+      "review": {
+        "status": "secondary_code_record_primary_consolidation_pending",
+        "sources": [
+          "https://law.justia.com/codes/arkansas/title-20/subtitle-4/chapter-58/subchapter-2/section-20-58-207/",
+          "https://www.arkleg.state.ar.us/ArkansasLaw"
+        ],
+        "limitation": "Retail replacement language is not unwashed authorization."
+      }
     },
     {
       "id": "study_sci-003",
@@ -1002,7 +1140,15 @@
       ],
       "incomingEdges": 8,
       "status": "pending_primary_source_verification",
-      "reviewGate": "Official operative text, effective date, scope, jurisdiction, exact citation"
+      "reviewGate": "Official operative text, effective date, scope, jurisdiction, exact citation",
+      "review": {
+        "status": "secondary_code_record_primary_consolidation_pending",
+        "sources": [
+          "https://law.justia.com/codes/arkansas/title-20/subtitle-4/chapter-58/subchapter-2/section-20-58-211/",
+          "https://www.arkleg.state.ar.us/ArkansasLaw"
+        ],
+        "limitation": "Two-year batch retention provisional; avoid treating retail invoice rule as direct-household requirement."
+      }
     },
     {
       "id": "p_definitions_text",
@@ -1022,7 +1168,12 @@
       ],
       "incomingEdges": 8,
       "status": "pending_primary_source_verification",
-      "reviewGate": "Official operative text, effective date, scope, jurisdiction, exact citation"
+      "reviewGate": "Official operative text, effective date, scope, jurisdiction, exact citation",
+      "review": {
+        "status": "canonical_draft_record_not_enacted",
+        "source": "research/legislation/UE-007_WORKING_BILL_v0.1.md",
+        "limitation": "Owner, counsel and enactment status separate"
+      }
     },
     {
       "id": "p_grading_text",
@@ -1042,7 +1193,12 @@
       ],
       "incomingEdges": 8,
       "status": "pending_primary_source_verification",
-      "reviewGate": "Official operative text, effective date, scope, jurisdiction, exact citation"
+      "reviewGate": "Official operative text, effective date, scope, jurisdiction, exact citation",
+      "review": {
+        "status": "canonical_draft_record_not_enacted",
+        "source": "research/legislation/UE-007_WORKING_BILL_v0.1.md",
+        "limitation": "Owner, counsel and enactment status separate"
+      }
     },
     {
       "id": "study_sci-016",
@@ -1081,7 +1237,12 @@
       ],
       "incomingEdges": 26,
       "status": "pending_primary_source_verification",
-      "reviewGate": "Official operative text, effective date, scope, jurisdiction, exact citation"
+      "reviewGate": "Official operative text, effective date, scope, jurisdiction, exact citation",
+      "review": {
+        "status": "canonical_draft_record_not_enacted",
+        "source": "research/legislation/UE-007_WORKING_BILL_v0.1.md",
+        "limitation": "Owner, counsel and enactment status separate"
+      }
     },
     {
       "id": "study_sci-007",
@@ -1187,7 +1348,15 @@
       ],
       "incomingEdges": 6,
       "status": "pending_primary_source_verification",
-      "reviewGate": "Official operative text, effective date, scope, jurisdiction, exact citation"
+      "reviewGate": "Official operative text, effective date, scope, jurisdiction, exact citation",
+      "review": {
+        "status": "prior_review_carried_forward_not_reopened_in_this_pass",
+        "sources": [
+          "https://www.govinfo.gov/content/pkg/CFR-2026-title9-vol2/xhtml/CFR-2026-title9-vol2-chapIII-subchapI.html",
+          "https://www.law.cornell.edu/cfr/text/9/590.50"
+        ],
+        "limitation": "Review exact exemption and applicable FDA obligations independently."
+      }
     },
     {
       "id": "p_effective_date_text",
@@ -1204,7 +1373,12 @@
       ],
       "incomingEdges": 7,
       "status": "pending_primary_source_verification",
-      "reviewGate": "Official operative text, effective date, scope, jurisdiction, exact citation"
+      "reviewGate": "Official operative text, effective date, scope, jurisdiction, exact citation",
+      "review": {
+        "status": "canonical_draft_record_not_enacted",
+        "source": "research/legislation/UE-007_WORKING_BILL_v0.1.md",
+        "limitation": "Owner, counsel and enactment status separate"
+      }
     },
     {
       "id": "ar_208",
@@ -1220,7 +1394,15 @@
       ],
       "incomingEdges": 5,
       "status": "pending_primary_source_verification",
-      "reviewGate": "Official operative text, effective date, scope, jurisdiction, exact citation"
+      "reviewGate": "Official operative text, effective date, scope, jurisdiction, exact citation",
+      "review": {
+        "status": "secondary_code_record_primary_consolidation_pending",
+        "sources": [
+          "https://law.justia.com/codes/arkansas/title-20/subtitle-4/chapter-58/subchapter-2/section-20-58-208/",
+          "https://www.arkleg.state.ar.us/ArkansasLaw"
+        ],
+        "limitation": "Verify required disclosures."
+      }
     },
     {
       "id": "ar_215",
@@ -1236,7 +1418,15 @@
       ],
       "incomingEdges": 5,
       "status": "pending_primary_source_verification",
-      "reviewGate": "Official operative text, effective date, scope, jurisdiction, exact citation"
+      "reviewGate": "Official operative text, effective date, scope, jurisdiction, exact citation",
+      "review": {
+        "status": "secondary_code_record_primary_consolidation_pending",
+        "sources": [
+          "https://law.justia.com/codes/arkansas/title-20/subtitle-4/chapter-58/subchapter-2/section-20-58-215/",
+          "https://www.arkleg.state.ar.us/ArkansasLaw"
+        ],
+        "limitation": "Determine applicability and actual fiscal effects."
+      }
     },
     {
       "id": "claim_cl-03",
@@ -1268,7 +1458,12 @@
       ],
       "incomingEdges": 5,
       "status": "pending_primary_source_verification",
-      "reviewGate": "Official operative text, effective date, scope, jurisdiction, exact citation"
+      "reviewGate": "Official operative text, effective date, scope, jurisdiction, exact citation",
+      "review": {
+        "status": "canonical_draft_record_not_enacted",
+        "source": "research/legislation/UE-007_WORKING_BILL_v0.1.md",
+        "limitation": "Owner, counsel and enactment status separate"
+      }
     },
     {
       "id": "p_implementation_text",
@@ -1284,7 +1479,12 @@
       ],
       "incomingEdges": 6,
       "status": "pending_primary_source_verification",
-      "reviewGate": "Official operative text, effective date, scope, jurisdiction, exact citation"
+      "reviewGate": "Official operative text, effective date, scope, jurisdiction, exact citation",
+      "review": {
+        "status": "canonical_draft_record_not_enacted",
+        "source": "research/legislation/UE-007_WORKING_BILL_v0.1.md",
+        "limitation": "Owner, counsel and enactment status separate"
+      }
     },
     {
       "id": "study_sci-002",
@@ -1347,7 +1547,15 @@
       ],
       "incomingEdges": 3,
       "status": "pending_primary_source_verification",
-      "reviewGate": "Official operative text, effective date, scope, jurisdiction, exact citation"
+      "reviewGate": "Official operative text, effective date, scope, jurisdiction, exact citation",
+      "review": {
+        "status": "secondary_code_record_primary_consolidation_pending",
+        "sources": [
+          "https://law.justia.com/codes/arkansas/title-20/subtitle-4/chapter-58/subchapter-2/section-20-58-216/",
+          "https://www.arkleg.state.ar.us/ArkansasLaw"
+        ],
+        "limitation": "Confirm scope of records."
+      }
     },
     {
       "id": "claim_cl-05",
@@ -1392,7 +1600,15 @@
       ],
       "incomingEdges": 4,
       "status": "pending_primary_source_verification",
-      "reviewGate": "Official operative text, effective date, scope, jurisdiction, exact citation"
+      "reviewGate": "Official operative text, effective date, scope, jurisdiction, exact citation",
+      "review": {
+        "status": "prior_review_carried_forward_not_reopened_in_this_pass",
+        "sources": [
+          "https://www.govinfo.gov/content/pkg/CFR-2026-title7-vol3/xhtml/CFR-2026-title7-vol3-subtitleB-chapI-subchapC.html",
+          "https://www.law.cornell.edu/cfr/text/7/57.100"
+        ],
+        "limitation": "Do not interpret as general authorization to sell unwashed eggs."
+      }
     },
     {
       "id": "study_sci-001",
@@ -1466,7 +1682,15 @@
       ],
       "incomingEdges": 2,
       "status": "pending_primary_source_verification",
-      "reviewGate": "Official operative text, effective date, scope, jurisdiction, exact citation"
+      "reviewGate": "Official operative text, effective date, scope, jurisdiction, exact citation",
+      "review": {
+        "status": "secondary_code_record_primary_consolidation_pending",
+        "sources": [
+          "https://law.justia.com/codes/arkansas/title-20/subtitle-4/chapter-58/subchapter-2/section-20-58-204/",
+          "https://www.arkleg.state.ar.us/ArkansasLaw"
+        ],
+        "limitation": "Verify interaction with new exception."
+      }
     },
     {
       "id": "claim_cl-02",
@@ -1591,7 +1815,15 @@
       ],
       "incomingEdges": 1,
       "status": "pending_primary_source_verification",
-      "reviewGate": "Official operative text, effective date, scope, jurisdiction, exact citation"
+      "reviewGate": "Official operative text, effective date, scope, jurisdiction, exact citation",
+      "review": {
+        "status": "secondary_code_record_primary_consolidation_pending",
+        "sources": [
+          "https://law.justia.com/codes/arkansas/title-20/subtitle-4/chapter-58/subchapter-2/section-20-58-201/",
+          "https://www.arkleg.state.ar.us/ArkansasLaw"
+        ],
+        "limitation": "Verify consolidated code."
+      }
     },
     {
       "id": "ar_205",
@@ -1604,7 +1836,15 @@
       ],
       "incomingEdges": 1,
       "status": "pending_primary_source_verification",
-      "reviewGate": "Official operative text, effective date, scope, jurisdiction, exact citation"
+      "reviewGate": "Official operative text, effective date, scope, jurisdiction, exact citation",
+      "review": {
+        "status": "secondary_code_record_primary_consolidation_pending",
+        "sources": [
+          "https://law.justia.com/codes/arkansas/title-20/subtitle-4/chapter-58/subchapter-2/section-20-58-205/",
+          "https://www.arkleg.state.ar.us/ArkansasLaw"
+        ],
+        "limitation": "Verify Act 703 conforming amendments."
+      }
     },
     {
       "id": "ar_213",
@@ -1617,7 +1857,15 @@
       ],
       "incomingEdges": 1,
       "status": "pending_primary_source_verification",
-      "reviewGate": "Official operative text, effective date, scope, jurisdiction, exact citation"
+      "reviewGate": "Official operative text, effective date, scope, jurisdiction, exact citation",
+      "review": {
+        "status": "secondary_code_record_primary_consolidation_pending",
+        "sources": [
+          "https://law.justia.com/codes/arkansas/title-20/subtitle-4/chapter-58/subchapter-2/section-20-58-213/",
+          "https://www.arkleg.state.ar.us/ArkansasLaw"
+        ],
+        "limitation": "Verify applicability to new category."
+      }
     },
     {
       "id": "claim_cl-09",
@@ -1682,7 +1930,17 @@
       ],
       "incomingEdges": 2,
       "status": "pending_primary_source_verification",
-      "reviewGate": "Official operative text, effective date, scope, jurisdiction, exact citation"
+      "reviewGate": "Official operative text, effective date, scope, jurisdiction, exact citation",
+      "review": {
+        "status": "approved_act_reopened_default_effective_date_inferred",
+        "approvalDate": "2023-04-04",
+        "effectiveDate": "2023-08-01",
+        "sources": [
+          "https://www.arkleg.state.ar.us/Home/FTPDocument?path=%2FACTS%2F2023R%2FPublic%2FACT467.pdf",
+          "https://arkleg.state.ar.us/Home/FTPDocument?path=%2FBLR+Publications%2FFiscal+Service+Division%5CE.+Fiscal+Summary+Books+by+Legislative+Session+++AND+++Regular+Session-Fiscal+Summary+PowerPoints%5CRegular+Session+PowerPoint+Summaries%5C2023+REGULAR+SESSION+POWERPOINT.pdf"
+        ],
+        "limitation": "Default date inferred from approved act and session authority; counsel to check referendum or other exception."
+      }
     },
     {
       "id": "history_2023-598",
@@ -1695,7 +1953,17 @@
       ],
       "incomingEdges": 2,
       "status": "pending_primary_source_verification",
-      "reviewGate": "Official operative text, effective date, scope, jurisdiction, exact citation"
+      "reviewGate": "Official operative text, effective date, scope, jurisdiction, exact citation",
+      "review": {
+        "status": "approved_act_reopened_default_effective_date_inferred",
+        "approvalDate": "2023-04-11",
+        "effectiveDate": "2023-08-01",
+        "sources": [
+          "https://www.arkleg.state.ar.us/Home/FTPDocument?path=%2FACTS%2F2023R%2FPublic%2FACT598.pdf",
+          "https://arkleg.state.ar.us/Home/FTPDocument?path=%2FBLR+Publications%2FFiscal+Service+Division%5CE.+Fiscal+Summary+Books+by+Legislative+Session+++AND+++Regular+Session-Fiscal+Summary+PowerPoints%5CRegular+Session+PowerPoint+Summaries%5C2023+REGULAR+SESSION+POWERPOINT.pdf"
+        ],
+        "limitation": "Default date inferred from approved act and session authority; counsel to check referendum or other exception."
+      }
     },
     {
       "id": "history_2025-285",
@@ -1708,7 +1976,17 @@
       ],
       "incomingEdges": 2,
       "status": "pending_primary_source_verification",
-      "reviewGate": "Official operative text, effective date, scope, jurisdiction, exact citation"
+      "reviewGate": "Official operative text, effective date, scope, jurisdiction, exact citation",
+      "review": {
+        "status": "approved_act_reopened_default_effective_date_inferred",
+        "approvalDate": "2025-03-12",
+        "effectiveDate": "2025-08-05",
+        "sources": [
+          "https://www.arkleg.state.ar.us/Home/FTPDocument?path=%2FACTS%2F2025R%2FPublic%2FACT285.pdf",
+          "https://ag-opinions.s3.amazonaws.com/uploads/2025-032.pdf"
+        ],
+        "limitation": "Default date inferred from approved act and session authority; counsel to check referendum or other exception."
+      }
     },
     {
       "id": "study_sci-010",
@@ -1767,7 +2045,11 @@
       "dependentNarrativeIds": [],
       "incomingEdges": 1,
       "status": "pending_primary_source_verification",
-      "reviewGate": "Official operative text, effective date, scope, jurisdiction, exact citation"
+      "reviewGate": "Official operative text, effective date, scope, jurisdiction, exact citation",
+      "review": {
+        "status": "historical_or_filing_verification_outstanding",
+        "limitation": "No fresh source verification in this pass"
+      }
     },
     {
       "id": "history_1997-700",
@@ -1778,7 +2060,11 @@
       "dependentNarrativeIds": [],
       "incomingEdges": 1,
       "status": "pending_primary_source_verification",
-      "reviewGate": "Official operative text, effective date, scope, jurisdiction, exact citation"
+      "reviewGate": "Official operative text, effective date, scope, jurisdiction, exact citation",
+      "review": {
+        "status": "historical_or_filing_verification_outstanding",
+        "limitation": "No fresh source verification in this pass"
+      }
     },
     {
       "id": "history_2025-703",
@@ -1789,7 +2075,11 @@
       "dependentNarrativeIds": [],
       "incomingEdges": 1,
       "status": "pending_primary_source_verification",
-      "reviewGate": "Official operative text, effective date, scope, jurisdiction, exact citation"
+      "reviewGate": "Official operative text, effective date, scope, jurisdiction, exact citation",
+      "review": {
+        "status": "historical_or_filing_verification_outstanding",
+        "limitation": "No fresh source verification in this pass"
+      }
     },
     {
       "id": "status_method",
@@ -1800,7 +2090,11 @@
       "dependentNarrativeIds": [],
       "incomingEdges": 1,
       "status": "pending_primary_source_verification",
-      "reviewGate": "Official operative text, effective date, scope, jurisdiction, exact citation"
+      "reviewGate": "Official operative text, effective date, scope, jurisdiction, exact citation",
+      "review": {
+        "status": "historical_or_filing_verification_outstanding",
+        "limitation": "No fresh source verification in this pass"
+      }
     },
     {
       "id": "state_wi",
@@ -4593,5 +4887,17 @@
       "path": "website/architecture/acceptance/UE-078.15.json",
       "expectedCount": 12
     }
-  ]
+  ],
+  "legalSupplement": {
+    "date": "2026-12-07",
+    "foodFreedom": {
+      "sources": [
+        "https://www.arkleg.state.ar.us/Home/FTPDocument?path=%2FACTS%2F2021R%2FPublic%2FACT1040.pdf",
+        "https://law.justia.com/codes/arkansas/title-20/subtitle-4/chapter-57/subchapter-5/section-20-57-503/",
+        "https://law.justia.com/codes/arkansas/title-20/subtitle-4/chapter-57/subchapter-5/section-20-57-504/"
+      ],
+      "finding": "Non-TCS product condition; raw animal foods included in TCS definition, subject to statutory exclusions. Qualifying third-party seller permitted. Do not infer shell-egg exemption.",
+      "limitation": "Official current consolidated code and agency classification not obtained"
+    }
+  }
 }
