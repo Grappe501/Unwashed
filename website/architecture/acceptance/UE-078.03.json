@@ -7,7 +7,7 @@
       "id": "p_rules",
       "route": "/bill/rules/",
       "title": "Rulemaking and enforcement",
-      "words": 639,
+      "words": 715,
       "minimum": 500,
       "wordGate": true,
       "sections": [
@@ -17,7 +17,8 @@
         "Evidence, remedies and accountability",
         "Federal and permit boundaries",
         "Review protocol and unresolved questions",
-        "Additional review consideration"
+        "Additional review consideration",
+        "Reconcile delegated enforcement with Act 598"
       ],
       "contextualLinks": [
         "/bill/rules/text/",
@@ -45,13 +46,24 @@
         "limitation": true,
         "method": true
       },
-      "disposition": "structural_review_only_primary_source_and_specialist_review_pending"
+      "disposition": "structural_review_only_primary_source_and_specialist_review_pending",
+      "baselineWords": 639,
+      "legalReview": {
+        "status": "targeted_primary_act_and_rule_reconciliation_added",
+        "authorities": [
+          "Act 467 §1",
+          "Act 598 §§2,3,6,7",
+          "Act 285 §1",
+          "2 CAR 157-101,157-103"
+        ],
+        "limitations": "Consolidated code, historical operative dates, current agency allocation and counsel review outstanding"
+      }
     },
     {
       "id": "p_rules_compare",
       "route": "/bill/rules/comparison/",
       "title": "Rulemaking and enforcement — current law and proposal",
-      "words": 637,
+      "words": 713,
       "minimum": 500,
       "wordGate": true,
       "sections": [
@@ -61,7 +73,8 @@
         "Comparison through a transaction example",
         "Conforming rule inventory",
         "Remaining questions",
-        "Additional review consideration"
+        "Additional review consideration",
+        "Distinguish the source of each regulatory power"
       ],
       "contextualLinks": [
         "/legislators/legal/state/214/",
@@ -91,13 +104,24 @@
         "limitation": true,
         "method": true
       },
-      "disposition": "structural_review_only_primary_source_and_specialist_review_pending"
+      "disposition": "structural_review_only_primary_source_and_specialist_review_pending",
+      "baselineWords": 637,
+      "legalReview": {
+        "status": "targeted_primary_act_and_rule_reconciliation_added",
+        "authorities": [
+          "Act 467 §1",
+          "Act 598 §§2,3,6,7",
+          "Act 285 §1",
+          "2 CAR 157-101,157-103"
+        ],
+        "limitations": "Consolidated code, historical operative dates, current agency allocation and counsel review outstanding"
+      }
     },
     {
       "id": "p_implementation",
       "route": "/bill/implementation/",
       "title": "Implementation",
-      "words": 604,
+      "words": 680,
       "minimum": 500,
       "wordGate": true,
       "sections": [
@@ -107,7 +131,8 @@
         "Consumer-facing instructions",
         "Readiness and evaluation",
         "Dependencies and unresolved decisions",
-        "Additional review consideration"
+        "Additional review consideration",
+        "Build an implementation dependency register"
       ],
       "contextualLinks": [
         "/bill/implementation/text/",
@@ -133,13 +158,24 @@
         "limitation": true,
         "method": true
       },
-      "disposition": "structural_review_only_primary_source_and_specialist_review_pending"
+      "disposition": "structural_review_only_primary_source_and_specialist_review_pending",
+      "baselineWords": 604,
+      "legalReview": {
+        "status": "targeted_primary_act_and_rule_reconciliation_added",
+        "authorities": [
+          "Act 467 §1",
+          "Act 598 §§2,3,6,7",
+          "Act 285 §1",
+          "2 CAR 157-101,157-103"
+        ],
+        "limitations": "Consolidated code, historical operative dates, current agency allocation and counsel review outstanding"
+      }
     },
     {
       "id": "p_implementation_compare",
       "route": "/bill/implementation/comparison/",
       "title": "Implementation — current law and proposal",
-      "words": 592,
+      "words": 666,
       "minimum": 500,
       "wordGate": true,
       "sections": [
@@ -149,7 +185,8 @@
         "Estimate incremental workload",
         "Coordination and legal responsibilities",
         "Criteria for review and unresolved issues",
-        "Additional review consideration"
+        "Additional review consideration",
+        "Test readiness against current obligations"
       ],
       "contextualLinks": [
         "/legislators/legal/rule/",
@@ -177,13 +214,24 @@
         "limitation": true,
         "method": true
       },
-      "disposition": "structural_review_only_primary_source_and_specialist_review_pending"
+      "disposition": "structural_review_only_primary_source_and_specialist_review_pending",
+      "baselineWords": 592,
+      "legalReview": {
+        "status": "targeted_primary_act_and_rule_reconciliation_added",
+        "authorities": [
+          "Act 467 §1",
+          "Act 598 §§2,3,6,7",
+          "Act 285 §1",
+          "2 CAR 157-101,157-103"
+        ],
+        "limitations": "Consolidated code, historical operative dates, current agency allocation and counsel review outstanding"
+      }
     },
     {
       "id": "p_effective_date",
       "route": "/bill/effective-date/",
       "title": "Effective date",
-      "words": 617,
+      "words": 689,
       "minimum": 500,
       "wordGate": true,
       "sections": [
@@ -193,7 +241,8 @@
         "A hypothetical timeline",
         "What if administrative preparation is delayed?",
         "Verification and public communication",
-        "Additional review consideration"
+        "Additional review consideration",
+        "Keep approval and operative dates separate"
       ],
       "contextualLinks": [
         "/bill/effective-date/text/",
@@ -217,13 +266,24 @@
         "limitation": true,
         "method": true
       },
-      "disposition": "structural_review_only_primary_source_and_specialist_review_pending"
+      "disposition": "structural_review_only_primary_source_and_specialist_review_pending",
+      "baselineWords": 617,
+      "legalReview": {
+        "status": "targeted_primary_act_and_rule_reconciliation_added",
+        "authorities": [
+          "Act 467 §1",
+          "Act 598 §§2,3,6,7",
+          "Act 285 §1",
+          "2 CAR 157-101,157-103"
+        ],
+        "limitations": "Consolidated code, historical operative dates, current agency allocation and counsel review outstanding"
+      }
     },
     {
       "id": "p_effective_date_compare",
       "route": "/bill/effective-date/comparison/",
       "title": "Effective date — current law and proposal",
-      "words": 607,
+      "words": 688,
       "minimum": 500,
       "wordGate": true,
       "sections": [
@@ -233,7 +293,8 @@
         "Evaluate competing transition mechanisms",
         "Inventory crossing a commencement date",
         "Status evidence and counsel questions",
-        "Additional review consideration"
+        "Additional review consideration",
+        "Plan for a delayed implementation interval"
       ],
       "contextualLinks": [
         "/legislators/legal/state/203/",
@@ -261,13 +322,24 @@
         "limitation": true,
         "method": true
       },
-      "disposition": "structural_review_only_primary_source_and_specialist_review_pending"
+      "disposition": "structural_review_only_primary_source_and_specialist_review_pending",
+      "baselineWords": 607,
+      "legalReview": {
+        "status": "targeted_primary_act_and_rule_reconciliation_added",
+        "authorities": [
+          "Act 467 §1",
+          "Act 598 §§2,3,6,7",
+          "Act 285 §1",
+          "2 CAR 157-101,157-103"
+        ],
+        "limitations": "Consolidated code, historical operative dates, current agency allocation and counsel review outstanding"
+      }
     },
     {
       "id": "option_redline",
       "route": "/bill/redline/",
       "title": "Statutory structure comparison",
-      "words": 605,
+      "words": 676,
       "minimum": 500,
       "wordGate": true,
       "sections": [
@@ -277,7 +349,8 @@
         "Option C: future retail concept",
         "Test actual transaction scenarios",
         "Policy decision framework",
-        "Additional review consideration"
+        "Additional review consideration",
+        "Compare amendment locations, not just outcomes"
       ],
       "contextualLinks": [
         "/legislators/legal/state/203/",
@@ -305,13 +378,24 @@
         "limitation": true,
         "method": true
       },
-      "disposition": "structural_review_only_primary_source_and_specialist_review_pending"
+      "disposition": "structural_review_only_primary_source_and_specialist_review_pending",
+      "baselineWords": 605,
+      "legalReview": {
+        "status": "targeted_primary_act_and_rule_reconciliation_added",
+        "authorities": [
+          "Act 467 §1",
+          "Act 598 §§2,3,6,7",
+          "Act 285 §1",
+          "2 CAR 157-101,157-103"
+        ],
+        "limitations": "Consolidated code, historical operative dates, current agency allocation and counsel review outstanding"
+      }
     },
     {
       "id": "option_c",
       "route": "/bill/redline/retail/",
       "title": "Option C — retail concept, not bill text",
-      "words": 617,
+      "words": 692,
       "minimum": 500,
       "wordGate": true,
       "sections": [
@@ -321,7 +405,8 @@
         "Original containers and repackaging",
         "Temperature, handoffs and enforcement",
         "Prerequisites before drafting",
-        "Additional review consideration"
+        "Additional review consideration",
+        "Retail extension requires its own compliance matrix"
       ],
       "contextualLinks": [
         "/bill/full-text/",
@@ -351,7 +436,18 @@
         "limitation": true,
         "method": true
       },
-      "disposition": "structural_review_only_primary_source_and_specialist_review_pending"
+      "disposition": "structural_review_only_primary_source_and_specialist_review_pending",
+      "baselineWords": 617,
+      "legalReview": {
+        "status": "targeted_primary_act_and_rule_reconciliation_added",
+        "authorities": [
+          "Act 467 §1",
+          "Act 598 §§2,3,6,7",
+          "Act 285 §1",
+          "2 CAR 157-101,157-103"
+        ],
+        "limitations": "Consolidated code, historical operative dates, current agency allocation and counsel review outstanding"
+      }
     }
   ],
   "duplicateParagraphs": []

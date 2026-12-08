@@ -28,6 +28,10 @@ export const implementationAnalyses={
     [
       "Additional review consideration",
       "The review should additionally distinguish inspection frequency from the legal standard applied during an inspection. A decision to prioritize a particular operation for examination would require its own lawful basis and should not be confused with a substantive prohibition. Publishing the grounds for regulatory decisions could improve accountability while preserving any legally required confidentiality."
+    ],
+    [
+      "Reconcile delegated enforcement with Act 598",
+      "Section 7 of Act 598 amended section 20-58-214, including inspection and stop-sale powers, and deleted the earlier ninety-day rule-effective language. The proposed subsection (c) limits a particular washing mandate, not the entire enforcement framework. Counsel should identify the current allocation of authority after subsequent agency reorganizations, specify procedures for suspected violations, and determine which actions require notice or review. A narrow constraint on washing rules should not disable otherwise lawful responses to contaminated or inedible eggs."
     ]
   ],
   "/bill/rules/comparison/": [
@@ -58,6 +62,10 @@ export const implementationAnalyses={
     [
       "Additional review consideration",
       "A further comparison should examine whether the final statute needs express conforming amendments outside section 203. Leaving an incompatible requirement untouched could create uncertainty even where the new subsection appears clear in isolation. The crosswalk should identify the exact provision rather than assume that an implementing rule can resolve every conflict."
+    ],
+    [
+      "Distinguish the source of each regulatory power",
+      "The original Act 598 amendments to sections 20-58-205 and 214 address different institutional functions. The former assigns administrative duties; the latter addresses enforcement and rules. A conforming rule inventory should map both to the currently authorized agency before attributing powers to the proposed Board of Animal Health. The removal of the former ninety-day language in Act 598 is not evidence that ordinary administrative procedure can be bypassed. Counsel must verify subsequent enactments and applicable rulemaking timelines."
     ]
   ],
   "/bill/implementation/": [
@@ -88,6 +96,10 @@ export const implementationAnalyses={
     [
       "Additional review consideration",
       "The preparation plan should also identify how producers receive notice of changes and how obsolete guidance is withdrawn. Maintaining a dated public archive would help distinguish earlier proposals from final instructions and give inspectors and producers a common reference when questions arise about the requirements applicable to a particular transaction."
+    ],
+    [
+      "Build an implementation dependency register",
+      "Two concrete rule dependencies appear in the current official Part 157: the retailer-purchase conditions in section 157-101 and the refrigeration and delivery conditions in section 157-103. Neither should simply be overwritten by household-sales guidance. Separate retained requirements, conforming changes and questions about application to the proposed channel. Include the existing container-transfer discrepancy arising from Act 285 in a separate agency work item so that implementing the household route does not inadvertently broaden the retail replacement exception."
     ]
   ],
   "/bill/implementation/comparison/": [
@@ -118,6 +130,10 @@ export const implementationAnalyses={
     [
       "Additional review consideration",
       "A useful administrative comparison would also examine seasonal workload, geographic access to inspectors and the availability of technical assistance. These factors may affect whether an otherwise legally coherent pathway is usable in practice. They cannot be estimated reliably from the number of farms alone, without information about participation and existing capacity."
+    ],
+    [
+      "Test readiness against current obligations",
+      "The administrative implementation provision should be evaluated by whether the responsible agencies have identified all affected legal obligations and published accurate explanations, not simply whether a guidance document exists. For example, a delivery checklist must distinguish the existing ambient-temperature and dry-delivery requirements from the draft's proposed packing-to-transfer period. A labeling checklist must distinguish state refrigeration statements, washing-status disclosures and applicable federal safe-handling instructions. Any conflict should be escalated before the proposed route becomes operative."
     ]
   ],
   "/bill/effective-date/": [
@@ -148,6 +164,10 @@ export const implementationAnalyses={
     [
       "Additional review consideration",
       "The proposed date should also be tested against the practical timing of farm investment and seasonal production decisions. Advance notice may assist planning, but anticipated implementation is not guaranteed. Public communications should avoid encouraging irreversible expenditures based on a date that remains conditional on legislative action and final legal review."
+    ],
+    [
+      "Keep approval and operative dates separate",
+      "Act 467 bears an approval date of April 4, 2023; Act 598 bears April 11, 2023; and Act 285 bears March 12, 2025. These dates identify approved instruments, not necessarily their legal effective dates. The proposed January 1, 2028 date is expressly provisional and concerns Section 1 becoming operative. Counsel should verify constitutional effective-date mechanics, any emergency or referendum considerations, and the timing of Section 2 before calculating the actual implementation interval."
     ]
   ],
   "/bill/effective-date/comparison/": [
@@ -178,6 +198,10 @@ export const implementationAnalyses={
     [
       "Additional review consideration",
       "A transition register should retain superseded descriptions rather than silently overwrite them, particularly where a reader may need to establish what was communicated before a particular sale. Such an archive is a transparency measure, not a substitute for determining the applicable law or a guarantee that reliance on guidance is legally protected."
+    ],
+    [
+      "Plan for a delayed implementation interval",
+      "The historical acts establish that amendments may be approved without making the approval date the relevant compliance date. A future implementation calendar should therefore distinguish final passage, approval, legal effectiveness, rule promulgation and operation of the household pathway. If agency guidance is delayed, the draft does not itself resolve whether an additional legislative adjustment is appropriate. The proposed operative date cannot be represented as a current legal deadline, and producers should continue following applicable law until a valid change takes effect."
     ]
   ],
   "/bill/redline/": [
@@ -208,6 +232,10 @@ export const implementationAnalyses={
     [
       "Additional review consideration",
       "A comparative matrix should also identify which party would bear each new obligation and whether the associated administrative mechanism already exists. This prevents the apparent simplicity of a short amendment from obscuring costs shifted to a retailer, producer or regulator. The analysis must remain conditional where no operative language exists."
+    ],
+    [
+      "Compare amendment locations, not just outcomes",
+      "Acts 467 and 598 amended section 20-58-203 while preserving its retailer-purchase structure. Alternative A would change that structure's washing condition, whereas Option B adds a distinct household channel. Act 285 amended a different provision, section 20-58-207(e), to address a particular retail replacement practice. Its narrow conditions do not accomplish either proposed washing amendment. A counsel-prepared comparison should identify each affected subsection and any surviving cross-references before describing the options as interchangeable."
     ]
   ],
   "/bill/redline/retail/": [
@@ -238,6 +266,10 @@ export const implementationAnalyses={
     [
       "Additional review consideration",
       "The eventual proposal would also need to address communication between suppliers and retailers when a product concern is discovered after sale. A theoretical chain of custody is useful only if records can be interpreted and relevant information communicated in practice. The appropriate obligations, timeframes and legal authority remain matters for review."
+    ],
+    [
+      "Retail extension requires its own compliance matrix",
+      "Act 285 provides a useful example of legislation addressing a limited retail activity through matching product and traceability conditions. It does not authorize a retailer to purchase unwashed eggs outside current applicable requirements. A future Option C must separately evaluate the origin invoice under 2 CAR 157-101, the container-transfer discrepancy under 157-103(c), grade and size obligations and applicable federal labeling and refrigeration. Resolve the acquisition and resale transaction first, before designing any later replacement policy."
     ]
   ]
 };
