@@ -3364,6 +3364,13 @@
           ]
         },
         "limitations": "Historical inventory only; no imputation of suppressed values, legal eligibility, demand or economic impact inferred. No fresh primary cell certification."
+      },
+      "economicReview": {
+        "status": "archived_source_and_method_reconciled",
+        "sourceIds": [
+          "EC-01"
+        ],
+        "limitation": "No new primary source access or field observations; retain prior independent review requirements"
       }
     },
     {
@@ -5805,7 +5812,21 @@
       ],
       "incomingEdges": 17,
       "status": "pending_primary_source_verification",
-      "reviewGate": "Canonical section and cited claim evidence"
+      "reviewGate": "Canonical section and cited claim evidence",
+      "economicReview": {
+        "status": "archived_source_and_method_reconciled",
+        "sourceIds": [
+          "EC-02",
+          "EC-03",
+          "EC-04",
+          "EC-05",
+          "EC-06",
+          "EC-07",
+          "EC-08",
+          "EC-09"
+        ],
+        "limitation": "No new primary source access or field observations; retain prior independent review requirements"
+      }
     },
     {
       "id": "paper_science_sources",
@@ -6591,7 +6612,16 @@
       ],
       "incomingEdges": 91,
       "status": "pending_primary_source_verification",
-      "reviewGate": "Original record, provenance, date, scope"
+      "reviewGate": "Original record, provenance, date, scope",
+      "economicReview": {
+        "status": "archived_source_and_method_reconciled",
+        "sourceIds": [
+          "EC-01",
+          "EC-04",
+          "EC-05"
+        ],
+        "limitation": "No new primary source access or field observations; retain prior independent review requirements"
+      }
     },
     {
       "id": "review_method",
@@ -6652,7 +6682,14 @@
       ],
       "incomingEdges": 8,
       "status": "pending_primary_source_verification",
-      "reviewGate": "Original record, provenance, date, scope"
+      "reviewGate": "Original record, provenance, date, scope",
+      "economicReview": {
+        "status": "archived_source_and_method_reconciled",
+        "sourceIds": [
+          "EC-02"
+        ],
+        "limitation": "No new primary source access or field observations; retain prior independent review requirements"
+      }
     },
     {
       "id": "media_farms_sources",
@@ -6885,5 +6922,138 @@
     },
     "staticStatus": "pending_exact_revision_validation",
     "primaryCellRecheck": "pending"
+  },
+  "economicSourceDispositions": [
+    {
+      "id": "EC-01",
+      "url": "https://www.nass.usda.gov/sites/default/files/publications/agcensus/2022/Full_Report/Volume_1,_Chapter_1_State_Level/Arkansas/st05_1_030_031.pdf",
+      "locator": "Table 30, printed p23",
+      "priorReview": "visually verified",
+      "currentAccess": "Not freshly reopened during UE-083.2A; archived source record retained",
+      "disposition": "Historical Table 30 inventory; arithmetic checked, not seller counts.",
+      "relatedEvidenceIds": [
+        "econ_measure_producer",
+        "county_method"
+      ],
+      "independentReview": false
+    },
+    {
+      "id": "EC-02",
+      "url": "https://www.nass.usda.gov/sites/default/files/publications/agcensus/2022/Full_Report/Volume_1,_Chapter_1_State_Level/Arkansas/st05_1_002_002.pdf",
+      "locator": "Table 2, printed p6",
+      "priorReview": "visually verified",
+      "currentAccess": "Not freshly reopened during UE-083.2A; archived source record retained",
+      "disposition": "Historical direct food marketing; all qualifying products, overlapping channels.",
+      "relatedEvidenceIds": [
+        "econ_measure_consumer",
+        "paper_economics_sources"
+      ],
+      "independentReview": false
+    },
+    {
+      "id": "EC-03",
+      "url": "https://esmis.nal.usda.gov/sites/default/release-files/795778/ckegan26.pdf",
+      "locator": "February 17 2026 report, printed p6",
+      "priorReview": "visually verified",
+      "currentAccess": "Not freshly reopened during UE-083.2A; archived source record retained",
+      "disposition": "Annual production estimate includes hatching and market eggs.",
+      "relatedEvidenceIds": [
+        "paper_economics_sources"
+      ],
+      "independentReview": false
+    },
+    {
+      "id": "EC-04",
+      "url": "https://www.udel.edu/academics/colleges/canr/cooperative-extension/fact-sheets/backyard-layer-flock-economics/",
+      "locator": "August 2026, example budget",
+      "priorReview": "HTML reviewed",
+      "currentAccess": "Not freshly reopened during UE-083.2A; archived source record retained",
+      "disposition": "Delaware planning example, not observed Arkansas costs.",
+      "relatedEvidenceIds": [
+        "paper_economics_sources",
+        "econ_measure_producer"
+      ],
+      "independentReview": false
+    },
+    {
+      "id": "EC-05",
+      "url": "https://extension.missouri.edu/publications/g741",
+      "locator": "September 2025, Tables 1–4",
+      "priorReview": "HTML reviewed 2026-12-06; planning assumptions, not observed costs",
+      "currentAccess": "Not freshly reopened during UE-083.2A; archived source record retained",
+      "disposition": "Missouri planning budget; combined cleaning/grading, source inconsistencies retained.",
+      "relatedEvidenceIds": [
+        "paper_economics_sources",
+        "econ_measure_producer"
+      ],
+      "independentReview": false
+    },
+    {
+      "id": "EC-06",
+      "url": "https://esmis.nal.usda.gov/sites/default/release-files/795885/plva0426.pdf#page=12",
+      "locator": "April 30, 2026 Poultry – Production and Value 2025 Summary, printed page 12; all eggs",
+      "priorReview": "Original page visually verified 2026-12-07; official annual estimates, includes hatching and market eggs UE-059: original NASS Today's Reports URL returned HTTP 404 in exact 2026-12-07 audit; USDA NAL archive copy and printed page 12 reopened and visually checked; same figures.",
+      "currentAccess": "Not freshly reopened during UE-083.2A; archived source record retained",
+      "disposition": "Same-vintage nominal production value and published dozen ratios recalculated.",
+      "relatedEvidenceIds": [
+        "paper_economics_sources"
+      ],
+      "independentReview": false
+    },
+    {
+      "id": "EC-07",
+      "url": "https://esmis.nal.usda.gov/publication/poultry-production-and-value/2026-04-30",
+      "locator": "April 30, 2026 release index",
+      "priorReview": "Official USDA publication archive HTML rechecked 2026-12-07 UE-059: exact April 30 2026 archive release page reopened.",
+      "currentAccess": "Not freshly reopened during UE-083.2A; archived source record retained",
+      "disposition": "Publication index establishes release provenance, not a separate data replication.",
+      "relatedEvidenceIds": [
+        "paper_economics_sources"
+      ],
+      "independentReview": false
+    },
+    {
+      "id": "EC-08",
+      "url": "https://www.arkleg.state.ar.us/bureau/Research",
+      "locator": "Policy Analysis and Research Section description",
+      "priorReview": "Official BLR role description reopened 2026-12-07; no proposal-specific estimate",
+      "currentAccess": "Not freshly reopened during UE-083.2A; archived source record retained",
+      "disposition": "Agency role description only, no proposal-specific fiscal estimate.",
+      "relatedEvidenceIds": [
+        "paper_economics_sources"
+      ],
+      "independentReview": false
+    },
+    {
+      "id": "EC-09",
+      "url": "https://arkleg.state.ar.us/bureau/fiscal",
+      "locator": "Legislative Fiscal Service Division and Legislative Economist",
+      "priorReview": "Official BLR role description reopened 2026-12-07; no proposal-specific estimate",
+      "currentAccess": "Not freshly reopened during UE-083.2A; archived source record retained",
+      "disposition": "Agency role description only, no proposal-specific fiscal estimate.",
+      "relatedEvidenceIds": [
+        "paper_economics_sources"
+      ],
+      "independentReview": false
+    }
+  ],
+  "economicIntegration": {
+    "revision": "add385141704d6a01be245bfb93cdb7cb7304df3",
+    "narratives": 8,
+    "originalWords": 4574,
+    "bodyWords": 5084,
+    "totalAnalyticalWords": 87034,
+    "sourceRecords": 9,
+    "associatedEvidenceRecords": 4,
+    "regressionCasesAdded": 5,
+    "priorStatic": {
+      "run": 47988267004,
+      "revision": "eda929f52ad6a6cefdde210b42b2e383fcd8ef20",
+      "conclusion": "success"
+    },
+    "staticStatus": "pending_exact_revision_validation",
+    "freshPrimarySourceVerification": false,
+    "observedPolicyEffect": false,
+    "productionAuthorized": false
   }
 }

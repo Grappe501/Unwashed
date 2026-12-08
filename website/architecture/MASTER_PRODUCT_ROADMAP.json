@@ -886,6 +886,25 @@
         "minimum": 250,
         "maximum": 450
       }
+    },
+    "ue0832a": {
+      "revision": "add385141704d6a01be245bfb93cdb7cb7304df3",
+      "narratives": 8,
+      "originalWords": 4574,
+      "bodyWords": 5084,
+      "totalAnalyticalWords": 87034,
+      "sourceRecords": 9,
+      "associatedEvidenceRecords": 4,
+      "regressionCasesAdded": 5,
+      "priorStatic": {
+        "run": 47988267004,
+        "revision": "eda929f52ad6a6cefdde210b42b2e383fcd8ef20",
+        "conclusion": "success"
+      },
+      "staticStatus": "pending_exact_revision_validation",
+      "freshPrimarySourceVerification": false,
+      "observedPolicyEffect": false,
+      "productionAuthorized": false
     }
   },
   "researchPriority": "Completion-first: prioritize consequential source verification and integrated product acceptance; remaining nonessential 5-ft expansion may be post-release, subject to owner approval."
