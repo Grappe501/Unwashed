@@ -708,3 +708,26 @@ pre.legal:focus-visible{outline:3px solid #a04427;outline-offset:3px}pre.legal{m
 .discipline-paper-grid a:hover{background:#e8ecdf}.discipline-panel a:focus-visible{outline:3px solid #915d20;outline-offset:3px}
 @media(max-width:900px){.discipline-paper-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:680px){.discipline-panel{margin:14px 0;padding:14px 12px}.discipline-bars .intel-bar{grid-template-columns:minmax(85px,1fr) minmax(40px,1fr) auto;gap:7px;font-size:12px}.discipline-paper-grid{grid-template-columns:1fr}.discipline-panel h2{font-size:24px}}
+
+/* UE-080.3: graph navigation and source-linked reading. */
+.research-trail{margin:4px 0 12px;min-width:0;font-size:12px;color:#49584c}
+.research-trail ol{list-style:none;display:flex;flex-wrap:wrap;gap:4px 9px;margin:0;padding:0}
+.research-trail li{min-width:0;overflow-wrap:anywhere}
+.research-trail li+li::before{content:"/";margin-right:9px;color:#69786a}
+.research-trail a,.research-orientation a{color:#294a35;text-underline-offset:3px}
+.research-orientation{margin:24px 0 12px;padding:16px;border-top:2px solid #aebaa7;background:#f9f7f0;min-width:0;box-sizing:border-box}
+.research-levels{display:flex;flex-wrap:wrap;gap:6px}
+.research-levels span{font-size:12px;padding:6px 9px;border:1px solid #c8c9b9;border-radius:3px;color:#354739;background:#fffdf7}
+.research-levels [aria-current=step]{background:#36533c;color:#fff;font-weight:700;border-color:#36533c}
+.research-orientation-links{font-size:13px;margin:12px 0}
+.related-evidence summary{cursor:pointer;font-weight:700;color:#294a35}
+.related-evidence ul{padding-left:20px;margin:8px 0}
+.related-evidence li{margin:7px 0;overflow-wrap:anywhere}
+.related-evidence small{display:block;color:#49584c}
+.search-result-status{display:block;color:#49584c;font-size:11px;line-height:1.4;overflow-wrap:anywhere}
+#library-search{height:auto;grid-template-columns:minmax(0,2fr) minmax(0,1fr) minmax(0,1fr) auto}
+#library-search label,#library-search select,#library-search input{min-width:0;max-width:100%}
+#search-results li{min-width:0;overflow-wrap:anywhere}
+.narrative-reading,.reading-room{overflow-wrap:anywhere}
+@media(max-width:900px){#library-search{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:680px){.research-trail{font-size:11px}.research-orientation{padding:12px}.research-levels span{font-size:11px}#library-search{display:grid;grid-template-columns:1fr}.search-result-status{font-size:11px}}
