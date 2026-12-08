@@ -16,7 +16,7 @@
       "title": "Engineering stabilization and integration",
       "assignments": [],
       "exitGate": "Reproducible integrated candidate; static, exact text, frozen hashes, full/focused browser and exact-revision preview evidence; no promotion without gate.",
-      "status": "browser_timeout_recovery_required"
+      "status": "recovery_implementation_pending_ci"
     },
     {
       "id": "UE-080",
@@ -125,7 +125,27 @@
       "browserArtifact": 16100506542
     },
     "browserRecoveryPlan": "website/architecture/UE-079_BROWSER_RECOVERY.md",
-    "countyReconciliation": "website/architecture/COUNTY_RESEARCH_RECONCILIATION.json"
+    "countyReconciliation": "website/architecture/COUNTY_RESEARCH_RECONCILIATION.json",
+    "ue0791": {
+      "branch": "engineering/ue-079-1-recovery",
+      "researchBase": "dc958e793be0338090ab58dfb53ad614fadbe6cd",
+      "mainOnly": "de1af03fc903762123b5ec98da6d51afd62e83d3",
+      "mainOnlyFile": ".github/workflows/validate-website.yml",
+      "artifact": 16100506542,
+      "checkpointPages": 436,
+      "checkpoint": "320 /bill/limits/comparison/",
+      "recordedCritical": 0,
+      "graphNodes": 499,
+      "graphEdges": 1875,
+      "queuePrepared": 162,
+      "graphStatusCounts": {
+        "prepared_pending_acceptance": 138,
+        "prepared_pending_engineering_and_counsel_review": 14,
+        "prepared_pending_engineering_and_specialist_review": 10
+      },
+      "runtimeAcceptance": "pending",
+      "productionAuthorized": false
+    }
   },
-  "researchPriority": "Complete 500-ft and 5-ft expansion before visual implementation; isolated preparation permitted, no promotion without engineering gate."
+  "researchPriority": "Completion-first: prioritize consequential source verification and integrated product acceptance; remaining nonessential 5-ft expansion may be post-release, subject to owner approval."
 }
