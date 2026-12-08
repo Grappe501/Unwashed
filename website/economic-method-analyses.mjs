@@ -27,7 +27,7 @@ export const economicMethodAnalyses={
     ],
     [
       "Threshold sensitivity without an adoption forecast",
-      "Holding the archived eight-farm mixed band and 6,800 layers constant, integer enumeration gives 0–6 farms below 500, 0–7 below 700, 2–8 below 1,000 and 4–8 below 1,500. Adding the 4,092 smaller-band farms yields historical identification ranges, not estimates of participation. These alternative cutoffs are mathematical stress tests, not proposed amendments. The existing [county source and methodology](/arkansas/counties/method/) remains essential for distinguishing aggregate counts from individual ownership."
+      "Holding the archived eight-farm mixed band and 6,800 layers constant, integer enumeration gives 0–6 farms below 500, 0–7 below 700, 2–8 below 1,000 and 5–8 below 1,500. Adding the 4,092 smaller-band farms yields historical identification ranges, not estimates of participation. These alternative cutoffs are mathematical stress tests, not proposed amendments. The existing [county source and methodology](/arkansas/counties/method/) remains essential for distinguishing aggregate counts from individual ownership."
     ]
   ],
   "/economics/intelligence/evidence/markets/": [
