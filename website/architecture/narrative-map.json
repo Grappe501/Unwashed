@@ -57,7 +57,7 @@
       "title": "The proposed law",
       "question": "What would the draft do in daily life?",
       "kind": "narrative",
-      "editorialStatus": "owner_advanced_to_subject_review",
+      "editorialStatus": "owner_approved_prose",
       "readabilityTarget": "Grades 9–10 editorial target; human acceptance pending"
     },
     {
@@ -67,7 +67,7 @@
       "title": "Evidence and research",
       "question": "What do the studies and source records establish?",
       "kind": "narrative",
-      "editorialStatus": "owner_advanced_to_subject_review",
+      "editorialStatus": "owner_approved_prose",
       "readabilityTarget": "Grades 9–10 editorial target; human acceptance pending"
     },
     {
@@ -77,7 +77,7 @@
       "title": "Food safety",
       "question": "How are households protected?",
       "kind": "narrative",
-      "editorialStatus": "owner_advanced_to_subject_review",
+      "editorialStatus": "owner_approved_prose",
       "readabilityTarget": "Grades 9–10 editorial target; human acceptance pending"
     },
     {
@@ -87,7 +87,7 @@
       "title": "Farm economics",
       "question": "What does it take to prepare eggs for sale?",
       "kind": "narrative",
-      "editorialStatus": "owner_advanced_to_subject_review",
+      "editorialStatus": "owner_approved_prose",
       "readabilityTarget": "Grades 9–10 editorial target; human acceptance pending"
     },
     {
@@ -97,7 +97,7 @@
       "title": "Arkansas agriculture",
       "question": "What does local agricultural data tell us?",
       "kind": "narrative",
-      "editorialStatus": "owner_advanced_to_subject_review",
+      "editorialStatus": "owner_approved_prose",
       "readabilityTarget": "Grades 9–10 editorial target; human acceptance pending"
     },
     {
@@ -107,7 +107,7 @@
       "title": "Legislative research",
       "question": "What must policymakers examine?",
       "kind": "narrative",
-      "editorialStatus": "owner_advanced_to_subject_review",
+      "editorialStatus": "owner_approved_prose",
       "readabilityTarget": "Grades 9–10 editorial target; human acceptance pending"
     },
     {
@@ -117,7 +117,7 @@
       "title": "Citizen education",
       "question": "What would this mean to a household?",
       "kind": "narrative",
-      "editorialStatus": "owner_advanced_to_subject_review",
+      "editorialStatus": "owner_approved_prose",
       "readabilityTarget": "Grades 9–10 editorial target; human acceptance pending"
     },
     {
@@ -127,7 +127,7 @@
       "title": "Eligibility and sales channels",
       "question": "Who could sell, to whom, and where?",
       "kind": "narrative",
-      "editorialStatus": "owner_advanced_to_next_pass",
+      "editorialStatus": "owner_approved_prose",
       "readabilityTarget": "Grades 11–12 editorial target"
     },
     {
@@ -137,7 +137,7 @@
       "title": "Proposed safeguards",
       "question": "What would the handling and disclosure conditions require?",
       "kind": "narrative",
-      "editorialStatus": "owner_advanced_to_next_pass",
+      "editorialStatus": "owner_approved_prose",
       "readabilityTarget": "Grades 11–12 editorial target"
     },
     {
@@ -147,7 +147,7 @@
       "title": "Implementation and oversight",
       "question": "What would have to happen before implementation?",
       "kind": "narrative",
-      "editorialStatus": "owner_advanced_to_next_pass",
+      "editorialStatus": "owner_approved_prose",
       "readabilityTarget": "Grades 11–12 editorial target"
     },
     {
@@ -157,7 +157,7 @@
       "title": "Alternative policy approaches",
       "question": "How do the three distinct approaches differ?",
       "kind": "narrative",
-      "editorialStatus": "owner_advanced_to_next_pass",
+      "editorialStatus": "owner_approved_prose",
       "readabilityTarget": "Grades 11–12 editorial target"
     },
     {
@@ -167,7 +167,7 @@
       "title": "Legislative status",
       "question": "Is the proposal filed or enacted?",
       "kind": "narrative",
-      "editorialStatus": "owner_advanced_to_next_pass",
+      "editorialStatus": "owner_approved_prose",
       "readabilityTarget": "Grades 11–12 editorial target"
     },
     {
@@ -177,7 +177,7 @@
       "title": "Scientific studies",
       "question": "What evidence supports or qualifies each conclusion?",
       "kind": "narrative",
-      "editorialStatus": "owner_advanced_to_next_pass",
+      "editorialStatus": "owner_approved_prose",
       "readabilityTarget": "Grades 11–12 editorial target"
     },
     {
@@ -187,7 +187,7 @@
       "title": "Evidence claims",
       "question": "Which assertions are supported or unresolved?",
       "kind": "narrative",
-      "editorialStatus": "owner_advanced_to_next_pass",
+      "editorialStatus": "owner_approved_prose",
       "readabilityTarget": "Grades 11–12 editorial target"
     },
     {
@@ -197,7 +197,7 @@
       "title": "State comparisons",
       "question": "What comparable sales pathways exist?",
       "kind": "narrative",
-      "editorialStatus": "owner_advanced_to_next_pass",
+      "editorialStatus": "owner_approved_prose",
       "readabilityTarget": "Grades 11–12 editorial target"
     },
     {
@@ -207,7 +207,7 @@
       "title": "Legal source library",
       "question": "Which legal documents underpin the research?",
       "kind": "narrative",
-      "editorialStatus": "owner_advanced_to_next_pass",
+      "editorialStatus": "owner_approved_prose",
       "readabilityTarget": "Grades 11–12 editorial target"
     },
     {
@@ -217,7 +217,7 @@
       "title": "Research relationships",
       "question": "How do evidence and unresolved questions connect?",
       "kind": "narrative",
-      "editorialStatus": "owner_advanced_to_next_pass",
+      "editorialStatus": "owner_approved_prose",
       "readabilityTarget": "Grades 11–12 editorial target"
     },
     {
@@ -227,7 +227,7 @@
       "title": "Natural cuticle",
       "question": "What does the shell barrier do and not do?",
       "kind": "narrative",
-      "editorialStatus": "owner_advanced_to_next_pass",
+      "editorialStatus": "owner_approved_prose",
       "readabilityTarget": "Grades 11–12 editorial target"
     },
     {
@@ -237,7 +237,7 @@
       "title": "Refrigeration and storage",
       "question": "What differs between home and sales requirements?",
       "kind": "narrative",
-      "editorialStatus": "owner_advanced_to_next_pass",
+      "editorialStatus": "owner_approved_prose",
       "readabilityTarget": "Grades 11–12 editorial target"
     },
     {
@@ -247,7 +247,7 @@
       "title": "Safe handling",
       "question": "What safeguards matter from collection through purchase?",
       "kind": "narrative",
-      "editorialStatus": "owner_advanced_to_next_pass",
+      "editorialStatus": "owner_approved_prose",
       "readabilityTarget": "Grades 11–12 editorial target"
     },
     {
@@ -257,7 +257,7 @@
       "title": "Scientific synthesis",
       "question": "How do microbiological, quality and storage outcomes differ?",
       "kind": "narrative",
-      "editorialStatus": "owner_advanced_to_next_pass",
+      "editorialStatus": "owner_approved_prose",
       "readabilityTarget": "Grades 11–12 editorial target"
     },
     {
@@ -267,7 +267,7 @@
       "title": "Safeguard appraisal",
       "question": "Which controls address which risks and what remains uncertain?",
       "kind": "narrative",
-      "editorialStatus": "owner_advanced_to_next_pass",
+      "editorialStatus": "owner_approved_prose",
       "readabilityTarget": "Grades 11–12 editorial target"
     },
     {
@@ -277,7 +277,7 @@
       "title": "Hand-washing labor",
       "question": "How does washing time accumulate under explicit assumptions?",
       "kind": "narrative",
-      "editorialStatus": "owner_advanced_to_next_pass",
+      "editorialStatus": "owner_approved_prose",
       "readabilityTarget": "Grades 11–12 editorial target"
     },
     {
@@ -287,7 +287,7 @@
       "title": "Production costs",
       "question": "Which costs could change and which remain?",
       "kind": "narrative",
-      "editorialStatus": "owner_advanced_to_next_pass",
+      "editorialStatus": "owner_approved_prose",
       "readabilityTarget": "Grades 11–12 editorial target"
     },
     {
@@ -297,7 +297,7 @@
       "title": "Consumer demand",
       "question": "What must be measured before forecasting demand?",
       "kind": "narrative",
-      "editorialStatus": "owner_advanced_to_next_pass",
+      "editorialStatus": "owner_approved_prose",
       "readabilityTarget": "Grades 11–12 editorial target"
     },
     {
@@ -307,7 +307,7 @@
       "title": "Economic research",
       "question": "How do measured data and hypothetical scenarios differ?",
       "kind": "narrative",
-      "editorialStatus": "owner_advanced_to_next_pass",
+      "editorialStatus": "owner_approved_prose",
       "readabilityTarget": "Grades 11–12 editorial target"
     },
     {
@@ -317,7 +317,7 @@
       "title": "Small-flock inventory",
       "question": "What do the published size bands measure?",
       "kind": "narrative",
-      "editorialStatus": "owner_advanced_to_next_pass",
+      "editorialStatus": "owner_approved_prose",
       "readabilityTarget": "Grades 11–12 editorial target"
     },
     {
@@ -327,7 +327,7 @@
       "title": "Local markets",
       "question": "What do all-product direct sales data establish?",
       "kind": "narrative",
-      "editorialStatus": "owner_advanced_to_next_pass",
+      "editorialStatus": "owner_approved_prose",
       "readabilityTarget": "Grades 11–12 editorial target"
     },
     {
@@ -337,7 +337,7 @@
       "title": "Egg production",
       "question": "How do statewide annual totals differ from small-farm production?",
       "kind": "narrative",
-      "editorialStatus": "owner_advanced_to_next_pass",
+      "editorialStatus": "owner_approved_prose",
       "readabilityTarget": "Grades 11–12 editorial target"
     },
     {
@@ -347,7 +347,7 @@
       "title": "Agricultural atlas",
       "question": "How do geographical and historical comparisons work?",
       "kind": "narrative",
-      "editorialStatus": "owner_advanced_to_next_pass",
+      "editorialStatus": "owner_approved_prose",
       "readabilityTarget": "Grades 11–12 editorial target"
     },
     {
@@ -357,7 +357,7 @@
       "title": "County agricultural data",
       "question": "How should local inventories and withheld data be interpreted?",
       "kind": "narrative",
-      "editorialStatus": "owner_advanced_to_next_pass",
+      "editorialStatus": "owner_approved_prose",
       "readabilityTarget": "Grades 11–12 editorial target"
     },
     {
@@ -367,7 +367,7 @@
       "title": "Legal crosswalk",
       "question": "Which statutory and regulatory provisions interact with the draft?",
       "kind": "narrative",
-      "editorialStatus": "owner_advanced_to_next_pass",
+      "editorialStatus": "owner_approved_prose",
       "readabilityTarget": "Grades 11–12 editorial target"
     },
     {
@@ -377,7 +377,7 @@
       "title": "Legislative history",
       "question": "How did the existing framework evolve?",
       "kind": "narrative",
-      "editorialStatus": "owner_advanced_to_next_pass",
+      "editorialStatus": "owner_approved_prose",
       "readabilityTarget": "Grades 11–12 editorial target"
     },
     {
@@ -387,7 +387,7 @@
       "title": "Research papers",
       "question": "What does the full research in each discipline establish?",
       "kind": "narrative",
-      "editorialStatus": "written_owner_review_pending",
+      "editorialStatus": "owner_approved_prose",
       "readabilityTarget": "Grades 11–12 editorial target"
     },
     {
@@ -397,7 +397,7 @@
       "title": "Research collection",
       "question": "How do the five working papers fit together?",
       "kind": "narrative",
-      "editorialStatus": "written_owner_review_pending",
+      "editorialStatus": "owner_approved_prose",
       "readabilityTarget": "Grades 11–12 editorial target"
     },
     {
@@ -407,7 +407,7 @@
       "title": "Independent review",
       "question": "What must qualified reviewers independently examine?",
       "kind": "narrative",
-      "editorialStatus": "owner_advanced_to_next_pass",
+      "editorialStatus": "owner_approved_prose",
       "readabilityTarget": "Grades 11–12 editorial target"
     },
     {
@@ -417,7 +417,7 @@
       "title": "Public learning",
       "question": "What facts and distinctions should a citizen understand?",
       "kind": "narrative",
-      "editorialStatus": "written_owner_review_pending",
+      "editorialStatus": "owner_approved_prose",
       "readabilityTarget": "Grades 11–12 editorial target"
     },
     {
@@ -427,7 +427,7 @@
       "title": "Qualified facts",
       "question": "Which statements can be accurately explained?",
       "kind": "narrative",
-      "editorialStatus": "written_owner_review_pending",
+      "editorialStatus": "owner_approved_prose",
       "readabilityTarget": "Grades 11–12 editorial target"
     },
     {
@@ -437,7 +437,7 @@
       "title": "Civic information",
       "question": "Where can readers examine official records?",
       "kind": "narrative",
-      "editorialStatus": "written_owner_review_pending",
+      "editorialStatus": "owner_approved_prose",
       "readabilityTarget": "Grades 11–12 editorial target"
     },
     {
@@ -447,7 +447,7 @@
       "title": "Media evidence",
       "question": "How can graphics and reporting be understood with their sources?",
       "kind": "narrative",
-      "editorialStatus": "written_owner_review_pending",
+      "editorialStatus": "owner_approved_prose",
       "readabilityTarget": "Grades 11–12 editorial target"
     },
     {
