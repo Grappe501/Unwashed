@@ -6,7 +6,7 @@
   "graph": {
     "nodes": 499,
     "researchNodes": 475,
-    "relationships": 1910,
+    "relationships": 1975,
     "duplicateNodeIds": 0,
     "duplicateExactEdges": 0,
     "missingEndpoints": 0,
@@ -390,7 +390,7 @@
         "p_refrigeration",
         "option_c"
       ],
-      "incomingEdges": 29,
+      "incomingEdges": 34,
       "status": "pending_primary_source_verification",
       "reviewGate": "Official operative text, effective date, scope, jurisdiction, exact citation",
       "review": {
@@ -435,7 +435,7 @@
         "media_editorial",
         "media_safety"
       ],
-      "incomingEdges": 33,
+      "incomingEdges": 36,
       "status": "pending_primary_source_verification",
       "reviewGate": "Original study, endpoint, comparator, methods, limitations, competing evidence",
       "review": {
@@ -480,7 +480,7 @@
         "media_editorial",
         "media_law"
       ],
-      "incomingEdges": 23,
+      "incomingEdges": 24,
       "status": "pending_primary_source_verification",
       "reviewGate": "Official operative text, effective date, scope, jurisdiction, exact citation",
       "review": {
@@ -592,7 +592,7 @@
         "media_safety",
         "media_states"
       ],
-      "incomingEdges": 19,
+      "incomingEdges": 20,
       "status": "pending_primary_source_verification",
       "reviewGate": "Original study, endpoint, comparator, methods, limitations, competing evidence",
       "review": {
@@ -641,7 +641,7 @@
         "learn_handling",
         "media_safety"
       ],
-      "incomingEdges": 16,
+      "incomingEdges": 18,
       "status": "pending_primary_source_verification",
       "reviewGate": "Official operative text, effective date, scope, jurisdiction, exact citation",
       "review": {
@@ -895,7 +895,7 @@
         "media_editorial",
         "media_safety"
       ],
-      "incomingEdges": 19,
+      "incomingEdges": 21,
       "status": "pending_primary_source_verification",
       "reviewGate": "Original study, endpoint, comparator, methods, limitations, competing evidence",
       "review": {
@@ -1026,7 +1026,7 @@
         "discovery_topic_law",
         "paper_legal"
       ],
-      "incomingEdges": 13,
+      "incomingEdges": 14,
       "status": "pending_primary_source_verification",
       "reviewGate": "Official operative text, effective date, scope, jurisdiction, exact citation",
       "review": {
@@ -1114,7 +1114,7 @@
         "discovery_topic_oversight",
         "learn_handling"
       ],
-      "incomingEdges": 14,
+      "incomingEdges": 17,
       "status": "pending_primary_source_verification",
       "reviewGate": "Original study, endpoint, comparator, methods, limitations, competing evidence",
       "review": {
@@ -1175,7 +1175,7 @@
         "learn_science",
         "media_safety"
       ],
-      "incomingEdges": 14,
+      "incomingEdges": 15,
       "status": "pending_primary_source_verification",
       "reviewGate": "Original study, endpoint, comparator, methods, limitations, competing evidence",
       "review": {
@@ -1338,7 +1338,7 @@
         "media_safety",
         "appraisal_washing"
       ],
-      "incomingEdges": 15,
+      "incomingEdges": 16,
       "status": "pending_primary_source_verification",
       "reviewGate": "Original study, endpoint, comparator, methods, limitations, competing evidence",
       "review": {
@@ -1396,7 +1396,7 @@
         "appraisal_temperature",
         "discovery_topic_storage"
       ],
-      "incomingEdges": 10,
+      "incomingEdges": 11,
       "status": "pending_primary_source_verification",
       "reviewGate": "Original study, endpoint, comparator, methods, limitations, competing evidence",
       "review": {
@@ -1425,7 +1425,7 @@
         "appraisal_consumer",
         "learn_handling"
       ],
-      "incomingEdges": 7,
+      "incomingEdges": 8,
       "status": "pending_primary_source_verification",
       "reviewGate": "Original study, endpoint, comparator, methods, limitations, competing evidence",
       "review": {
@@ -1484,7 +1484,7 @@
         "finding_federal",
         "discovery_topic_storage"
       ],
-      "incomingEdges": 6,
+      "incomingEdges": 8,
       "status": "pending_primary_source_verification",
       "reviewGate": "Official operative text, effective date, scope, jurisdiction, exact citation",
       "review": {
@@ -1676,7 +1676,7 @@
         "appraisal_temperature",
         "discovery_topic_storage"
       ],
-      "incomingEdges": 11,
+      "incomingEdges": 13,
       "status": "pending_primary_source_verification",
       "reviewGate": "Original study, endpoint, comparator, methods, limitations, competing evidence",
       "review": {
@@ -1703,7 +1703,7 @@
         "appraisal_flock",
         "appraisal_collection"
       ],
-      "incomingEdges": 8,
+      "incomingEdges": 10,
       "status": "pending_primary_source_verification",
       "reviewGate": "Original study, endpoint, comparator, methods, limitations, competing evidence",
       "review": {
@@ -2142,7 +2142,7 @@
         "science_storage",
         "appraisal_temperature"
       ],
-      "incomingEdges": 5,
+      "incomingEdges": 6,
       "status": "pending_primary_source_verification",
       "reviewGate": "Original study, endpoint, comparator, methods, limitations, competing evidence",
       "review": {
@@ -2230,7 +2230,7 @@
         "appraisal_flock",
         "appraisal_collection"
       ],
-      "incomingEdges": 3,
+      "incomingEdges": 4,
       "status": "pending_primary_source_verification",
       "reviewGate": "Original study, endpoint, comparator, methods, limitations, competing evidence",
       "review": {
@@ -2302,7 +2302,7 @@
         "science_risk",
         "appraisal_verification"
       ],
-      "incomingEdges": 3,
+      "incomingEdges": 4,
       "status": "pending_primary_source_verification",
       "reviewGate": "Original study, endpoint, comparator, methods, limitations, competing evidence",
       "review": {
@@ -2330,7 +2330,7 @@
         "ar_statutes",
         "finding_retailer"
       ],
-      "incomingEdges": 6,
+      "incomingEdges": 11,
       "status": "pending_primary_source_verification",
       "reviewGate": "Official operative text, effective date, scope, jurisdiction, exact citation",
       "review": {
@@ -2366,7 +2366,7 @@
         "finding_grading",
         "finding_permit"
       ],
-      "incomingEdges": 15,
+      "incomingEdges": 29,
       "status": "pending_primary_source_verification",
       "reviewGate": "Official operative text, effective date, scope, jurisdiction, exact citation",
       "review": {
@@ -2401,7 +2401,7 @@
         "findings",
         "finding_repackaging"
       ],
-      "incomingEdges": 14,
+      "incomingEdges": 27,
       "status": "pending_primary_source_verification",
       "reviewGate": "Official operative text, effective date, scope, jurisdiction, exact citation",
       "review": {
@@ -2425,7 +2425,7 @@
         "science_methods",
         "appraisal_washing"
       ],
-      "incomingEdges": 5,
+      "incomingEdges": 7,
       "status": "pending_primary_source_verification",
       "reviewGate": "Original study, endpoint, comparator, methods, limitations, competing evidence",
       "review": {
@@ -3347,7 +3347,24 @@
       ],
       "incomingEdges": 92,
       "status": "pending_primary_source_verification",
-      "reviewGate": "Original USDA cell, denominator, vintage, suppression, arithmetic"
+      "reviewGate": "Original USDA cell, denominator, vintage, suppression, arithmetic",
+      "review": {
+        "status": "archived_data_arithmetic_reconciled_primary_cell_recheck_pending",
+        "source": "https://www.nass.usda.gov/sites/default/files/publications/agcensus/2022/Full_Report/Volume_1,_Chapter_2_County_Level/Arkansas/st05_2_019_019.pdf",
+        "publicationDirectory": "https://www.nass.usda.gov/Publications/AgCensus/2022/Full_Report/Volume_1%2C_Chapter_2_County_Level/Arkansas/",
+        "sourceLocator": "Table 19, printed pp. 416–426; visually transcribed from all 11 pages",
+        "access": "Official directory located; archived direct PDF inaccessible in current retrieval",
+        "inventory": {
+          "farmsWithLayers": 4525,
+          "smallFlockFarms": 4092,
+          "bands": [
+            3734,
+            265,
+            93
+          ]
+        },
+        "limitations": "Historical inventory only; no imputation of suppressed values, legal eligibility, demand or economic impact inferred. No fresh primary cell certification."
+      }
     },
     {
       "id": "county_benton_bands",
@@ -3363,7 +3380,26 @@
       ],
       "incomingEdges": 5,
       "status": "pending_primary_source_verification",
-      "reviewGate": "Original USDA cell, denominator, vintage, suppression, arithmetic"
+      "reviewGate": "Original USDA cell, denominator, vintage, suppression, arithmetic",
+      "review": {
+        "status": "archived_data_arithmetic_reconciled_primary_cell_recheck_pending",
+        "source": "https://www.nass.usda.gov/sites/default/files/publications/agcensus/2022/Full_Report/Volume_1,_Chapter_2_County_Level/Arkansas/st05_2_019_019.pdf",
+        "publicationDirectory": "https://www.nass.usda.gov/Publications/AgCensus/2022/Full_Report/Volume_1%2C_Chapter_2_County_Level/Arkansas/",
+        "sourceLocator": "Table 19 printed page 416",
+        "access": "Official directory located; archived direct PDF inaccessible in current retrieval",
+        "inventory": {
+          "farmsWithLayers": 293,
+          "smallFlockFarms": 258,
+          "bands": {
+            "oneTo49": 244,
+            "fiftyTo99": 14,
+            "hundredTo399": 0
+          },
+          "layers": 1469123,
+          "status": "reported"
+        },
+        "limitations": "Historical inventory only; no imputation of suppressed values, legal eligibility, demand or economic impact inferred. No fresh primary cell certification."
+      }
     },
     {
       "id": "county_carroll_bands",
@@ -3379,7 +3415,26 @@
       ],
       "incomingEdges": 5,
       "status": "pending_primary_source_verification",
-      "reviewGate": "Original USDA cell, denominator, vintage, suppression, arithmetic"
+      "reviewGate": "Original USDA cell, denominator, vintage, suppression, arithmetic",
+      "review": {
+        "status": "archived_data_arithmetic_reconciled_primary_cell_recheck_pending",
+        "source": "https://www.nass.usda.gov/sites/default/files/publications/agcensus/2022/Full_Report/Volume_1,_Chapter_2_County_Level/Arkansas/st05_2_019_019.pdf",
+        "publicationDirectory": "https://www.nass.usda.gov/Publications/AgCensus/2022/Full_Report/Volume_1%2C_Chapter_2_County_Level/Arkansas/",
+        "sourceLocator": "Table 19 printed page 417",
+        "access": "Official directory located; archived direct PDF inaccessible in current retrieval",
+        "inventory": {
+          "farmsWithLayers": 120,
+          "smallFlockFarms": 100,
+          "bands": {
+            "oneTo49": 89,
+            "fiftyTo99": 3,
+            "hundredTo399": 8
+          },
+          "layers": 1932126,
+          "status": "reported"
+        },
+        "limitations": "Historical inventory only; no imputation of suppressed values, legal eligibility, demand or economic impact inferred. No fresh primary cell certification."
+      }
     },
     {
       "id": "county_lee_bands",
@@ -3395,7 +3450,26 @@
       ],
       "incomingEdges": 5,
       "status": "pending_primary_source_verification",
-      "reviewGate": "Original USDA cell, denominator, vintage, suppression, arithmetic"
+      "reviewGate": "Original USDA cell, denominator, vintage, suppression, arithmetic",
+      "review": {
+        "status": "archived_data_arithmetic_reconciled_primary_cell_recheck_pending",
+        "source": "https://www.nass.usda.gov/sites/default/files/publications/agcensus/2022/Full_Report/Volume_1,_Chapter_2_County_Level/Arkansas/st05_2_019_019.pdf",
+        "publicationDirectory": "https://www.nass.usda.gov/Publications/AgCensus/2022/Full_Report/Volume_1%2C_Chapter_2_County_Level/Arkansas/",
+        "sourceLocator": "Table 19 printed page 421",
+        "access": "Official directory located; archived direct PDF inaccessible in current retrieval",
+        "inventory": {
+          "farmsWithLayers": 0,
+          "smallFlockFarms": 0,
+          "bands": {
+            "oneTo49": 0,
+            "fiftyTo99": 0,
+            "hundredTo399": 0
+          },
+          "layers": 0,
+          "status": "reported"
+        },
+        "limitations": "Historical inventory only; no imputation of suppressed values, legal eligibility, demand or economic impact inferred. No fresh primary cell certification."
+      }
     },
     {
       "id": "county_white_bands",
@@ -3411,7 +3485,26 @@
       ],
       "incomingEdges": 5,
       "status": "pending_primary_source_verification",
-      "reviewGate": "Original USDA cell, denominator, vintage, suppression, arithmetic"
+      "reviewGate": "Original USDA cell, denominator, vintage, suppression, arithmetic",
+      "review": {
+        "status": "archived_data_arithmetic_reconciled_primary_cell_recheck_pending",
+        "source": "https://www.nass.usda.gov/sites/default/files/publications/agcensus/2022/Full_Report/Volume_1,_Chapter_2_County_Level/Arkansas/st05_2_019_019.pdf",
+        "publicationDirectory": "https://www.nass.usda.gov/Publications/AgCensus/2022/Full_Report/Volume_1%2C_Chapter_2_County_Level/Arkansas/",
+        "sourceLocator": "Table 19 printed page 426",
+        "access": "Official directory located; archived direct PDF inaccessible in current retrieval",
+        "inventory": {
+          "farmsWithLayers": 203,
+          "smallFlockFarms": 200,
+          "bands": {
+            "oneTo49": 182,
+            "fiftyTo99": 11,
+            "hundredTo399": 7
+          },
+          "layers": null,
+          "status": "withheld_D"
+        },
+        "limitations": "Historical inventory only; no imputation of suppressed values, legal eligibility, demand or economic impact inferred. No fresh primary cell certification."
+      }
     },
     {
       "id": "county_perry_bands",
@@ -3425,7 +3518,26 @@
       ],
       "incomingEdges": 3,
       "status": "pending_primary_source_verification",
-      "reviewGate": "Original USDA cell, denominator, vintage, suppression, arithmetic"
+      "reviewGate": "Original USDA cell, denominator, vintage, suppression, arithmetic",
+      "review": {
+        "status": "archived_data_arithmetic_reconciled_primary_cell_recheck_pending",
+        "source": "https://www.nass.usda.gov/sites/default/files/publications/agcensus/2022/Full_Report/Volume_1,_Chapter_2_County_Level/Arkansas/st05_2_019_019.pdf",
+        "publicationDirectory": "https://www.nass.usda.gov/Publications/AgCensus/2022/Full_Report/Volume_1%2C_Chapter_2_County_Level/Arkansas/",
+        "sourceLocator": "Table 19 printed page 423",
+        "access": "Official directory located; archived direct PDF inaccessible in current retrieval",
+        "inventory": {
+          "farmsWithLayers": 41,
+          "smallFlockFarms": 38,
+          "bands": {
+            "oneTo49": 38,
+            "fiftyTo99": 0,
+            "hundredTo399": 0
+          },
+          "layers": 1795,
+          "status": "reported"
+        },
+        "limitations": "Historical inventory only; no imputation of suppressed values, legal eligibility, demand or economic impact inferred. No fresh primary cell certification."
+      }
     },
     {
       "id": "county_arkansas_bands",
@@ -3438,7 +3550,26 @@
       ],
       "incomingEdges": 2,
       "status": "pending_primary_source_verification",
-      "reviewGate": "Original USDA cell, denominator, vintage, suppression, arithmetic"
+      "reviewGate": "Original USDA cell, denominator, vintage, suppression, arithmetic",
+      "review": {
+        "status": "archived_data_arithmetic_reconciled_primary_cell_recheck_pending",
+        "source": "https://www.nass.usda.gov/sites/default/files/publications/agcensus/2022/Full_Report/Volume_1,_Chapter_2_County_Level/Arkansas/st05_2_019_019.pdf",
+        "publicationDirectory": "https://www.nass.usda.gov/Publications/AgCensus/2022/Full_Report/Volume_1%2C_Chapter_2_County_Level/Arkansas/",
+        "sourceLocator": "Table 19 printed page 416",
+        "access": "Official directory located; archived direct PDF inaccessible in current retrieval",
+        "inventory": {
+          "farmsWithLayers": 10,
+          "smallFlockFarms": 10,
+          "bands": {
+            "oneTo49": 9,
+            "fiftyTo99": 1,
+            "hundredTo399": 0
+          },
+          "layers": 192,
+          "status": "reported"
+        },
+        "limitations": "Historical inventory only; no imputation of suppressed values, legal eligibility, demand or economic impact inferred. No fresh primary cell certification."
+      }
     },
     {
       "id": "county_ashley_bands",
@@ -3451,7 +3582,26 @@
       ],
       "incomingEdges": 2,
       "status": "pending_primary_source_verification",
-      "reviewGate": "Original USDA cell, denominator, vintage, suppression, arithmetic"
+      "reviewGate": "Original USDA cell, denominator, vintage, suppression, arithmetic",
+      "review": {
+        "status": "archived_data_arithmetic_reconciled_primary_cell_recheck_pending",
+        "source": "https://www.nass.usda.gov/sites/default/files/publications/agcensus/2022/Full_Report/Volume_1,_Chapter_2_County_Level/Arkansas/st05_2_019_019.pdf",
+        "publicationDirectory": "https://www.nass.usda.gov/Publications/AgCensus/2022/Full_Report/Volume_1%2C_Chapter_2_County_Level/Arkansas/",
+        "sourceLocator": "Table 19 printed page 416",
+        "access": "Official directory located; archived direct PDF inaccessible in current retrieval",
+        "inventory": {
+          "farmsWithLayers": 60,
+          "smallFlockFarms": 53,
+          "bands": {
+            "oneTo49": 46,
+            "fiftyTo99": 5,
+            "hundredTo399": 2
+          },
+          "layers": 245346,
+          "status": "reported"
+        },
+        "limitations": "Historical inventory only; no imputation of suppressed values, legal eligibility, demand or economic impact inferred. No fresh primary cell certification."
+      }
     },
     {
       "id": "county_baxter_bands",
@@ -3464,7 +3614,26 @@
       ],
       "incomingEdges": 2,
       "status": "pending_primary_source_verification",
-      "reviewGate": "Original USDA cell, denominator, vintage, suppression, arithmetic"
+      "reviewGate": "Original USDA cell, denominator, vintage, suppression, arithmetic",
+      "review": {
+        "status": "archived_data_arithmetic_reconciled_primary_cell_recheck_pending",
+        "source": "https://www.nass.usda.gov/sites/default/files/publications/agcensus/2022/Full_Report/Volume_1,_Chapter_2_County_Level/Arkansas/st05_2_019_019.pdf",
+        "publicationDirectory": "https://www.nass.usda.gov/Publications/AgCensus/2022/Full_Report/Volume_1%2C_Chapter_2_County_Level/Arkansas/",
+        "sourceLocator": "Table 19 printed page 416",
+        "access": "Official directory located; archived direct PDF inaccessible in current retrieval",
+        "inventory": {
+          "farmsWithLayers": 63,
+          "smallFlockFarms": 63,
+          "bands": {
+            "oneTo49": 57,
+            "fiftyTo99": 5,
+            "hundredTo399": 1
+          },
+          "layers": 1456,
+          "status": "reported"
+        },
+        "limitations": "Historical inventory only; no imputation of suppressed values, legal eligibility, demand or economic impact inferred. No fresh primary cell certification."
+      }
     },
     {
       "id": "county_boone_bands",
@@ -3477,7 +3646,26 @@
       ],
       "incomingEdges": 2,
       "status": "pending_primary_source_verification",
-      "reviewGate": "Original USDA cell, denominator, vintage, suppression, arithmetic"
+      "reviewGate": "Original USDA cell, denominator, vintage, suppression, arithmetic",
+      "review": {
+        "status": "archived_data_arithmetic_reconciled_primary_cell_recheck_pending",
+        "source": "https://www.nass.usda.gov/sites/default/files/publications/agcensus/2022/Full_Report/Volume_1,_Chapter_2_County_Level/Arkansas/st05_2_019_019.pdf",
+        "publicationDirectory": "https://www.nass.usda.gov/Publications/AgCensus/2022/Full_Report/Volume_1%2C_Chapter_2_County_Level/Arkansas/",
+        "sourceLocator": "Table 19 printed page 416",
+        "access": "Official directory located; archived direct PDF inaccessible in current retrieval",
+        "inventory": {
+          "farmsWithLayers": 139,
+          "smallFlockFarms": 129,
+          "bands": {
+            "oneTo49": 112,
+            "fiftyTo99": 13,
+            "hundredTo399": 4
+          },
+          "layers": 290424,
+          "status": "reported"
+        },
+        "limitations": "Historical inventory only; no imputation of suppressed values, legal eligibility, demand or economic impact inferred. No fresh primary cell certification."
+      }
     },
     {
       "id": "county_bradley_bands",
@@ -3490,7 +3678,26 @@
       ],
       "incomingEdges": 2,
       "status": "pending_primary_source_verification",
-      "reviewGate": "Original USDA cell, denominator, vintage, suppression, arithmetic"
+      "reviewGate": "Original USDA cell, denominator, vintage, suppression, arithmetic",
+      "review": {
+        "status": "archived_data_arithmetic_reconciled_primary_cell_recheck_pending",
+        "source": "https://www.nass.usda.gov/sites/default/files/publications/agcensus/2022/Full_Report/Volume_1,_Chapter_2_County_Level/Arkansas/st05_2_019_019.pdf",
+        "publicationDirectory": "https://www.nass.usda.gov/Publications/AgCensus/2022/Full_Report/Volume_1%2C_Chapter_2_County_Level/Arkansas/",
+        "sourceLocator": "Table 19 printed page 417",
+        "access": "Official directory located; archived direct PDF inaccessible in current retrieval",
+        "inventory": {
+          "farmsWithLayers": 28,
+          "smallFlockFarms": 13,
+          "bands": {
+            "oneTo49": 11,
+            "fiftyTo99": 2,
+            "hundredTo399": 0
+          },
+          "layers": 547270,
+          "status": "reported"
+        },
+        "limitations": "Historical inventory only; no imputation of suppressed values, legal eligibility, demand or economic impact inferred. No fresh primary cell certification."
+      }
     },
     {
       "id": "county_calhoun_bands",
@@ -3503,7 +3710,26 @@
       ],
       "incomingEdges": 2,
       "status": "pending_primary_source_verification",
-      "reviewGate": "Original USDA cell, denominator, vintage, suppression, arithmetic"
+      "reviewGate": "Original USDA cell, denominator, vintage, suppression, arithmetic",
+      "review": {
+        "status": "archived_data_arithmetic_reconciled_primary_cell_recheck_pending",
+        "source": "https://www.nass.usda.gov/sites/default/files/publications/agcensus/2022/Full_Report/Volume_1,_Chapter_2_County_Level/Arkansas/st05_2_019_019.pdf",
+        "publicationDirectory": "https://www.nass.usda.gov/Publications/AgCensus/2022/Full_Report/Volume_1%2C_Chapter_2_County_Level/Arkansas/",
+        "sourceLocator": "Table 19 printed page 417",
+        "access": "Official directory located; archived direct PDF inaccessible in current retrieval",
+        "inventory": {
+          "farmsWithLayers": 21,
+          "smallFlockFarms": 21,
+          "bands": {
+            "oneTo49": 21,
+            "fiftyTo99": 0,
+            "hundredTo399": 0
+          },
+          "layers": 263,
+          "status": "reported"
+        },
+        "limitations": "Historical inventory only; no imputation of suppressed values, legal eligibility, demand or economic impact inferred. No fresh primary cell certification."
+      }
     },
     {
       "id": "county_chicot_bands",
@@ -3516,7 +3742,26 @@
       ],
       "incomingEdges": 2,
       "status": "pending_primary_source_verification",
-      "reviewGate": "Original USDA cell, denominator, vintage, suppression, arithmetic"
+      "reviewGate": "Original USDA cell, denominator, vintage, suppression, arithmetic",
+      "review": {
+        "status": "archived_data_arithmetic_reconciled_primary_cell_recheck_pending",
+        "source": "https://www.nass.usda.gov/sites/default/files/publications/agcensus/2022/Full_Report/Volume_1,_Chapter_2_County_Level/Arkansas/st05_2_019_019.pdf",
+        "publicationDirectory": "https://www.nass.usda.gov/Publications/AgCensus/2022/Full_Report/Volume_1%2C_Chapter_2_County_Level/Arkansas/",
+        "sourceLocator": "Table 19 printed page 417",
+        "access": "Official directory located; archived direct PDF inaccessible in current retrieval",
+        "inventory": {
+          "farmsWithLayers": 8,
+          "smallFlockFarms": 8,
+          "bands": {
+            "oneTo49": 8,
+            "fiftyTo99": 0,
+            "hundredTo399": 0
+          },
+          "layers": 48,
+          "status": "reported"
+        },
+        "limitations": "Historical inventory only; no imputation of suppressed values, legal eligibility, demand or economic impact inferred. No fresh primary cell certification."
+      }
     },
     {
       "id": "county_clark_bands",
@@ -3529,7 +3774,26 @@
       ],
       "incomingEdges": 2,
       "status": "pending_primary_source_verification",
-      "reviewGate": "Original USDA cell, denominator, vintage, suppression, arithmetic"
+      "reviewGate": "Original USDA cell, denominator, vintage, suppression, arithmetic",
+      "review": {
+        "status": "archived_data_arithmetic_reconciled_primary_cell_recheck_pending",
+        "source": "https://www.nass.usda.gov/sites/default/files/publications/agcensus/2022/Full_Report/Volume_1,_Chapter_2_County_Level/Arkansas/st05_2_019_019.pdf",
+        "publicationDirectory": "https://www.nass.usda.gov/Publications/AgCensus/2022/Full_Report/Volume_1%2C_Chapter_2_County_Level/Arkansas/",
+        "sourceLocator": "Table 19 printed page 417",
+        "access": "Official directory located; archived direct PDF inaccessible in current retrieval",
+        "inventory": {
+          "farmsWithLayers": 42,
+          "smallFlockFarms": 40,
+          "bands": {
+            "oneTo49": 37,
+            "fiftyTo99": 1,
+            "hundredTo399": 2
+          },
+          "layers": null,
+          "status": "withheld_D"
+        },
+        "limitations": "Historical inventory only; no imputation of suppressed values, legal eligibility, demand or economic impact inferred. No fresh primary cell certification."
+      }
     },
     {
       "id": "county_clay_bands",
@@ -3542,7 +3806,26 @@
       ],
       "incomingEdges": 2,
       "status": "pending_primary_source_verification",
-      "reviewGate": "Original USDA cell, denominator, vintage, suppression, arithmetic"
+      "reviewGate": "Original USDA cell, denominator, vintage, suppression, arithmetic",
+      "review": {
+        "status": "archived_data_arithmetic_reconciled_primary_cell_recheck_pending",
+        "source": "https://www.nass.usda.gov/sites/default/files/publications/agcensus/2022/Full_Report/Volume_1,_Chapter_2_County_Level/Arkansas/st05_2_019_019.pdf",
+        "publicationDirectory": "https://www.nass.usda.gov/Publications/AgCensus/2022/Full_Report/Volume_1%2C_Chapter_2_County_Level/Arkansas/",
+        "sourceLocator": "Table 19 printed page 417",
+        "access": "Official directory located; archived direct PDF inaccessible in current retrieval",
+        "inventory": {
+          "farmsWithLayers": 15,
+          "smallFlockFarms": 15,
+          "bands": {
+            "oneTo49": 15,
+            "fiftyTo99": 0,
+            "hundredTo399": 0
+          },
+          "layers": 251,
+          "status": "reported"
+        },
+        "limitations": "Historical inventory only; no imputation of suppressed values, legal eligibility, demand or economic impact inferred. No fresh primary cell certification."
+      }
     },
     {
       "id": "county_cleburne_bands",
@@ -3555,7 +3838,26 @@
       ],
       "incomingEdges": 2,
       "status": "pending_primary_source_verification",
-      "reviewGate": "Original USDA cell, denominator, vintage, suppression, arithmetic"
+      "reviewGate": "Original USDA cell, denominator, vintage, suppression, arithmetic",
+      "review": {
+        "status": "archived_data_arithmetic_reconciled_primary_cell_recheck_pending",
+        "source": "https://www.nass.usda.gov/sites/default/files/publications/agcensus/2022/Full_Report/Volume_1,_Chapter_2_County_Level/Arkansas/st05_2_019_019.pdf",
+        "publicationDirectory": "https://www.nass.usda.gov/Publications/AgCensus/2022/Full_Report/Volume_1%2C_Chapter_2_County_Level/Arkansas/",
+        "sourceLocator": "Table 19 printed page 417",
+        "access": "Official directory located; archived direct PDF inaccessible in current retrieval",
+        "inventory": {
+          "farmsWithLayers": 87,
+          "smallFlockFarms": 85,
+          "bands": {
+            "oneTo49": 82,
+            "fiftyTo99": 0,
+            "hundredTo399": 3
+          },
+          "layers": null,
+          "status": "withheld_D"
+        },
+        "limitations": "Historical inventory only; no imputation of suppressed values, legal eligibility, demand or economic impact inferred. No fresh primary cell certification."
+      }
     },
     {
       "id": "county_cleveland_bands",
@@ -3568,7 +3870,26 @@
       ],
       "incomingEdges": 2,
       "status": "pending_primary_source_verification",
-      "reviewGate": "Original USDA cell, denominator, vintage, suppression, arithmetic"
+      "reviewGate": "Original USDA cell, denominator, vintage, suppression, arithmetic",
+      "review": {
+        "status": "archived_data_arithmetic_reconciled_primary_cell_recheck_pending",
+        "source": "https://www.nass.usda.gov/sites/default/files/publications/agcensus/2022/Full_Report/Volume_1,_Chapter_2_County_Level/Arkansas/st05_2_019_019.pdf",
+        "publicationDirectory": "https://www.nass.usda.gov/Publications/AgCensus/2022/Full_Report/Volume_1%2C_Chapter_2_County_Level/Arkansas/",
+        "sourceLocator": "Table 19 printed page 418",
+        "access": "Official directory located; archived direct PDF inaccessible in current retrieval",
+        "inventory": {
+          "farmsWithLayers": 11,
+          "smallFlockFarms": 7,
+          "bands": {
+            "oneTo49": 7,
+            "fiftyTo99": 0,
+            "hundredTo399": 0
+          },
+          "layers": 100436,
+          "status": "reported"
+        },
+        "limitations": "Historical inventory only; no imputation of suppressed values, legal eligibility, demand or economic impact inferred. No fresh primary cell certification."
+      }
     },
     {
       "id": "county_columbia_bands",
@@ -3581,7 +3902,26 @@
       ],
       "incomingEdges": 2,
       "status": "pending_primary_source_verification",
-      "reviewGate": "Original USDA cell, denominator, vintage, suppression, arithmetic"
+      "reviewGate": "Original USDA cell, denominator, vintage, suppression, arithmetic",
+      "review": {
+        "status": "archived_data_arithmetic_reconciled_primary_cell_recheck_pending",
+        "source": "https://www.nass.usda.gov/sites/default/files/publications/agcensus/2022/Full_Report/Volume_1,_Chapter_2_County_Level/Arkansas/st05_2_019_019.pdf",
+        "publicationDirectory": "https://www.nass.usda.gov/Publications/AgCensus/2022/Full_Report/Volume_1%2C_Chapter_2_County_Level/Arkansas/",
+        "sourceLocator": "Table 19 printed page 418",
+        "access": "Official directory located; archived direct PDF inaccessible in current retrieval",
+        "inventory": {
+          "farmsWithLayers": 30,
+          "smallFlockFarms": 28,
+          "bands": {
+            "oneTo49": 25,
+            "fiftyTo99": 0,
+            "hundredTo399": 3
+          },
+          "layers": 41550,
+          "status": "reported"
+        },
+        "limitations": "Historical inventory only; no imputation of suppressed values, legal eligibility, demand or economic impact inferred. No fresh primary cell certification."
+      }
     },
     {
       "id": "county_conway_bands",
@@ -3594,7 +3934,26 @@
       ],
       "incomingEdges": 2,
       "status": "pending_primary_source_verification",
-      "reviewGate": "Original USDA cell, denominator, vintage, suppression, arithmetic"
+      "reviewGate": "Original USDA cell, denominator, vintage, suppression, arithmetic",
+      "review": {
+        "status": "archived_data_arithmetic_reconciled_primary_cell_recheck_pending",
+        "source": "https://www.nass.usda.gov/sites/default/files/publications/agcensus/2022/Full_Report/Volume_1,_Chapter_2_County_Level/Arkansas/st05_2_019_019.pdf",
+        "publicationDirectory": "https://www.nass.usda.gov/Publications/AgCensus/2022/Full_Report/Volume_1%2C_Chapter_2_County_Level/Arkansas/",
+        "sourceLocator": "Table 19 printed page 418",
+        "access": "Official directory located; archived direct PDF inaccessible in current retrieval",
+        "inventory": {
+          "farmsWithLayers": 75,
+          "smallFlockFarms": 74,
+          "bands": {
+            "oneTo49": 51,
+            "fiftyTo99": 20,
+            "hundredTo399": 3
+          },
+          "layers": null,
+          "status": "withheld_D"
+        },
+        "limitations": "Historical inventory only; no imputation of suppressed values, legal eligibility, demand or economic impact inferred. No fresh primary cell certification."
+      }
     },
     {
       "id": "county_craighead_bands",
@@ -3607,7 +3966,26 @@
       ],
       "incomingEdges": 2,
       "status": "pending_primary_source_verification",
-      "reviewGate": "Original USDA cell, denominator, vintage, suppression, arithmetic"
+      "reviewGate": "Original USDA cell, denominator, vintage, suppression, arithmetic",
+      "review": {
+        "status": "archived_data_arithmetic_reconciled_primary_cell_recheck_pending",
+        "source": "https://www.nass.usda.gov/sites/default/files/publications/agcensus/2022/Full_Report/Volume_1,_Chapter_2_County_Level/Arkansas/st05_2_019_019.pdf",
+        "publicationDirectory": "https://www.nass.usda.gov/Publications/AgCensus/2022/Full_Report/Volume_1%2C_Chapter_2_County_Level/Arkansas/",
+        "sourceLocator": "Table 19 printed page 418",
+        "access": "Official directory located; archived direct PDF inaccessible in current retrieval",
+        "inventory": {
+          "farmsWithLayers": 28,
+          "smallFlockFarms": 28,
+          "bands": {
+            "oneTo49": 24,
+            "fiftyTo99": 4,
+            "hundredTo399": 0
+          },
+          "layers": 702,
+          "status": "reported"
+        },
+        "limitations": "Historical inventory only; no imputation of suppressed values, legal eligibility, demand or economic impact inferred. No fresh primary cell certification."
+      }
     },
     {
       "id": "county_crawford_bands",
@@ -3620,7 +3998,26 @@
       ],
       "incomingEdges": 2,
       "status": "pending_primary_source_verification",
-      "reviewGate": "Original USDA cell, denominator, vintage, suppression, arithmetic"
+      "reviewGate": "Original USDA cell, denominator, vintage, suppression, arithmetic",
+      "review": {
+        "status": "archived_data_arithmetic_reconciled_primary_cell_recheck_pending",
+        "source": "https://www.nass.usda.gov/sites/default/files/publications/agcensus/2022/Full_Report/Volume_1,_Chapter_2_County_Level/Arkansas/st05_2_019_019.pdf",
+        "publicationDirectory": "https://www.nass.usda.gov/Publications/AgCensus/2022/Full_Report/Volume_1%2C_Chapter_2_County_Level/Arkansas/",
+        "sourceLocator": "Table 19 printed page 418",
+        "access": "Official directory located; archived direct PDF inaccessible in current retrieval",
+        "inventory": {
+          "farmsWithLayers": 116,
+          "smallFlockFarms": 116,
+          "bands": {
+            "oneTo49": 113,
+            "fiftyTo99": 1,
+            "hundredTo399": 2
+          },
+          "layers": 2102,
+          "status": "reported"
+        },
+        "limitations": "Historical inventory only; no imputation of suppressed values, legal eligibility, demand or economic impact inferred. No fresh primary cell certification."
+      }
     },
     {
       "id": "county_crittenden_bands",
@@ -3633,7 +4030,26 @@
       ],
       "incomingEdges": 2,
       "status": "pending_primary_source_verification",
-      "reviewGate": "Original USDA cell, denominator, vintage, suppression, arithmetic"
+      "reviewGate": "Original USDA cell, denominator, vintage, suppression, arithmetic",
+      "review": {
+        "status": "archived_data_arithmetic_reconciled_primary_cell_recheck_pending",
+        "source": "https://www.nass.usda.gov/sites/default/files/publications/agcensus/2022/Full_Report/Volume_1,_Chapter_2_County_Level/Arkansas/st05_2_019_019.pdf",
+        "publicationDirectory": "https://www.nass.usda.gov/Publications/AgCensus/2022/Full_Report/Volume_1%2C_Chapter_2_County_Level/Arkansas/",
+        "sourceLocator": "Table 19 printed page 418",
+        "access": "Official directory located; archived direct PDF inaccessible in current retrieval",
+        "inventory": {
+          "farmsWithLayers": 24,
+          "smallFlockFarms": 24,
+          "bands": {
+            "oneTo49": 18,
+            "fiftyTo99": 6,
+            "hundredTo399": 0
+          },
+          "layers": 838,
+          "status": "reported"
+        },
+        "limitations": "Historical inventory only; no imputation of suppressed values, legal eligibility, demand or economic impact inferred. No fresh primary cell certification."
+      }
     },
     {
       "id": "county_cross_bands",
@@ -3646,7 +4062,26 @@
       ],
       "incomingEdges": 2,
       "status": "pending_primary_source_verification",
-      "reviewGate": "Original USDA cell, denominator, vintage, suppression, arithmetic"
+      "reviewGate": "Original USDA cell, denominator, vintage, suppression, arithmetic",
+      "review": {
+        "status": "archived_data_arithmetic_reconciled_primary_cell_recheck_pending",
+        "source": "https://www.nass.usda.gov/sites/default/files/publications/agcensus/2022/Full_Report/Volume_1,_Chapter_2_County_Level/Arkansas/st05_2_019_019.pdf",
+        "publicationDirectory": "https://www.nass.usda.gov/Publications/AgCensus/2022/Full_Report/Volume_1%2C_Chapter_2_County_Level/Arkansas/",
+        "sourceLocator": "Table 19 printed page 418",
+        "access": "Official directory located; archived direct PDF inaccessible in current retrieval",
+        "inventory": {
+          "farmsWithLayers": 17,
+          "smallFlockFarms": 17,
+          "bands": {
+            "oneTo49": 17,
+            "fiftyTo99": 0,
+            "hundredTo399": 0
+          },
+          "layers": 338,
+          "status": "reported"
+        },
+        "limitations": "Historical inventory only; no imputation of suppressed values, legal eligibility, demand or economic impact inferred. No fresh primary cell certification."
+      }
     },
     {
       "id": "county_dallas_bands",
@@ -3659,7 +4094,26 @@
       ],
       "incomingEdges": 2,
       "status": "pending_primary_source_verification",
-      "reviewGate": "Original USDA cell, denominator, vintage, suppression, arithmetic"
+      "reviewGate": "Original USDA cell, denominator, vintage, suppression, arithmetic",
+      "review": {
+        "status": "archived_data_arithmetic_reconciled_primary_cell_recheck_pending",
+        "source": "https://www.nass.usda.gov/sites/default/files/publications/agcensus/2022/Full_Report/Volume_1,_Chapter_2_County_Level/Arkansas/st05_2_019_019.pdf",
+        "publicationDirectory": "https://www.nass.usda.gov/Publications/AgCensus/2022/Full_Report/Volume_1%2C_Chapter_2_County_Level/Arkansas/",
+        "sourceLocator": "Table 19 printed page 419",
+        "access": "Official directory located; archived direct PDF inaccessible in current retrieval",
+        "inventory": {
+          "farmsWithLayers": 15,
+          "smallFlockFarms": 15,
+          "bands": {
+            "oneTo49": 15,
+            "fiftyTo99": 0,
+            "hundredTo399": 0
+          },
+          "layers": 272,
+          "status": "reported"
+        },
+        "limitations": "Historical inventory only; no imputation of suppressed values, legal eligibility, demand or economic impact inferred. No fresh primary cell certification."
+      }
     },
     {
       "id": "county_desha_bands",
@@ -3672,7 +4126,26 @@
       ],
       "incomingEdges": 2,
       "status": "pending_primary_source_verification",
-      "reviewGate": "Original USDA cell, denominator, vintage, suppression, arithmetic"
+      "reviewGate": "Original USDA cell, denominator, vintage, suppression, arithmetic",
+      "review": {
+        "status": "archived_data_arithmetic_reconciled_primary_cell_recheck_pending",
+        "source": "https://www.nass.usda.gov/sites/default/files/publications/agcensus/2022/Full_Report/Volume_1,_Chapter_2_County_Level/Arkansas/st05_2_019_019.pdf",
+        "publicationDirectory": "https://www.nass.usda.gov/Publications/AgCensus/2022/Full_Report/Volume_1%2C_Chapter_2_County_Level/Arkansas/",
+        "sourceLocator": "Table 19 printed page 419",
+        "access": "Official directory located; archived direct PDF inaccessible in current retrieval",
+        "inventory": {
+          "farmsWithLayers": 8,
+          "smallFlockFarms": 8,
+          "bands": {
+            "oneTo49": 8,
+            "fiftyTo99": 0,
+            "hundredTo399": 0
+          },
+          "layers": 95,
+          "status": "reported"
+        },
+        "limitations": "Historical inventory only; no imputation of suppressed values, legal eligibility, demand or economic impact inferred. No fresh primary cell certification."
+      }
     },
     {
       "id": "county_drew_bands",
@@ -3685,7 +4158,26 @@
       ],
       "incomingEdges": 2,
       "status": "pending_primary_source_verification",
-      "reviewGate": "Original USDA cell, denominator, vintage, suppression, arithmetic"
+      "reviewGate": "Original USDA cell, denominator, vintage, suppression, arithmetic",
+      "review": {
+        "status": "archived_data_arithmetic_reconciled_primary_cell_recheck_pending",
+        "source": "https://www.nass.usda.gov/sites/default/files/publications/agcensus/2022/Full_Report/Volume_1,_Chapter_2_County_Level/Arkansas/st05_2_019_019.pdf",
+        "publicationDirectory": "https://www.nass.usda.gov/Publications/AgCensus/2022/Full_Report/Volume_1%2C_Chapter_2_County_Level/Arkansas/",
+        "sourceLocator": "Table 19 printed page 419",
+        "access": "Official directory located; archived direct PDF inaccessible in current retrieval",
+        "inventory": {
+          "farmsWithLayers": 41,
+          "smallFlockFarms": 35,
+          "bands": {
+            "oneTo49": 33,
+            "fiftyTo99": 2,
+            "hundredTo399": 0
+          },
+          "layers": 169082,
+          "status": "reported"
+        },
+        "limitations": "Historical inventory only; no imputation of suppressed values, legal eligibility, demand or economic impact inferred. No fresh primary cell certification."
+      }
     },
     {
       "id": "county_faulkner_bands",
@@ -3698,7 +4190,26 @@
       ],
       "incomingEdges": 2,
       "status": "pending_primary_source_verification",
-      "reviewGate": "Original USDA cell, denominator, vintage, suppression, arithmetic"
+      "reviewGate": "Original USDA cell, denominator, vintage, suppression, arithmetic",
+      "review": {
+        "status": "archived_data_arithmetic_reconciled_primary_cell_recheck_pending",
+        "source": "https://www.nass.usda.gov/sites/default/files/publications/agcensus/2022/Full_Report/Volume_1,_Chapter_2_County_Level/Arkansas/st05_2_019_019.pdf",
+        "publicationDirectory": "https://www.nass.usda.gov/Publications/AgCensus/2022/Full_Report/Volume_1%2C_Chapter_2_County_Level/Arkansas/",
+        "sourceLocator": "Table 19 printed page 419",
+        "access": "Official directory located; archived direct PDF inaccessible in current retrieval",
+        "inventory": {
+          "farmsWithLayers": 171,
+          "smallFlockFarms": 171,
+          "bands": {
+            "oneTo49": 153,
+            "fiftyTo99": 12,
+            "hundredTo399": 6
+          },
+          "layers": 4121,
+          "status": "reported"
+        },
+        "limitations": "Historical inventory only; no imputation of suppressed values, legal eligibility, demand or economic impact inferred. No fresh primary cell certification."
+      }
     },
     {
       "id": "county_franklin_bands",
@@ -3711,7 +4222,26 @@
       ],
       "incomingEdges": 2,
       "status": "pending_primary_source_verification",
-      "reviewGate": "Original USDA cell, denominator, vintage, suppression, arithmetic"
+      "reviewGate": "Original USDA cell, denominator, vintage, suppression, arithmetic",
+      "review": {
+        "status": "archived_data_arithmetic_reconciled_primary_cell_recheck_pending",
+        "source": "https://www.nass.usda.gov/sites/default/files/publications/agcensus/2022/Full_Report/Volume_1,_Chapter_2_County_Level/Arkansas/st05_2_019_019.pdf",
+        "publicationDirectory": "https://www.nass.usda.gov/Publications/AgCensus/2022/Full_Report/Volume_1%2C_Chapter_2_County_Level/Arkansas/",
+        "sourceLocator": "Table 19 printed page 419",
+        "access": "Official directory located; archived direct PDF inaccessible in current retrieval",
+        "inventory": {
+          "farmsWithLayers": 46,
+          "smallFlockFarms": 41,
+          "bands": {
+            "oneTo49": 41,
+            "fiftyTo99": 0,
+            "hundredTo399": 0
+          },
+          "layers": 162541,
+          "status": "reported"
+        },
+        "limitations": "Historical inventory only; no imputation of suppressed values, legal eligibility, demand or economic impact inferred. No fresh primary cell certification."
+      }
     },
     {
       "id": "county_fulton_bands",
@@ -3724,7 +4254,26 @@
       ],
       "incomingEdges": 2,
       "status": "pending_primary_source_verification",
-      "reviewGate": "Original USDA cell, denominator, vintage, suppression, arithmetic"
+      "reviewGate": "Original USDA cell, denominator, vintage, suppression, arithmetic",
+      "review": {
+        "status": "archived_data_arithmetic_reconciled_primary_cell_recheck_pending",
+        "source": "https://www.nass.usda.gov/sites/default/files/publications/agcensus/2022/Full_Report/Volume_1,_Chapter_2_County_Level/Arkansas/st05_2_019_019.pdf",
+        "publicationDirectory": "https://www.nass.usda.gov/Publications/AgCensus/2022/Full_Report/Volume_1%2C_Chapter_2_County_Level/Arkansas/",
+        "sourceLocator": "Table 19 printed page 419",
+        "access": "Official directory located; archived direct PDF inaccessible in current retrieval",
+        "inventory": {
+          "farmsWithLayers": 114,
+          "smallFlockFarms": 107,
+          "bands": {
+            "oneTo49": 99,
+            "fiftyTo99": 6,
+            "hundredTo399": 2
+          },
+          "layers": 66176,
+          "status": "reported"
+        },
+        "limitations": "Historical inventory only; no imputation of suppressed values, legal eligibility, demand or economic impact inferred. No fresh primary cell certification."
+      }
     },
     {
       "id": "county_garland_bands",
@@ -3737,7 +4286,26 @@
       ],
       "incomingEdges": 2,
       "status": "pending_primary_source_verification",
-      "reviewGate": "Original USDA cell, denominator, vintage, suppression, arithmetic"
+      "reviewGate": "Original USDA cell, denominator, vintage, suppression, arithmetic",
+      "review": {
+        "status": "archived_data_arithmetic_reconciled_primary_cell_recheck_pending",
+        "source": "https://www.nass.usda.gov/sites/default/files/publications/agcensus/2022/Full_Report/Volume_1,_Chapter_2_County_Level/Arkansas/st05_2_019_019.pdf",
+        "publicationDirectory": "https://www.nass.usda.gov/Publications/AgCensus/2022/Full_Report/Volume_1%2C_Chapter_2_County_Level/Arkansas/",
+        "sourceLocator": "Table 19 printed page 419",
+        "access": "Official directory located; archived direct PDF inaccessible in current retrieval",
+        "inventory": {
+          "farmsWithLayers": 69,
+          "smallFlockFarms": 67,
+          "bands": {
+            "oneTo49": 64,
+            "fiftyTo99": 3,
+            "hundredTo399": 0
+          },
+          "layers": null,
+          "status": "withheld_D"
+        },
+        "limitations": "Historical inventory only; no imputation of suppressed values, legal eligibility, demand or economic impact inferred. No fresh primary cell certification."
+      }
     },
     {
       "id": "county_grant_bands",
@@ -3750,7 +4318,26 @@
       ],
       "incomingEdges": 2,
       "status": "pending_primary_source_verification",
-      "reviewGate": "Original USDA cell, denominator, vintage, suppression, arithmetic"
+      "reviewGate": "Original USDA cell, denominator, vintage, suppression, arithmetic",
+      "review": {
+        "status": "archived_data_arithmetic_reconciled_primary_cell_recheck_pending",
+        "source": "https://www.nass.usda.gov/sites/default/files/publications/agcensus/2022/Full_Report/Volume_1,_Chapter_2_County_Level/Arkansas/st05_2_019_019.pdf",
+        "publicationDirectory": "https://www.nass.usda.gov/Publications/AgCensus/2022/Full_Report/Volume_1%2C_Chapter_2_County_Level/Arkansas/",
+        "sourceLocator": "Table 19 printed page 420",
+        "access": "Official directory located; archived direct PDF inaccessible in current retrieval",
+        "inventory": {
+          "farmsWithLayers": 66,
+          "smallFlockFarms": 66,
+          "bands": {
+            "oneTo49": 64,
+            "fiftyTo99": 2,
+            "hundredTo399": 0
+          },
+          "layers": 1289,
+          "status": "reported"
+        },
+        "limitations": "Historical inventory only; no imputation of suppressed values, legal eligibility, demand or economic impact inferred. No fresh primary cell certification."
+      }
     },
     {
       "id": "county_greene_bands",
@@ -3763,7 +4350,26 @@
       ],
       "incomingEdges": 2,
       "status": "pending_primary_source_verification",
-      "reviewGate": "Original USDA cell, denominator, vintage, suppression, arithmetic"
+      "reviewGate": "Original USDA cell, denominator, vintage, suppression, arithmetic",
+      "review": {
+        "status": "archived_data_arithmetic_reconciled_primary_cell_recheck_pending",
+        "source": "https://www.nass.usda.gov/sites/default/files/publications/agcensus/2022/Full_Report/Volume_1,_Chapter_2_County_Level/Arkansas/st05_2_019_019.pdf",
+        "publicationDirectory": "https://www.nass.usda.gov/Publications/AgCensus/2022/Full_Report/Volume_1%2C_Chapter_2_County_Level/Arkansas/",
+        "sourceLocator": "Table 19 printed page 420",
+        "access": "Official directory located; archived direct PDF inaccessible in current retrieval",
+        "inventory": {
+          "farmsWithLayers": 67,
+          "smallFlockFarms": 67,
+          "bands": {
+            "oneTo49": 55,
+            "fiftyTo99": 7,
+            "hundredTo399": 5
+          },
+          "layers": 2059,
+          "status": "reported"
+        },
+        "limitations": "Historical inventory only; no imputation of suppressed values, legal eligibility, demand or economic impact inferred. No fresh primary cell certification."
+      }
     },
     {
       "id": "county_hempstead_bands",
@@ -3776,7 +4382,26 @@
       ],
       "incomingEdges": 2,
       "status": "pending_primary_source_verification",
-      "reviewGate": "Original USDA cell, denominator, vintage, suppression, arithmetic"
+      "reviewGate": "Original USDA cell, denominator, vintage, suppression, arithmetic",
+      "review": {
+        "status": "archived_data_arithmetic_reconciled_primary_cell_recheck_pending",
+        "source": "https://www.nass.usda.gov/sites/default/files/publications/agcensus/2022/Full_Report/Volume_1,_Chapter_2_County_Level/Arkansas/st05_2_019_019.pdf",
+        "publicationDirectory": "https://www.nass.usda.gov/Publications/AgCensus/2022/Full_Report/Volume_1%2C_Chapter_2_County_Level/Arkansas/",
+        "sourceLocator": "Table 19 printed page 420",
+        "access": "Official directory located; archived direct PDF inaccessible in current retrieval",
+        "inventory": {
+          "farmsWithLayers": 35,
+          "smallFlockFarms": 20,
+          "bands": {
+            "oneTo49": 19,
+            "fiftyTo99": 0,
+            "hundredTo399": 1
+          },
+          "layers": 370581,
+          "status": "reported"
+        },
+        "limitations": "Historical inventory only; no imputation of suppressed values, legal eligibility, demand or economic impact inferred. No fresh primary cell certification."
+      }
     },
     {
       "id": "county_hot-spring_bands",
@@ -3789,7 +4414,26 @@
       ],
       "incomingEdges": 2,
       "status": "pending_primary_source_verification",
-      "reviewGate": "Original USDA cell, denominator, vintage, suppression, arithmetic"
+      "reviewGate": "Original USDA cell, denominator, vintage, suppression, arithmetic",
+      "review": {
+        "status": "archived_data_arithmetic_reconciled_primary_cell_recheck_pending",
+        "source": "https://www.nass.usda.gov/sites/default/files/publications/agcensus/2022/Full_Report/Volume_1,_Chapter_2_County_Level/Arkansas/st05_2_019_019.pdf",
+        "publicationDirectory": "https://www.nass.usda.gov/Publications/AgCensus/2022/Full_Report/Volume_1%2C_Chapter_2_County_Level/Arkansas/",
+        "sourceLocator": "Table 19 printed page 420",
+        "access": "Official directory located; archived direct PDF inaccessible in current retrieval",
+        "inventory": {
+          "farmsWithLayers": 95,
+          "smallFlockFarms": 85,
+          "bands": {
+            "oneTo49": 80,
+            "fiftyTo99": 4,
+            "hundredTo399": 1
+          },
+          "layers": 374506,
+          "status": "reported"
+        },
+        "limitations": "Historical inventory only; no imputation of suppressed values, legal eligibility, demand or economic impact inferred. No fresh primary cell certification."
+      }
     },
     {
       "id": "county_howard_bands",
@@ -3802,7 +4446,26 @@
       ],
       "incomingEdges": 2,
       "status": "pending_primary_source_verification",
-      "reviewGate": "Original USDA cell, denominator, vintage, suppression, arithmetic"
+      "reviewGate": "Original USDA cell, denominator, vintage, suppression, arithmetic",
+      "review": {
+        "status": "archived_data_arithmetic_reconciled_primary_cell_recheck_pending",
+        "source": "https://www.nass.usda.gov/sites/default/files/publications/agcensus/2022/Full_Report/Volume_1,_Chapter_2_County_Level/Arkansas/st05_2_019_019.pdf",
+        "publicationDirectory": "https://www.nass.usda.gov/Publications/AgCensus/2022/Full_Report/Volume_1%2C_Chapter_2_County_Level/Arkansas/",
+        "sourceLocator": "Table 19 printed page 420",
+        "access": "Official directory located; archived direct PDF inaccessible in current retrieval",
+        "inventory": {
+          "farmsWithLayers": 29,
+          "smallFlockFarms": 11,
+          "bands": {
+            "oneTo49": 10,
+            "fiftyTo99": 0,
+            "hundredTo399": 1
+          },
+          "layers": 509529,
+          "status": "reported"
+        },
+        "limitations": "Historical inventory only; no imputation of suppressed values, legal eligibility, demand or economic impact inferred. No fresh primary cell certification."
+      }
     },
     {
       "id": "county_independence_bands",
@@ -3815,7 +4478,26 @@
       ],
       "incomingEdges": 2,
       "status": "pending_primary_source_verification",
-      "reviewGate": "Original USDA cell, denominator, vintage, suppression, arithmetic"
+      "reviewGate": "Original USDA cell, denominator, vintage, suppression, arithmetic",
+      "review": {
+        "status": "archived_data_arithmetic_reconciled_primary_cell_recheck_pending",
+        "source": "https://www.nass.usda.gov/sites/default/files/publications/agcensus/2022/Full_Report/Volume_1,_Chapter_2_County_Level/Arkansas/st05_2_019_019.pdf",
+        "publicationDirectory": "https://www.nass.usda.gov/Publications/AgCensus/2022/Full_Report/Volume_1%2C_Chapter_2_County_Level/Arkansas/",
+        "sourceLocator": "Table 19 printed page 420",
+        "access": "Official directory located; archived direct PDF inaccessible in current retrieval",
+        "inventory": {
+          "farmsWithLayers": 94,
+          "smallFlockFarms": 93,
+          "bands": {
+            "oneTo49": 89,
+            "fiftyTo99": 4,
+            "hundredTo399": 0
+          },
+          "layers": null,
+          "status": "withheld_D"
+        },
+        "limitations": "Historical inventory only; no imputation of suppressed values, legal eligibility, demand or economic impact inferred. No fresh primary cell certification."
+      }
     },
     {
       "id": "county_izard_bands",
@@ -3828,7 +4510,26 @@
       ],
       "incomingEdges": 2,
       "status": "pending_primary_source_verification",
-      "reviewGate": "Original USDA cell, denominator, vintage, suppression, arithmetic"
+      "reviewGate": "Original USDA cell, denominator, vintage, suppression, arithmetic",
+      "review": {
+        "status": "archived_data_arithmetic_reconciled_primary_cell_recheck_pending",
+        "source": "https://www.nass.usda.gov/sites/default/files/publications/agcensus/2022/Full_Report/Volume_1,_Chapter_2_County_Level/Arkansas/st05_2_019_019.pdf",
+        "publicationDirectory": "https://www.nass.usda.gov/Publications/AgCensus/2022/Full_Report/Volume_1%2C_Chapter_2_County_Level/Arkansas/",
+        "sourceLocator": "Table 19 printed page 420",
+        "access": "Official directory located; archived direct PDF inaccessible in current retrieval",
+        "inventory": {
+          "farmsWithLayers": 61,
+          "smallFlockFarms": 56,
+          "bands": {
+            "oneTo49": 50,
+            "fiftyTo99": 6,
+            "hundredTo399": 0
+          },
+          "layers": 86714,
+          "status": "reported"
+        },
+        "limitations": "Historical inventory only; no imputation of suppressed values, legal eligibility, demand or economic impact inferred. No fresh primary cell certification."
+      }
     },
     {
       "id": "county_jackson_bands",
@@ -3841,7 +4542,26 @@
       ],
       "incomingEdges": 2,
       "status": "pending_primary_source_verification",
-      "reviewGate": "Original USDA cell, denominator, vintage, suppression, arithmetic"
+      "reviewGate": "Original USDA cell, denominator, vintage, suppression, arithmetic",
+      "review": {
+        "status": "archived_data_arithmetic_reconciled_primary_cell_recheck_pending",
+        "source": "https://www.nass.usda.gov/sites/default/files/publications/agcensus/2022/Full_Report/Volume_1,_Chapter_2_County_Level/Arkansas/st05_2_019_019.pdf",
+        "publicationDirectory": "https://www.nass.usda.gov/Publications/AgCensus/2022/Full_Report/Volume_1%2C_Chapter_2_County_Level/Arkansas/",
+        "sourceLocator": "Table 19 printed page 421",
+        "access": "Official directory located; archived direct PDF inaccessible in current retrieval",
+        "inventory": {
+          "farmsWithLayers": 20,
+          "smallFlockFarms": 20,
+          "bands": {
+            "oneTo49": 14,
+            "fiftyTo99": 6,
+            "hundredTo399": 0
+          },
+          "layers": 545,
+          "status": "reported"
+        },
+        "limitations": "Historical inventory only; no imputation of suppressed values, legal eligibility, demand or economic impact inferred. No fresh primary cell certification."
+      }
     },
     {
       "id": "county_jefferson_bands",
@@ -3854,7 +4574,26 @@
       ],
       "incomingEdges": 2,
       "status": "pending_primary_source_verification",
-      "reviewGate": "Original USDA cell, denominator, vintage, suppression, arithmetic"
+      "reviewGate": "Original USDA cell, denominator, vintage, suppression, arithmetic",
+      "review": {
+        "status": "archived_data_arithmetic_reconciled_primary_cell_recheck_pending",
+        "source": "https://www.nass.usda.gov/sites/default/files/publications/agcensus/2022/Full_Report/Volume_1,_Chapter_2_County_Level/Arkansas/st05_2_019_019.pdf",
+        "publicationDirectory": "https://www.nass.usda.gov/Publications/AgCensus/2022/Full_Report/Volume_1%2C_Chapter_2_County_Level/Arkansas/",
+        "sourceLocator": "Table 19 printed page 421",
+        "access": "Official directory located; archived direct PDF inaccessible in current retrieval",
+        "inventory": {
+          "farmsWithLayers": 32,
+          "smallFlockFarms": 32,
+          "bands": {
+            "oneTo49": 28,
+            "fiftyTo99": 3,
+            "hundredTo399": 1
+          },
+          "layers": 738,
+          "status": "reported"
+        },
+        "limitations": "Historical inventory only; no imputation of suppressed values, legal eligibility, demand or economic impact inferred. No fresh primary cell certification."
+      }
     },
     {
       "id": "county_johnson_bands",
@@ -3867,7 +4606,26 @@
       ],
       "incomingEdges": 2,
       "status": "pending_primary_source_verification",
-      "reviewGate": "Original USDA cell, denominator, vintage, suppression, arithmetic"
+      "reviewGate": "Original USDA cell, denominator, vintage, suppression, arithmetic",
+      "review": {
+        "status": "archived_data_arithmetic_reconciled_primary_cell_recheck_pending",
+        "source": "https://www.nass.usda.gov/sites/default/files/publications/agcensus/2022/Full_Report/Volume_1,_Chapter_2_County_Level/Arkansas/st05_2_019_019.pdf",
+        "publicationDirectory": "https://www.nass.usda.gov/Publications/AgCensus/2022/Full_Report/Volume_1%2C_Chapter_2_County_Level/Arkansas/",
+        "sourceLocator": "Table 19 printed page 421",
+        "access": "Official directory located; archived direct PDF inaccessible in current retrieval",
+        "inventory": {
+          "farmsWithLayers": 74,
+          "smallFlockFarms": 57,
+          "bands": {
+            "oneTo49": 49,
+            "fiftyTo99": 8,
+            "hundredTo399": 0
+          },
+          "layers": 380443,
+          "status": "reported"
+        },
+        "limitations": "Historical inventory only; no imputation of suppressed values, legal eligibility, demand or economic impact inferred. No fresh primary cell certification."
+      }
     },
     {
       "id": "county_lafayette_bands",
@@ -3880,7 +4638,26 @@
       ],
       "incomingEdges": 2,
       "status": "pending_primary_source_verification",
-      "reviewGate": "Original USDA cell, denominator, vintage, suppression, arithmetic"
+      "reviewGate": "Original USDA cell, denominator, vintage, suppression, arithmetic",
+      "review": {
+        "status": "archived_data_arithmetic_reconciled_primary_cell_recheck_pending",
+        "source": "https://www.nass.usda.gov/sites/default/files/publications/agcensus/2022/Full_Report/Volume_1,_Chapter_2_County_Level/Arkansas/st05_2_019_019.pdf",
+        "publicationDirectory": "https://www.nass.usda.gov/Publications/AgCensus/2022/Full_Report/Volume_1%2C_Chapter_2_County_Level/Arkansas/",
+        "sourceLocator": "Table 19 printed page 421",
+        "access": "Official directory located; archived direct PDF inaccessible in current retrieval",
+        "inventory": {
+          "farmsWithLayers": 13,
+          "smallFlockFarms": 13,
+          "bands": {
+            "oneTo49": 13,
+            "fiftyTo99": 0,
+            "hundredTo399": 0
+          },
+          "layers": 221,
+          "status": "reported"
+        },
+        "limitations": "Historical inventory only; no imputation of suppressed values, legal eligibility, demand or economic impact inferred. No fresh primary cell certification."
+      }
     },
     {
       "id": "county_lawrence_bands",
@@ -3893,7 +4670,26 @@
       ],
       "incomingEdges": 2,
       "status": "pending_primary_source_verification",
-      "reviewGate": "Original USDA cell, denominator, vintage, suppression, arithmetic"
+      "reviewGate": "Original USDA cell, denominator, vintage, suppression, arithmetic",
+      "review": {
+        "status": "archived_data_arithmetic_reconciled_primary_cell_recheck_pending",
+        "source": "https://www.nass.usda.gov/sites/default/files/publications/agcensus/2022/Full_Report/Volume_1,_Chapter_2_County_Level/Arkansas/st05_2_019_019.pdf",
+        "publicationDirectory": "https://www.nass.usda.gov/Publications/AgCensus/2022/Full_Report/Volume_1%2C_Chapter_2_County_Level/Arkansas/",
+        "sourceLocator": "Table 19 printed page 421",
+        "access": "Official directory located; archived direct PDF inaccessible in current retrieval",
+        "inventory": {
+          "farmsWithLayers": 28,
+          "smallFlockFarms": 22,
+          "bands": {
+            "oneTo49": 18,
+            "fiftyTo99": 4,
+            "hundredTo399": 0
+          },
+          "layers": 121832,
+          "status": "reported"
+        },
+        "limitations": "Historical inventory only; no imputation of suppressed values, legal eligibility, demand or economic impact inferred. No fresh primary cell certification."
+      }
     },
     {
       "id": "county_lincoln_bands",
@@ -3906,7 +4702,26 @@
       ],
       "incomingEdges": 2,
       "status": "pending_primary_source_verification",
-      "reviewGate": "Original USDA cell, denominator, vintage, suppression, arithmetic"
+      "reviewGate": "Original USDA cell, denominator, vintage, suppression, arithmetic",
+      "review": {
+        "status": "archived_data_arithmetic_reconciled_primary_cell_recheck_pending",
+        "source": "https://www.nass.usda.gov/sites/default/files/publications/agcensus/2022/Full_Report/Volume_1,_Chapter_2_County_Level/Arkansas/st05_2_019_019.pdf",
+        "publicationDirectory": "https://www.nass.usda.gov/Publications/AgCensus/2022/Full_Report/Volume_1%2C_Chapter_2_County_Level/Arkansas/",
+        "sourceLocator": "Table 19 printed page 421",
+        "access": "Official directory located; archived direct PDF inaccessible in current retrieval",
+        "inventory": {
+          "farmsWithLayers": 15,
+          "smallFlockFarms": 9,
+          "bands": {
+            "oneTo49": 9,
+            "fiftyTo99": 0,
+            "hundredTo399": 0
+          },
+          "layers": 182318,
+          "status": "reported"
+        },
+        "limitations": "Historical inventory only; no imputation of suppressed values, legal eligibility, demand or economic impact inferred. No fresh primary cell certification."
+      }
     },
     {
       "id": "county_little-river_bands",
@@ -3919,7 +4734,26 @@
       ],
       "incomingEdges": 2,
       "status": "pending_primary_source_verification",
-      "reviewGate": "Original USDA cell, denominator, vintage, suppression, arithmetic"
+      "reviewGate": "Original USDA cell, denominator, vintage, suppression, arithmetic",
+      "review": {
+        "status": "archived_data_arithmetic_reconciled_primary_cell_recheck_pending",
+        "source": "https://www.nass.usda.gov/sites/default/files/publications/agcensus/2022/Full_Report/Volume_1,_Chapter_2_County_Level/Arkansas/st05_2_019_019.pdf",
+        "publicationDirectory": "https://www.nass.usda.gov/Publications/AgCensus/2022/Full_Report/Volume_1%2C_Chapter_2_County_Level/Arkansas/",
+        "sourceLocator": "Table 19 printed page 422",
+        "access": "Official directory located; archived direct PDF inaccessible in current retrieval",
+        "inventory": {
+          "farmsWithLayers": 26,
+          "smallFlockFarms": 13,
+          "bands": {
+            "oneTo49": 12,
+            "fiftyTo99": 1,
+            "hundredTo399": 0
+          },
+          "layers": 483275,
+          "status": "reported"
+        },
+        "limitations": "Historical inventory only; no imputation of suppressed values, legal eligibility, demand or economic impact inferred. No fresh primary cell certification."
+      }
     },
     {
       "id": "county_logan_bands",
@@ -3932,7 +4766,26 @@
       ],
       "incomingEdges": 2,
       "status": "pending_primary_source_verification",
-      "reviewGate": "Original USDA cell, denominator, vintage, suppression, arithmetic"
+      "reviewGate": "Original USDA cell, denominator, vintage, suppression, arithmetic",
+      "review": {
+        "status": "archived_data_arithmetic_reconciled_primary_cell_recheck_pending",
+        "source": "https://www.nass.usda.gov/sites/default/files/publications/agcensus/2022/Full_Report/Volume_1,_Chapter_2_County_Level/Arkansas/st05_2_019_019.pdf",
+        "publicationDirectory": "https://www.nass.usda.gov/Publications/AgCensus/2022/Full_Report/Volume_1%2C_Chapter_2_County_Level/Arkansas/",
+        "sourceLocator": "Table 19 printed page 422",
+        "access": "Official directory located; archived direct PDF inaccessible in current retrieval",
+        "inventory": {
+          "farmsWithLayers": 116,
+          "smallFlockFarms": 109,
+          "bands": {
+            "oneTo49": 104,
+            "fiftyTo99": 3,
+            "hundredTo399": 2
+          },
+          "layers": 163089,
+          "status": "reported"
+        },
+        "limitations": "Historical inventory only; no imputation of suppressed values, legal eligibility, demand or economic impact inferred. No fresh primary cell certification."
+      }
     },
     {
       "id": "county_lonoke_bands",
@@ -3945,7 +4798,26 @@
       ],
       "incomingEdges": 2,
       "status": "pending_primary_source_verification",
-      "reviewGate": "Original USDA cell, denominator, vintage, suppression, arithmetic"
+      "reviewGate": "Original USDA cell, denominator, vintage, suppression, arithmetic",
+      "review": {
+        "status": "archived_data_arithmetic_reconciled_primary_cell_recheck_pending",
+        "source": "https://www.nass.usda.gov/sites/default/files/publications/agcensus/2022/Full_Report/Volume_1,_Chapter_2_County_Level/Arkansas/st05_2_019_019.pdf",
+        "publicationDirectory": "https://www.nass.usda.gov/Publications/AgCensus/2022/Full_Report/Volume_1%2C_Chapter_2_County_Level/Arkansas/",
+        "sourceLocator": "Table 19 printed page 422",
+        "access": "Official directory located; archived direct PDF inaccessible in current retrieval",
+        "inventory": {
+          "farmsWithLayers": 86,
+          "smallFlockFarms": 86,
+          "bands": {
+            "oneTo49": 72,
+            "fiftyTo99": 11,
+            "hundredTo399": 3
+          },
+          "layers": 2446,
+          "status": "reported"
+        },
+        "limitations": "Historical inventory only; no imputation of suppressed values, legal eligibility, demand or economic impact inferred. No fresh primary cell certification."
+      }
     },
     {
       "id": "county_madison_bands",
@@ -3958,7 +4830,26 @@
       ],
       "incomingEdges": 2,
       "status": "pending_primary_source_verification",
-      "reviewGate": "Original USDA cell, denominator, vintage, suppression, arithmetic"
+      "reviewGate": "Original USDA cell, denominator, vintage, suppression, arithmetic",
+      "review": {
+        "status": "archived_data_arithmetic_reconciled_primary_cell_recheck_pending",
+        "source": "https://www.nass.usda.gov/sites/default/files/publications/agcensus/2022/Full_Report/Volume_1,_Chapter_2_County_Level/Arkansas/st05_2_019_019.pdf",
+        "publicationDirectory": "https://www.nass.usda.gov/Publications/AgCensus/2022/Full_Report/Volume_1%2C_Chapter_2_County_Level/Arkansas/",
+        "sourceLocator": "Table 19 printed page 422",
+        "access": "Official directory located; archived direct PDF inaccessible in current retrieval",
+        "inventory": {
+          "farmsWithLayers": 118,
+          "smallFlockFarms": 89,
+          "bands": {
+            "oneTo49": 76,
+            "fiftyTo99": 11,
+            "hundredTo399": 2
+          },
+          "layers": 534734,
+          "status": "reported"
+        },
+        "limitations": "Historical inventory only; no imputation of suppressed values, legal eligibility, demand or economic impact inferred. No fresh primary cell certification."
+      }
     },
     {
       "id": "county_marion_bands",
@@ -3971,7 +4862,26 @@
       ],
       "incomingEdges": 2,
       "status": "pending_primary_source_verification",
-      "reviewGate": "Original USDA cell, denominator, vintage, suppression, arithmetic"
+      "reviewGate": "Original USDA cell, denominator, vintage, suppression, arithmetic",
+      "review": {
+        "status": "archived_data_arithmetic_reconciled_primary_cell_recheck_pending",
+        "source": "https://www.nass.usda.gov/sites/default/files/publications/agcensus/2022/Full_Report/Volume_1,_Chapter_2_County_Level/Arkansas/st05_2_019_019.pdf",
+        "publicationDirectory": "https://www.nass.usda.gov/Publications/AgCensus/2022/Full_Report/Volume_1%2C_Chapter_2_County_Level/Arkansas/",
+        "sourceLocator": "Table 19 printed page 422",
+        "access": "Official directory located; archived direct PDF inaccessible in current retrieval",
+        "inventory": {
+          "farmsWithLayers": 50,
+          "smallFlockFarms": 50,
+          "bands": {
+            "oneTo49": 46,
+            "fiftyTo99": 2,
+            "hundredTo399": 2
+          },
+          "layers": 1170,
+          "status": "reported"
+        },
+        "limitations": "Historical inventory only; no imputation of suppressed values, legal eligibility, demand or economic impact inferred. No fresh primary cell certification."
+      }
     },
     {
       "id": "county_miller_bands",
@@ -3984,7 +4894,26 @@
       ],
       "incomingEdges": 2,
       "status": "pending_primary_source_verification",
-      "reviewGate": "Original USDA cell, denominator, vintage, suppression, arithmetic"
+      "reviewGate": "Original USDA cell, denominator, vintage, suppression, arithmetic",
+      "review": {
+        "status": "archived_data_arithmetic_reconciled_primary_cell_recheck_pending",
+        "source": "https://www.nass.usda.gov/sites/default/files/publications/agcensus/2022/Full_Report/Volume_1,_Chapter_2_County_Level/Arkansas/st05_2_019_019.pdf",
+        "publicationDirectory": "https://www.nass.usda.gov/Publications/AgCensus/2022/Full_Report/Volume_1%2C_Chapter_2_County_Level/Arkansas/",
+        "sourceLocator": "Table 19 printed page 422",
+        "access": "Official directory located; archived direct PDF inaccessible in current retrieval",
+        "inventory": {
+          "farmsWithLayers": 43,
+          "smallFlockFarms": 35,
+          "bands": {
+            "oneTo49": 30,
+            "fiftyTo99": 5,
+            "hundredTo399": 0
+          },
+          "layers": 230793,
+          "status": "reported"
+        },
+        "limitations": "Historical inventory only; no imputation of suppressed values, legal eligibility, demand or economic impact inferred. No fresh primary cell certification."
+      }
     },
     {
       "id": "county_mississippi_bands",
@@ -3997,7 +4926,26 @@
       ],
       "incomingEdges": 2,
       "status": "pending_primary_source_verification",
-      "reviewGate": "Original USDA cell, denominator, vintage, suppression, arithmetic"
+      "reviewGate": "Original USDA cell, denominator, vintage, suppression, arithmetic",
+      "review": {
+        "status": "archived_data_arithmetic_reconciled_primary_cell_recheck_pending",
+        "source": "https://www.nass.usda.gov/sites/default/files/publications/agcensus/2022/Full_Report/Volume_1,_Chapter_2_County_Level/Arkansas/st05_2_019_019.pdf",
+        "publicationDirectory": "https://www.nass.usda.gov/Publications/AgCensus/2022/Full_Report/Volume_1%2C_Chapter_2_County_Level/Arkansas/",
+        "sourceLocator": "Table 19 printed page 422",
+        "access": "Official directory located; archived direct PDF inaccessible in current retrieval",
+        "inventory": {
+          "farmsWithLayers": 5,
+          "smallFlockFarms": 2,
+          "bands": {
+            "oneTo49": 2,
+            "fiftyTo99": 0,
+            "hundredTo399": 0
+          },
+          "layers": 45040,
+          "status": "reported"
+        },
+        "limitations": "Historical inventory only; no imputation of suppressed values, legal eligibility, demand or economic impact inferred. No fresh primary cell certification."
+      }
     },
     {
       "id": "county_monroe_bands",
@@ -4010,7 +4958,26 @@
       ],
       "incomingEdges": 2,
       "status": "pending_primary_source_verification",
-      "reviewGate": "Original USDA cell, denominator, vintage, suppression, arithmetic"
+      "reviewGate": "Original USDA cell, denominator, vintage, suppression, arithmetic",
+      "review": {
+        "status": "archived_data_arithmetic_reconciled_primary_cell_recheck_pending",
+        "source": "https://www.nass.usda.gov/sites/default/files/publications/agcensus/2022/Full_Report/Volume_1,_Chapter_2_County_Level/Arkansas/st05_2_019_019.pdf",
+        "publicationDirectory": "https://www.nass.usda.gov/Publications/AgCensus/2022/Full_Report/Volume_1%2C_Chapter_2_County_Level/Arkansas/",
+        "sourceLocator": "Table 19 printed page 423",
+        "access": "Official directory located; archived direct PDF inaccessible in current retrieval",
+        "inventory": {
+          "farmsWithLayers": 0,
+          "smallFlockFarms": 0,
+          "bands": {
+            "oneTo49": 0,
+            "fiftyTo99": 0,
+            "hundredTo399": 0
+          },
+          "layers": 0,
+          "status": "reported"
+        },
+        "limitations": "Historical inventory only; no imputation of suppressed values, legal eligibility, demand or economic impact inferred. No fresh primary cell certification."
+      }
     },
     {
       "id": "county_montgomery_bands",
@@ -4023,7 +4990,26 @@
       ],
       "incomingEdges": 2,
       "status": "pending_primary_source_verification",
-      "reviewGate": "Original USDA cell, denominator, vintage, suppression, arithmetic"
+      "reviewGate": "Original USDA cell, denominator, vintage, suppression, arithmetic",
+      "review": {
+        "status": "archived_data_arithmetic_reconciled_primary_cell_recheck_pending",
+        "source": "https://www.nass.usda.gov/sites/default/files/publications/agcensus/2022/Full_Report/Volume_1,_Chapter_2_County_Level/Arkansas/st05_2_019_019.pdf",
+        "publicationDirectory": "https://www.nass.usda.gov/Publications/AgCensus/2022/Full_Report/Volume_1%2C_Chapter_2_County_Level/Arkansas/",
+        "sourceLocator": "Table 19 printed page 423",
+        "access": "Official directory located; archived direct PDF inaccessible in current retrieval",
+        "inventory": {
+          "farmsWithLayers": 43,
+          "smallFlockFarms": 38,
+          "bands": {
+            "oneTo49": 36,
+            "fiftyTo99": 2,
+            "hundredTo399": 0
+          },
+          "layers": 121740,
+          "status": "reported"
+        },
+        "limitations": "Historical inventory only; no imputation of suppressed values, legal eligibility, demand or economic impact inferred. No fresh primary cell certification."
+      }
     },
     {
       "id": "county_nevada_bands",
@@ -4036,7 +5022,26 @@
       ],
       "incomingEdges": 2,
       "status": "pending_primary_source_verification",
-      "reviewGate": "Original USDA cell, denominator, vintage, suppression, arithmetic"
+      "reviewGate": "Original USDA cell, denominator, vintage, suppression, arithmetic",
+      "review": {
+        "status": "archived_data_arithmetic_reconciled_primary_cell_recheck_pending",
+        "source": "https://www.nass.usda.gov/sites/default/files/publications/agcensus/2022/Full_Report/Volume_1,_Chapter_2_County_Level/Arkansas/st05_2_019_019.pdf",
+        "publicationDirectory": "https://www.nass.usda.gov/Publications/AgCensus/2022/Full_Report/Volume_1%2C_Chapter_2_County_Level/Arkansas/",
+        "sourceLocator": "Table 19 printed page 423",
+        "access": "Official directory located; archived direct PDF inaccessible in current retrieval",
+        "inventory": {
+          "farmsWithLayers": 42,
+          "smallFlockFarms": 36,
+          "bands": {
+            "oneTo49": 29,
+            "fiftyTo99": 4,
+            "hundredTo399": 3
+          },
+          "layers": 193697,
+          "status": "reported"
+        },
+        "limitations": "Historical inventory only; no imputation of suppressed values, legal eligibility, demand or economic impact inferred. No fresh primary cell certification."
+      }
     },
     {
       "id": "county_newton_bands",
@@ -4049,7 +5054,26 @@
       ],
       "incomingEdges": 2,
       "status": "pending_primary_source_verification",
-      "reviewGate": "Original USDA cell, denominator, vintage, suppression, arithmetic"
+      "reviewGate": "Original USDA cell, denominator, vintage, suppression, arithmetic",
+      "review": {
+        "status": "archived_data_arithmetic_reconciled_primary_cell_recheck_pending",
+        "source": "https://www.nass.usda.gov/sites/default/files/publications/agcensus/2022/Full_Report/Volume_1,_Chapter_2_County_Level/Arkansas/st05_2_019_019.pdf",
+        "publicationDirectory": "https://www.nass.usda.gov/Publications/AgCensus/2022/Full_Report/Volume_1%2C_Chapter_2_County_Level/Arkansas/",
+        "sourceLocator": "Table 19 printed page 423",
+        "access": "Official directory located; archived direct PDF inaccessible in current retrieval",
+        "inventory": {
+          "farmsWithLayers": 38,
+          "smallFlockFarms": 38,
+          "bands": {
+            "oneTo49": 34,
+            "fiftyTo99": 4,
+            "hundredTo399": 0
+          },
+          "layers": 770,
+          "status": "reported"
+        },
+        "limitations": "Historical inventory only; no imputation of suppressed values, legal eligibility, demand or economic impact inferred. No fresh primary cell certification."
+      }
     },
     {
       "id": "county_ouachita_bands",
@@ -4062,7 +5086,26 @@
       ],
       "incomingEdges": 2,
       "status": "pending_primary_source_verification",
-      "reviewGate": "Original USDA cell, denominator, vintage, suppression, arithmetic"
+      "reviewGate": "Original USDA cell, denominator, vintage, suppression, arithmetic",
+      "review": {
+        "status": "archived_data_arithmetic_reconciled_primary_cell_recheck_pending",
+        "source": "https://www.nass.usda.gov/sites/default/files/publications/agcensus/2022/Full_Report/Volume_1,_Chapter_2_County_Level/Arkansas/st05_2_019_019.pdf",
+        "publicationDirectory": "https://www.nass.usda.gov/Publications/AgCensus/2022/Full_Report/Volume_1%2C_Chapter_2_County_Level/Arkansas/",
+        "sourceLocator": "Table 19 printed page 423",
+        "access": "Official directory located; archived direct PDF inaccessible in current retrieval",
+        "inventory": {
+          "farmsWithLayers": 31,
+          "smallFlockFarms": 31,
+          "bands": {
+            "oneTo49": 23,
+            "fiftyTo99": 5,
+            "hundredTo399": 3
+          },
+          "layers": 1287,
+          "status": "reported"
+        },
+        "limitations": "Historical inventory only; no imputation of suppressed values, legal eligibility, demand or economic impact inferred. No fresh primary cell certification."
+      }
     },
     {
       "id": "county_phillips_bands",
@@ -4075,7 +5118,26 @@
       ],
       "incomingEdges": 2,
       "status": "pending_primary_source_verification",
-      "reviewGate": "Original USDA cell, denominator, vintage, suppression, arithmetic"
+      "reviewGate": "Original USDA cell, denominator, vintage, suppression, arithmetic",
+      "review": {
+        "status": "archived_data_arithmetic_reconciled_primary_cell_recheck_pending",
+        "source": "https://www.nass.usda.gov/sites/default/files/publications/agcensus/2022/Full_Report/Volume_1,_Chapter_2_County_Level/Arkansas/st05_2_019_019.pdf",
+        "publicationDirectory": "https://www.nass.usda.gov/Publications/AgCensus/2022/Full_Report/Volume_1%2C_Chapter_2_County_Level/Arkansas/",
+        "sourceLocator": "Table 19 printed page 423",
+        "access": "Official directory located; archived direct PDF inaccessible in current retrieval",
+        "inventory": {
+          "farmsWithLayers": 4,
+          "smallFlockFarms": 4,
+          "bands": {
+            "oneTo49": 4,
+            "fiftyTo99": 0,
+            "hundredTo399": 0
+          },
+          "layers": 56,
+          "status": "reported"
+        },
+        "limitations": "Historical inventory only; no imputation of suppressed values, legal eligibility, demand or economic impact inferred. No fresh primary cell certification."
+      }
     },
     {
       "id": "county_pike_bands",
@@ -4088,7 +5150,26 @@
       ],
       "incomingEdges": 2,
       "status": "pending_primary_source_verification",
-      "reviewGate": "Original USDA cell, denominator, vintage, suppression, arithmetic"
+      "reviewGate": "Original USDA cell, denominator, vintage, suppression, arithmetic",
+      "review": {
+        "status": "archived_data_arithmetic_reconciled_primary_cell_recheck_pending",
+        "source": "https://www.nass.usda.gov/sites/default/files/publications/agcensus/2022/Full_Report/Volume_1,_Chapter_2_County_Level/Arkansas/st05_2_019_019.pdf",
+        "publicationDirectory": "https://www.nass.usda.gov/Publications/AgCensus/2022/Full_Report/Volume_1%2C_Chapter_2_County_Level/Arkansas/",
+        "sourceLocator": "Table 19 printed page 424",
+        "access": "Official directory located; archived direct PDF inaccessible in current retrieval",
+        "inventory": {
+          "farmsWithLayers": 48,
+          "smallFlockFarms": 26,
+          "bands": {
+            "oneTo49": 24,
+            "fiftyTo99": 2,
+            "hundredTo399": 0
+          },
+          "layers": 629673,
+          "status": "reported"
+        },
+        "limitations": "Historical inventory only; no imputation of suppressed values, legal eligibility, demand or economic impact inferred. No fresh primary cell certification."
+      }
     },
     {
       "id": "county_poinsett_bands",
@@ -4101,7 +5182,26 @@
       ],
       "incomingEdges": 2,
       "status": "pending_primary_source_verification",
-      "reviewGate": "Original USDA cell, denominator, vintage, suppression, arithmetic"
+      "reviewGate": "Original USDA cell, denominator, vintage, suppression, arithmetic",
+      "review": {
+        "status": "archived_data_arithmetic_reconciled_primary_cell_recheck_pending",
+        "source": "https://www.nass.usda.gov/sites/default/files/publications/agcensus/2022/Full_Report/Volume_1,_Chapter_2_County_Level/Arkansas/st05_2_019_019.pdf",
+        "publicationDirectory": "https://www.nass.usda.gov/Publications/AgCensus/2022/Full_Report/Volume_1%2C_Chapter_2_County_Level/Arkansas/",
+        "sourceLocator": "Table 19 printed page 424",
+        "access": "Official directory located; archived direct PDF inaccessible in current retrieval",
+        "inventory": {
+          "farmsWithLayers": 1,
+          "smallFlockFarms": 1,
+          "bands": {
+            "oneTo49": 1,
+            "fiftyTo99": 0,
+            "hundredTo399": 0
+          },
+          "layers": null,
+          "status": "withheld_D"
+        },
+        "limitations": "Historical inventory only; no imputation of suppressed values, legal eligibility, demand or economic impact inferred. No fresh primary cell certification."
+      }
     },
     {
       "id": "county_polk_bands",
@@ -4114,7 +5214,26 @@
       ],
       "incomingEdges": 2,
       "status": "pending_primary_source_verification",
-      "reviewGate": "Original USDA cell, denominator, vintage, suppression, arithmetic"
+      "reviewGate": "Original USDA cell, denominator, vintage, suppression, arithmetic",
+      "review": {
+        "status": "archived_data_arithmetic_reconciled_primary_cell_recheck_pending",
+        "source": "https://www.nass.usda.gov/sites/default/files/publications/agcensus/2022/Full_Report/Volume_1,_Chapter_2_County_Level/Arkansas/st05_2_019_019.pdf",
+        "publicationDirectory": "https://www.nass.usda.gov/Publications/AgCensus/2022/Full_Report/Volume_1%2C_Chapter_2_County_Level/Arkansas/",
+        "sourceLocator": "Table 19 printed page 424",
+        "access": "Official directory located; archived direct PDF inaccessible in current retrieval",
+        "inventory": {
+          "farmsWithLayers": 57,
+          "smallFlockFarms": 48,
+          "bands": {
+            "oneTo49": 41,
+            "fiftyTo99": 7,
+            "hundredTo399": 0
+          },
+          "layers": 141618,
+          "status": "reported"
+        },
+        "limitations": "Historical inventory only; no imputation of suppressed values, legal eligibility, demand or economic impact inferred. No fresh primary cell certification."
+      }
     },
     {
       "id": "county_pope_bands",
@@ -4127,7 +5246,26 @@
       ],
       "incomingEdges": 2,
       "status": "pending_primary_source_verification",
-      "reviewGate": "Original USDA cell, denominator, vintage, suppression, arithmetic"
+      "reviewGate": "Original USDA cell, denominator, vintage, suppression, arithmetic",
+      "review": {
+        "status": "archived_data_arithmetic_reconciled_primary_cell_recheck_pending",
+        "source": "https://www.nass.usda.gov/sites/default/files/publications/agcensus/2022/Full_Report/Volume_1,_Chapter_2_County_Level/Arkansas/st05_2_019_019.pdf",
+        "publicationDirectory": "https://www.nass.usda.gov/Publications/AgCensus/2022/Full_Report/Volume_1%2C_Chapter_2_County_Level/Arkansas/",
+        "sourceLocator": "Table 19 printed page 424",
+        "access": "Official directory located; archived direct PDF inaccessible in current retrieval",
+        "inventory": {
+          "farmsWithLayers": 117,
+          "smallFlockFarms": 109,
+          "bands": {
+            "oneTo49": 101,
+            "fiftyTo99": 7,
+            "hundredTo399": 1
+          },
+          "layers": 82714,
+          "status": "reported"
+        },
+        "limitations": "Historical inventory only; no imputation of suppressed values, legal eligibility, demand or economic impact inferred. No fresh primary cell certification."
+      }
     },
     {
       "id": "county_prairie_bands",
@@ -4140,7 +5278,26 @@
       ],
       "incomingEdges": 2,
       "status": "pending_primary_source_verification",
-      "reviewGate": "Original USDA cell, denominator, vintage, suppression, arithmetic"
+      "reviewGate": "Original USDA cell, denominator, vintage, suppression, arithmetic",
+      "review": {
+        "status": "archived_data_arithmetic_reconciled_primary_cell_recheck_pending",
+        "source": "https://www.nass.usda.gov/sites/default/files/publications/agcensus/2022/Full_Report/Volume_1,_Chapter_2_County_Level/Arkansas/st05_2_019_019.pdf",
+        "publicationDirectory": "https://www.nass.usda.gov/Publications/AgCensus/2022/Full_Report/Volume_1%2C_Chapter_2_County_Level/Arkansas/",
+        "sourceLocator": "Table 19 printed page 424",
+        "access": "Official directory located; archived direct PDF inaccessible in current retrieval",
+        "inventory": {
+          "farmsWithLayers": 15,
+          "smallFlockFarms": 15,
+          "bands": {
+            "oneTo49": 15,
+            "fiftyTo99": 0,
+            "hundredTo399": 0
+          },
+          "layers": 317,
+          "status": "reported"
+        },
+        "limitations": "Historical inventory only; no imputation of suppressed values, legal eligibility, demand or economic impact inferred. No fresh primary cell certification."
+      }
     },
     {
       "id": "county_pulaski_bands",
@@ -4153,7 +5310,26 @@
       ],
       "incomingEdges": 2,
       "status": "pending_primary_source_verification",
-      "reviewGate": "Original USDA cell, denominator, vintage, suppression, arithmetic"
+      "reviewGate": "Original USDA cell, denominator, vintage, suppression, arithmetic",
+      "review": {
+        "status": "archived_data_arithmetic_reconciled_primary_cell_recheck_pending",
+        "source": "https://www.nass.usda.gov/sites/default/files/publications/agcensus/2022/Full_Report/Volume_1,_Chapter_2_County_Level/Arkansas/st05_2_019_019.pdf",
+        "publicationDirectory": "https://www.nass.usda.gov/Publications/AgCensus/2022/Full_Report/Volume_1%2C_Chapter_2_County_Level/Arkansas/",
+        "sourceLocator": "Table 19 printed page 424",
+        "access": "Official directory located; archived direct PDF inaccessible in current retrieval",
+        "inventory": {
+          "farmsWithLayers": 84,
+          "smallFlockFarms": 84,
+          "bands": {
+            "oneTo49": 77,
+            "fiftyTo99": 2,
+            "hundredTo399": 5
+          },
+          "layers": 2263,
+          "status": "reported"
+        },
+        "limitations": "Historical inventory only; no imputation of suppressed values, legal eligibility, demand or economic impact inferred. No fresh primary cell certification."
+      }
     },
     {
       "id": "county_randolph_bands",
@@ -4166,7 +5342,26 @@
       ],
       "incomingEdges": 2,
       "status": "pending_primary_source_verification",
-      "reviewGate": "Original USDA cell, denominator, vintage, suppression, arithmetic"
+      "reviewGate": "Original USDA cell, denominator, vintage, suppression, arithmetic",
+      "review": {
+        "status": "archived_data_arithmetic_reconciled_primary_cell_recheck_pending",
+        "source": "https://www.nass.usda.gov/sites/default/files/publications/agcensus/2022/Full_Report/Volume_1,_Chapter_2_County_Level/Arkansas/st05_2_019_019.pdf",
+        "publicationDirectory": "https://www.nass.usda.gov/Publications/AgCensus/2022/Full_Report/Volume_1%2C_Chapter_2_County_Level/Arkansas/",
+        "sourceLocator": "Table 19 printed page 424",
+        "access": "Official directory located; archived direct PDF inaccessible in current retrieval",
+        "inventory": {
+          "farmsWithLayers": 110,
+          "smallFlockFarms": 72,
+          "bands": {
+            "oneTo49": 66,
+            "fiftyTo99": 6,
+            "hundredTo399": 0
+          },
+          "layers": 1243034,
+          "status": "reported"
+        },
+        "limitations": "Historical inventory only; no imputation of suppressed values, legal eligibility, demand or economic impact inferred. No fresh primary cell certification."
+      }
     },
     {
       "id": "county_saline_bands",
@@ -4179,7 +5374,26 @@
       ],
       "incomingEdges": 2,
       "status": "pending_primary_source_verification",
-      "reviewGate": "Original USDA cell, denominator, vintage, suppression, arithmetic"
+      "reviewGate": "Original USDA cell, denominator, vintage, suppression, arithmetic",
+      "review": {
+        "status": "archived_data_arithmetic_reconciled_primary_cell_recheck_pending",
+        "source": "https://www.nass.usda.gov/sites/default/files/publications/agcensus/2022/Full_Report/Volume_1,_Chapter_2_County_Level/Arkansas/st05_2_019_019.pdf",
+        "publicationDirectory": "https://www.nass.usda.gov/Publications/AgCensus/2022/Full_Report/Volume_1%2C_Chapter_2_County_Level/Arkansas/",
+        "sourceLocator": "Table 19 printed page 425",
+        "access": "Official directory located; archived direct PDF inaccessible in current retrieval",
+        "inventory": {
+          "farmsWithLayers": 61,
+          "smallFlockFarms": 61,
+          "bands": {
+            "oneTo49": 58,
+            "fiftyTo99": 3,
+            "hundredTo399": 0
+          },
+          "layers": 1382,
+          "status": "reported"
+        },
+        "limitations": "Historical inventory only; no imputation of suppressed values, legal eligibility, demand or economic impact inferred. No fresh primary cell certification."
+      }
     },
     {
       "id": "county_scott_bands",
@@ -4192,7 +5406,26 @@
       ],
       "incomingEdges": 2,
       "status": "pending_primary_source_verification",
-      "reviewGate": "Original USDA cell, denominator, vintage, suppression, arithmetic"
+      "reviewGate": "Original USDA cell, denominator, vintage, suppression, arithmetic",
+      "review": {
+        "status": "archived_data_arithmetic_reconciled_primary_cell_recheck_pending",
+        "source": "https://www.nass.usda.gov/sites/default/files/publications/agcensus/2022/Full_Report/Volume_1,_Chapter_2_County_Level/Arkansas/st05_2_019_019.pdf",
+        "publicationDirectory": "https://www.nass.usda.gov/Publications/AgCensus/2022/Full_Report/Volume_1%2C_Chapter_2_County_Level/Arkansas/",
+        "sourceLocator": "Table 19 printed page 425",
+        "access": "Official directory located; archived direct PDF inaccessible in current retrieval",
+        "inventory": {
+          "farmsWithLayers": 44,
+          "smallFlockFarms": 38,
+          "bands": {
+            "oneTo49": 37,
+            "fiftyTo99": 0,
+            "hundredTo399": 1
+          },
+          "layers": 89398,
+          "status": "reported"
+        },
+        "limitations": "Historical inventory only; no imputation of suppressed values, legal eligibility, demand or economic impact inferred. No fresh primary cell certification."
+      }
     },
     {
       "id": "county_searcy_bands",
@@ -4205,7 +5438,26 @@
       ],
       "incomingEdges": 2,
       "status": "pending_primary_source_verification",
-      "reviewGate": "Original USDA cell, denominator, vintage, suppression, arithmetic"
+      "reviewGate": "Original USDA cell, denominator, vintage, suppression, arithmetic",
+      "review": {
+        "status": "archived_data_arithmetic_reconciled_primary_cell_recheck_pending",
+        "source": "https://www.nass.usda.gov/sites/default/files/publications/agcensus/2022/Full_Report/Volume_1,_Chapter_2_County_Level/Arkansas/st05_2_019_019.pdf",
+        "publicationDirectory": "https://www.nass.usda.gov/Publications/AgCensus/2022/Full_Report/Volume_1%2C_Chapter_2_County_Level/Arkansas/",
+        "sourceLocator": "Table 19 printed page 425",
+        "access": "Official directory located; archived direct PDF inaccessible in current retrieval",
+        "inventory": {
+          "farmsWithLayers": 75,
+          "smallFlockFarms": 75,
+          "bands": {
+            "oneTo49": 75,
+            "fiftyTo99": 0,
+            "hundredTo399": 0
+          },
+          "layers": 1093,
+          "status": "reported"
+        },
+        "limitations": "Historical inventory only; no imputation of suppressed values, legal eligibility, demand or economic impact inferred. No fresh primary cell certification."
+      }
     },
     {
       "id": "county_sebastian_bands",
@@ -4218,7 +5470,26 @@
       ],
       "incomingEdges": 2,
       "status": "pending_primary_source_verification",
-      "reviewGate": "Original USDA cell, denominator, vintage, suppression, arithmetic"
+      "reviewGate": "Original USDA cell, denominator, vintage, suppression, arithmetic",
+      "review": {
+        "status": "archived_data_arithmetic_reconciled_primary_cell_recheck_pending",
+        "source": "https://www.nass.usda.gov/sites/default/files/publications/agcensus/2022/Full_Report/Volume_1,_Chapter_2_County_Level/Arkansas/st05_2_019_019.pdf",
+        "publicationDirectory": "https://www.nass.usda.gov/Publications/AgCensus/2022/Full_Report/Volume_1%2C_Chapter_2_County_Level/Arkansas/",
+        "sourceLocator": "Table 19 printed page 425",
+        "access": "Official directory located; archived direct PDF inaccessible in current retrieval",
+        "inventory": {
+          "farmsWithLayers": 122,
+          "smallFlockFarms": 113,
+          "bands": {
+            "oneTo49": 107,
+            "fiftyTo99": 5,
+            "hundredTo399": 1
+          },
+          "layers": 197175,
+          "status": "reported"
+        },
+        "limitations": "Historical inventory only; no imputation of suppressed values, legal eligibility, demand or economic impact inferred. No fresh primary cell certification."
+      }
     },
     {
       "id": "county_sevier_bands",
@@ -4231,7 +5502,26 @@
       ],
       "incomingEdges": 2,
       "status": "pending_primary_source_verification",
-      "reviewGate": "Original USDA cell, denominator, vintage, suppression, arithmetic"
+      "reviewGate": "Original USDA cell, denominator, vintage, suppression, arithmetic",
+      "review": {
+        "status": "archived_data_arithmetic_reconciled_primary_cell_recheck_pending",
+        "source": "https://www.nass.usda.gov/sites/default/files/publications/agcensus/2022/Full_Report/Volume_1,_Chapter_2_County_Level/Arkansas/st05_2_019_019.pdf",
+        "publicationDirectory": "https://www.nass.usda.gov/Publications/AgCensus/2022/Full_Report/Volume_1%2C_Chapter_2_County_Level/Arkansas/",
+        "sourceLocator": "Table 19 printed page 425",
+        "access": "Official directory located; archived direct PDF inaccessible in current retrieval",
+        "inventory": {
+          "farmsWithLayers": 34,
+          "smallFlockFarms": 30,
+          "bands": {
+            "oneTo49": 24,
+            "fiftyTo99": 6,
+            "hundredTo399": 0
+          },
+          "layers": 101828,
+          "status": "reported"
+        },
+        "limitations": "Historical inventory only; no imputation of suppressed values, legal eligibility, demand or economic impact inferred. No fresh primary cell certification."
+      }
     },
     {
       "id": "county_sharp_bands",
@@ -4244,7 +5534,26 @@
       ],
       "incomingEdges": 2,
       "status": "pending_primary_source_verification",
-      "reviewGate": "Original USDA cell, denominator, vintage, suppression, arithmetic"
+      "reviewGate": "Original USDA cell, denominator, vintage, suppression, arithmetic",
+      "review": {
+        "status": "archived_data_arithmetic_reconciled_primary_cell_recheck_pending",
+        "source": "https://www.nass.usda.gov/sites/default/files/publications/agcensus/2022/Full_Report/Volume_1,_Chapter_2_County_Level/Arkansas/st05_2_019_019.pdf",
+        "publicationDirectory": "https://www.nass.usda.gov/Publications/AgCensus/2022/Full_Report/Volume_1%2C_Chapter_2_County_Level/Arkansas/",
+        "sourceLocator": "Table 19 printed page 425",
+        "access": "Official directory located; archived direct PDF inaccessible in current retrieval",
+        "inventory": {
+          "farmsWithLayers": 78,
+          "smallFlockFarms": 68,
+          "bands": {
+            "oneTo49": 67,
+            "fiftyTo99": 1,
+            "hundredTo399": 0
+          },
+          "layers": 226410,
+          "status": "reported"
+        },
+        "limitations": "Historical inventory only; no imputation of suppressed values, legal eligibility, demand or economic impact inferred. No fresh primary cell certification."
+      }
     },
     {
       "id": "county_st-francis_bands",
@@ -4257,7 +5566,26 @@
       ],
       "incomingEdges": 2,
       "status": "pending_primary_source_verification",
-      "reviewGate": "Original USDA cell, denominator, vintage, suppression, arithmetic"
+      "reviewGate": "Original USDA cell, denominator, vintage, suppression, arithmetic",
+      "review": {
+        "status": "archived_data_arithmetic_reconciled_primary_cell_recheck_pending",
+        "source": "https://www.nass.usda.gov/sites/default/files/publications/agcensus/2022/Full_Report/Volume_1,_Chapter_2_County_Level/Arkansas/st05_2_019_019.pdf",
+        "publicationDirectory": "https://www.nass.usda.gov/Publications/AgCensus/2022/Full_Report/Volume_1%2C_Chapter_2_County_Level/Arkansas/",
+        "sourceLocator": "Table 19 printed page 425",
+        "access": "Official directory located; archived direct PDF inaccessible in current retrieval",
+        "inventory": {
+          "farmsWithLayers": 2,
+          "smallFlockFarms": 2,
+          "bands": {
+            "oneTo49": 2,
+            "fiftyTo99": 0,
+            "hundredTo399": 0
+          },
+          "layers": null,
+          "status": "withheld_D"
+        },
+        "limitations": "Historical inventory only; no imputation of suppressed values, legal eligibility, demand or economic impact inferred. No fresh primary cell certification."
+      }
     },
     {
       "id": "county_stone_bands",
@@ -4270,7 +5598,26 @@
       ],
       "incomingEdges": 2,
       "status": "pending_primary_source_verification",
-      "reviewGate": "Original USDA cell, denominator, vintage, suppression, arithmetic"
+      "reviewGate": "Original USDA cell, denominator, vintage, suppression, arithmetic",
+      "review": {
+        "status": "archived_data_arithmetic_reconciled_primary_cell_recheck_pending",
+        "source": "https://www.nass.usda.gov/sites/default/files/publications/agcensus/2022/Full_Report/Volume_1,_Chapter_2_County_Level/Arkansas/st05_2_019_019.pdf",
+        "publicationDirectory": "https://www.nass.usda.gov/Publications/AgCensus/2022/Full_Report/Volume_1%2C_Chapter_2_County_Level/Arkansas/",
+        "sourceLocator": "Table 19 printed page 426",
+        "access": "Official directory located; archived direct PDF inaccessible in current retrieval",
+        "inventory": {
+          "farmsWithLayers": 37,
+          "smallFlockFarms": 37,
+          "bands": {
+            "oneTo49": 32,
+            "fiftyTo99": 2,
+            "hundredTo399": 3
+          },
+          "layers": 1531,
+          "status": "reported"
+        },
+        "limitations": "Historical inventory only; no imputation of suppressed values, legal eligibility, demand or economic impact inferred. No fresh primary cell certification."
+      }
     },
     {
       "id": "county_union_bands",
@@ -4283,7 +5630,26 @@
       ],
       "incomingEdges": 2,
       "status": "pending_primary_source_verification",
-      "reviewGate": "Original USDA cell, denominator, vintage, suppression, arithmetic"
+      "reviewGate": "Original USDA cell, denominator, vintage, suppression, arithmetic",
+      "review": {
+        "status": "archived_data_arithmetic_reconciled_primary_cell_recheck_pending",
+        "source": "https://www.nass.usda.gov/sites/default/files/publications/agcensus/2022/Full_Report/Volume_1,_Chapter_2_County_Level/Arkansas/st05_2_019_019.pdf",
+        "publicationDirectory": "https://www.nass.usda.gov/Publications/AgCensus/2022/Full_Report/Volume_1%2C_Chapter_2_County_Level/Arkansas/",
+        "sourceLocator": "Table 19 printed page 426",
+        "access": "Official directory located; archived direct PDF inaccessible in current retrieval",
+        "inventory": {
+          "farmsWithLayers": 37,
+          "smallFlockFarms": 37,
+          "bands": {
+            "oneTo49": 35,
+            "fiftyTo99": 2,
+            "hundredTo399": 0
+          },
+          "layers": 756,
+          "status": "reported"
+        },
+        "limitations": "Historical inventory only; no imputation of suppressed values, legal eligibility, demand or economic impact inferred. No fresh primary cell certification."
+      }
     },
     {
       "id": "county_van-buren_bands",
@@ -4296,7 +5662,26 @@
       ],
       "incomingEdges": 2,
       "status": "pending_primary_source_verification",
-      "reviewGate": "Original USDA cell, denominator, vintage, suppression, arithmetic"
+      "reviewGate": "Original USDA cell, denominator, vintage, suppression, arithmetic",
+      "review": {
+        "status": "archived_data_arithmetic_reconciled_primary_cell_recheck_pending",
+        "source": "https://www.nass.usda.gov/sites/default/files/publications/agcensus/2022/Full_Report/Volume_1,_Chapter_2_County_Level/Arkansas/st05_2_019_019.pdf",
+        "publicationDirectory": "https://www.nass.usda.gov/Publications/AgCensus/2022/Full_Report/Volume_1%2C_Chapter_2_County_Level/Arkansas/",
+        "sourceLocator": "Table 19 printed page 426",
+        "access": "Official directory located; archived direct PDF inaccessible in current retrieval",
+        "inventory": {
+          "farmsWithLayers": 83,
+          "smallFlockFarms": 83,
+          "bands": {
+            "oneTo49": 73,
+            "fiftyTo99": 9,
+            "hundredTo399": 1
+          },
+          "layers": 1760,
+          "status": "reported"
+        },
+        "limitations": "Historical inventory only; no imputation of suppressed values, legal eligibility, demand or economic impact inferred. No fresh primary cell certification."
+      }
     },
     {
       "id": "county_washington_bands",
@@ -4309,7 +5694,26 @@
       ],
       "incomingEdges": 2,
       "status": "pending_primary_source_verification",
-      "reviewGate": "Original USDA cell, denominator, vintage, suppression, arithmetic"
+      "reviewGate": "Original USDA cell, denominator, vintage, suppression, arithmetic",
+      "review": {
+        "status": "archived_data_arithmetic_reconciled_primary_cell_recheck_pending",
+        "source": "https://www.nass.usda.gov/sites/default/files/publications/agcensus/2022/Full_Report/Volume_1,_Chapter_2_County_Level/Arkansas/st05_2_019_019.pdf",
+        "publicationDirectory": "https://www.nass.usda.gov/Publications/AgCensus/2022/Full_Report/Volume_1%2C_Chapter_2_County_Level/Arkansas/",
+        "sourceLocator": "Table 19 printed page 426",
+        "access": "Official directory located; archived direct PDF inaccessible in current retrieval",
+        "inventory": {
+          "farmsWithLayers": 308,
+          "smallFlockFarms": 270,
+          "bands": {
+            "oneTo49": 252,
+            "fiftyTo99": 7,
+            "hundredTo399": 11
+          },
+          "layers": 987503,
+          "status": "reported"
+        },
+        "limitations": "Historical inventory only; no imputation of suppressed values, legal eligibility, demand or economic impact inferred. No fresh primary cell certification."
+      }
     },
     {
       "id": "county_woodruff_bands",
@@ -4322,7 +5726,26 @@
       ],
       "incomingEdges": 2,
       "status": "pending_primary_source_verification",
-      "reviewGate": "Original USDA cell, denominator, vintage, suppression, arithmetic"
+      "reviewGate": "Original USDA cell, denominator, vintage, suppression, arithmetic",
+      "review": {
+        "status": "archived_data_arithmetic_reconciled_primary_cell_recheck_pending",
+        "source": "https://www.nass.usda.gov/sites/default/files/publications/agcensus/2022/Full_Report/Volume_1,_Chapter_2_County_Level/Arkansas/st05_2_019_019.pdf",
+        "publicationDirectory": "https://www.nass.usda.gov/Publications/AgCensus/2022/Full_Report/Volume_1%2C_Chapter_2_County_Level/Arkansas/",
+        "sourceLocator": "Table 19 printed page 426",
+        "access": "Official directory located; archived direct PDF inaccessible in current retrieval",
+        "inventory": {
+          "farmsWithLayers": 3,
+          "smallFlockFarms": 3,
+          "bands": {
+            "oneTo49": 3,
+            "fiftyTo99": 0,
+            "hundredTo399": 0
+          },
+          "layers": 90,
+          "status": "reported"
+        },
+        "limitations": "Historical inventory only; no imputation of suppressed values, legal eligibility, demand or economic impact inferred. No fresh primary cell certification."
+      }
     },
     {
       "id": "county_yell_bands",
@@ -4335,7 +5758,26 @@
       ],
       "incomingEdges": 2,
       "status": "pending_primary_source_verification",
-      "reviewGate": "Original USDA cell, denominator, vintage, suppression, arithmetic"
+      "reviewGate": "Original USDA cell, denominator, vintage, suppression, arithmetic",
+      "review": {
+        "status": "archived_data_arithmetic_reconciled_primary_cell_recheck_pending",
+        "source": "https://www.nass.usda.gov/sites/default/files/publications/agcensus/2022/Full_Report/Volume_1,_Chapter_2_County_Level/Arkansas/st05_2_019_019.pdf",
+        "publicationDirectory": "https://www.nass.usda.gov/Publications/AgCensus/2022/Full_Report/Volume_1%2C_Chapter_2_County_Level/Arkansas/",
+        "sourceLocator": "Table 19 printed page 426",
+        "access": "Official directory located; archived direct PDF inaccessible in current retrieval",
+        "inventory": {
+          "farmsWithLayers": 83,
+          "smallFlockFarms": 67,
+          "bands": {
+            "oneTo49": 59,
+            "fiftyTo99": 5,
+            "hundredTo399": 3
+          },
+          "layers": 471707,
+          "status": "reported"
+        },
+        "limitations": "Historical inventory only; no imputation of suppressed values, legal eligibility, demand or economic impact inferred. No fresh primary cell certification."
+      }
     },
     {
       "id": "paper_economics_sources",
@@ -5399,5 +6841,32 @@
     "independentApproval": false,
     "comparativeIllnessRisk": "unresolved",
     "scope": "Registry-level disposition and targeted source retrieval, not exhaustive full-text appraisal"
+  },
+  "countyIntegration": {
+    "revision": "c2829df8c20b14cbf0b1bb35f1fdf8bf6735733c",
+    "narratives": 75,
+    "originalWords": 23297,
+    "bodyWords": 32017,
+    "totalAnalyticalWords": 86745,
+    "countyEvidenceRecords": 76,
+    "farmsWithLayers": 4525,
+    "smallBandFarms": 4092,
+    "bands": [
+      3734,
+      265,
+      93
+    ],
+    "reported": 67,
+    "withheld": 8,
+    "primaryCellRecheck": "pending",
+    "priorStaticFailure": {
+      "run": 47978992257,
+      "reason": "exact authored link phrase missing in graph",
+      "correction": "8e5b040a988401360383b7056f48a8a9ae52a989",
+      "edgesAdded": 65
+    },
+    "staticRun": 47979563569,
+    "staticStatus": "in_progress",
+    "editorialLimit": "Data-specific comparative sections use common template; further differentiation may be useful."
   }
 }

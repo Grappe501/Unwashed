@@ -59,7 +59,7 @@
         "UE-078.12"
       ],
       "exitGate": "75 county profiles, statewide comparisons, transparent scenario assumptions.",
-      "status": "research_prepared_pending_acceptance"
+      "status": "county_expansion_and_archive_reconciliation_complete_primary_and_static_review_pending"
     },
     {
       "id": "UE-084",
@@ -840,6 +840,43 @@
         "scope": "Existing static validation job copied to research-only workflow; no browser matrix or deployment",
         "status": "execution_pending"
       }
+    },
+    "ue0831": {
+      "revision": "c2829df8c20b14cbf0b1bb35f1fdf8bf6735733c",
+      "narratives": 75,
+      "originalWords": 23297,
+      "bodyWords": 32017,
+      "totalAnalyticalWords": 86745,
+      "countyEvidenceRecords": 76,
+      "farmsWithLayers": 4525,
+      "smallBandFarms": 4092,
+      "bands": [
+        3734,
+        265,
+        93
+      ],
+      "reported": 67,
+      "withheld": 8,
+      "primaryCellRecheck": "pending",
+      "priorStaticFailure": {
+        "run": 47978992257,
+        "reason": "exact authored link phrase missing in graph",
+        "correction": "8e5b040a988401360383b7056f48a8a9ae52a989",
+        "edgesAdded": 65
+      },
+      "staticRun": 47979563569,
+      "staticStatus": "in_progress",
+      "editorialLimit": "Data-specific comparative sections use common template; further differentiation may be useful.",
+      "graph": {
+        "nodes": 499,
+        "researchNodes": 475,
+        "relationships": 1975,
+        "duplicateNodeIds": 0,
+        "duplicateExactEdges": 0,
+        "missingEndpoints": 0,
+        "approvedUpper": 42
+      },
+      "productionAuthorized": false
     }
   },
   "researchPriority": "Completion-first: prioritize consequential source verification and integrated product acceptance; remaining nonessential 5-ft expansion may be post-release, subject to owner approval."
