@@ -7,7 +7,7 @@
       "id": "science_anatomy",
       "route": "/safety/science/topics/anatomy/",
       "title": "Eggshell anatomy",
-      "words": 612,
+      "words": 699,
       "minimum": 500,
       "wordGate": true,
       "sections": [
@@ -16,7 +16,8 @@
         "Surface properties and measurement",
         "Penetration versus attachment",
         "Application to Arkansas flocks",
-        "Research limits and review"
+        "Research limits and review",
+        "A barrier is a probabilistic mechanism"
       ],
       "contextualLinks": [
         "/research/studies/sci-001/",
@@ -44,13 +45,18 @@
         "limitation": true,
         "method": true
       },
-      "disposition": "structural_review_only_primary_source_and_specialist_review_pending"
+      "disposition": "structural_review_only_primary_source_and_specialist_review_pending",
+      "baselineWords": 612,
+      "scienceReview": {
+        "status": "methodological_synthesis_added_specialist_review_pending",
+        "limitations": "No new primary experiment, independent scientific approval or comparative illness-risk estimate"
+      }
     },
     {
       "id": "science_methods",
       "route": "/safety/science/topics/methods/",
       "title": "Washing and measurement",
-      "words": 566,
+      "words": 642,
       "minimum": 500,
       "wordGate": true,
       "sections": [
@@ -59,7 +65,8 @@
         "Assay-dependent findings",
         "Commercial processing as counterevidence",
         "Designing a defensible comparison",
-        "Implications for the proposal"
+        "Implications for the proposal",
+        "Competing mechanisms require distinct comparators"
       ],
       "contextualLinks": [
         "/research/studies/sci-002/",
@@ -95,13 +102,18 @@
         "limitation": true,
         "method": true
       },
-      "disposition": "structural_review_only_primary_source_and_specialist_review_pending"
+      "disposition": "structural_review_only_primary_source_and_specialist_review_pending",
+      "baselineWords": 566,
+      "scienceReview": {
+        "status": "methodological_synthesis_added_specialist_review_pending",
+        "limitations": "No new primary experiment, independent scientific approval or comparative illness-risk estimate"
+      }
     },
     {
       "id": "science_storage",
       "route": "/safety/science/topics/storage/",
       "title": "Storage experiments",
-      "words": 581,
+      "words": 662,
       "minimum": 500,
       "wordGate": true,
       "sections": [
@@ -110,7 +122,8 @@
         "The longer factorial experiment",
         "Spoilage and other physical studies",
         "Comparability and interpretation",
-        "Policy and consumer boundaries"
+        "Policy and consumer boundaries",
+        "Separate treatment effects from selection and missing observations"
       ],
       "contextualLinks": [
         "/research/studies/sci-003/",
@@ -140,13 +153,18 @@
         "limitation": true,
         "method": true
       },
-      "disposition": "structural_review_only_primary_source_and_specialist_review_pending"
+      "disposition": "structural_review_only_primary_source_and_specialist_review_pending",
+      "baselineWords": 581,
+      "scienceReview": {
+        "status": "methodological_synthesis_added_specialist_review_pending",
+        "limitations": "No new primary experiment, independent scientific approval or comparative illness-risk estimate"
+      }
     },
     {
       "id": "science_risk",
       "route": "/safety/science/topics/risk/",
       "title": "Microbiological risk",
-      "words": 584,
+      "words": 659,
       "minimum": 500,
       "wordGate": true,
       "sections": [
@@ -155,7 +173,8 @@
         "Detection does not settle viability",
         "Commercial controls and residual risk",
         "Outbreak evidence and risk modeling",
-        "Independent assessment requirements"
+        "Independent assessment requirements",
+        "Define the estimand before interpreting detection"
       ],
       "contextualLinks": [
         "/research/studies/sci-012/",
@@ -191,13 +210,18 @@
         "limitation": true,
         "method": true
       },
-      "disposition": "structural_review_only_primary_source_and_specialist_review_pending"
+      "disposition": "structural_review_only_primary_source_and_specialist_review_pending",
+      "baselineWords": 584,
+      "scienceReview": {
+        "status": "methodological_synthesis_added_specialist_review_pending",
+        "limitations": "No new primary experiment, independent scientific approval or comparative illness-risk estimate"
+      }
     },
     {
       "id": "science_international",
       "route": "/safety/science/topics/international/",
       "title": "International regulatory context",
-      "words": 566,
+      "words": 639,
       "minimum": 500,
       "wordGate": true,
       "sections": [
@@ -206,7 +230,8 @@
         "Compare systems rather than isolated temperatures",
         "United States regulatory constraints",
         "Evidence transfer and policy design",
-        "Boundaries of the comparison"
+        "Boundaries of the comparison",
+        "Regulatory precedent is not a biological effect estimate"
       ],
       "contextualLinks": [
         "/research/studies/sci-014/",
@@ -236,7 +261,12 @@
         "limitation": true,
         "method": true
       },
-      "disposition": "structural_review_only_primary_source_and_specialist_review_pending"
+      "disposition": "structural_review_only_primary_source_and_specialist_review_pending",
+      "baselineWords": 566,
+      "scienceReview": {
+        "status": "methodological_synthesis_added_specialist_review_pending",
+        "limitations": "No new primary experiment, independent scientific approval or comparative illness-risk estimate"
+      }
     }
   ],
   "duplicateParagraphs": []

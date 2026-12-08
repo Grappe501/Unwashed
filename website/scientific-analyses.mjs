@@ -24,6 +24,10 @@ export const scientificAnalyses={
     [
       "Research limits and review",
       "Future independent appraisal should establish which barrier measurements predict viable internal contamination under realistic exposures, and whether any proposed inspection criteria reliably identify defects relevant to risk. Record the differences between natural variation, experimentally induced removal and actual handling protocols. Preserve null results and competing explanations. The [cuticle barrier claim assessment](/research/claims/cl-01/) is mechanistically supported but must not be extended to an Arkansas-specific comparative illness estimate. No validated visual cuticle threshold, consumer storage duration or safety equivalence conclusion is established here. The legislative relevance is a reason to evaluate the biological barrier carefully, not a reason to relax independent food safety controls."
+    ],
+    [
+      "A barrier is a probabilistic mechanism",
+      "The [genotype and age study](/research/studies/sci-015/) measures staining-based coverage, while the [penetration study](/research/studies/sci-019/) examines experimental bacterial passage. These outcomes cannot be combined as if they measured the same probability. A flock-level distribution of coverage is more informative than a single average when assessing variability, but neither measure establishes the frequency of viable contamination at sale. A comparative evaluation would need representative sampling, paired shell and internal outcomes, and uncertainty estimates that account for flock clustering. The existing evidence does not justify treating visible bloom as a safety certificate."
     ]
   ],
   "/safety/science/topics/methods/": [
@@ -50,6 +54,10 @@ export const scientificAnalyses={
     [
       "Implications for the proposal",
       "The [protocol-dependent cuticle claim](/research/claims/cl-02/) and [commercial contamination-reduction claim](/research/claims/cl-05/) are compatible when their scopes are respected. A policy comparison should evaluate entire handling systems rather than infer a winner from a single shell measurement. Independent specialists should determine whether the proposed controls are feasible and what evidence would be necessary to validate them under Arkansas conditions. No laboratory protocol in this article is presented as a producer cleaning instruction. The proposal does not establish equivalence between unwashed and washed eggs, and the applicable law and official food safety guidance remain in effect."
+    ],
+    [
+      "Competing mechanisms require distinct comparators",
+      "The [commercial processing observation](/research/studies/sci-010/) sampled several positions in a multistage process, whereas the [commercial washing challenge](/research/studies/sci-009/) examined effects under specified processing conditions. The former cannot isolate the causal contribution of washing from other steps; the latter does not measure ordinary consumer exposure. In the [strain-specific challenge](/research/studies/sci-008/), detection depends on the assay used. A review should distinguish viable recovery, molecular detection and shell adhesion before synthesizing directional results, and avoid pooling observations from potentially overlapping research samples."
     ]
   ],
   "/safety/science/topics/storage/": [
@@ -76,6 +84,10 @@ export const scientificAnalyses={
     [
       "Policy and consumer boundaries",
       "The [EFSA risk assessment](/research/studies/sci-011/) concerns modeled health risk under specific storage assumptions and supplies a different evidentiary perspective from physical-quality experiments. The [FDA egg safety guidance](/research/studies/sci-012/) recommends refrigeration at 40 degrees Fahrenheit or below and use within three weeks for best quality. The applicable retail refrigeration standard has a separate legal scope. The proposed Arkansas category does not eliminate refrigeration, and experimental storage durations must not be used to encourage extended household holding. Independent specialists should review the relation between time, temperature and microbial outcomes under realistic proposed distribution conditions. The comparative illness-risk question remains unresolved."
+    ],
+    [
+      "Separate treatment effects from selection and missing observations",
+      "The [2018 quality study](/research/studies/sci-003/) lacks a washed ambient comparator; it cannot fully separate washing and temperature effects. The [27-week quality experiment](/research/studies/sci-004/) provides more treatment combinations, but equipment failure and loss of measurable ambient samples complicate comparisons over time. Missing observations should not be interpreted as evidence of retained quality. The [2026 temperature study](/research/studies/sci-024/) uses separate batches and does not isolate wash status. These design differences preclude a single universal estimate of storage advantage. No experimental duration is a recommended consumption period."
     ]
   ],
   "/safety/science/topics/risk/": [
@@ -102,6 +114,10 @@ export const scientificAnalyses={
     [
       "Independent assessment requirements",
       "The [comparative illness-risk claim](/research/claims/cl-06/) remains unresolved. A specialist assessment should define comparator systems, identify relevant hazards, characterize exposure pathways, evaluate uncertainty and specify what evidence would be required to support any comparative conclusion. It should distinguish initial contamination from later handling and recognize potentially vulnerable consumers. The [CDC backyard poultry guidance](/research/studies/sci-013/) provides practical public health context but is not a validated commercial protocol or sales authorization. Any proposed safeguards should be evaluated for effectiveness and feasibility by qualified specialists. No equivalence finding, risk reduction percentage or recommendation to depart from official consumer guidance is established by this analysis."
+    ],
+    [
+      "Define the estimand before interpreting detection",
+      "The [strain challenge](/research/studies/sci-008/) reports different results for culture and enrichment PCR, so a detection proportion must retain its assay definition. Molecular detection alone does not prove viable organisms or an infectious dose. The [outbreak investigation](/research/studies/sci-018/) establishes real-world hazard relevance but lacks a washing-status comparison and exposure denominator. A comparative illness analysis must define the population, pathway and unit of exposure before interpreting either evidence type. Do not convert challenge-study detection percentages into consumer illness probabilities."
     ]
   ],
   "/safety/science/topics/international/": [
@@ -128,6 +144,10 @@ export const scientificAnalyses={
     [
       "Boundaries of the comparison",
       "The existing international topic contains one primary regulatory record; it is not a comprehensive review of every European or international egg rule. Future source expansion should examine the complete applicable framework, amendments, exceptions and dated agency guidance, then reconcile the findings with local legal authority. Comparative epidemiology would require compatible denominators, case definitions and exposure information before drawing quantitative conclusions. The proposed legislation should be assessed on its own safeguards and legal scope. No foreign rule establishes permission for ambient retail sales in Arkansas, and no foreign regulatory comparison establishes safety equivalence. The appropriate conclusion is that alternative regulatory approaches exist and deserve careful, scope-aware evaluation."
+    ],
+    [
+      "Regulatory precedent is not a biological effect estimate",
+      "The [EU marketing regulation](/research/studies/sci-014/) describes a classification-specific washing policy with exceptions. The [FDA consumer guidance](/research/studies/sci-012/) addresses household risk reduction in a different regulatory context. A comparison must retain the jurisdiction, product classification, upstream controls, distribution conditions and surveillance assumptions. Neither record alone supplies a matched epidemiological comparison. The relevant Arkansas question is whether the complete proposed system meets applicable legal and protective requirements, not whether one foreign practice can be imported in isolation."
     ]
   ]
 };
