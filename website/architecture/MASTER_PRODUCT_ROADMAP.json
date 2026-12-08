@@ -267,6 +267,62 @@
       "acceptance": "pending fresh evidence; no full aggregate",
       "preview": "not deployed",
       "productionAuthorized": false
+    },
+    "ue0804c": {
+      "verifiedRevision": "1456c614b9628d70d99fa7d519371b8531af58c0",
+      "run": 47963787412,
+      "focusedArtifact": 16125271245,
+      "staticArtifact": 16125535274,
+      "priorFocusedArtifact": 16125210633,
+      "static": {
+        "routes": 707,
+        "reachable": 707,
+        "searchRecords": 706,
+        "links": 28855,
+        "cssBytes": 98477,
+        "searchBytes": 1717886,
+        "errors": 0,
+        "frozenChecks": 7,
+        "frozenPassed": true
+      },
+      "focused": {
+        "checks": 35,
+        "passed": 33,
+        "failed": 2,
+        "screenshots": 32,
+        "ar203PassedWidths": [
+          1440,
+          1366,
+          390,
+          320
+        ],
+        "failures": [
+          {
+            "route": "/",
+            "width": 390,
+            "overflow": 14
+          },
+          {
+            "route": "/research/",
+            "width": 390,
+            "overflow": 14
+          }
+        ],
+        "parseAndNormalizeMs": 25.253150999999974,
+        "meanQueryMs": 0.9365147500000006
+      },
+      "corrections": [
+        "ca45c450cb648bf7ee7a5b1de583ff1a5bb59972",
+        "6b47e75e776e5ad14b2bdd67fbe4326294bc2b24"
+      ],
+      "targetedShards": [
+        "geometry-320-0",
+        "interaction-a",
+        "interaction-b"
+      ],
+      "fullMatrixAcceptance": "outstanding",
+      "preview": "not deployed",
+      "productionAuthorized": false
     }
   },
   "researchPriority": "Completion-first: prioritize consequential source verification and integrated product acceptance; remaining nonessential 5-ft expansion may be post-release, subject to owner approval."
