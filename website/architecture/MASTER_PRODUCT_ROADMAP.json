@@ -774,6 +774,46 @@
       "previousCandidate": "597848febe6d285b0878903e7db39e870803b8cc",
       "method": "two-parent merge preserving candidate content with owner editorial approval",
       "productionAuthorized": false
+    },
+    "ue0804cRuntimeVerification47996220197": {
+      "scope": "Isolated engineering recovery evidence; not release acceptance",
+      "testedRevision": "144615b3ec5bf62f5ca1db02f5814594e97731bf",
+      "workflow": 47996220197,
+      "static": {
+        "job": 147240091162,
+        "artifact": 16139940139,
+        "reachableRoutes": 707,
+        "frozenPublicationsPassed": 7,
+        "canonicalProvisionsPassed": 11,
+        "testsPassed": 21,
+        "conclusion": "success"
+      },
+      "manifest": {
+        "job": 147240528954,
+        "artifact": 16139770386,
+        "conclusion": "success",
+        "browserShardsScheduled": 76
+      },
+      "browserSnapshot": {
+        "passed": 20,
+        "running": 8,
+        "queued": 48,
+        "failedObserved": 0,
+        "complete": false
+      },
+      "sample": {
+        "job": 147240792120,
+        "pages": 24,
+        "critical": 0,
+        "nonLayoutObservations": 0
+      },
+      "science": "pending",
+      "citizen": "pending",
+      "mobile": "pending",
+      "aggregate": "pending",
+      "preview": "no matching deployment status returned",
+      "acceptance": "pending",
+      "productionAuthorized": false
     }
   },
   "researchPriority": "Completion-first: prioritize consequential source verification and integrated product acceptance; remaining nonessential 5-ft expansion may be post-release, subject to owner approval."
