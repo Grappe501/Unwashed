@@ -95,7 +95,9 @@ jobs:
       - run: sha256sum -c browser-dist.sha256 && tar -xf browser-dist.tar
       - run: npm install --no-save --no-package-lock playwright@1.51.1 axe-core@4.10.3
       - run: npx playwright install --with-deps chromium
-      - run: timeout --signal=TERM --kill-after=15s 15m node website/audit/browser-audit.mjs
+      - run: |
+          export UE_BROWSER_BUILD_HASH=$(cut -d ' ' -f1 browser-dist.sha256)
+          timeout --signal=TERM --kill-after=15s 15m node website/audit/browser-audit.mjs
         env:
           UE_BROWSER_SHARD: ${{ matrix.shard }}
       - uses: actions/upload-artifact@v4
@@ -106,6 +108,7 @@ jobs:
           if-no-files-found: error
           retention-days: 14
   browser-audit:
+    if: ${{ always() && needs.browser-manifest.result == 'success' }}
     needs: [browser-manifest, browser-shards]
     runs-on: ubuntu-24.04
     steps:
@@ -125,6 +128,7 @@ jobs:
           cp audit-output/task-manifest.json shard-input/task-manifest.json
           rm -rf shard-input/browser-build
           node website/audit/browser-aggregate.mjs
+          test '${{ needs.browser-shards.result }}' = success
       - uses: actions/upload-artifact@v4
         with:
           name: browser-audit
