@@ -84,6 +84,8 @@ try{
  }
  if(shard==='all')report.checks.push({name:'UE-077 all 42 narratives covered by full browser geometry and accessibility scan at four widths',pass:narrativeInventory.narratives.length===42&&narrativeInventory.narratives.every(n=>viewports.every(v=>report.pages.some(p=>p.route===n.route&&p.viewport.width===v.width&&p.viewport.height===v.height)))});
  if(shard==='all'||shard==='interaction-a')report.checks.push({name:'UE-077 no unresolved mapped route mismatches',pass:narrativeInventory.missingMappedRoutes.length===0,details:narrativeInventory.missingMappedRoutes});
+ // Poll via Playwright evaluate from Node; do not use page-side eval under strict CSP.
+ const poll=async(p,fn,arg,opts={})=>{const deadline=Date.now()+(opts.timeout||10000);while(Date.now()<deadline){if(await p.evaluate(fn,arg))return;await new Promise(r=>setTimeout(r,100));}throw Error('Timed out waiting for browser condition');};
  const page=browser?await browser.newPage({viewport:{width:1366,height:768}}):null;page?.setDefaultTimeout(10000);page?.setDefaultNavigationTimeout(15000);
  if(shard==='all'||shard==='interaction-a')await run('interaction-a',async()=>{
  // UE-077.1: all legal-text regions must accept keyboard focus, and a scrollable draft must scroll with keys.
@@ -95,7 +97,7 @@ try{
    const regions=await legal.evaluateAll(es=>es.map(el=>({focusable:el.tabIndex===0,role:el.getAttribute('role'),label:el.getAttribute('aria-label'),scrollable:el.scrollHeight>el.clientHeight+2})));
    let keyboard=true;for(let i=0;i<count;i++){
     const region=legal.nth(i);await region.focus();keyboard=keyboard&&await region.evaluate(el=>document.activeElement===el);
-    if(regions[i].scrollable){await region.evaluate(el=>{el.scrollTop=0;});await region.press('ArrowDown');await page.waitForFunction(el=>el.scrollTop>0,await region.elementHandle(),{timeout:3000}).catch(()=>{keyboard=false;});}
+    if(regions[i].scrollable){await region.evaluate(el=>{el.scrollTop=0;});await region.press('ArrowDown');await poll(page,el=>el.scrollTop>0,await region.elementHandle(),{timeout:3000}).catch(()=>{keyboard=false;});}
    }
    report.checks.push({name:'UE-077.1 keyboard-accessible exact text '+route+' '+width,pass:count>0&&keyboard&&regions.every(r=>r.focusable&&r.role==='region'&&r.label?.length>0),regions});
   }
@@ -103,15 +105,15 @@ try{
  await page.setViewportSize({width:1366,height:768});
 
  await page.goto(origin+'/search/?q=refrigeration');
- await page.waitForFunction(()=>document.querySelectorAll('#search-results li').length>0);
+ await poll(page,()=>document.querySelectorAll('#search-results li').length>0);
  const results=await page.locator('#search-results li').count();
  report.checks.push({name:'Search returns bounded results',pass:results>0&&results<=8,results});
  await page.locator('select[name=category]').selectOption('bill');
- await page.waitForFunction(()=>[...document.querySelectorAll('#search-results a')].every(a=>a.pathname.startsWith('/bill/'))&&document.querySelectorAll('#search-results a').length>0);
+ await poll(page,()=>[...document.querySelectorAll('#search-results a')].every(a=>a.pathname.startsWith('/bill/'))&&document.querySelectorAll('#search-results a').length>0);
  report.checks.push({name:'Search category filter',pass:true});
  await page.locator('input[name=q]').fill('zzzz-no-such-egg-research-zzzz');
  await page.locator('#library-search button[type=submit]').click();
- await page.waitForFunction(()=>document.querySelector('#search-status').textContent.includes('No matching'));
+ await poll(page,()=>document.querySelector('#search-status').textContent.includes('No matching'));
  report.checks.push({name:'Search empty state',pass:true});
  // UE-071: the old stock path is an alias of the original owner image.
  const ownerCapitolAudit=await page.evaluate(async()=>{
@@ -138,15 +140,15 @@ try{
  }
  await page.setViewportSize({width:390,height:844});
  await page.goto(origin+'/economics/calculator/');
- await page.waitForFunction(()=>document.querySelectorAll('#results strong').length===6);
+ await poll(page,()=>document.querySelectorAll('#results strong').length===6);
  const initial=await page.locator('#results').innerText();
  await page.locator('.calc-settings > summary').click();
  await page.locator('.calc-group summary').first().click();
  await page.locator('input[name=hens]').fill('200');
- await page.waitForFunction(before=>document.querySelector('#results').innerText!==before,initial);
+ await poll(page,before=>document.querySelector('#results').innerText!==before,initial);
  report.checks.push({name:'Calculator changes results after input',pass:true});
  await page.locator('button[type=reset]').click();
- await page.waitForFunction(before=>document.querySelector('#results').innerText===before&&document.querySelector('input[name=hens]').value==='100',initial,{timeout:8000});
+ await poll(page,before=>document.querySelector('#results').innerText===before&&document.querySelector('input[name=hens]').value==='100',initial,{timeout:8000});
  report.checks.push({name:'Calculator reset restores original result',pass:true});
  await page.setViewportSize({width:390,height:844});
  await page.goto(origin+'/');
@@ -365,9 +367,9 @@ try{
   const exactLink=story.locator('a[href="/bill/'+id+'/text/"]:visible').first();
   const comparison=story.locator('a[href="/bill/'+id+'/comparison/"]:visible').first();
   const provisionWords=(await story.innerText()).trim().split(/\s+/).length;
-  const ok=provisionWords>=100&&await exactLink.isVisible()&&await comparison.isVisible();
+  const visibleExact=await exactLink.isVisible(),visibleComparison=await comparison.isVisible();const ok=provisionWords>=100&&visibleExact&&visibleComparison;
   await exactLink.click();
-  report.checks.push({name:'UE-070 one-click exact text from '+id,pass:ok&&new URL(page.url()).pathname==='/bill/'+id+'/text/'&&(await page.locator('.legal').innerText()).trim().length>20});
+  report.checks.push({name:'UE-070 one-click exact text from '+id,pass:ok&&new URL(page.url()).pathname==='/bill/'+id+'/text/'&&(await page.locator('.legal').innerText()).trim().length>20,details:{provisionWords,visibleExact,visibleComparison,destination:new URL(page.url()).pathname,exactTextLength:(await page.locator('.legal').innerText()).trim().length}});
  }
  await page.goto(origin+'/bill/redline/minimum/');
  report.checks.push({name:'Exact alternative remains tied to draft',pass:(await page.locator('.legal').innerText()).includes('Amend §20-58-203(1)')});
@@ -382,25 +384,25 @@ try{
  await page.goto(origin+'/arkansas/counties/pulaski/bands/');
  report.checks.push({name:'County band detail links original USDA table',pass:await page.locator('main a[href*="st05_2_019_019.pdf"]').count()===1&&(await page.locator('main').innerText()).includes('77')});
  await page.goto(origin+'/economics/intelligence/scenarios/');
- await page.waitForFunction(()=>document.querySelectorAll('.scenario-grid article').length===3);
+ await poll(page,()=>document.querySelectorAll('.scenario-grid article').length===3);
  report.checks.push({name:'Economics scenario comparison includes adverse and reference outcomes',pass:(await page.locator('#advanced-results').innerText()).includes('-$322.71')&&(await page.locator('#advanced-results').innerText()).includes('$233.75')});
  await page.goto(origin+'/economics/intelligence/sensitivity/');
- await page.waitForFunction(()=>document.querySelectorAll('.sensitivity tbody td').length===15);
+ await poll(page,()=>document.querySelectorAll('.sensitivity tbody td').length===15);
  report.checks.push({name:'Sensitivity matrix contains 15 cells',pass:await page.locator('.sensitivity tbody td').count()===15});
  await page.goto(origin+'/economics/intelligence/batch/');
- await page.waitForFunction(()=>document.querySelector('#advanced-results').innerText.includes('$0.15'));
+ await poll(page,()=>document.querySelector('#advanced-results').innerText.includes('$0.15'));
  await page.locator('.calc-settings summary').click();
  await page.locator('input[name=dozens]').fill('20');
- await page.waitForFunction(()=>document.querySelector('#advanced-results').innerText.includes('$0.08'));
+ await poll(page,()=>document.querySelector('#advanced-results').innerText.includes('$0.08'));
  await page.locator('button[type=reset]').click();
- await page.waitForFunction(()=>document.querySelector('#advanced-results').innerText.includes('$0.15'));
+ await poll(page,()=>document.querySelector('#advanced-results').innerText.includes('$0.15'));
  report.checks.push({name:'Batch worksheet recalculates and resets',pass:true});
  await page.goto(origin+'/economics/intelligence/measurement/consumer/');
  report.checks.push({name:'Consumer research does not collect responses',pass:await page.locator('main form').count()===0});
  await page.goto(origin+'/citizens/media/');
  report.checks.push({name:'Media index links four graphics',pass:await page.locator('.media-index a.media-tile').count()===4});
  await page.goto(origin+'/citizens/media/farms/');
- await page.waitForFunction(()=>document.querySelector('.fact-graphic')?.naturalWidth===1080);
+ await poll(page,()=>document.querySelector('.fact-graphic')?.naturalWidth===1080);
  const downloadPromise=page.waitForEvent('download',{timeout:10000});
  await page.locator('.png-export').click();
  const download=await downloadPromise;
@@ -420,7 +422,7 @@ try{
  report.checks.push({name:'Skip link targets main',pass:new URL(page.url()).hash==='#main'});
  for(const id of ['law','farms','safety','states']){
   await page.goto(origin+'/citizens/media/'+id+'/');
-  await page.waitForFunction(()=>document.querySelector('.fact-graphic')?.naturalWidth===1080);
+  await poll(page,()=>document.querySelector('.fact-graphic')?.naturalWidth===1080);
   const dimensions=await page.evaluate(async()=>{
    const s=await fetch(document.querySelector('.fact-graphic').src).then(r=>r.text());
    const doc=new DOMParser().parseFromString(s,'image/svg+xml');
@@ -436,7 +438,7 @@ try{
  await page.goto(origin+'/bill/status/method/');
  report.checks.push({name:'Filing methodology remains accessible',pass:(await page.locator('main').innerText()).includes('Title-level screening')});
  await page.goto(origin+'/economics/intelligence/scenarios/');
- await page.waitForFunction(()=>document.querySelectorAll('.scenario-assumptions').length===3);
+ await poll(page,()=>document.querySelectorAll('.scenario-assumptions').length===3);
  await page.locator('.scenario-assumptions summary').first().click();
  report.checks.push({name:'Scenario assumptions accessible on demand',pass:await page.locator('.scenario-assumptions[open]').count()===1&&(await page.locator('.scenario-assumptions[open]').innerText()).includes('annual transition')});
  await page.goto(origin+'/');
@@ -453,7 +455,7 @@ try{
  const photoRecords=await page.evaluate(async()=>{await Promise.all([...document.images].map(i=>i.decode().catch(()=>{})));return [...document.images].map(i=>({path:new URL(i.src).pathname,sameOrigin:new URL(i.src).origin===location.origin,loaded:i.naturalWidth>0}));});
  report.checks.push({name:'Homepage photographs loaded entirely from local repository assets under CSP',pass:photoRecords.length>0&&photoRecords.every(i=>i.sameOrigin&&i.loaded&&i.path.startsWith('/photos/'))});
  await page.goto(origin+'/economics/calculator/');
- await page.waitForFunction(()=>document.querySelectorAll('#results strong').length===6);
+ await poll(page,()=>document.querySelectorAll('#results strong').length===6);
  report.checks.push({name:'Same-origin content security policy preserves calculator',pass:true});
  await page.setViewportSize({width:390,height:844});
  await page.goto(origin+'/');
@@ -742,7 +744,7 @@ try{
  // UE-080.3: depth-aware search and graph navigation, no external requests.
  await pp.setViewportSize({width:390,height:844});
  await pp.goto(origin+'/search/?q=refrigeration&category=bill&elevation=500');
- await pp.waitForFunction(()=>document.querySelector('#search-status').textContent.includes('results'));
+ await poll(pp,()=>document.querySelector('#search-status').textContent.includes('results'));
  const searchItems=pp.locator('#search-results li');
  report.checks.push({name:'UE-080.3 depth and discipline filters',pass:await searchItems.count()>0&&await searchItems.evaluateAll(es=>es.every(e=>e.querySelector('a').pathname.startsWith('/bill/')&&e.querySelector('.search-result-status')?.textContent))});
  await pp.screenshot({path:path.join(out,'ue-080-3-search-mobile.png'),fullPage:true});
