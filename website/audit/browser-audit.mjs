@@ -31,7 +31,7 @@ const chunkSize=24;
 const digest=x=>createHash('sha256').update(JSON.stringify(x)).digest('hex');
 const geometryShard=/^geometry-(1440|1366|390|320)-(\d+)$/.exec(shard);
 const analysisShard=/^analysis-(1440|390|320)-(\d+)$/.exec(shard);
-if(shard!=='all'&&!geometryShard&&!analysisShard&&!['interaction-a','interaction-b','strict','reflow','mobile','metadata','manifest'].includes(shard))throw Error('Unknown shard '+shard);
+if(shard!=='all'&&!geometryShard&&!analysisShard&&!['interaction-keyboard','interaction-headers','interaction-sharing','interaction-documents','interaction-primary','interaction-science','interaction-evidence','interaction-economics','interaction-agriculture','interaction-resources','interaction-b','strict','reflow','mobile','metadata','manifest'].includes(shard))throw Error('Unknown shard '+shard);
 report.buildHash=process.env.UE_BROWSER_BUILD_HASH||null;
 if(shard!=='all'&&shard!=='manifest'&&!/^[0-9a-f]{64}$/.test(report.buildHash||''))throw Error('Missing verified build hash');
 report.shard=shard;report.completedTaskIds=[];report.attemptedTaskIds=[];
@@ -43,7 +43,7 @@ try{
  const narrativeInventory=JSON.parse(fs.readFileSync(path.join(root,'downloads','narrative-acceptance-inventory.json'),'utf8'));
  const routes=['/','/overview/','/bill/','/bill/topics/access/','/bill/topics/standards/','/bill/topics/implementation/','/bill/eligibility/','/bill/eligibility/comparison/','/bill/eligibility/text/','/research/','/research/discovery/','/research/discovery/explore/','/research/discovery/gaps/','/research/discovery/method/','/research/discovery/topics/science/','/research/discovery/topics/science/page-4/','/research/states/','/legislators/','/legislators/review/','/legislators/review/legal/','/legislators/review/states/','/legislators/review/assignment/ar-203/','/legislators/review/assignment/cl-06/','/legislators/review/method/','/legislators/papers/legal/','/citizens/','/citizens/learn/','/citizens/learn/law/','/citizens/learn/science/','/citizens/learn/handling/','/citizens/learn/farms/','/citizens/learn/economics/','/citizens/learn/evidence/','/citizens/participation/','/citizens/share/','/economics/','/economics/calculator/','/search/','/bill/status/','/bill/options/','/bill/redline/','/bill/redline/direct/','/bill/redline/retail/','/legislators/legal/','/legislators/legal/state/203/','/legislators/legal/findings/','/legislators/legal/findings/repackaging/','/legislators/legal/federal/590-50/','/safety/appraisal/','/safety/appraisal/washing/','/safety/appraisal/temperature/','/legislators/papers/science/read/','/legislators/packet/','/safety/','/safety/science/','/safety/science/faq/spoilage/','/research/studies/sci-007/','/research/states/map/','/arkansas/','/arkansas/counties/','/arkansas/counties/white/','/arkansas/atlas/','/arkansas/atlas/rankings/','/arkansas/atlas/compare/','/arkansas/atlas/history/','/arkansas/atlas/distribution/','/economics/intelligence/','/economics/intelligence/evidence/threshold/','/economics/intelligence/evidence/budget/','/economics/intelligence/evidence/markets/','/economics/intelligence/scenarios/','/economics/intelligence/sensitivity/','/citizens/media/','/citizens/media/farms/'];
  for(const r of [...narrativeInventory.narratives,...analyticalInventory])if(!routes.includes(r.route))routes.push(r.route);
- const manifest=[...viewports.flatMap(v=>routes.map((route,i)=>({id:`geometry:${v.width}:${route}`,shard:`geometry-${v.width}-${Math.floor(i/chunkSize)}`}))),...[1440,390,320].flatMap(w=>analyticalInventory.map((entry,i)=>({id:`analysis:${w}:${entry.route}`,shard:`analysis-${w}-${Math.floor(i/chunkSize)}`}))),...['interaction-a','interaction-b','strict','reflow','mobile','metadata'].map(x=>({id:x,shard:x}))];
+ const manifest=[...viewports.flatMap(v=>routes.map((route,i)=>({id:`geometry:${v.width}:${route}`,shard:`geometry-${v.width}-${Math.floor(i/chunkSize)}`}))),...[1440,390,320].flatMap(w=>analyticalInventory.map((entry,i)=>({id:`analysis:${w}:${entry.route}`,shard:`analysis-${w}-${Math.floor(i/chunkSize)}`}))),...['interaction-keyboard','interaction-headers','interaction-sharing','interaction-documents','interaction-primary','interaction-science','interaction-evidence','interaction-economics','interaction-agriculture','interaction-resources','interaction-b','strict','reflow','mobile','metadata'].map(x=>({id:x,shard:x}))];
  report.manifestHash=digest(manifest);report.expectedTaskIds=manifest.filter(t=>shard==='all'||t.shard===shard).map(t=>t.id);
  if(shard==='manifest'){fs.writeFileSync(path.join(out,'task-manifest.json'),JSON.stringify({commit:report.commit,hash:report.manifestHash,tasks:manifest,shards:[...new Set(manifest.map(t=>t.shard))]},null,2));}
  const run=async(id,fn)=>{report.attemptedTaskIds.push(id);try{await fn();report.completedTaskIds.push(id);}catch(e){report.critical.push({task:id,reason:e.message});}finally{checkpoint(path.join(out,'checkpoint.json'),report,id);}};
@@ -83,11 +83,12 @@ try{
   await context.close();
  }
  if(shard==='all')report.checks.push({name:'UE-077 all 42 narratives covered by full browser geometry and accessibility scan at four widths',pass:narrativeInventory.narratives.length===42&&narrativeInventory.narratives.every(n=>viewports.every(v=>report.pages.some(p=>p.route===n.route&&p.viewport.width===v.width&&p.viewport.height===v.height)))});
- if(shard==='all'||shard==='interaction-a')report.checks.push({name:'UE-077 no unresolved mapped route mismatches',pass:narrativeInventory.missingMappedRoutes.length===0,details:narrativeInventory.missingMappedRoutes});
+ if(shard==='all'||shard==='interaction-keyboard')report.checks.push({name:'UE-077 no unresolved mapped route mismatches',pass:narrativeInventory.missingMappedRoutes.length===0,details:narrativeInventory.missingMappedRoutes});
  // Poll via Playwright evaluate from Node; do not use page-side eval under strict CSP.
  const poll=async(p,fn,arg,opts={})=>{const deadline=Date.now()+(opts.timeout||10000);while(Date.now()<deadline){if(await p.evaluate(fn,arg))return;await new Promise(r=>setTimeout(r,100));}throw Error('Timed out waiting for browser condition');};
  const page=browser?await browser.newPage({viewport:{width:1366,height:768}}):null;page?.setDefaultTimeout(10000);page?.setDefaultNavigationTimeout(15000);
- if(shard==='all'||shard==='interaction-a')await run('interaction-a',async()=>{
+ if(shard==='all'||shard==='interaction-keyboard')await run('interaction-keyboard',async()=>{
+  await page.setViewportSize({width:1366,height:768});
  // UE-077.1: all legal-text regions must accept keyboard focus, and a scrollable draft must scroll with keys.
  for(const width of [1440,390,320]){
   await page.setViewportSize({width,height:width===1440?900:568});
@@ -115,8 +116,12 @@ try{
  await page.locator('#library-search button[type=submit]').click();
  await poll(page,()=>document.querySelector('#search-status').textContent.includes('No matching'));
  report.checks.push({name:'Search empty state',pass:true});
+ });
+ if(shard==='all'||shard==='interaction-headers')await run('interaction-headers',async()=>{
+  await page.setViewportSize({width:1366,height:768});
  // UE-071: the old stock path is an alias of the original owner image.
- const ownerCapitolAudit=await page.evaluate(async()=>{
+ await page.goto(origin+'/');
+  const ownerCapitolAudit=await page.evaluate(async()=>{
   const manifest=await (await fetch('/photos/owner-manifest.json')).json();
   const p=manifest.published.find(x=>x.id==='owner-capitol');
   const [original,alias]=await Promise.all(['/photos/owner-capitol.jpg','/photos/capitol.jpg'].map(async u=>new Uint8Array(await (await fetch(u)).arrayBuffer())));
@@ -138,6 +143,9 @@ try{
    report.checks.push({name:'UE-069 visible photographic header '+route+' '+viewport.width,pass:visible&&await page.locator('main h1').count()===1&&await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2)});
   }
  }
+ });
+ if(shard==='all'||shard==='interaction-sharing')await run('interaction-sharing',async()=>{
+  await page.setViewportSize({width:1366,height:768});
  await page.setViewportSize({width:390,height:844});
  await page.goto(origin+'/economics/calculator/');
  await poll(page,()=>document.querySelectorAll('#results strong').length===6);
@@ -180,6 +188,9 @@ try{
  }
  report.checks.push({name:'UE-065 no background social network requests',pass:shareRequests.length===0,shareRequests});
  await sharing.close();
+ });
+ if(shard==='all'||shard==='interaction-documents')await run('interaction-documents',async()=>{
+  await page.setViewportSize({width:1366,height:768});
  await page.goto(origin+'/bill/status/');
  report.checks.push({name:'Status distinguishes draft from official filing',pass:(await page.locator('main').innerText()).includes('No official bill number or sponsor confirmed')&&(await page.locator('main').innerText()).includes('Manual snapshot')});
  await page.goto(origin+'/legislators/legal/state/203/');
@@ -202,13 +213,16 @@ try{
   report.checks.push({name:'UE-073 exact visual bytes '+p.path,pass:response.ok()&&(await response.body()).length>1000});
  }
  await page.goto(origin+'/bill/options/');
- report.checks.push({name:'UE-073 visual alongside each policy explanation',pass:await page.locator('.policy-option .bill-thumbnail img').count()===3&&await page.locator('.policy-option .bill-thumbnail img').evaluateAll(async imgs=>{await Promise.all(imgs.map(i=>i.decode()));return imgs.every(i=>i.naturalWidth>0&&i.naturalHeight>i.naturalWidth);})});
+ report.checks.push({name:'UE-073 visual alongside each policy explanation',pass:await page.locator('.policy-option .bill-thumbnail img').count()===3&&await page.locator('.policy-option .bill-thumbnail img').evaluateAll(async imgs=>{await Promise.all(imgs.map(async i=>{i.loading='eager';await Promise.race([i.decode(),new Promise((_,reject)=>setTimeout(()=>reject(Error('Image decode deadline: '+i.src)),10000))]);}));return imgs.every(i=>i.naturalWidth>0&&i.naturalHeight>i.naturalWidth);})});
  for(const [id,route] of [['b','direct'],['a','minimum'],['c','retail']]){
   await page.goto(origin+'/bill/redline/'+route+'/');
   report.checks.push({name:'UE-073 preserves source text beside formatted '+id,pass:await page.locator('[data-bill-preview="'+id+'"] img').count()===1&&(await page.locator('.legal').innerText()).trim().length>100});
  }
  await page.goto(origin+'/bill/full-text/');
  report.checks.push({name:'UE-073 full text and download preserved',pass:await page.locator('.bill-document-grid img').count()===3&&await page.locator('a[href="/downloads/working-bill.md"]').count()>=1&&(await page.locator('.legal').innerText()).includes('BE IT ENACTED')});
+ });
+ if(shard==='all'||shard==='interaction-primary')await run('interaction-primary',async()=>{
+  await page.setViewportSize({width:1366,height:768});
  // UE-074: the 30,000 ft checkpoint must be readable without navigation.
  for(const viewport of [{width:1440,height:900},{width:390,height:844},{width:320,height:568}]){
   await page.setViewportSize(viewport);
@@ -246,6 +260,9 @@ try{
  }
  await page.goto(origin+'/bill/history/');
  report.checks.push({name:'UE-076.1 six historical source records',pass:await page.locator('.subject-history li').count()===6});
+ });
+ if(shard==='all'||shard==='interaction-science')await run('interaction-science',async()=>{
+  await page.setViewportSize({width:1366,height:768});
  // UE-076.2: six self-contained science narratives with original photography and visual explanations.
  for(const viewport of [{width:1440,height:900},{width:390,height:844},{width:320,height:568}]){
   await page.setViewportSize(viewport);
@@ -260,6 +277,9 @@ try{
  }
  await page.goto(origin+'/safety/storage/');
  report.checks.push({name:'UE-076.2 distinct proposed and household temperatures',pass:(await page.locator('.science-temperature').innerText()).includes('45°F')&&(await page.locator('.science-temperature').innerText()).includes('40°F')&&(await page.locator('.science-subject-reading').innerText()).includes('not safe consumption periods')});
+ });
+ if(shard==='all'||shard==='interaction-evidence')await run('interaction-evidence',async()=>{
+  await page.setViewportSize({width:1366,height:768});
  // UE-076.3 — article, local photo, evidence visual and contextual destinations.
  for(const viewport of [{width:1440,height:900},{width:390,height:844},{width:320,height:568}]){
   await page.setViewportSize(viewport);
@@ -277,6 +297,9 @@ try{
   const tally=await page.locator('.evidence-bars progress').evaluateAll(es=>({sum:es.reduce((s,e)=>s+e.value,0),max:es.every(e=>e.max===Number(es[0].max))?Number(es[0].max):0}));
   report.checks.push({name:'UE-076.3 evidence count reconciliation '+route,pass:tally.sum===total&&tally.max===total});
  }
+ });
+ if(shard==='all'||shard==='interaction-economics')await run('interaction-economics',async()=>{
+  await page.setViewportSize({width:1366,height:768});
  // UE-076.4 — articles, original photos, cost figures and contextual destinations.
  for(const viewport of [{width:1440,height:900},{width:390,height:844},{width:320,height:568}]){
   await page.setViewportSize(viewport);
@@ -297,6 +320,9 @@ try{
  report.checks.push({name:'UE-076.4 testimony range independent of selected seconds',pass:(await page.locator('#labor-results').innerText()).includes('3.33 hours')&&(await page.locator('#labor-range-results').innerText()).includes('$3,750.00–$7,500.00')});
  await page.locator('#labor-days').fill('0');
  report.checks.push({name:'UE-076.4 zero annual days yields zero annual gross value',pass:(await page.locator('#labor-range-results').innerText()).includes('$0.00–$0.00')});
+ });
+ if(shard==='all'||shard==='interaction-agriculture')await run('interaction-agriculture',async()=>{
+  await page.setViewportSize({width:1366,height:768});
  // UE-076.5 — five agricultural narratives, figures, photographs and direct source-record access.
  for(const viewport of [{width:1440,height:900},{width:390,height:844},{width:320,height:568}]){
   await page.setViewportSize(viewport);
@@ -315,6 +341,9 @@ try{
  for(const href of countyDirectory){const response=await page.request.get(origin+href);report.checks.push({name:'UE-076.5 county direct access '+href,pass:response.ok()});}
  await page.goto(origin+'/arkansas/flocks/');
  report.checks.push({name:'UE-076.5 separate farm and layer denominators',pass:(await page.locator('.agriculture-subject-figure').innerText()).includes('90.43%')&&(await page.locator('.agriculture-subject-figure').innerText()).includes('0.65%')});
+ });
+ if(shard==='all'||shard==='interaction-resources')await run('interaction-resources',async()=>{
+  await page.setViewportSize({width:1366,height:768});
  // UE-076.6: final resource subjects and direct access to complete records.
  for(const viewport of [{width:1440,height:900},{width:390,height:844},{width:320,height:568}]){
   await page.setViewportSize(viewport);
@@ -444,7 +473,7 @@ try{
  await page.goto(origin+'/');
  await page.goto(origin+'/safety/handling/');
  const gatheredPhoto=page.locator('img[src="/photos/owner-gathered.jpg"]');
- report.checks.push({name:'UE-066 owner-approved gathered egg photo',pass:await (await gatheredPhoto.count())>=1&&await gatheredPhoto.evaluateAll(async ims=>{await Promise.all(ims.map(im=>im.decode()));return ims.every(im=>im.naturalWidth>0);})});
+ report.checks.push({name:'UE-066 owner-approved gathered egg photo',pass:await (await gatheredPhoto.count())>=1&&await gatheredPhoto.evaluateAll(async ims=>{await Promise.all(ims.map(async im=>{im.loading='eager';await Promise.race([im.decode(),new Promise((_,reject)=>setTimeout(()=>reject(Error('Image decode deadline: '+im.src)),10000))]);}));return ims.every(im=>im.naturalWidth>0);})});
  await page.goto(origin+'/economics/hand-washing/');
  await page.locator('#labor-eggs').fill('100');
  await page.locator('#labor-seconds').fill('60');
@@ -452,7 +481,7 @@ try{
  await page.locator('#labor-wage').fill('15');
  report.checks.push({name:'UE-066 hand-washing labor calculator',pass:(await page.locator('#labor-results').innerText()).includes('1.67 hours')&&(await page.locator('#labor-results').innerText()).includes('500.00')&&(await page.locator('#labor-results').innerText()).includes('$7,500.00')});
  await page.goto(origin+'/');
- const photoRecords=await page.evaluate(async()=>{await Promise.all([...document.images].map(i=>i.decode().catch(()=>{})));return [...document.images].map(i=>({path:new URL(i.src).pathname,sameOrigin:new URL(i.src).origin===location.origin,loaded:i.naturalWidth>0}));});
+ const photoRecords=await page.evaluate(async()=>{await Promise.all([...document.images].map(async i=>{i.loading='eager';await Promise.race([i.decode(),new Promise((_,reject)=>setTimeout(()=>reject(Error('Image decode deadline: '+i.src)),10000))]).catch(()=>{});}));return [...document.images].map(i=>({path:new URL(i.src).pathname,sameOrigin:new URL(i.src).origin===location.origin,loaded:i.naturalWidth>0}));});
  report.checks.push({name:'Homepage photographs loaded entirely from local repository assets under CSP',pass:photoRecords.length>0&&photoRecords.every(i=>i.sameOrigin&&i.loaded&&i.path.startsWith('/photos/'))});
  await page.goto(origin+'/economics/calculator/');
  await poll(page,()=>document.querySelectorAll('#results strong').length===6);
