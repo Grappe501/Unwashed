@@ -394,6 +394,58 @@
       "fullAcceptance": "pending",
       "preview": "not deployed",
       "productionAuthorized": false
+    },
+    "ue0804g": {
+      "candidate": "7f19b2d3cae126ea3a907efa8a33036de7ce960e",
+      "run": 47971723107,
+      "staticJob": "success",
+      "focused": "in_progress",
+      "targetedBuild": "in_progress",
+      "priorRevision": "5df79a7b8402e6062ed24546a9c3aa0b0f349760",
+      "priorRun": 47965666432,
+      "independentlyInspected": {
+        "interactionA": {
+          "artifact": 16126390781,
+          "checks": 16,
+          "passed": 7,
+          "failed": 9,
+          "complete": false,
+          "buildHash": "79e65836e2871376a6809fa119a2873da834fa44c8dfb78dc3bd71335119d234",
+          "critical": "CSP rejects waitForFunction eval"
+        },
+        "interactionB": {
+          "artifact": 16124284014,
+          "checks": 154,
+          "passed": 151,
+          "failed": 3,
+          "complete": true,
+          "critical": 0,
+          "buildHash": "09dfbf0cd9ef74e412f0410ffa4b7e2355206330008c92a91e40afc52b2a0174",
+          "failedNavigation": [
+            "rules",
+            "implementation",
+            "effective-date"
+          ]
+        }
+      },
+      "manifest": {
+        "tasks": 1392,
+        "sha256": "0765cade20127c867abb908ee69055d8f24b611b5731a8156807fb86df0add28",
+        "recalculated": true
+      },
+      "strengthenedEngineering": {
+        "run": 47960912686,
+        "shardsPassed": 65,
+        "shardsFailed": 2,
+        "aggregateFailed": true
+      },
+      "correctionCommits": [
+        "e16cb7e6e11f212eca36b0f88e9cb36adbeb217e",
+        "7f19b2d3cae126ea3a907efa8a33036de7ce960e"
+      ],
+      "acceptance": "pending",
+      "preview": "not deployed",
+      "productionAuthorized": false
     }
   },
   "researchPriority": "Completion-first: prioritize consequential source verification and integrated product acceptance; remaining nonessential 5-ft expansion may be post-release, subject to owner approval."
