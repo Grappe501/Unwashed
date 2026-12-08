@@ -7,7 +7,7 @@
       "id": "p_eligibility",
       "route": "/bill/eligibility/",
       "title": "Who qualifies?",
-      "words": 570,
+      "words": 660,
       "minimum": 500,
       "wordGate": true,
       "sections": [
@@ -16,7 +16,8 @@
         "Product origin and identity",
         "Buyer and channel",
         "The inventory evidence cannot establish participation",
-        "Counsel's acceptance question"
+        "Counsel's acceptance question",
+        "Apply the historical threshold to the correct actor"
       ],
       "contextualLinks": [
         "/bill/eligibility/text/",
@@ -39,13 +40,24 @@
         "limitation": true,
         "method": true
       },
-      "disposition": "structural_review_only_primary_source_and_specialist_review_pending"
+      "disposition": "structural_review_only_primary_source_and_specialist_review_pending",
+      "baselineWords": 570,
+      "legalReview": {
+        "status": "targeted_primary_act_reconciliation_added",
+        "authorities": [
+          "Act 467 §1",
+          "Act 598 §§1,2,6",
+          "Act 285 §1",
+          "2 CAR 157-101,157-103"
+        ],
+        "limitations": "Official consolidated code, operative dates and counsel determination outstanding"
+      }
     },
     {
       "id": "p_eligibility_compare",
       "route": "/bill/eligibility/comparison/",
       "title": "Who qualifies? — current law and proposal",
-      "words": 551,
+      "words": 629,
       "minimum": 500,
       "wordGate": true,
       "sections": [
@@ -54,7 +66,8 @@
         "Legislative history and continuity",
         "Compare three concrete transactions",
         "The nature of a new exception",
-        "Compare alternative A and the remaining legal questions"
+        "Compare alternative A and the remaining legal questions",
+        "Reconstruct the amendment in chronological order"
       ],
       "contextualLinks": [
         "/legislators/legal/state/203/",
@@ -85,13 +98,24 @@
         "limitation": true,
         "method": true
       },
-      "disposition": "structural_review_only_primary_source_and_specialist_review_pending"
+      "disposition": "structural_review_only_primary_source_and_specialist_review_pending",
+      "baselineWords": 551,
+      "legalReview": {
+        "status": "targeted_primary_act_reconciliation_added",
+        "authorities": [
+          "Act 467 §1",
+          "Act 598 §§1,2,6",
+          "Act 285 §1",
+          "2 CAR 157-101,157-103"
+        ],
+        "limitations": "Official consolidated code, operative dates and counsel determination outstanding"
+      }
     },
     {
       "id": "p_definitions",
       "route": "/bill/definitions/",
       "title": "Definitions and scope",
-      "words": 569,
+      "words": 648,
       "minimum": 500,
       "wordGate": true,
       "sections": [
@@ -99,7 +123,8 @@
         "Subdivision (A): a process-based definition",
         "Subdivision (B): identify the seller and buyer",
         "Subdivision (C): species and aggregation",
-        "Administrative clarity and proportionality"
+        "Administrative clarity and proportionality",
+        "Separate the draft definition from existing container terminology"
       ],
       "contextualLinks": [
         "/bill/definitions/text/",
@@ -126,13 +151,24 @@
         "limitation": true,
         "method": true
       },
-      "disposition": "structural_review_only_primary_source_and_specialist_review_pending"
+      "disposition": "structural_review_only_primary_source_and_specialist_review_pending",
+      "baselineWords": 569,
+      "legalReview": {
+        "status": "targeted_primary_act_reconciliation_added",
+        "authorities": [
+          "Act 467 §1",
+          "Act 598 §§1,2,6",
+          "Act 285 §1",
+          "2 CAR 157-101,157-103"
+        ],
+        "limitations": "Official consolidated code, operative dates and counsel determination outstanding"
+      }
     },
     {
       "id": "p_definitions_compare",
       "route": "/bill/definitions/comparison/",
       "title": "Definitions and scope — current law and proposal",
-      "words": 563,
+      "words": 636,
       "minimum": 500,
       "wordGate": true,
       "sections": [
@@ -141,7 +177,8 @@
         "Product classification and washing status",
         "Producer identity and commercial roles",
         "Scope of the aggregation rule",
-        "Resolve the boundary cases before implementation"
+        "Resolve the boundary cases before implementation",
+        "Use separate classification fields"
       ],
       "contextualLinks": [
         "/legislators/legal/state/202/",
@@ -168,13 +205,24 @@
         "limitation": true,
         "method": true
       },
-      "disposition": "structural_review_only_primary_source_and_specialist_review_pending"
+      "disposition": "structural_review_only_primary_source_and_specialist_review_pending",
+      "baselineWords": 563,
+      "legalReview": {
+        "status": "targeted_primary_act_reconciliation_added",
+        "authorities": [
+          "Act 467 §1",
+          "Act 598 §§1,2,6",
+          "Act 285 §1",
+          "2 CAR 157-101,157-103"
+        ],
+        "limitations": "Official consolidated code, operative dates and counsel determination outstanding"
+      }
     },
     {
       "id": "p_limits",
       "route": "/bill/limits/",
       "title": "What is excluded?",
-      "words": 576,
+      "words": 656,
       "minimum": 500,
       "wordGate": true,
       "sections": [
@@ -183,7 +231,8 @@
         "Food service and institutions",
         "Interstate sales and another producer's eggs",
         "Preserved law and narrow relief",
-        "How to apply the exclusions"
+        "How to apply the exclusions",
+        "Distinguish delivery from resale"
       ],
       "contextualLinks": [
         "/bill/limits/text/",
@@ -209,13 +258,24 @@
         "limitation": true,
         "method": true
       },
-      "disposition": "structural_review_only_primary_source_and_specialist_review_pending"
+      "disposition": "structural_review_only_primary_source_and_specialist_review_pending",
+      "baselineWords": 576,
+      "legalReview": {
+        "status": "targeted_primary_act_reconciliation_added",
+        "authorities": [
+          "Act 467 §1",
+          "Act 598 §§1,2,6",
+          "Act 285 §1",
+          "2 CAR 157-101,157-103"
+        ],
+        "limitations": "Official consolidated code, operative dates and counsel determination outstanding"
+      }
     },
     {
       "id": "p_limits_compare",
       "route": "/bill/limits/comparison/",
       "title": "What is excluded? — current law and proposal",
-      "words": 535,
+      "words": 608,
       "minimum": 500,
       "wordGate": true,
       "sections": [
@@ -224,7 +284,8 @@
         "Food service under the existing framework",
         "Permits, inspection and other laws",
         "Federal and separate state pathways",
-        "What counsel must verify"
+        "What counsel must verify",
+        "Test exclusions against the existing retail exception"
       ],
       "contextualLinks": [
         "/bill/limits/text/",
@@ -259,7 +320,18 @@
         "limitation": true,
         "method": true
       },
-      "disposition": "structural_review_only_primary_source_and_specialist_review_pending"
+      "disposition": "structural_review_only_primary_source_and_specialist_review_pending",
+      "baselineWords": 535,
+      "legalReview": {
+        "status": "targeted_primary_act_reconciliation_added",
+        "authorities": [
+          "Act 467 §1",
+          "Act 598 §§1,2,6",
+          "Act 285 §1",
+          "2 CAR 157-101,157-103"
+        ],
+        "limitations": "Official consolidated code, operative dates and counsel determination outstanding"
+      }
     }
   ],
   "duplicateParagraphs": []
