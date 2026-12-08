@@ -32,6 +32,8 @@ const digest=x=>createHash('sha256').update(JSON.stringify(x)).digest('hex');
 const geometryShard=/^geometry-(1440|1366|390|320)-(\d+)$/.exec(shard);
 const analysisShard=/^analysis-(1440|390|320)-(\d+)$/.exec(shard);
 if(shard!=='all'&&!geometryShard&&!analysisShard&&!['interaction-a','interaction-b','strict','reflow','mobile','metadata','manifest'].includes(shard))throw Error('Unknown shard '+shard);
+report.buildHash=process.env.UE_BROWSER_BUILD_HASH||null;
+if(shard!=='all'&&shard!=='manifest'&&!/^[0-9a-f]{64}$/.test(report.buildHash||''))throw Error('Missing verified build hash');
 report.shard=shard;report.completedTaskIds=[];report.attemptedTaskIds=[];
 let browser;
 try{
