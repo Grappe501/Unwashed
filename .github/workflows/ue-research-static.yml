@@ -43,5 +43,5 @@ jobs:
             audit-output/frozen-integrity.json
           if-no-files-found: warn
           retention-days: 14
-      - run: node --test research/models/egg-economics.test.mjs research/models/advanced-economics.test.mjs
+      - run: node --test research/models/egg-economics.test.mjs research/models/advanced-economics.test.mjs research/models/economic-sensitivity-regression.test.mjs
       - run: node --test website/audit/release-governance.test.mjs website/audit/source-destination.test.mjs

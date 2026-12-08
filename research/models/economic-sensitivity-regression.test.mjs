@@ -1,0 +1,12 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {calculate} from './egg-economics.mjs';
+import {compare,sensitivity,thresholdBandBounds,productionValueComparison,fiscalCompleteness} from './advanced-economics.mjs';
+import {readFileSync} from 'node:fs';
+const data=JSON.parse(readFileSync(new URL('../data/agricultural-economics.json',import.meta.url)));
+const near=(a,b)=>assert.ok(Math.abs(a-b)<0.000001, a+' != '+b);
+test('negative cash and labor outcomes remain negative',()=>{const x=compare().find(s=>s.id==='added-cost');near(x.netCash,-127.91666666666667);near(x.laborValue,-194.79166666666666);assert.ok(x.combinedValue<0)});
+test('zero shifted volume retains transition cost and undefined price break-even',()=>{const x=sensitivity({unwashedShare:0,annualTransitionCost:50});assert.equal(x.base.shiftedDozens,0);assert.equal(x.base.netCash,-50);assert.equal(x.base.laborValue,0);assert.equal(x.priceBreakEven,null)});
+test('mixed band sensitivity and strict cutoff boundary',()=>{const b=data.inventory.year2022.bands[3];for(const [c,lo,hi] of [[500,0,6],[700,0,7],[1000,2,8],[1500,5,8]]){const x=thresholdBandBounds(b,c);assert.equal(x.minimum,lo);assert.equal(x.maximum,hi)}assert.deepEqual(thresholdBandBounds({farms:1,layers:700,min:400,max:3199},700).feasible,[0]);assert.deepEqual(thresholdBandBounds({farms:1,layers:699,min:400,max:3199},700).feasible,[1]);assert.throws(()=>thresholdBandBounds({farms:1,layers:399,min:400,max:3199},700),RangeError)});
+test('production value uses published dozen denominators',()=>{const x=productionValueComparison(data.productionValue.arkansas);near(x.rows[0].valuePerDozen,840713000/331583400);near(x.rows[1].valuePerDozen,1058107000/333733600);near(x.valueChangePct,25.858289332982842);near(x.volumeChangePct,100*(4004800000/3979000000-1))});
+test('incomplete fiscal periods remain null despite verified partial costs',()=>{const tasks=data.fiscalAppraisal.tasks.map(x=>({...x}));Object.assign(tasks[0],{incrementalHours:10,loadedHourlyCostUSD:40,otherCostUSD:100,verifiedOffsetsUSD:50,source:'synthetic test fixture',status:'verified_inputs'});const x=fiscalCompleteness(tasks);assert.equal(x.one_time.complete,1);assert.equal(x.one_time.netUSD,null);assert.equal(x.annual.netUSD,null);assert.equal(fiscalCompleteness([tasks[0]]).one_time.netUSD,450)});
