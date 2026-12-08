@@ -24,6 +24,10 @@ export const economicMethodAnalyses={
     [
       "Reproducibility and review",
       "The existing advanced economics module enumerates feasible integer counts and rejects inconsistent input totals. A reviewer can reproduce the calculation from the three small bands and the mixed-band count, bounds and total without private records. Recheck the original USDA edition and distinguish census reference-year inventory from annual average layers. Confirm the legal interpretation of the threshold independently. Preserve published numbers and document any later revisions as new vintages rather than replacing the historical calculation. The current result is an inventory bound, not a legal eligibility census, an adoption forecast or an estimate of fiscal benefit. Independent review of the economic and legal interpretation remains outstanding."
+    ],
+    [
+      "Threshold sensitivity without an adoption forecast",
+      "Holding the archived eight-farm mixed band and 6,800 layers constant, integer enumeration gives 0–6 farms below 500, 0–7 below 700, 2–8 below 1,000 and 4–8 below 1,500. Adding the 4,092 smaller-band farms yields historical identification ranges, not estimates of participation. These alternative cutoffs are mathematical stress tests, not proposed amendments. The existing [county source and methodology](/arkansas/counties/method/) remains essential for distinguishing aggregate counts from individual ownership."
     ]
   ],
   "/economics/intelligence/evidence/markets/": [
@@ -50,6 +54,10 @@ export const economicMethodAnalyses={
     [
       "Policy interpretation",
       "The historical figures establish that direct food marketing exists in Arkansas and that reported channel totals changed between census snapshots. They do not establish the incremental economic effect of the discussion draft. A credible analysis would define a baseline, a legally permitted alternative and the affected transaction population before estimating any change. Publish the source year, units, channel definition and calculation alongside every ratio. Preserve the original dataset and avoid joining its aggregate farm counts to the layer inventory as though the records identified the same farms. Independent economic review and an empirical estimate of egg-specific demand remain outstanding."
+    ],
+    [
+      "Decompose the aggregate change",
+      "Direct consumer sales per reporting farm fell from approximately $6,107 to $5,945, a nominal decrease of about 2.65 percent. The ratio reflects both changing aggregate receipts and the reporting population. It cannot identify price, quantity or product-mix effects separately. The [consumer research instrument](/economics/intelligence/measurement/consumer/) should therefore measure choices under comparable product descriptions rather than treat these aggregate ratios as willingness to pay."
     ]
   ],
   "/economics/intelligence/evidence/budget/": [
@@ -76,6 +84,10 @@ export const economicMethodAnalyses={
     [
       "Using the budget responsibly",
       "Future research should collect ordinary lawful batch observations and estimate the marginal difference between clearly defined alternatives, not subtract entire cost categories from total expenses. The [batch cost worksheet](/economics/intelligence/batch/) provides an illustrative calculation engine for water, energy, supplies, equipment allocation and time. Its inputs should be replaced with measured values only when those measurements exist. Consider cases where additional screening or packaging costs outweigh avoided expenditure. The publication is a useful regional planning reference, not a forecast of Arkansas profits, measured washing savings or consumer willingness to pay. Independent economic review and local empirical evidence remain outstanding."
+    ],
+    [
+      "Stress-test the marginal decision",
+      "At the original model defaults, approximately 779.17 dozen shift annually. The reference case generates $38.96 cash and $194.79 labor opportunity value. The added-cost scenario instead produces negative $127.92 cash and negative $194.79 labor value. The time-saving case produces $52.92 cash and $389.58 labor value. These are conditional outputs, not observed savings. The [producer observation worksheet](/economics/intelligence/measurement/producer/) should measure additional screening and retained work before attributing a positive effect to washing changes."
     ]
   ],
   "/economics/intelligence/evidence/production-value/": [
@@ -102,6 +114,10 @@ export const economicMethodAnalyses={
     [
       "Reproducible use and review",
       "A reviewer can reproduce every ratio using the source table's published units and convert thousands of dozens and thousands of dollars consistently. Record the release date and retain the data vintage because official estimates may be revised. Report nominal value and physical volume separately and avoid presenting the aggregate ratio as a retail quote. The [producer observation worksheet](/economics/intelligence/measurement/producer/) and [consumer research instrument](/economics/intelligence/measurement/consumer/) identify distinct future measurements for producer practices and consumer preferences. The annual series establishes the scale of Arkansas's egg industry, not the incremental consequences of the discussion draft. Independent economic appraisal and policy-specific observations remain outstanding."
+    ],
+    [
+      "Separate volume and unit-value effects",
+      "Using the archived April 2026 edition, Arkansas production rose approximately 0.65 percent from 2024 to 2025, while nominal value rose 25.86 percent. Dividing reported value by published dozens yields approximately $2.54 and $3.17 respectively. This arithmetic decomposition does not identify a causal price effect, because the aggregate includes hatching and market eggs and may reflect changing composition. The [economic working paper source register](/legislators/papers/economics/sources/) preserves the vintage."
     ]
   ],
   "/economics/intelligence/measurement/": [
@@ -128,6 +144,10 @@ export const economicMethodAnalyses={
     [
       "Analysis and publication protocol",
       "Before examining outcomes, specify the calculation rules, missing-data treatment, units and comparisons. Document assumptions, distinguish observed values from hypothetical scenarios and retain adverse or null findings. Report variability across farms and uncertainty rather than only a favorable average. The [economic working paper source register](/legislators/papers/economics/sources/) provides the existing economic research foundation but does not contain a completed Arkansas field experiment. Independent reviewers should assess measurement reliability, generalizability and the feasibility of the proposed design. No measured washing savings, statewide demand estimate or causal policy effect is claimed. The deliverable is a reproducible research method and a clear statement of the evidence still required."
+    ],
+    [
+      "Zero volume and denominator discipline",
+      "If no dozens shift, incremental per-dozen savings and labor value are zero, but a committed transition cost can still produce negative cash. A break-even price per shifted dozen is undefined in that case. A batch study should retain zero-sales observations rather than drop them and thereby select successful transactions. The [producer observation worksheet](/economics/intelligence/measurement/producer/) should distinguish missing records from observed zeros and distinguish sunk spending from incremental commitments."
     ]
   ],
   "/economics/intelligence/fiscal/": [
@@ -154,6 +174,10 @@ export const economicMethodAnalyses={
     [
       "Current disposition",
       "All eight fiscal tasks retain unmeasured status in the original dataset, with no verified complete input sets. The one-time and recurring totals are therefore unknown. The [producer observation worksheet](/economics/intelligence/measurement/producer/) addresses private producer observations and cannot fill the public agency worksheet. Obtain an official interpretation of responsibilities, actual baseline workload, incremental resources and lawful fee treatment before producing a proposal-specific fiscal estimate. Record the source and date of each verified input and retain unresolved fields explicitly. No official request, fiscal approval, cost-neutrality conclusion or net public benefit has been established by the project. Independent review remains necessary."
+    ],
+    [
+      "Completeness is not a zero-cost assumption",
+      "An illustrative verified one-time task costing $450 cannot establish a complete one-time total when another task remains unmeasured. Even a complete recurring estimate does not establish the initial implementation cost. The fiscal model therefore reports period-specific completeness and leaves incomplete totals null. The [exact rulemaking provision](/bill/rules/text/) helps identify which activities require agency confirmation; no hypothetical task value is an official fiscal estimate."
     ]
   ],
   "/arkansas/atlas/distribution/": [
@@ -180,6 +204,10 @@ export const economicMethodAnalyses={
     [
       "Policy interpretation and limits",
       "A large proportion of farms in smaller inventory categories does not demonstrate that most eggs are produced by those farms, and a small inventory share does not establish their economic insignificance. The proposed route concerns a defined transaction rather than the entire egg market. The [producer observation worksheet](/economics/intelligence/measurement/producer/) provides a way to measure farm-level handling costs separately. No inference about producer demographics, political support, sales activity or consumer demand is justified by the inventory bands alone. Retain the original census year and source, and recheck detailed tables when access is restored. Independent review remains outstanding."
+    ],
+    [
+      "Compare concentration on matched denominators",
+      "The three smaller bands contain 90.43 percent of reporting farms but only approximately 0.65 percent of reported layers. Their aggregate mean is about 22.9 layers per reporting farm; the remaining 433 farms average about 33,090 layers. Neither mean reveals a median or individual flock. The [county source and methodology](/arkansas/counties/method/) preserves confidentiality and prevents converting suppressed inventory values into invented local estimates."
     ]
   ],
   "/arkansas/atlas/history/": [
@@ -206,6 +234,10 @@ export const economicMethodAnalyses={
     [
       "Legislative relevance and reproducibility",
       "The historical inventory series provides context for the agricultural population to which the proposal might be relevant. It does not demonstrate increasing demand for unwashed eggs or establish that the proposed change would alter farm numbers. The [exact eligibility provision](/bill/eligibility/text/) defines a narrower legal inquiry than the census category. Reproduce each percentage with the archived values and retain the baseline and reference years alongside the calculation. Independent economic review should evaluate any further interpretation and identify additional evidence needed for causal or predictive analysis. The current atlas remains a descriptive inventory resource, not a projection of future adoption or sales."
+    ],
+    [
+      "Separate extensive and intensive changes",
+      "Between the two archived census snapshots, reporting farms rose from 4,249 to 4,525, approximately 6.50 percent, while layers rose from 12,285,533 to 14,421,929, approximately 17.39 percent. The smaller-band count rose from 3,879 to 4,092, approximately 5.49 percent. These are aggregate changes, not matched farm histories. The [exact eligibility provision](/bill/eligibility/text/) cannot be applied retrospectively to infer individual producer participation."
     ]
   ]
 };

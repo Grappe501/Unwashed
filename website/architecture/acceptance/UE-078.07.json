@@ -7,7 +7,7 @@
       "id": "econ_threshold",
       "route": "/economics/intelligence/evidence/threshold/",
       "title": "Inventory threshold bounds",
-      "words": 626,
+      "words": 691,
       "minimum": 500,
       "wordGate": true,
       "sections": [
@@ -16,7 +16,8 @@
         "Derive the feasible range",
         "Interpret bounds rather than estimate probability",
         "Implications for legislative modeling",
-        "Reproducibility and review"
+        "Reproducibility and review",
+        "Threshold sensitivity without an adoption forecast"
       ],
       "contextualLinks": [
         "/bill/eligibility/text/",
@@ -36,13 +37,18 @@
         "limitation": true,
         "method": true
       },
-      "disposition": "structural_review_only_primary_source_and_specialist_review_pending"
+      "disposition": "structural_review_only_primary_source_and_specialist_review_pending",
+      "baselineWords": 626,
+      "economicReview": {
+        "status": "archived_arithmetic_and_scenario_synthesis_added",
+        "limitations": "No fresh primary source certification or observed policy effects"
+      }
     },
     {
       "id": "econ_markets",
       "route": "/economics/intelligence/evidence/markets/",
       "title": "Historical food sales",
-      "words": 572,
+      "words": 633,
       "minimum": 500,
       "wordGate": true,
       "sections": [
@@ -51,7 +57,8 @@
         "Regional retail and institutional channel",
         "Nominal values and composition",
         "A measurement pathway",
-        "Policy interpretation"
+        "Policy interpretation",
+        "Decompose the aggregate change"
       ],
       "contextualLinks": [
         "/legislators/papers/economics/sources/",
@@ -69,13 +76,18 @@
         "limitation": true,
         "method": true
       },
-      "disposition": "structural_review_only_primary_source_and_specialist_review_pending"
+      "disposition": "structural_review_only_primary_source_and_specialist_review_pending",
+      "baselineWords": 572,
+      "economicReview": {
+        "status": "archived_arithmetic_and_scenario_synthesis_added",
+        "limitations": "No fresh primary source certification or observed policy effects"
+      }
     },
     {
       "id": "econ_budget",
       "route": "/economics/intelligence/evidence/budget/",
       "title": "Regional enterprise budget",
-      "words": 584,
+      "words": 654,
       "minimum": 500,
       "wordGate": true,
       "sections": [
@@ -84,7 +96,8 @@
         "Labor intensity and attribution",
         "Capital costs and retained obligations",
         "Source inconsistencies and uncertainty",
-        "Using the budget responsibly"
+        "Using the budget responsibly",
+        "Stress-test the marginal decision"
       ],
       "contextualLinks": [
         "/legislators/papers/economics/sources/",
@@ -103,13 +116,18 @@
         "limitation": true,
         "method": true
       },
-      "disposition": "structural_review_only_primary_source_and_specialist_review_pending"
+      "disposition": "structural_review_only_primary_source_and_specialist_review_pending",
+      "baselineWords": 584,
+      "economicReview": {
+        "status": "archived_arithmetic_and_scenario_synthesis_added",
+        "limitations": "No fresh primary source certification or observed policy effects"
+      }
     },
     {
       "id": "econ_production",
       "route": "/economics/intelligence/evidence/production-value/",
       "title": "Egg production value",
-      "words": 542,
+      "words": 608,
       "minimum": 500,
       "wordGate": true,
       "sections": [
@@ -118,7 +136,8 @@
         "Derived unit values",
         "National comparison",
         "Avoid a misleading statewide multiplier",
-        "Reproducible use and review"
+        "Reproducible use and review",
+        "Separate volume and unit-value effects"
       ],
       "contextualLinks": [
         "/legislators/papers/economics/sources/",
@@ -140,13 +159,18 @@
         "limitation": true,
         "method": true
       },
-      "disposition": "structural_review_only_primary_source_and_specialist_review_pending"
+      "disposition": "structural_review_only_primary_source_and_specialist_review_pending",
+      "baselineWords": 542,
+      "economicReview": {
+        "status": "archived_arithmetic_and_scenario_synthesis_added",
+        "limitations": "No fresh primary source certification or observed policy effects"
+      }
     },
     {
       "id": "econ_measurement",
       "route": "/economics/intelligence/measurement/",
       "title": "Empirical measurement protocol",
-      "words": 579,
+      "words": 646,
       "minimum": 500,
       "wordGate": true,
       "sections": [
@@ -155,7 +179,8 @@
         "Reproducible cost identity",
         "Separate output, sales and waste",
         "Consumer evidence",
-        "Analysis and publication protocol"
+        "Analysis and publication protocol",
+        "Zero volume and denominator discipline"
       ],
       "contextualLinks": [
         "/economics/intelligence/measurement/producer/",
@@ -178,13 +203,18 @@
         "limitation": true,
         "method": true
       },
-      "disposition": "structural_review_only_primary_source_and_specialist_review_pending"
+      "disposition": "structural_review_only_primary_source_and_specialist_review_pending",
+      "baselineWords": 579,
+      "economicReview": {
+        "status": "archived_arithmetic_and_scenario_synthesis_added",
+        "limitations": "No fresh primary source certification or observed policy effects"
+      }
     },
     {
       "id": "econ_fiscal",
       "route": "/economics/intelligence/fiscal/",
       "title": "Fiscal impact and uncertainties",
-      "words": 566,
+      "words": 628,
       "minimum": 500,
       "wordGate": true,
       "sections": [
@@ -193,7 +223,8 @@
         "Reproducible cost equation",
         "Legal scope and workload",
         "Uncertainty and incident response",
-        "Current disposition"
+        "Current disposition",
+        "Completeness is not a zero-cost assumption"
       ],
       "contextualLinks": [
         "/legislators/papers/economics/sources/",
@@ -219,13 +250,18 @@
         "limitation": true,
         "method": true
       },
-      "disposition": "structural_review_only_primary_source_and_specialist_review_pending"
+      "disposition": "structural_review_only_primary_source_and_specialist_review_pending",
+      "baselineWords": 566,
+      "economicReview": {
+        "status": "archived_arithmetic_and_scenario_synthesis_added",
+        "limitations": "No fresh primary source certification or observed policy effects"
+      }
     },
     {
       "id": "atlas_distribution",
       "route": "/arkansas/atlas/distribution/",
       "title": "Statewide flock-size distribution",
-      "words": 546,
+      "words": 607,
       "minimum": 500,
       "wordGate": true,
       "sections": [
@@ -234,7 +270,8 @@
         "Concentration and the upper bands",
         "The mixed threshold band",
         "County composition and aggregation",
-        "Policy interpretation and limits"
+        "Policy interpretation and limits",
+        "Compare concentration on matched denominators"
       ],
       "contextualLinks": [
         "/arkansas/counties/method/",
@@ -253,13 +290,18 @@
         "limitation": true,
         "method": true
       },
-      "disposition": "structural_review_only_primary_source_and_specialist_review_pending"
+      "disposition": "structural_review_only_primary_source_and_specialist_review_pending",
+      "baselineWords": 546,
+      "economicReview": {
+        "status": "archived_arithmetic_and_scenario_synthesis_added",
+        "limitations": "No fresh primary source certification or observed policy effects"
+      }
     },
     {
       "id": "atlas_history",
       "route": "/arkansas/atlas/history/",
       "title": "Historical statewide inventory",
-      "words": 559,
+      "words": 617,
       "minimum": 500,
       "wordGate": true,
       "sections": [
@@ -268,7 +310,8 @@
         "Composition within smaller bands",
         "Changes in layer inventory",
         "Limits of geographic interpretation",
-        "Legislative relevance and reproducibility"
+        "Legislative relevance and reproducibility",
+        "Separate extensive and intensive changes"
       ],
       "contextualLinks": [
         "/legislators/papers/economics/sources/",
@@ -287,7 +330,12 @@
         "limitation": true,
         "method": true
       },
-      "disposition": "structural_review_only_primary_source_and_specialist_review_pending"
+      "disposition": "structural_review_only_primary_source_and_specialist_review_pending",
+      "baselineWords": 559,
+      "economicReview": {
+        "status": "archived_arithmetic_and_scenario_synthesis_added",
+        "limitations": "No fresh primary source certification or observed policy effects"
+      }
     }
   ],
   "duplicateParagraphs": []
