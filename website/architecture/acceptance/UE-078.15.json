@@ -1,0 +1,543 @@
+{
+  "pass": "UE-078.15",
+  "sourceModule": "website/public-learning-analyses.mjs",
+  "baseline": "4efdb547fba0f89a7279e9ed1e1006352aaae4ca",
+  "rows": [
+    {
+      "id": "learn_law",
+      "route": "/citizens/learn/law/",
+      "title": "Public learning — law",
+      "words": 622,
+      "minimum": 500,
+      "wordGate": true,
+      "sections": [
+        "Read the law and the proposal separately",
+        "Why the buyer matters",
+        "Exceptions do not erase other duties",
+        "How legal sources differ",
+        "A practical reading exercise",
+        "What remains open"
+      ],
+      "contextualLinks": [
+        "/legislators/legal/state/203/",
+        "/bill/eligibility/text/",
+        "/bill/limits/text/",
+        "/legislators/legal/state/206/",
+        "/legislators/legal/state/212/",
+        "/legislators/legal/federal/101-17/",
+        "/legislators/legal/rule/",
+        "/legislators/papers/legal/sources/"
+      ],
+      "deepSourceIds": [
+        "ar_203",
+        "p_eligibility_text",
+        "p_limits_text",
+        "ar_206",
+        "ar_212",
+        "fed_101-17",
+        "rule",
+        "paper_legal_sources"
+      ],
+      "unmappedLinks": [],
+      "missingGraphEdges": [],
+      "signals": {
+        "limitation": true,
+        "method": true
+      },
+      "disposition": "structural_review_only_primary_source_and_specialist_review_pending"
+    },
+    {
+      "id": "learn_science",
+      "route": "/citizens/learn/science/",
+      "title": "Public learning — science",
+      "words": 609,
+      "minimum": 500,
+      "wordGate": true,
+      "sections": [
+        "Ask which outcome was measured",
+        "Quality is not a safe storage period",
+        "Competing washing findings",
+        "Detection methods and uncertainty",
+        "A critical reading exercise",
+        "Remaining scientific questions"
+      ],
+      "contextualLinks": [
+        "/research/claims/cl-01/",
+        "/research/studies/sci-012/",
+        "/research/studies/sci-003/",
+        "/research/claims/cl-03/",
+        "/research/studies/sci-009/",
+        "/research/studies/sci-016/",
+        "/research/studies/sci-008/",
+        "/research/claims/cl-06/",
+        "/legislators/papers/science/sources/"
+      ],
+      "deepSourceIds": [
+        "claim_cl-01",
+        "study_sci-012",
+        "study_sci-003",
+        "claim_cl-03",
+        "study_sci-009",
+        "study_sci-016",
+        "study_sci-008",
+        "claim_cl-06",
+        "paper_science_sources"
+      ],
+      "unmappedLinks": [],
+      "missingGraphEdges": [],
+      "signals": {
+        "limitation": true,
+        "method": true
+      },
+      "disposition": "structural_review_only_primary_source_and_specialist_review_pending"
+    },
+    {
+      "id": "learn_handling",
+      "route": "/citizens/learn/handling/",
+      "title": "Public learning — handling",
+      "words": 605,
+      "minimum": 500,
+      "wordGate": true,
+      "sections": [
+        "Handling is a sequence of responsibilities",
+        "Collection and packaging",
+        "Two different temperature contexts",
+        "Household preparation and disclosure",
+        "Traceability and response",
+        "Practical interpretation"
+      ],
+      "contextualLinks": [
+        "/bill/safety/text/",
+        "/research/studies/sci-012/",
+        "/research/studies/sci-013/",
+        "/bill/packaging/text/",
+        "/legislators/legal/federal/115-50/",
+        "/bill/refrigeration/text/",
+        "/legislators/legal/federal/101-17/",
+        "/bill/records/text/",
+        "/research/studies/sci-018/"
+      ],
+      "deepSourceIds": [
+        "p_safety_text",
+        "study_sci-012",
+        "study_sci-013",
+        "p_packaging_text",
+        "fed_115-50",
+        "p_refrigeration_text",
+        "fed_101-17",
+        "p_records_text",
+        "study_sci-018"
+      ],
+      "unmappedLinks": [],
+      "missingGraphEdges": [],
+      "signals": {
+        "limitation": true,
+        "method": true
+      },
+      "disposition": "structural_review_only_primary_source_and_specialist_review_pending"
+    },
+    {
+      "id": "learn_farms",
+      "route": "/citizens/learn/farms/",
+      "title": "Public learning — farms",
+      "words": 623,
+      "minimum": 500,
+      "wordGate": true,
+      "sections": [
+        "What an agricultural inventory counts",
+        "Compare the correct denominators",
+        "County comparisons",
+        "The proposed threshold is not a census band",
+        "Historical comparisons require care",
+        "What local research could establish"
+      ],
+      "contextualLinks": [
+        "/arkansas/counties/method/",
+        "/arkansas/counties/benton/bands/",
+        "/arkansas/counties/carroll/bands/",
+        "/arkansas/counties/lee/bands/",
+        "/arkansas/counties/white/bands/",
+        "/bill/eligibility/text/",
+        "/economics/intelligence/evidence/threshold/",
+        "/legislators/papers/economics/sources/",
+        "/economics/intelligence/measurement/producer/"
+      ],
+      "deepSourceIds": [
+        "county_method",
+        "county_benton_bands",
+        "county_carroll_bands",
+        "county_lee_bands",
+        "county_white_bands",
+        "p_eligibility_text",
+        "paper_economics_sources",
+        "econ_measure_producer"
+      ],
+      "unmappedLinks": [],
+      "missingGraphEdges": [],
+      "signals": {
+        "limitation": true,
+        "method": true
+      },
+      "disposition": "structural_review_only_primary_source_and_specialist_review_pending"
+    },
+    {
+      "id": "learn_economics",
+      "route": "/citizens/learn/economics/",
+      "title": "Public learning — economics",
+      "words": 603,
+      "minimum": 500,
+      "wordGate": true,
+      "sections": [
+        "Distinguish a cost question from a benefit claim",
+        "Reproduce a small example",
+        "Costs that may continue",
+        "Sales and consumer choice",
+        "Public costs are separate",
+        "What evidence would change the conclusion"
+      ],
+      "contextualLinks": [
+        "/legislators/papers/economics/sources/",
+        "/economics/intelligence/batch/",
+        "/legislators/papers/economics/section-4/",
+        "/legislators/papers/economics/section-3/",
+        "/bill/refrigeration/text/",
+        "/economics/intelligence/measurement/consumer/",
+        "/legislators/papers/economics/section-5/",
+        "/economics/intelligence/measurement/producer/"
+      ],
+      "deepSourceIds": [
+        "paper_economics_sources",
+        "paper_economics_s4",
+        "paper_economics_s3",
+        "p_refrigeration_text",
+        "econ_measure_consumer",
+        "paper_economics_s5",
+        "econ_measure_producer"
+      ],
+      "unmappedLinks": [],
+      "missingGraphEdges": [],
+      "signals": {
+        "limitation": true,
+        "method": true
+      },
+      "disposition": "structural_review_only_primary_source_and_specialist_review_pending"
+    },
+    {
+      "id": "learn_evidence",
+      "route": "/citizens/learn/evidence/",
+      "title": "Public learning — evidence",
+      "words": 635,
+      "minimum": 500,
+      "wordGate": true,
+      "sections": [
+        "A source link is a starting point",
+        "Authority and current applicability",
+        "Scientific claims and study scope",
+        "Data and arithmetic",
+        "A claim-checking exercise",
+        "Review and uncertainty"
+      ],
+      "contextualLinks": [
+        "/research/discovery/method/",
+        "/legislators/legal/state/202/",
+        "/research/studies/sci-008/",
+        "/research/claims/cl-06/",
+        "/arkansas/counties/method/",
+        "/legislators/papers/economics/section-4/",
+        "/legislators/papers/economics/sources/",
+        "/legislators/review/method/"
+      ],
+      "deepSourceIds": [
+        "discovery_method",
+        "ar_202",
+        "study_sci-008",
+        "claim_cl-06",
+        "county_method",
+        "paper_economics_s4",
+        "paper_economics_sources",
+        "review_method"
+      ],
+      "unmappedLinks": [],
+      "missingGraphEdges": [],
+      "signals": {
+        "limitation": true,
+        "method": true
+      },
+      "disposition": "structural_review_only_primary_source_and_specialist_review_pending"
+    },
+    {
+      "id": "media_editorial",
+      "route": "/citizens/media/editorial/",
+      "title": "Editorial source desk",
+      "words": 602,
+      "minimum": 500,
+      "wordGate": true,
+      "sections": [
+        "Separate reporting from interpretation",
+        "Legal reporting and scope",
+        "Scientific reporting and counterevidence",
+        "Agricultural and economic reporting",
+        "Comparative reporting",
+        "Editorial verification checklist"
+      ],
+      "contextualLinks": [
+        "/bill/full-text/",
+        "/legislators/legal/state/203/",
+        "/legislators/legal/federal/101-17/",
+        "/legislators/papers/science/sources/",
+        "/research/studies/sci-008/",
+        "/research/studies/sci-012/",
+        "/arkansas/counties/method/",
+        "/legislators/papers/economics/sources/",
+        "/research/states/wi/",
+        "/legislators/review/method/"
+      ],
+      "deepSourceIds": [
+        "draft",
+        "ar_203",
+        "fed_101-17",
+        "paper_science_sources",
+        "study_sci-008",
+        "study_sci-012",
+        "county_method",
+        "paper_economics_sources",
+        "state_wi",
+        "review_method"
+      ],
+      "unmappedLinks": [],
+      "missingGraphEdges": [],
+      "signals": {
+        "limitation": true,
+        "method": true
+      },
+      "disposition": "structural_review_only_primary_source_and_specialist_review_pending"
+    },
+    {
+      "id": "citizen_writing",
+      "route": "/citizens/writing/",
+      "title": "Writing source pack",
+      "words": 612,
+      "minimum": 500,
+      "wordGate": true,
+      "sections": [
+        "An independent writing framework",
+        "Build an accurate factual paragraph",
+        "Explain competing evidence",
+        "Use numbers with their context",
+        "Distinguish values from evidence",
+        "Final check before sharing"
+      ],
+      "contextualLinks": [
+        "/bill/full-text/",
+        "/legislators/legal/state/203/",
+        "/bill/limits/text/",
+        "/legislators/papers/science/sources/",
+        "/research/claims/cl-06/",
+        "/arkansas/counties/method/",
+        "/legislators/papers/economics/section-4/",
+        "/legislators/papers/implementation/sources/",
+        "/legislators/review/method/"
+      ],
+      "deepSourceIds": [
+        "draft",
+        "ar_203",
+        "p_limits_text",
+        "paper_science_sources",
+        "claim_cl-06",
+        "county_method",
+        "paper_economics_s4",
+        "paper_implementation_sources",
+        "review_method"
+      ],
+      "unmappedLinks": [],
+      "missingGraphEdges": [],
+      "signals": {
+        "limitation": true,
+        "method": true
+      },
+      "disposition": "structural_review_only_primary_source_and_specialist_review_pending"
+    },
+    {
+      "id": "media_law",
+      "route": "/citizens/media/law/",
+      "title": "law factual graphic",
+      "words": 609,
+      "minimum": 500,
+      "wordGate": true,
+      "sections": [
+        "Read the graphic as a scoped statement",
+        "The existing legal mechanism",
+        "What the draft would change",
+        "Safeguards and retained duties",
+        "How to interpret a shared copy",
+        "Remaining decisions"
+      ],
+      "contextualLinks": [
+        "/citizens/media/law/sources/",
+        "/legislators/legal/state/203/",
+        "/bill/eligibility/text/",
+        "/bill/limits/text/",
+        "/bill/safety/text/",
+        "/bill/refrigeration/text/",
+        "/legislators/legal/federal/101-17/",
+        "/legislators/papers/legal/sources/",
+        "/legislators/legal/rule/"
+      ],
+      "deepSourceIds": [
+        "media_law_sources",
+        "ar_203",
+        "p_eligibility_text",
+        "p_limits_text",
+        "p_safety_text",
+        "p_refrigeration_text",
+        "fed_101-17",
+        "paper_legal_sources",
+        "rule"
+      ],
+      "unmappedLinks": [],
+      "missingGraphEdges": [],
+      "signals": {
+        "limitation": true,
+        "method": true
+      },
+      "disposition": "structural_review_only_primary_source_and_specialist_review_pending"
+    },
+    {
+      "id": "media_farms",
+      "route": "/citizens/media/farms/",
+      "title": "farms factual graphic",
+      "words": 631,
+      "minimum": 500,
+      "wordGate": true,
+      "sections": [
+        "The number has a defined population",
+        "Reproduce the calculation",
+        "What geographic comparisons show",
+        "A threshold is not an eligibility count",
+        "Avoid economic extrapolation",
+        "Sharing the factual image"
+      ],
+      "contextualLinks": [
+        "/citizens/media/farms/sources/",
+        "/arkansas/counties/method/",
+        "/arkansas/counties/benton/bands/",
+        "/arkansas/counties/carroll/bands/",
+        "/arkansas/counties/lee/bands/",
+        "/arkansas/counties/white/bands/",
+        "/economics/intelligence/evidence/threshold/",
+        "/bill/eligibility/text/",
+        "/economics/intelligence/measurement/producer/"
+      ],
+      "deepSourceIds": [
+        "media_farms_sources",
+        "county_method",
+        "county_benton_bands",
+        "county_carroll_bands",
+        "county_lee_bands",
+        "county_white_bands",
+        "p_eligibility_text",
+        "econ_measure_producer"
+      ],
+      "unmappedLinks": [],
+      "missingGraphEdges": [],
+      "signals": {
+        "limitation": true,
+        "method": true
+      },
+      "disposition": "structural_review_only_primary_source_and_specialist_review_pending"
+    },
+    {
+      "id": "media_safety",
+      "route": "/citizens/media/safety/",
+      "title": "safety factual graphic",
+      "words": 628,
+      "minimum": 500,
+      "wordGate": true,
+      "sections": [
+        "The graphic distinguishes quality and safety",
+        "Physical quality evidence",
+        "Microbial measurements and competing findings",
+        "Household and retail contexts",
+        "A critical interpretation example",
+        "Remaining review"
+      ],
+      "contextualLinks": [
+        "/citizens/media/safety/sources/",
+        "/research/studies/sci-002/",
+        "/research/studies/sci-003/",
+        "/research/claims/cl-03/",
+        "/research/studies/sci-007/",
+        "/research/studies/sci-008/",
+        "/research/studies/sci-012/",
+        "/legislators/legal/federal/115-50/",
+        "/bill/refrigeration/text/",
+        "/research/claims/cl-06/"
+      ],
+      "deepSourceIds": [
+        "media_safety_sources",
+        "study_sci-002",
+        "study_sci-003",
+        "claim_cl-03",
+        "study_sci-007",
+        "study_sci-008",
+        "study_sci-012",
+        "fed_115-50",
+        "p_refrigeration_text",
+        "claim_cl-06"
+      ],
+      "unmappedLinks": [],
+      "missingGraphEdges": [],
+      "signals": {
+        "limitation": true,
+        "method": true
+      },
+      "disposition": "structural_review_only_primary_source_and_specialist_review_pending"
+    },
+    {
+      "id": "media_states",
+      "route": "/citizens/media/states/",
+      "title": "states factual graphic",
+      "words": 610,
+      "minimum": 500,
+      "wordGate": true,
+      "sections": [
+        "Coverage is not a permission count",
+        "Reproduce the coverage ratios",
+        "Different destinations and exemptions",
+        "Method recognition and unresolved versions",
+        "Comparative law is not comparative safety",
+        "Sharing and future verification"
+      ],
+      "contextualLinks": [
+        "/citizens/media/states/sources/",
+        "/legislators/papers/precedents/sources/",
+        "/research/states/wi/",
+        "/research/states/or/",
+        "/research/states/wa/",
+        "/research/states/il/",
+        "/research/states/ut/",
+        "/research/claims/cl-06/",
+        "/legislators/review/method/"
+      ],
+      "deepSourceIds": [
+        "media_states_sources",
+        "paper_precedents_sources",
+        "state_wi",
+        "state_or",
+        "state_wa",
+        "state_il",
+        "state_ut",
+        "claim_cl-06",
+        "review_method"
+      ],
+      "unmappedLinks": [],
+      "missingGraphEdges": [],
+      "signals": {
+        "limitation": true,
+        "method": true
+      },
+      "disposition": "structural_review_only_primary_source_and_specialist_review_pending"
+    }
+  ],
+  "duplicateParagraphs": []
+}

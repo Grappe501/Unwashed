@@ -1,0 +1,540 @@
+{
+  "pass": "UE-078.14",
+  "sourceModule": "website/review-paper-analyses.mjs",
+  "baseline": "4efdb547fba0f89a7279e9ed1e1006352aaae4ca",
+  "rows": [
+    {
+      "id": "paper_legal",
+      "route": "/legislators/papers/legal/",
+      "title": "Statutory design and regulatory compatibility",
+      "words": 629,
+      "minimum": 500,
+      "wordGate": true,
+      "sections": [
+        "A narrow statutory mechanism rather than a general exemption",
+        "Crosswalk and competing interpretations",
+        "Federal compatibility and the source record",
+        "Boundary cases and safeguards",
+        "Acceptance criteria for independent legal review",
+        "Disposition and downstream consequences"
+      ],
+      "contextualLinks": [
+        "/legislators/papers/legal/section-1/",
+        "/legislators/papers/legal/section-3/",
+        "/legislators/legal/state/209/",
+        "/legislators/papers/legal/section-9/",
+        "/legislators/legal/federal/101-17/",
+        "/legislators/legal/federal/118-1/",
+        "/legislators/papers/legal/section-7/",
+        "/legislators/papers/legal/sources/"
+      ],
+      "deepSourceIds": [
+        "paper_legal_s1",
+        "paper_legal_s3",
+        "ar_209",
+        "paper_legal_s9",
+        "fed_101-17",
+        "fed_118-1",
+        "paper_legal_s7",
+        "paper_legal_sources"
+      ],
+      "unmappedLinks": [],
+      "missingGraphEdges": [],
+      "signals": {
+        "limitation": true,
+        "method": true
+      },
+      "disposition": "structural_review_only_primary_source_and_specialist_review_pending"
+    },
+    {
+      "id": "paper_science",
+      "route": "/legislators/papers/science/",
+      "title": "Cuticle integrity, shelf life and microbiological risk",
+      "words": 614,
+      "minimum": 500,
+      "wordGate": true,
+      "sections": [
+        "Organize evidence by the question answered",
+        "Quality and storage evidence",
+        "Competing microbiological evidence",
+        "Transferability and supply-chain dependencies",
+        "Independent acceptance criteria",
+        "Unresolved comparative health outcome"
+      ],
+      "contextualLinks": [
+        "/legislators/papers/science/section-1/",
+        "/legislators/papers/science/section-2/",
+        "/research/studies/sci-003/",
+        "/legislators/papers/science/section-3/",
+        "/research/studies/sci-008/",
+        "/legislators/papers/science/section-8/",
+        "/research/studies/sci-012/",
+        "/legislators/papers/science/sources/",
+        "/research/claims/cl-06/"
+      ],
+      "deepSourceIds": [
+        "paper_science_s1",
+        "paper_science_s2",
+        "study_sci-003",
+        "paper_science_s3",
+        "study_sci-008",
+        "paper_science_s8",
+        "study_sci-012",
+        "paper_science_sources",
+        "claim_cl-06"
+      ],
+      "unmappedLinks": [],
+      "missingGraphEdges": [],
+      "signals": {
+        "limitation": true,
+        "method": true
+      },
+      "disposition": "structural_review_only_primary_source_and_specialist_review_pending"
+    },
+    {
+      "id": "paper_economics",
+      "route": "/legislators/papers/economics/",
+      "title": "Small-farm economics and measurement framework",
+      "words": 605,
+      "minimum": 500,
+      "wordGate": true,
+      "sections": [
+        "Population and estimand",
+        "Market context is not demand evidence",
+        "Reproduce the illustrative scenario",
+        "Incremental costs and legal dependencies",
+        "Measurement and acceptance criteria",
+        "Disposition and limits"
+      ],
+      "contextualLinks": [
+        "/legislators/papers/economics/section-1/",
+        "/legislators/papers/economics/section-2/",
+        "/arkansas/counties/method/",
+        "/legislators/papers/economics/section-4/",
+        "/legislators/papers/economics/section-3/",
+        "/economics/intelligence/measurement/producer/",
+        "/economics/intelligence/measurement/consumer/",
+        "/legislators/papers/economics/sources/"
+      ],
+      "deepSourceIds": [
+        "paper_economics_s1",
+        "paper_economics_s2",
+        "county_method",
+        "paper_economics_s4",
+        "paper_economics_s3",
+        "econ_measure_producer",
+        "econ_measure_consumer",
+        "paper_economics_sources"
+      ],
+      "unmappedLinks": [],
+      "missingGraphEdges": [],
+      "signals": {
+        "limitation": true,
+        "method": true
+      },
+      "disposition": "structural_review_only_primary_source_and_specialist_review_pending"
+    },
+    {
+      "id": "paper_precedents",
+      "route": "/legislators/papers/precedents/",
+      "title": "Comparative state regulatory models",
+      "words": 601,
+      "minimum": 500,
+      "wordGate": true,
+      "sections": [
+        "Comparison of mechanisms",
+        "Explicit product categories with different destinations",
+        "Cleanliness and exemption distinctions",
+        "Border precedents and uncertain versions",
+        "Review acceptance and policy transfer",
+        "Current disposition"
+      ],
+      "contextualLinks": [
+        "/legislators/papers/precedents/section-1/",
+        "/legislators/papers/precedents/section-2/",
+        "/research/states/wi/",
+        "/legislators/papers/precedents/section-3/",
+        "/research/states/wa/",
+        "/research/states/mi/",
+        "/legislators/papers/precedents/section-8/",
+        "/research/states/ut/",
+        "/legislators/papers/precedents/sources/"
+      ],
+      "deepSourceIds": [
+        "paper_precedents_s1",
+        "paper_precedents_s2",
+        "state_wi",
+        "paper_precedents_s3",
+        "state_wa",
+        "state_mi",
+        "paper_precedents_s8",
+        "state_ut",
+        "paper_precedents_sources"
+      ],
+      "unmappedLinks": [],
+      "missingGraphEdges": [],
+      "signals": {
+        "limitation": true,
+        "method": true
+      },
+      "disposition": "structural_review_only_primary_source_and_specialist_review_pending"
+    },
+    {
+      "id": "paper_implementation",
+      "route": "/legislators/papers/implementation/",
+      "title": "Implementation, oversight and outstanding decisions",
+      "words": 610,
+      "minimum": 500,
+      "wordGate": true,
+      "sections": [
+        "Separate authorization from operational readiness",
+        "Safeguards operate at distinct stages",
+        "Authority, responsibility and sequencing",
+        "Traceability and proportionality",
+        "Resources and independent acceptance",
+        "Governance and remaining decisions"
+      ],
+      "contextualLinks": [
+        "/legislators/papers/implementation/section-1/",
+        "/legislators/papers/implementation/section-2/",
+        "/bill/refrigeration/text/",
+        "/legislators/papers/implementation/section-3/",
+        "/legislators/legal/state/209/",
+        "/legislators/legal/state/214/",
+        "/legislators/papers/implementation/section-8/",
+        "/legislators/papers/implementation/section-5/",
+        "/legislators/papers/implementation/sources/"
+      ],
+      "deepSourceIds": [
+        "paper_implementation_s1",
+        "paper_implementation_s2",
+        "p_refrigeration_text",
+        "paper_implementation_s3",
+        "ar_209",
+        "ar_214",
+        "paper_implementation_s8",
+        "paper_implementation_s5",
+        "paper_implementation_sources"
+      ],
+      "unmappedLinks": [],
+      "missingGraphEdges": [],
+      "signals": {
+        "limitation": true,
+        "method": true
+      },
+      "disposition": "structural_review_only_primary_source_and_specialist_review_pending"
+    },
+    {
+      "id": "review_group_legal",
+      "route": "/legislators/review/legal/",
+      "title": "Arkansas and federal legal review",
+      "words": 619,
+      "minimum": 500,
+      "wordGate": true,
+      "sections": [
+        "Scope of the legal workstream",
+        "Authoritative text and version control",
+        "Transaction-specific crosswalk",
+        "Federal and administrative overlays",
+        "Disposition and acceptance conditions",
+        "Dependencies and preservation"
+      ],
+      "contextualLinks": [
+        "/legislators/review/method/",
+        "/legislators/legal/state/202/",
+        "/legislators/legal/state/203/",
+        "/legislators/papers/legal/sources/",
+        "/bill/eligibility/text/",
+        "/legislators/legal/state/209/",
+        "/legislators/legal/federal/115-50/",
+        "/legislators/legal/federal/101-17/"
+      ],
+      "deepSourceIds": [
+        "review_method",
+        "ar_202",
+        "ar_203",
+        "paper_legal_sources",
+        "p_eligibility_text",
+        "ar_209",
+        "fed_115-50",
+        "fed_101-17"
+      ],
+      "unmappedLinks": [],
+      "missingGraphEdges": [],
+      "signals": {
+        "limitation": true,
+        "method": true
+      },
+      "disposition": "structural_review_only_primary_source_and_specialist_review_pending"
+    },
+    {
+      "id": "review_group_science",
+      "route": "/legislators/review/science/",
+      "title": "Scientific and food-safety appraisal",
+      "words": 617,
+      "minimum": 500,
+      "wordGate": true,
+      "sections": [
+        "Scope and evidence classification",
+        "First acceptance criterion: methods and contrary evidence",
+        "Second acceptance criterion: distinguish endpoints",
+        "Comparator and transferability",
+        "Third acceptance criterion: disposition and public wording",
+        "Current status and boundaries"
+      ],
+      "contextualLinks": [
+        "/legislators/review/method/",
+        "/legislators/papers/science/sources/",
+        "/research/studies/sci-007/",
+        "/research/studies/sci-016/",
+        "/research/claims/cl-01/",
+        "/research/studies/sci-008/",
+        "/research/studies/sci-003/",
+        "/research/studies/sci-012/",
+        "/legislators/review/assignment/cl-06/"
+      ],
+      "deepSourceIds": [
+        "review_method",
+        "paper_science_sources",
+        "study_sci-007",
+        "study_sci-016",
+        "claim_cl-01",
+        "study_sci-008",
+        "study_sci-003",
+        "study_sci-012",
+        "review_assignment_cl06"
+      ],
+      "unmappedLinks": [],
+      "missingGraphEdges": [],
+      "signals": {
+        "limitation": true,
+        "method": true
+      },
+      "disposition": "structural_review_only_primary_source_and_specialist_review_pending"
+    },
+    {
+      "id": "review_group_states",
+      "route": "/legislators/review/states/",
+      "title": "State regulatory verification",
+      "words": 626,
+      "minimum": 500,
+      "wordGate": true,
+      "sections": [
+        "A census of research assignments, not settled law",
+        "First acceptance criterion: current controlling authority",
+        "Second acceptance criterion: scope of the pathway",
+        "Method-specific and applicability-specific comparisons",
+        "Third acceptance criterion: classification and limits",
+        "Current disposition"
+      ],
+      "contextualLinks": [
+        "/legislators/review/method/",
+        "/legislators/papers/precedents/sources/",
+        "/research/states/ut/",
+        "/research/states/ny/",
+        "/research/states/wi/",
+        "/research/states/il/",
+        "/research/states/wa/",
+        "/research/states/or/",
+        "/research/claims/cl-06/"
+      ],
+      "deepSourceIds": [
+        "review_method",
+        "paper_precedents_sources",
+        "state_ut",
+        "state_ny",
+        "state_wi",
+        "state_il",
+        "state_wa",
+        "state_or",
+        "claim_cl-06"
+      ],
+      "unmappedLinks": [],
+      "missingGraphEdges": [],
+      "signals": {
+        "limitation": true,
+        "method": true
+      },
+      "disposition": "structural_review_only_primary_source_and_specialist_review_pending"
+    },
+    {
+      "id": "review_group_economics",
+      "route": "/legislators/review/economics/",
+      "title": "Economic and fiscal measurement",
+      "words": 626,
+      "minimum": 500,
+      "wordGate": true,
+      "sections": [
+        "Four separate economic assignments",
+        "Consumer demand acceptance criteria",
+        "Producer-cost acceptance criteria",
+        "Public fiscal acceptance criteria",
+        "Model appraisal acceptance criteria",
+        "Disposition and evidence still needed"
+      ],
+      "contextualLinks": [
+        "/legislators/review/method/",
+        "/economics/intelligence/measurement/consumer/",
+        "/legislators/papers/economics/section-6/",
+        "/economics/intelligence/measurement/producer/",
+        "/legislators/papers/economics/section-3/",
+        "/legislators/papers/economics/section-5/",
+        "/legislators/legal/state/215/",
+        "/legislators/papers/economics/section-4/",
+        "/legislators/papers/economics/sources/"
+      ],
+      "deepSourceIds": [
+        "review_method",
+        "econ_measure_consumer",
+        "paper_economics_s6",
+        "econ_measure_producer",
+        "paper_economics_s3",
+        "paper_economics_s5",
+        "ar_215",
+        "paper_economics_s4",
+        "paper_economics_sources"
+      ],
+      "unmappedLinks": [],
+      "missingGraphEdges": [],
+      "signals": {
+        "limitation": true,
+        "method": true
+      },
+      "disposition": "structural_review_only_primary_source_and_specialist_review_pending"
+    },
+    {
+      "id": "review_group_data",
+      "route": "/legislators/review/data/",
+      "title": "Agricultural data and geography",
+      "words": 619,
+      "minimum": 500,
+      "wordGate": true,
+      "sections": [
+        "Two distinct geographic assignments",
+        "Current baseline and denominator discipline",
+        "Historical inventory acceptance criteria",
+        "Threshold bounds and evidence limitations",
+        "Geographic geometry acceptance criteria",
+        "Disposition and remaining work"
+      ],
+      "contextualLinks": [
+        "/legislators/review/method/",
+        "/arkansas/counties/method/",
+        "/arkansas/counties/lee/bands/",
+        "/arkansas/counties/white/bands/",
+        "/legislators/papers/economics/section-7/",
+        "/arkansas/counties/perry/bands/",
+        "/bill/eligibility/text/",
+        "/legislators/papers/economics/sources/"
+      ],
+      "deepSourceIds": [
+        "review_method",
+        "county_method",
+        "county_lee_bands",
+        "county_white_bands",
+        "paper_economics_s7",
+        "county_perry_bands",
+        "p_eligibility_text",
+        "paper_economics_sources"
+      ],
+      "unmappedLinks": [],
+      "missingGraphEdges": [],
+      "signals": {
+        "limitation": true,
+        "method": true
+      },
+      "disposition": "structural_review_only_primary_source_and_specialist_review_pending"
+    },
+    {
+      "id": "review_group_implementation",
+      "route": "/legislators/review/implementation/",
+      "title": "Operational safeguards and governance",
+      "words": 619,
+      "minimum": 500,
+      "wordGate": true,
+      "sections": [
+        "Two operational release gates",
+        "Identify hazards and controls",
+        "Feasible inspection and incident response",
+        "Corrective actions and evidence gaps",
+        "Rulemaking and operative date criteria",
+        "Disposition and interdependent review"
+      ],
+      "contextualLinks": [
+        "/legislators/review/method/",
+        "/bill/safety/text/",
+        "/bill/refrigeration/text/",
+        "/research/studies/sci-012/",
+        "/legislators/legal/state/209/",
+        "/legislators/legal/state/214/",
+        "/legislators/papers/implementation/section-8/",
+        "/bill/rules/text/",
+        "/bill/effective-date/text/",
+        "/legislators/papers/implementation/section-5/"
+      ],
+      "deepSourceIds": [
+        "review_method",
+        "p_safety_text",
+        "p_refrigeration_text",
+        "study_sci-012",
+        "ar_209",
+        "ar_214",
+        "paper_implementation_s8",
+        "p_rules_text",
+        "p_effective_date_text",
+        "paper_implementation_s5"
+      ],
+      "unmappedLinks": [],
+      "missingGraphEdges": [],
+      "signals": {
+        "limitation": true,
+        "method": true
+      },
+      "disposition": "structural_review_only_primary_source_and_specialist_review_pending"
+    },
+    {
+      "id": "review_group_publication",
+      "route": "/legislators/review/publication/",
+      "title": "Publication and source verification",
+      "words": 601,
+      "minimum": 500,
+      "wordGate": true,
+      "sections": [
+        "Six publication assurance assignments",
+        "Review every canonical section",
+        "Source exceptions and contrary findings",
+        "Versioned disposition and correction",
+        "Publication quality and runtime acceptance",
+        "Current status"
+      ],
+      "contextualLinks": [
+        "/legislators/review/method/",
+        "/legislators/papers/legal/sources/",
+        "/legislators/papers/science/sources/",
+        "/legislators/papers/economics/sources/",
+        "/legislators/papers/precedents/sources/",
+        "/legislators/papers/implementation/sources/",
+        "/research/discovery/method/",
+        "/legislators/papers/science/read/"
+      ],
+      "deepSourceIds": [
+        "review_method",
+        "paper_legal_sources",
+        "paper_science_sources",
+        "paper_economics_sources",
+        "paper_precedents_sources",
+        "paper_implementation_sources",
+        "discovery_method",
+        "paper_science_full"
+      ],
+      "unmappedLinks": [],
+      "missingGraphEdges": [],
+      "signals": {
+        "limitation": true,
+        "method": true
+      },
+      "disposition": "structural_review_only_primary_source_and_specialist_review_pending"
+    }
+  ],
+  "duplicateParagraphs": []
+}

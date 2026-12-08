@@ -1,0 +1,403 @@
+{
+  "pass": "UE-078.13",
+  "sourceModule": "website/discovery-analyses.mjs",
+  "baseline": "4efdb547fba0f89a7279e9ed1e1006352aaae4ca",
+  "rows": [
+    {
+      "id": "pathways",
+      "route": "/research/states/pathways/",
+      "title": "Comparable regulatory pathways",
+      "words": 645,
+      "minimum": 500,
+      "wordGate": true,
+      "sections": [
+        "The transaction as the unit of analysis",
+        "Different legal mechanisms",
+        "Cleaning methods and establishment exemptions",
+        "Building a comparable transaction matrix",
+        "Selection and interpretation",
+        "Decisions still required"
+      ],
+      "contextualLinks": [
+        "/legislators/legal/state/203/",
+        "/research/states/wi/",
+        "/research/states/wa/",
+        "/research/states/or/",
+        "/research/states/il/",
+        "/research/states/mi/",
+        "/research/claims/cl-06/"
+      ],
+      "deepSourceIds": [
+        "ar_203",
+        "state_wi",
+        "state_wa",
+        "state_or",
+        "state_il",
+        "state_mi",
+        "claim_cl-06"
+      ],
+      "unmappedLinks": [],
+      "missingGraphEdges": [],
+      "signals": {
+        "limitation": true,
+        "method": true
+      },
+      "disposition": "structural_review_only_primary_source_and_specialist_review_pending"
+    },
+    {
+      "id": "discovery_gaps",
+      "route": "/research/discovery/gaps/",
+      "title": "Research gaps",
+      "words": 635,
+      "minimum": 500,
+      "wordGate": true,
+      "sections": [
+        "Understanding an unresolved question",
+        "Legal gaps constrain the implementation scope",
+        "Scientific gaps require endpoint alignment",
+        "Economic and geographical dependencies",
+        "Dependency-based prioritization",
+        "Closure is a documented decision"
+      ],
+      "contextualLinks": [
+        "/research/discovery/method/",
+        "/legislators/legal/state/203/",
+        "/legislators/legal/state/209/",
+        "/research/claims/cl-06/",
+        "/research/studies/sci-008/",
+        "/arkansas/counties/method/",
+        "/economics/intelligence/measurement/producer/",
+        "/legislators/review/method/"
+      ],
+      "deepSourceIds": [
+        "discovery_method",
+        "ar_203",
+        "ar_209",
+        "claim_cl-06",
+        "study_sci-008",
+        "county_method",
+        "econ_measure_producer",
+        "review_method"
+      ],
+      "unmappedLinks": [],
+      "missingGraphEdges": [],
+      "signals": {
+        "limitation": true,
+        "method": true
+      },
+      "disposition": "structural_review_only_primary_source_and_specialist_review_pending"
+    },
+    {
+      "id": "source_review",
+      "route": "/research/discovery/sources/",
+      "title": "Source review register",
+      "words": 632,
+      "minimum": 500,
+      "wordGate": true,
+      "sections": [
+        "Transport status is not evidence quality",
+        "Reproduce the historical inventory",
+        "Legal provenance and operative text",
+        "Scientific provenance and measured results",
+        "Handling redirects and alternative authorities",
+        "A durable source review process"
+      ],
+      "contextualLinks": [
+        "/research/discovery/method/",
+        "/legislators/legal/state/202/",
+        "/legislators/legal/federal/115-50/",
+        "/research/studies/sci-003/",
+        "/research/studies/sci-005/",
+        "/research/states/ny/",
+        "/arkansas/counties/method/"
+      ],
+      "deepSourceIds": [
+        "discovery_method",
+        "ar_202",
+        "fed_115-50",
+        "study_sci-003",
+        "study_sci-005",
+        "state_ny",
+        "county_method"
+      ],
+      "unmappedLinks": [],
+      "missingGraphEdges": [],
+      "signals": {
+        "limitation": true,
+        "method": true
+      },
+      "disposition": "structural_review_only_primary_source_and_specialist_review_pending"
+    },
+    {
+      "id": "discovery_topic_law",
+      "route": "/research/discovery/topics/law/",
+      "title": "Eligibility and legal scope",
+      "words": 622,
+      "minimum": 500,
+      "wordGate": true,
+      "sections": [
+        "Eligibility begins with a conditional legal question",
+        "Read the whole statutory framework",
+        "Test boundary cases before legislative action",
+        "Federal requirements have distinct triggers",
+        "Evidence relationships do not decide interpretation",
+        "Disposition and remaining obligations"
+      ],
+      "contextualLinks": [
+        "/legislators/legal/state/202/",
+        "/legislators/legal/state/203/",
+        "/legislators/legal/state/206/",
+        "/legislators/legal/state/212/",
+        "/bill/definitions/text/",
+        "/legislators/legal/federal/118-1/",
+        "/legislators/legal/federal/101-17/",
+        "/research/discovery/method/",
+        "/legislators/legal/rule/"
+      ],
+      "deepSourceIds": [
+        "ar_202",
+        "ar_203",
+        "ar_206",
+        "ar_212",
+        "p_definitions_text",
+        "fed_118-1",
+        "fed_101-17",
+        "discovery_method",
+        "rule"
+      ],
+      "unmappedLinks": [],
+      "missingGraphEdges": [],
+      "signals": {
+        "limitation": true,
+        "method": true
+      },
+      "disposition": "structural_review_only_primary_source_and_specialist_review_pending"
+    },
+    {
+      "id": "discovery_topic_science",
+      "route": "/research/discovery/topics/science/",
+      "title": "Washing and microbial risk",
+      "words": 612,
+      "minimum": 500,
+      "wordGate": true,
+      "sections": [
+        "Distinguishing biological mechanisms from health outcomes",
+        "Variation in the starting population",
+        "Competing findings and assay interpretation",
+        "Independence and evidence weighting",
+        "Comparison of complete handling systems",
+        "Unresolved scientific assessment"
+      ],
+      "contextualLinks": [
+        "/research/claims/cl-01/",
+        "/research/claims/cl-05/",
+        "/research/studies/sci-015/",
+        "/research/studies/sci-007/",
+        "/research/studies/sci-008/",
+        "/research/studies/sci-016/",
+        "/research/discovery/method/",
+        "/research/studies/sci-012/",
+        "/research/claims/cl-06/"
+      ],
+      "deepSourceIds": [
+        "claim_cl-01",
+        "claim_cl-05",
+        "study_sci-015",
+        "study_sci-007",
+        "study_sci-008",
+        "study_sci-016",
+        "discovery_method",
+        "study_sci-012",
+        "claim_cl-06"
+      ],
+      "unmappedLinks": [],
+      "missingGraphEdges": [],
+      "signals": {
+        "limitation": true,
+        "method": true
+      },
+      "disposition": "structural_review_only_primary_source_and_specialist_review_pending"
+    },
+    {
+      "id": "discovery_topic_storage",
+      "route": "/research/discovery/topics/storage/",
+      "title": "Refrigeration and shelf life",
+      "words": 603,
+      "minimum": 500,
+      "wordGate": true,
+      "sections": [
+        "Define the outcome before evaluating storage",
+        "Experimental treatment and observation limits",
+        "Health-risk modeling is a different evidentiary category",
+        "Legal temperature rules and consumer advice",
+        "Measurement and operational uncertainty",
+        "Limits of synthesis and remaining decisions"
+      ],
+      "contextualLinks": [
+        "/research/claims/cl-03/",
+        "/research/studies/sci-003/",
+        "/research/studies/sci-004/",
+        "/research/studies/sci-005/",
+        "/research/studies/sci-011/",
+        "/research/claims/cl-07/",
+        "/legislators/legal/federal/115-50/",
+        "/research/studies/sci-012/",
+        "/legislators/legal/state/210/",
+        "/legislators/legal/federal/590-50/"
+      ],
+      "deepSourceIds": [
+        "claim_cl-03",
+        "study_sci-003",
+        "study_sci-004",
+        "study_sci-005",
+        "study_sci-011",
+        "claim_cl-07",
+        "fed_115-50",
+        "study_sci-012",
+        "ar_210",
+        "fed_590-50"
+      ],
+      "unmappedLinks": [],
+      "missingGraphEdges": [],
+      "signals": {
+        "limitation": true,
+        "method": true
+      },
+      "disposition": "structural_review_only_primary_source_and_specialist_review_pending"
+    },
+    {
+      "id": "discovery_topic_farms",
+      "route": "/research/discovery/topics/farms/",
+      "title": "Arkansas farms and economics",
+      "words": 617,
+      "minimum": 500,
+      "wordGate": true,
+      "sections": [
+        "Inventory is not commercial participation",
+        "County composition and denominator discipline",
+        "Threshold bounds and historical comparisons",
+        "Costs and market evidence",
+        "Research design and economic interpretation",
+        "Remaining economic decisions"
+      ],
+      "contextualLinks": [
+        "/arkansas/counties/method/",
+        "/arkansas/counties/benton/bands/",
+        "/arkansas/counties/carroll/bands/",
+        "/bill/eligibility/text/",
+        "/legislators/papers/economics/sources/",
+        "/economics/intelligence/measurement/producer/",
+        "/research/claims/cl-10/"
+      ],
+      "deepSourceIds": [
+        "county_method",
+        "county_benton_bands",
+        "county_carroll_bands",
+        "p_eligibility_text",
+        "paper_economics_sources",
+        "econ_measure_producer",
+        "claim_cl-10"
+      ],
+      "unmappedLinks": [],
+      "missingGraphEdges": [],
+      "signals": {
+        "limitation": true,
+        "method": true
+      },
+      "disposition": "structural_review_only_primary_source_and_specialist_review_pending"
+    },
+    {
+      "id": "discovery_topic_precedents",
+      "route": "/research/discovery/topics/precedents/",
+      "title": "Regulatory pathways",
+      "words": 617,
+      "minimum": 500,
+      "wordGate": true,
+      "sections": [
+        "Precedent is a specific regulatory choice",
+        "The importance of the destination",
+        "Method recognition and statutory exclusion",
+        "Unresolved authorities must stay unresolved",
+        "Transferability and surrounding controls",
+        "A bounded comparative conclusion"
+      ],
+      "contextualLinks": [
+        "/legislators/legal/rule/",
+        "/research/states/wi/",
+        "/research/states/or/",
+        "/research/states/wa/",
+        "/research/states/mi/",
+        "/research/states/ut/",
+        "/research/states/ak/",
+        "/legislators/legal/federal/101-17/",
+        "/research/claims/cl-08/",
+        "/legislators/papers/precedents/sources/"
+      ],
+      "deepSourceIds": [
+        "rule",
+        "state_wi",
+        "state_or",
+        "state_wa",
+        "state_mi",
+        "state_ut",
+        "state_ak",
+        "fed_101-17",
+        "claim_cl-08",
+        "paper_precedents_sources"
+      ],
+      "unmappedLinks": [],
+      "missingGraphEdges": [],
+      "signals": {
+        "limitation": true,
+        "method": true
+      },
+      "disposition": "structural_review_only_primary_source_and_specialist_review_pending"
+    },
+    {
+      "id": "discovery_topic_oversight",
+      "route": "/research/discovery/topics/oversight/",
+      "title": "Implementation and safeguards",
+      "words": 621,
+      "minimum": 500,
+      "wordGate": true,
+      "sections": [
+        "Implementation is an independent analytical problem",
+        "Legal authority and the responsible institution",
+        "Hazard-control relationships and residual risk",
+        "Validation and verification",
+        "Operational evidence and administrative burden",
+        "Accountability and independent disposition"
+      ],
+      "contextualLinks": [
+        "/bill/safety/text/",
+        "/bill/records/text/",
+        "/legislators/legal/state/209/",
+        "/legislators/legal/state/214/",
+        "/research/studies/sci-012/",
+        "/research/studies/sci-018/",
+        "/research/claims/cl-06/",
+        "/bill/rules/text/",
+        "/legislators/review/method/"
+      ],
+      "deepSourceIds": [
+        "p_safety_text",
+        "p_records_text",
+        "ar_209",
+        "ar_214",
+        "study_sci-012",
+        "study_sci-018",
+        "claim_cl-06",
+        "p_rules_text",
+        "review_method"
+      ],
+      "unmappedLinks": [],
+      "missingGraphEdges": [],
+      "signals": {
+        "limitation": true,
+        "method": true
+      },
+      "disposition": "structural_review_only_primary_source_and_specialist_review_pending"
+    }
+  ],
+  "duplicateParagraphs": []
+}
