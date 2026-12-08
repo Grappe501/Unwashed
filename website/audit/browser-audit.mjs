@@ -362,8 +362,8 @@ try{
  for(const id of ['eligibility','definitions','safety','packaging','refrigeration','records','grading','limits','rules','implementation','effective-date']){
   await page.goto(origin+'/bill/'+id+'/');
   const story=page.locator('.provision-reading');
-  const exactLink=page.locator('main a[href="/bill/'+id+'/text/"]').first();
-  const comparison=page.locator('main a[href="/bill/'+id+'/comparison/"]').first();
+  const exactLink=story.locator('a[href="/bill/'+id+'/text/"]:visible').first();
+  const comparison=story.locator('a[href="/bill/'+id+'/comparison/"]:visible').first();
   const provisionWords=(await story.innerText()).trim().split(/\s+/).length;
   const ok=provisionWords>=100&&await exactLink.isVisible()&&await comparison.isVisible();
   await exactLink.click();
@@ -430,7 +430,7 @@ try{
   report.checks.push({name:'Media graphic text within canvas: '+id,pass:dimensions});
  }
  await page.goto(origin+'/arkansas/');
- report.checks.push({name:'Agriculture dashboard shows reconciled counts and three flock bands',pass:(await page.locator('.intel-strip').innerText()).includes('4,092')&&(await page.locator('.intel-strip').innerText()).includes('4,525')&&await page.locator('.intel-bar').count()===3});
+ report.checks.push({name:'Agriculture dashboard shows reconciled counts and three flock bands',pass:(await page.locator('.intel-strip').innerText()).includes('4,092')&&(await page.locator('.intel-strip').innerText()).includes('4,525')&&await page.locator('.premium-feature .intel-bar').count()===3&&await page.locator('.discipline-agriculture .intel-bar').count()===2});
  await page.goto(origin+'/research/');
  report.checks.push({name:'Research dashboard metrics match current evidence inventory',pass:(await page.locator('.intel-strip').innerText()).includes('24')&&(await page.locator('.intel-strip').innerText()).includes('13')});
  await page.goto(origin+'/bill/status/method/');
@@ -540,7 +540,7 @@ try{
  await page.goto(origin+'/legislators/review/');
  report.checks.push({name:'Independent review register has seven workstreams and zero completed reviews',pass:await page.locator('.learning-grid a').count()===7&&(await page.locator('.intel-strip').innerText()).includes('Independent reviews completed')&&(await page.locator('main').innerText()).includes('No specialist has been assigned')});
  await page.goto(origin+'/legislators/review/assignment/cl-06/');
- report.checks.push({name:'Scientific review assignment retains unresolved claim, acceptance criteria and no submission',pass:await page.locator('main a[href="/research/claims/cl-06/"]').count()===1&&await page.locator('main ol li').count()===3&&await page.locator('main form').count()===0&&(await page.locator('main').innerText()).includes('No reviewer')});
+ report.checks.push({name:'Scientific review assignment retains unresolved claim, acceptance criteria and no submission',pass:await page.locator('.review-sources a[href="/research/claims/cl-06/"]').count()===1&&await page.locator('.review-criteria ol li').count()===3&&await page.locator('main form').count()===0&&(await page.locator('main').innerText()).includes('No reviewer')});
  await page.goto(origin+'/legislators/review/states/page-7/');
  report.checks.push({name:'All fifty state review tasks are paginated to last two entries',pass:await page.locator('.review-list a').count()===2});
  await page.goto(origin+'/legislators/review/method/');
