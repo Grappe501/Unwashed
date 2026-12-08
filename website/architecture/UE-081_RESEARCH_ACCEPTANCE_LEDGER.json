@@ -6868,5 +6868,22 @@
     "staticRun": 47979563569,
     "staticStatus": "in_progress",
     "editorialLimit": "Data-specific comparative sections use common template; further differentiation may be useful."
+  },
+  "agricultureIntegration": {
+    "revision": "5d99ae97489b93f9ed90304df68fb288b33afbda",
+    "narratives": 75,
+    "bodyWords": 31796,
+    "totalAnalyticalWords": 86524,
+    "wordLimitRecovery": {
+      "failedRun": 47979563569,
+      "correctiveCommit": "5d99ae97489b93f9ed90304df68fb288b33afbda",
+      "overlengthCorrected": 7,
+      "wordsRemoved": 221,
+      "wordGatePassed": 75,
+      "minimum": 250,
+      "maximum": 450
+    },
+    "staticStatus": "pending_exact_revision_validation",
+    "primaryCellRecheck": "pending"
   }
 }
