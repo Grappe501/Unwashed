@@ -667,3 +667,26 @@ main.home:has(.home-reading){height:auto!important;max-height:none!important;ove
 
 /* UE-077.1: clear focus indicator for keyboard-scrollable exact legislative text. */
 pre.legal:focus-visible{outline:3px solid #a04427;outline-offset:3px}pre.legal{max-width:100%;min-width:0;box-sizing:border-box}
+
+/* UE-080.1 — research command center. Scoped to the two entry surfaces. */
+.command-entry{box-sizing:border-box;max-width:100%;min-width:0;margin:18px 0 22px;padding:22px 26px;background:#f9f7f0;border:1px solid #c8c9b9;border-top:3px solid #36533c;border-radius:6px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:14px 24px}
+.command-intro{min-width:0}
+.command-kicker{display:block;color:#53644f;font-size:11px;font-weight:750;letter-spacing:.12em}
+.command-entry .command-intro h2{font:700 clamp(24px,2.3vw,34px)/1.1 Georgia,serif;margin:5px 0;color:#25382a}
+.command-entry .command-intro p{font-size:14px;line-height:1.5;margin:0;color:#465348}
+.command-search{align-self:center;min-width:0;display:flex;align-items:center;gap:12px;padding:13px 15px;border:1px solid #aebaa7;border-radius:5px;color:#233c2b;background:#fffdf7;text-decoration:none;min-height:48px;box-sizing:border-box}
+.command-search strong{flex:1;font-size:15px}.command-search>span{font-size:21px}
+.command-pathways{grid-column:1/-1;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;min-width:0}
+.command-pathways a{display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;gap:10px;min-width:0;min-height:72px;padding:10px 12px;box-sizing:border-box;background:#fffdf7;color:#25382a;border:1px solid #d5d4c7;border-radius:4px;text-decoration:none}
+.command-pathways strong,.command-pathways small{display:block;overflow-wrap:anywhere}
+.command-pathways strong{font-size:15px;line-height:1.25}.command-pathways small{font-size:12px;line-height:1.4;margin-top:3px;color:#49584c}
+.command-number{font:700 23px/1 Georgia,serif;color:#536b53}.command-arrow{font-size:18px;color:#36533c}
+.command-audience{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:8px 20px;font-size:13px;font-weight:700}
+.command-audience a{color:#294a35;text-underline-offset:3px}
+.command-pathways a:hover,.command-search:hover{background:#e8ecdf;border-color:#86977f}
+.command-entry a:focus-visible{outline:3px solid #915d20;outline-offset:3px}
+.home .home-reading,.premium-dashboard:has(.command-entry) .hub-reading{padding:18px clamp(12px,3vw,28px);box-sizing:border-box;margin:24px auto;background:#fffdf7;border:1px solid #d5d4c7;border-radius:5px}
+.home:has(.command-entry) .editorial-hero{min-height:180px}
+@media(max-width:900px){.command-pathways{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:680px){.command-entry{grid-template-columns:minmax(0,1fr);padding:14px;margin:12px 0 18px;gap:10px}.command-entry .command-intro h2{font-size:25px}.command-search{padding:10px 12px}.command-pathways{gap:6px}.command-pathways a{grid-template-columns:minmax(0,1fr) auto;gap:5px;min-height:62px;padding:9px}.command-number{display:none}.command-pathways strong{font-size:14px}.command-pathways small{font-size:11px}.command-audience{gap:8px 12px}.home .home-reading,.premium-dashboard:has(.command-entry) .hub-reading{padding:14px 12px}}
+@media(max-width:360px){.command-pathways{grid-template-columns:minmax(0,1fr)}.command-pathways a{min-height:48px}.command-entry{padding:10px}}
