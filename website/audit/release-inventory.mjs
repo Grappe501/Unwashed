@@ -22,8 +22,13 @@ for(const route of routes){
  if(/<input\b[^>]*(?:autocomplete="(?:name|email|postal-code)"|type="email"|name="(?:email|zip|consent|adult)")/i.test(body))issue(route,'Unexpected personal-information intake control');
  if(/(?:href="\/citizens\/(?:support|privacy)\/|class="[^"]*support-form|Register (?:my )?support)/i.test(body))issue(route,'Retired signup interface referenced');
  if(/(?:registration-lab|offline-registry\.mjs|\/\.netlify\/functions\/[^"\s]*support)/i.test(body))issue(route,'Unexpected registration prototype or endpoint in generated HTML');
- if(/data-published="true"/.test(body))issue(route,'Unexpected publication sharing activation');
- if(/<button\b[^>]*class="[^"]*share-post[^"]*"[^>]*>/g.test(body)&&[...body.matchAll(/<button\b[^>]*class="[^"]*share-post[^"]*"[^>]*>/g)].some(m=>! /\sdisabled(?:\s|>|=)/.test(m[0])))issue(route,'Enabled external sharing button');
+ const shareRoute=/^\/citizens\/share\/post-(?:[1-9]|1[0-2])\/$/.test(route);
+ if(/data-published="true"/.test(body)&&!shareRoute)issue(route,'Unexpected sharing activation outside approved routes');
+ if(shareRoute){
+  if(!body.includes('class="primary share-post" data-published="true"')||!body.includes('class="secondary copy-post" data-published="true"')||(body.match(/data-platform="/g)||[]).length!==6||!body.includes('property="og:image"')||!body.includes('name="twitter:card"')||!body.includes('class="secondary share-image"')||!body.includes('-square.png'))issue(route,'Incomplete sharing resource');
+  if(!body.includes('data-url="https://unwashed-eggs.netlify.app'+route+'"'))issue(route,'Unexpected share destination');
+ }
+
 }
 for(const [route,body] of html){
  for(const [,attribute,raw] of body.matchAll(/\b(href|src)="([^"]*)"/g)){

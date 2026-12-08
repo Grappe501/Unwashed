@@ -21,13 +21,16 @@ const server=http.createServer((req,res)=>{
 });
 await new Promise(resolve=>server.listen(0,'127.0.0.1',resolve));
 const origin='http://127.0.0.1:'+server.address().port;
-const priorityRoutes=new Set(['/','/research/','/safety/science/','/arkansas/','/legislators/','/citizens/']);
+// UE-070: these formerly compact destinations are editorial reading pages; scrolling is intentional.
+const priorityRoutes=new Set([]);
 const report={commit:process.env.GITHUB_SHA||'local',date:new Date().toISOString(),scope:'Generated static site in Chromium; not a live production or human usability test',pages:[],checks:[],critical:[],observations:[]};
 let browser;
 try{
  browser=await chromium.launch({headless:true});
  const viewports=[{width:1440,height:900},{width:1366,height:768},{width:390,height:844},{width:320,height:568}];
- const routes=['/','/bill/','/bill/topics/standards/','/research/','/research/discovery/','/research/discovery/explore/','/research/discovery/gaps/','/research/discovery/method/','/research/discovery/topics/science/','/research/discovery/topics/science/page-4/','/research/states/','/legislators/','/legislators/review/','/legislators/review/legal/','/legislators/review/states/','/legislators/review/assignment/ar-203/','/legislators/review/assignment/cl-06/','/legislators/review/method/','/legislators/papers/legal/','/citizens/','/citizens/learn/','/citizens/learn/law/','/citizens/learn/science/','/citizens/learn/handling/','/citizens/learn/farms/','/citizens/learn/economics/','/citizens/learn/evidence/','/citizens/participation/','/citizens/share/','/economics/calculator/','/search/','/bill/status/','/bill/redline/','/legislators/legal/','/legislators/legal/state/203/','/legislators/legal/findings/','/legislators/legal/findings/repackaging/','/legislators/legal/federal/590-50/','/safety/appraisal/','/safety/appraisal/washing/','/safety/appraisal/temperature/','/legislators/papers/science/read/','/legislators/packet/','/safety/','/safety/science/','/safety/science/faq/spoilage/','/research/studies/sci-007/','/research/states/map/','/arkansas/','/arkansas/counties/','/arkansas/counties/white/','/arkansas/atlas/','/arkansas/atlas/rankings/','/arkansas/atlas/compare/','/arkansas/atlas/history/','/arkansas/atlas/distribution/','/economics/intelligence/','/economics/intelligence/evidence/threshold/','/economics/intelligence/evidence/budget/','/economics/intelligence/evidence/markets/','/economics/intelligence/scenarios/','/economics/intelligence/sensitivity/','/citizens/media/','/citizens/media/farms/'];
+ const narrativeInventory=JSON.parse(fs.readFileSync(path.join(root,'downloads','narrative-acceptance-inventory.json'),'utf8'));
+ const routes=['/','/overview/','/bill/','/bill/topics/access/','/bill/topics/standards/','/bill/topics/implementation/','/bill/eligibility/','/bill/eligibility/comparison/','/bill/eligibility/text/','/research/','/research/discovery/','/research/discovery/explore/','/research/discovery/gaps/','/research/discovery/method/','/research/discovery/topics/science/','/research/discovery/topics/science/page-4/','/research/states/','/legislators/','/legislators/review/','/legislators/review/legal/','/legislators/review/states/','/legislators/review/assignment/ar-203/','/legislators/review/assignment/cl-06/','/legislators/review/method/','/legislators/papers/legal/','/citizens/','/citizens/learn/','/citizens/learn/law/','/citizens/learn/science/','/citizens/learn/handling/','/citizens/learn/farms/','/citizens/learn/economics/','/citizens/learn/evidence/','/citizens/participation/','/citizens/share/','/economics/','/economics/calculator/','/search/','/bill/status/','/bill/options/','/bill/redline/','/bill/redline/direct/','/bill/redline/retail/','/legislators/legal/','/legislators/legal/state/203/','/legislators/legal/findings/','/legislators/legal/findings/repackaging/','/legislators/legal/federal/590-50/','/safety/appraisal/','/safety/appraisal/washing/','/safety/appraisal/temperature/','/legislators/papers/science/read/','/legislators/packet/','/safety/','/safety/science/','/safety/science/faq/spoilage/','/research/studies/sci-007/','/research/states/map/','/arkansas/','/arkansas/counties/','/arkansas/counties/white/','/arkansas/atlas/','/arkansas/atlas/rankings/','/arkansas/atlas/compare/','/arkansas/atlas/history/','/arkansas/atlas/distribution/','/economics/intelligence/','/economics/intelligence/evidence/threshold/','/economics/intelligence/evidence/budget/','/economics/intelligence/evidence/markets/','/economics/intelligence/scenarios/','/economics/intelligence/sensitivity/','/citizens/media/','/citizens/media/farms/'];
+ for(const r of narrativeInventory.narratives)if(!routes.includes(r.route))routes.push(r.route);
  for(const viewport of viewports){
   const context=await browser.newContext({viewport,deviceScaleFactor:1,bypassCSP:true});
   const page=await context.newPage();
@@ -40,7 +43,7 @@ try{
     if(route==='/economics/calculator/')await page.waitForFunction(()=>document.querySelectorAll('#results strong').length===6);
     if(route.startsWith('/economics/intelligence/')&&['scenarios','sensitivity'].some(x=>route.includes(x)))await page.waitForFunction(()=>document.querySelector('#advanced-results')?.children.length>0);
     await page.evaluate(async()=>{await Promise.race([Promise.all([...document.images].map(img=>img.decode().catch(()=>{}))),new Promise(r=>setTimeout(r,2200))]);});
-    const geometry=await page.evaluate(()=>({documentWidth:document.documentElement.scrollWidth,viewportWidth:innerWidth,documentHeight:document.documentElement.scrollHeight,viewportHeight:innerHeight,images:[...document.images].map(i=>({src:i.getAttribute('src'),status:i.naturalWidth>0?'loaded':i.complete?'failed':'pending'})),heading:document.querySelector('h1')?.textContent||null}));
+    const geometry=await page.evaluate(()=>({documentWidth:document.documentElement.scrollWidth,viewportWidth:innerWidth,overflowingElements:[...document.querySelectorAll('body *')].map(el=>({tag:el.tagName,cls:typeof el.className==='string'?el.className:'svg',right:Math.round(el.getBoundingClientRect().right),left:Math.round(el.getBoundingClientRect().left)})).filter(el=>el.right>innerWidth+2||el.left<-2).slice(0,30),documentHeight:document.documentElement.scrollHeight,viewportHeight:innerHeight,images:[...document.images].map(i=>({src:i.getAttribute('src'),status:i.naturalWidth>0?'loaded':i.complete?'failed':'pending'})),heading:document.querySelector('h1')?.textContent||null}));
     await page.addScriptTag({path:require.resolve('axe-core/axe.min.js')});
     const violations=await page.evaluate(async()=>{const r=await window.axe.run(document,{runOnly:{type:'tag',values:['wcag2a','wcag2aa','wcag21aa']}});return r.violations.map(v=>({id:v.id,impact:v.impact,nodes:v.nodes.length,description:v.description}));});
     const timing=await page.evaluate(()=>{const t=performance.getEntriesByType('navigation')[0];return {domContentLoadedMs:Math.round(t?.domContentLoadedEventEnd||0),transferBytes:t?.transferSize||0};});
@@ -60,7 +63,25 @@ try{
   }
   await context.close();
  }
+ report.checks.push({name:'UE-077 all 42 narratives covered by full browser geometry and accessibility scan at four widths',pass:narrativeInventory.narratives.length===42&&narrativeInventory.narratives.every(n=>viewports.every(v=>report.pages.some(p=>p.route===n.route&&p.viewport.width===v.width&&p.viewport.height===v.height)))});
+ report.checks.push({name:'UE-077 no unresolved mapped route mismatches',pass:narrativeInventory.missingMappedRoutes.length===0,details:narrativeInventory.missingMappedRoutes});
  const page=await browser.newPage({viewport:{width:1366,height:768}});
+ // UE-077.1: all legal-text regions must accept keyboard focus, and a scrollable draft must scroll with keys.
+ for(const width of [1440,390,320]){
+  await page.setViewportSize({width,height:width===1440?900:568});
+  for(const route of ['/bill/redline/direct/','/bill/redline/minimum/','/bill/redline/retail/','/bill/full-text/','/bill/eligibility/text/']){
+   await page.goto(origin+route);
+   const legal=page.locator('pre.legal');const count=await legal.count();
+   const regions=await legal.evaluateAll(es=>es.map(el=>({focusable:el.tabIndex===0,role:el.getAttribute('role'),label:el.getAttribute('aria-label'),scrollable:el.scrollHeight>el.clientHeight+2})));
+   let keyboard=true;for(let i=0;i<count;i++){
+    const region=legal.nth(i);await region.focus();keyboard=keyboard&&await region.evaluate(el=>document.activeElement===el);
+    if(regions[i].scrollable){await region.evaluate(el=>{el.scrollTop=0;});await region.press('End');await page.waitForFunction(el=>el.scrollTop>0,await region.elementHandle(),{timeout:3000}).catch(()=>{keyboard=false;});}
+   }
+   report.checks.push({name:'UE-077.1 keyboard-accessible exact text '+route+' '+width,pass:count>0&&keyboard&&regions.every(r=>r.focusable&&r.role==='region'&&r.label?.length>0),regions});
+  }
+ }
+ await page.setViewportSize({width:1366,height:768});
+
  await page.goto(origin+'/search/?q=refrigeration');
  await page.waitForFunction(()=>document.querySelectorAll('#search-results li').length>0);
  const results=await page.locator('#search-results li').count();
@@ -72,6 +93,30 @@ try{
  await page.locator('#library-search button[type=submit]').click();
  await page.waitForFunction(()=>document.querySelector('#search-status').textContent.includes('No matching'));
  report.checks.push({name:'Search empty state',pass:true});
+ // UE-071: the old stock path is an alias of the original owner image.
+ const ownerCapitolAudit=await page.evaluate(async()=>{
+  const manifest=await (await fetch('/photos/owner-manifest.json')).json();
+  const p=manifest.published.find(x=>x.id==='owner-capitol');
+  const [original,alias]=await Promise.all(['/photos/owner-capitol.jpg','/photos/capitol.jpg'].map(async u=>new Uint8Array(await (await fetch(u)).arrayBuffer())));
+  return {count:manifest.published.length,valid:!!p&&p.width>p.height&&p.crop===null&&original.length===p.bytes&&original.length===alias.length&&original.every((v,i)=>v===alias[i])};
+ });
+ report.checks.push({name:'UE-071 original Capitol replaces legacy stock bytes',pass:ownerCapitolAudit.count===14&&ownerCapitolAudit.valid});
+ for(const route of ['/bill/','/legislators/','/bill/history/','/legislators/legal/','/legislators/legal/state/','/legislators/papers/','/legislators/packet/','/research/legal/','/bill/status/']){
+  await page.goto(origin+route);
+  const img=page.locator('[data-header-photo="capitol"] img').first();
+  report.checks.push({name:'UE-071 full composition '+route,pass:await img.count()===1&&await img.evaluate(async i=>{await i.decode();return i.naturalWidth>i.naturalHeight&&getComputedStyle(i).objectFit==='contain';})});
+ }
+ const headerTargets=[['/','owner-golden'],['/bill/','capitol'],['/research/','owner-bowl'],['/safety/','owner-washed-close'],['/economics/','owner-harvest'],['/arkansas/','owner-flock'],['/legislators/','capitol'],['/citizens/','owner-carton']];
+ for(const viewport of [{width:1440,height:900},{width:390,height:844},{width:320,height:568}]){
+  await page.setViewportSize(viewport);
+  for(const [route,id] of headerTargets){
+   await page.goto(origin+route);
+   const image=page.locator('[data-header-photo="'+id+'"] img').first();
+   const visible=await image.count()===1&&await image.isVisible()&&await image.evaluate(async im=>{await im.decode();const r=im.getBoundingClientRect();return im.naturalWidth>0&&r.width>20&&r.height>20;});
+   report.checks.push({name:'UE-069 visible photographic header '+route+' '+viewport.width,pass:visible&&await page.locator('main h1').count()===1&&await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2)});
+  }
+ }
+ await page.setViewportSize({width:390,height:844});
  await page.goto(origin+'/economics/calculator/');
  await page.waitForFunction(()=>document.querySelectorAll('#results strong').length===6);
  const initial=await page.locator('#results').innerText();
@@ -89,11 +134,207 @@ try{
  await page.locator('.mobile-navigation a[href="/bill/"]').click();
  report.checks.push({name:'Mobile navigation reaches bill',pass:new URL(page.url()).pathname==='/bill/'});
  await page.goto(origin+'/citizens/share/post-1/');
- report.checks.push({name:'Preview external sharing disabled',pass:await page.locator('.share-post:disabled').count()===1});
+ report.checks.push({name:'UE-065 sharing controls enabled',pass:await page.locator('.share-post:enabled').count()===1&&await page.locator('.social-platform').count()===6});
+ const sharing=await browser.newContext({viewport:{width:390,height:844}});
+ await sharing.addInitScript(()=>{window.shareCalls=[];window.open=(...args)=>{window.shareCalls.push({kind:'open',args});return null;};Object.defineProperty(navigator,'clipboard',{configurable:true,value:{writeText:async text=>window.shareCalls.push({kind:'copy',text})}});Object.defineProperty(navigator,'share',{configurable:true,value:async data=>window.shareCalls.push({kind:'native',data})});});
+ const sharePage=await sharing.newPage(),shareRequests=[];
+ sharePage.on('request',q=>{if(!q.url().startsWith(origin+'/')&&!/^(data:|blob:)/.test(q.url()))shareRequests.push(q.url());});
+ for(let i=1;i<=12;i++){
+  await sharePage.goto(origin+'/citizens/share/post-'+i+'/');
+  const expected='https://unwashed-eggs.netlify.app/citizens/share/post-'+i+'/';
+  await sharePage.locator('.copy-post').click();await sharePage.locator('.copy-link').click();await sharePage.locator('.share-post').click();
+  for(const platform of ['facebook','x','linkedin','bluesky','whatsapp'])await sharePage.locator('[data-platform="'+platform+'"]').click();
+  const calls=await sharePage.evaluate(()=>window.shareCalls);
+  const opened=calls.filter(x=>x.kind==='open').map(x=>new URL(x.args[0]));
+  const hostnames=['www.facebook.com','x.com','www.linkedin.com','bsky.app','wa.me'];
+  const image=sharePage.locator('.social-preview');
+  await image.waitFor({state:'visible'});
+  const img=await image.evaluate(async el=>{await el.decode();return [el.naturalWidth,el.naturalHeight]});
+  const wide=await sharePage.request.get(origin+'/downloads/share-post-'+i+'.png');
+  const wideBytes=await wide.body();
+  report.checks.push({name:'UE-065 artwork dimensions '+i,pass:wide.ok()&&wideBytes.length>24&&wideBytes.subarray(0,8).equals(Buffer.from([137,80,78,71,13,10,26,10]))&&wideBytes.readUInt32BE(16)===1200&&wideBytes.readUInt32BE(20)===630});
+  await sharePage.screenshot({path:'audit-output/ue-065-share-post-'+i+'.png',fullPage:true});
+  report.checks.push({name:'UE-065 post '+i+' copy, native, platform destinations and metadata',pass:calls.filter(x=>x.kind==='copy').length===2&&calls.some(x=>x.kind==='copy'&&x.text===expected)&&calls.some(x=>x.kind==='copy'&&x.text.includes('Research: https://unwashed-eggs.netlify.app/')&&x.text.includes(expected))&&calls.some(x=>x.kind==='native'&&x.data.url===expected)&&opened.length===5&&opened.every((u,j)=>u.hostname===hostnames[j]&&[...u.searchParams.values()].some(v=>v.includes(expected)))&&await sharePage.locator('[data-platform="email"]').count()===1&&await sharePage.locator('meta[property="og:url"]').getAttribute('content')===expected&&img[0]===1080&&img[1]===1080&&await sharePage.locator('.share-image').count()===1&&await sharePage.locator('a[download][href="/downloads/share-post-'+i+'-square.png"]').count()===1&&await sharePage.locator('a[download][href="/downloads/share-post-'+i+'.png"]').count()===1&&await sharePage.locator('meta[name="robots"]').getAttribute('content')==='noindex,nofollow'});
+ }
+ report.checks.push({name:'UE-065 no background social network requests',pass:shareRequests.length===0,shareRequests});
+ await sharing.close();
  await page.goto(origin+'/bill/status/');
  report.checks.push({name:'Status distinguishes draft from official filing',pass:(await page.locator('main').innerText()).includes('No official bill number or sponsor confirmed')&&(await page.locator('main').innerText()).includes('Manual snapshot')});
  await page.goto(origin+'/legislators/legal/state/203/');
  report.checks.push({name:'Legal record opens with source link',pass:await page.locator('main a[href*="section-20-58-203"]').count()===1});
+ await page.setViewportSize({width:390,height:844});
+ await page.goto(origin+'/bill/');
+ await page.locator('a[href="/bill/options/"]').first().click();
+ const options=page.locator('.policy-option');
+ report.checks.push({name:'UE-068 three understandable mobile alternatives',pass:await options.count()===3&&await options.locator('dd').count()===9&&await options.locator('dd').evaluateAll(es=>es.every(e=>getComputedStyle(e).display!=='none'&&e.getBoundingClientRect().height>0))&&await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2)});
+ for(const [route,expected] of [['direct','fewer than seven hundred'],['minimum','Amend §20-58-203(1)'],['retail','not drafted for filing']]){
+  await page.locator('.policy-option a[href="/bill/redline/'+route+'/"]').click();
+  report.checks.push({name:'UE-068 distinct alternative '+route,pass:new URL(page.url()).pathname==='/bill/redline/'+route+'/'&&(await page.locator('.legal').innerText()).includes(expected)});
+  await page.locator('a[href="/bill/options/"]').first().click();
+ }
+ // UE-073: every draft visual has distinct, readable source-derived pages.
+ const documentManifest=await (await page.request.get(origin+'/downloads/bill-visuals/manifest.json')).json();
+ report.checks.push({name:'UE-073 three distinct draft visual documents',pass:documentManifest.documents.length===3&&documentManifest.documents.find(d=>d.id==='b').pages.length>1&&documentManifest.documents.find(d=>d.id==='c').textKind==='policy_concept'});
+ for(const d of documentManifest.documents)for(const p of d.pages){
+  const response=await page.request.get(origin+p.path);
+  report.checks.push({name:'UE-073 exact visual bytes '+p.path,pass:response.ok()&&(await response.body()).length>1000});
+ }
+ await page.goto(origin+'/bill/options/');
+ report.checks.push({name:'UE-073 visual alongside each policy explanation',pass:await page.locator('.policy-option .bill-thumbnail img').count()===3&&await page.locator('.policy-option .bill-thumbnail img').evaluateAll(async imgs=>{await Promise.all(imgs.map(i=>i.decode()));return imgs.every(i=>i.naturalWidth>0&&i.naturalHeight>i.naturalWidth);})});
+ for(const [id,route] of [['b','direct'],['a','minimum'],['c','retail']]){
+  await page.goto(origin+'/bill/redline/'+route+'/');
+  report.checks.push({name:'UE-073 preserves source text beside formatted '+id,pass:await page.locator('[data-bill-preview="'+id+'"] img').count()===1&&(await page.locator('.legal').innerText()).trim().length>100});
+ }
+ await page.goto(origin+'/bill/full-text/');
+ report.checks.push({name:'UE-073 full text and download preserved',pass:await page.locator('.bill-document-grid img').count()===3&&await page.locator('a[href="/downloads/working-bill.md"]').count()>=1&&(await page.locator('.legal').innerText()).includes('BE IT ENACTED')});
+ // UE-074: the 30,000 ft checkpoint must be readable without navigation.
+ for(const viewport of [{width:1440,height:900},{width:390,height:844},{width:320,height:568}]){
+  await page.setViewportSize(viewport);
+  for(const [route,cls] of [['/','home-reading'],['/overview/','overview-reading']]){
+   await page.goto(origin+route);
+   const article=page.locator('.'+cls);
+   const prose=(await article.innerText()).trim();
+   const links=await article.locator('p a.reading-link').evaluateAll(es=>es.map(e=>e.getAttribute('href')));
+   const required=['/bill/','/research/','/safety/','/economics/','/arkansas/','/legislators/','/citizens/','/bill/full-text/'];
+   const metrics=await article.evaluate(el=>({visible:[...el.querySelectorAll('p')].every(p=>p.getBoundingClientRect().height>0&&getComputedStyle(p).display!=='none'),overflow:document.documentElement.scrollWidth>innerWidth+2}));
+   report.checks.push({name:'UE-074 complete Grade 8 narrative checkpoint '+route+' '+viewport.width,pass:prose.split(/\s+/).length>=350&&required.every(u=>links.includes(u))&&prose.includes('Current law')&&metrics.visible&&!metrics.overflow});
+  }
+ }
+ // UE-075: primary narratives provide a full explanation before optional indexes.
+ for(const viewport of [{width:1440,height:900},{width:390,height:844},{width:320,height:568}]){
+  await page.setViewportSize(viewport);
+  for(const route of ['/bill/','/research/','/safety/','/economics/','/arkansas/','/legislators/','/citizens/']){
+   await page.goto(origin+route);
+   const story=page.locator(route==='/bill/'?'.bill-reading':'.hub-reading');
+   const prose=(await story.innerText()).trim();
+   const links=await story.locator('p a.reading-link').count();
+   const visible=await story.locator('p').evaluateAll(ps=>ps.every(p=>p.getBoundingClientRect().height>0&&getComputedStyle(p).display!=='none'));
+   report.checks.push({name:'UE-075 primary narrative '+route+' '+viewport.width,pass:prose.split(/\s+/).length>=300&&links>=5&&visible&&await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2)});
+  }
+ }
+ // UE-076.1: seven subject articles; verify mobile readability and contextual targets.
+ for(const viewport of [{width:1440,height:900},{width:390,height:844},{width:320,height:568}]){
+  await page.setViewportSize(viewport);
+  for(const route of ['/bill/topics/access/','/bill/topics/standards/','/bill/topics/implementation/','/bill/options/','/bill/status/','/legislators/legal/','/bill/history/']){
+   await page.goto(origin+route);
+   const article=page.locator('.legislative-subject-reading');
+   const metrics=await article.evaluate(el=>({words:el.innerText.trim().split(/\s+/).length,links:[...el.querySelectorAll('p a.reading-link')].map(a=>a.getAttribute('href')),visible:[...el.querySelectorAll('p')].every(p=>p.getBoundingClientRect().height>0),overflow:document.documentElement.scrollWidth>innerWidth+2}));
+   report.checks.push({name:'UE-076.1 legislative narrative '+route+' '+viewport.width,pass:metrics.words>=350&&metrics.links.length>=5&&metrics.visible&&!metrics.overflow});
+  }
+ }
+ await page.goto(origin+'/bill/history/');
+ report.checks.push({name:'UE-076.1 six historical source records',pass:await page.locator('.subject-history li').count()===6});
+ // UE-076.2: six self-contained science narratives with original photography and visual explanations.
+ for(const viewport of [{width:1440,height:900},{width:390,height:844},{width:320,height:568}]){
+  await page.setViewportSize(viewport);
+  for(const route of ['/safety/bloom/','/safety/storage/','/safety/handling/','/safety/science/','/research/studies/','/safety/appraisal/']){
+   await page.goto(origin+route);
+   const article=page.locator('.science-subject-reading');
+   const metrics=await article.evaluate(el=>({words:el.innerText.trim().split(/\s+/).length,links:el.querySelectorAll('p a.reading-link').length,visible:[...el.querySelectorAll('p')].every(p=>p.getBoundingClientRect().height>0),overflow:document.documentElement.scrollWidth>innerWidth+2}));
+   const visual=page.locator('.science-subject-figure');
+   const header=page.locator('[data-header-photo] img').first();
+   report.checks.push({name:'UE-076.2 science narrative '+route+' '+viewport.width,pass:metrics.words>=350&&metrics.links>=6&&metrics.visible&&!metrics.overflow&&await visual.isVisible()&&await header.evaluate(async im=>{await im.decode();return im.naturalWidth>0&&im.getBoundingClientRect().height>20;})});
+  }
+ }
+ await page.goto(origin+'/safety/storage/');
+ report.checks.push({name:'UE-076.2 distinct proposed and household temperatures',pass:(await page.locator('.science-temperature').innerText()).includes('45°F')&&(await page.locator('.science-temperature').innerText()).includes('40°F')&&(await page.locator('.science-subject-reading').innerText()).includes('not safe consumption periods')});
+ // UE-076.3 — article, local photo, evidence visual and contextual destinations.
+ for(const viewport of [{width:1440,height:900},{width:390,height:844},{width:320,height:568}]){
+  await page.setViewportSize(viewport);
+  for(const route of ['/research/claims/','/research/states/','/research/legal/','/research/discovery/','/legislators/review/']){
+   await page.goto(origin+route);
+   const article=page.locator('.evidence-subject-reading');
+   const metrics=await article.evaluate(el=>({words:el.innerText.trim().split(/\s+/).length,links:[...el.querySelectorAll('p a.reading-link')].map(a=>a.getAttribute('href')),visible:[...el.querySelectorAll('p')].every(p=>p.getBoundingClientRect().height>0),overflow:document.documentElement.scrollWidth>innerWidth+2}));
+   const header=page.locator('[data-header-photo] img').first();
+   report.checks.push({name:'UE-076.3 evidence narrative '+route+' '+viewport.width,pass:metrics.words>=350&&metrics.links.length>=8&&metrics.visible&&!metrics.overflow&&await page.locator('.evidence-subject-figure').isVisible()&&await header.evaluate(async im=>{await im.decode();return im.naturalWidth>0&&im.getBoundingClientRect().height>20;})});
+   if(viewport.width===1440)for(const href of new Set(metrics.links)){const response=await page.request.get(origin+href);report.checks.push({name:'UE-076.3 contextual link '+route+' → '+href,pass:response.ok()});}
+  }
+ }
+ for(const [route,total] of [['/research/claims/',13],['/research/states/',50],['/legislators/review/',98]]){
+  await page.goto(origin+route);
+  const tally=await page.locator('.evidence-bars progress').evaluateAll(es=>({sum:es.reduce((s,e)=>s+e.value,0),max:es.every(e=>e.max===Number(es[0].max))?Number(es[0].max):0}));
+  report.checks.push({name:'UE-076.3 evidence count reconciliation '+route,pass:tally.sum===total&&tally.max===total});
+ }
+ // UE-076.4 — articles, original photos, cost figures and contextual destinations.
+ for(const viewport of [{width:1440,height:900},{width:390,height:844},{width:320,height:568}]){
+  await page.setViewportSize(viewport);
+  for(const route of ['/economics/hand-washing/','/economics/costs/','/economics/demand/','/economics/intelligence/']){
+   await page.goto(origin+route);
+   const article=page.locator('.economics-subject-reading');
+   const metrics=await article.evaluate(el=>({words:el.innerText.trim().split(/\s+/).length,links:[...el.querySelectorAll('p a.reading-link')].map(a=>a.getAttribute('href')),visible:[...el.querySelectorAll('p')].every(p=>p.getBoundingClientRect().height>0),overflow:document.documentElement.scrollWidth>innerWidth+2}));
+   const header=page.locator('[data-header-photo] img').first();
+   report.checks.push({name:'UE-076.4 economics narrative '+route+' '+viewport.width,pass:metrics.words>=350&&metrics.links.length>=6&&metrics.visible&&!metrics.overflow&&await page.locator('.economics-subject-figure').isVisible()&&await header.evaluate(async im=>{await im.decode();return im.naturalWidth>0&&im.getBoundingClientRect().height>20;})});
+   if(viewport.width===1440)for(const href of new Set(metrics.links)){const response=await page.request.get(origin+href);report.checks.push({name:'UE-076.4 contextual link '+route+' → '+href,pass:response.ok()});}
+  }
+ }
+ await page.goto(origin+'/economics/hand-washing/');
+ report.checks.push({name:'UE-076.4 default gross range arithmetic',pass:(await page.locator('#labor-range-results').innerText()).includes('$9,125.00–$18,250.00')});
+ await page.locator('#labor-eggs').fill('100');await page.locator('#labor-days').fill('300');await page.locator('#labor-wage').fill('15');
+ report.checks.push({name:'UE-076.4 updated gross range arithmetic',pass:(await page.locator('#labor-range-results').innerText()).includes('$3,750.00–$7,500.00')});
+ await page.locator('#labor-seconds').fill('120');
+ report.checks.push({name:'UE-076.4 testimony range independent of selected seconds',pass:(await page.locator('#labor-results').innerText()).includes('3.33 hours')&&(await page.locator('#labor-range-results').innerText()).includes('$3,750.00–$7,500.00')});
+ await page.locator('#labor-days').fill('0');
+ report.checks.push({name:'UE-076.4 zero annual days yields zero annual gross value',pass:(await page.locator('#labor-range-results').innerText()).includes('$0.00–$0.00')});
+ // UE-076.5 — five agricultural narratives, figures, photographs and direct source-record access.
+ for(const viewport of [{width:1440,height:900},{width:390,height:844},{width:320,height:568}]){
+  await page.setViewportSize(viewport);
+  for(const route of ['/arkansas/flocks/','/arkansas/markets/','/arkansas/production/','/arkansas/atlas/','/arkansas/counties/']){
+   await page.goto(origin+route);
+   const article=page.locator('.agriculture-subject-reading');
+   const metrics=await article.evaluate(el=>({words:el.innerText.trim().split(/\s+/).length,links:[...el.querySelectorAll('p a.reading-link')].map(a=>a.getAttribute('href')),visible:[...el.querySelectorAll('p')].every(p=>p.getBoundingClientRect().height>0),overflow:document.documentElement.scrollWidth>innerWidth+2}));
+   const header=page.locator('[data-header-photo] img').first();
+   report.checks.push({name:'UE-076.5 agriculture narrative '+route+' '+viewport.width,pass:metrics.words>=350&&metrics.links.length>=6&&metrics.visible&&!metrics.overflow&&await page.locator('.agriculture-subject-figure').isVisible()&&await header.evaluate(async im=>{await im.decode();return im.naturalWidth>0&&im.getBoundingClientRect().height>20;})});
+   if(viewport.width===1440)for(const href of new Set(metrics.links)){const response=await page.request.get(origin+href);report.checks.push({name:'UE-076.5 contextual link '+route+' → '+href,pass:response.ok()});}
+  }
+ }
+ await page.goto(origin+'/arkansas/counties/');
+ const countyDirectory=await page.locator('.county-direct-directory li a').evaluateAll(es=>es.map(e=>e.getAttribute('href')));
+ report.checks.push({name:'UE-076.5 75 unique county directory links',pass:countyDirectory.length===75&&new Set(countyDirectory).size===75});
+ for(const href of countyDirectory){const response=await page.request.get(origin+href);report.checks.push({name:'UE-076.5 county direct access '+href,pass:response.ok()});}
+ await page.goto(origin+'/arkansas/flocks/');
+ report.checks.push({name:'UE-076.5 separate farm and layer denominators',pass:(await page.locator('.agriculture-subject-figure').innerText()).includes('90.43%')&&(await page.locator('.agriculture-subject-figure').innerText()).includes('0.65%')});
+ // UE-076.6: final resource subjects and direct access to complete records.
+ for(const viewport of [{width:1440,height:900},{width:390,height:844},{width:320,height:568}]){
+  await page.setViewportSize(viewport);
+  for(const route of ['/legislators/papers/','/legislators/packet/','/citizens/learn/','/citizens/facts/','/citizens/participation/','/citizens/media/']){
+   await page.goto(origin+route);
+   const article=page.locator('.resource-subject-reading');
+   const metrics=await article.evaluate(el=>({words:el.innerText.trim().split(/\s+/).length,links:[...el.querySelectorAll('p a.reading-link')].map(a=>a.getAttribute('href')),visible:[...el.querySelectorAll('p')].every(p=>p.getBoundingClientRect().height>0),overflow:document.documentElement.scrollWidth>innerWidth+2}));
+   const header=page.locator('[data-header-photo] img').first();
+   report.checks.push({name:'UE-076.6 resource narrative '+route+' '+viewport.width,pass:metrics.words>=350&&metrics.links.length>=6&&metrics.visible&&!metrics.overflow&&await page.locator('.resource-subject-figure').isVisible()&&await header.evaluate(async im=>{await im.decode();return im.naturalWidth>0&&im.getBoundingClientRect().height>20;})});
+   if(viewport.width===1440)for(const href of new Set(metrics.links)){const response=await page.request.get(origin+href);report.checks.push({name:'UE-076.6 contextual link '+route+' → '+href,pass:response.ok()});}
+  }
+ }
+ for(const id of ['legal','science','economics','precedents','implementation']){
+  await page.goto(origin+'/legislators/papers/'+id+'/');
+  report.checks.push({name:'UE-076.6 complete paper at primary route '+id,pass:await page.locator('.reading-room article').count()===9&&await page.locator('.reading-room .section-citations').count()===9&&await page.locator('#paper-references').count()===1&&await page.locator('.paper-contents').count()===1});
+ }
+ await page.goto(origin+'/citizens/media/');
+ report.checks.push({name:'UE-076.6 all prepared social resources directly reachable',pass:await page.locator('.resource-direct-library li a').count()===12});
+ const subjectInventory=await (await page.request.get(origin+'/downloads/subject-narrative-inventory.json')).json();
+ report.checks.push({name:'UE-076.6 reconciled 33 distinct authored subjects',pass:subjectInventory.subjects.length===33&&new Set(subjectInventory.subjects.map(s=>s.route)).size===33});
+ // UE-070: every layer has substantive reading and contextual links.
+ for(const viewport of [{width:1440,height:900},{width:390,height:844},{width:320,height:568}]){
+  await page.setViewportSize(viewport);
+  for(const route of ['/','/overview/','/bill/','/bill/topics/access/','/bill/topics/standards/','/bill/topics/implementation/','/citizens/learn/']){
+   await page.goto(origin+route);
+   const story=page.locator('.narrative-reading').first();
+   const words=(await story.innerText()).trim().split(/\s+/).length;
+   const links=story.locator('p a.reading-link');
+   report.checks.push({name:'UE-070 narrative depth '+route+' '+viewport.width,pass:words>=140&&await links.count()>=3&&await links.evaluateAll(es=>es.every(e=>e.getBoundingClientRect().height>0&&getComputedStyle(e).display!=='none'))&&await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2)});
+  }
+ }
+ await page.setViewportSize({width:390,height:844});
+ for(const id of ['eligibility','definitions','safety','packaging','refrigeration','records','grading','limits','rules','implementation','effective-date']){
+  await page.goto(origin+'/bill/'+id+'/');
+  const story=page.locator('.provision-reading');
+  const exactLink=story.locator('a[href="/bill/'+id+'/text/"]');
+  const comparison=story.locator('a[href="/bill/'+id+'/comparison/"]');
+  const provisionWords=(await story.innerText()).trim().split(/\s+/).length;
+  const ok=provisionWords>=100&&await exactLink.isVisible()&&await comparison.isVisible();
+  await exactLink.click();
+  report.checks.push({name:'UE-070 one-click exact text from '+id,pass:ok&&new URL(page.url()).pathname==='/bill/'+id+'/text/'&&(await page.locator('.legal').innerText()).trim().length>20});
+ }
  await page.goto(origin+'/bill/redline/minimum/');
  report.checks.push({name:'Exact alternative remains tied to draft',pass:(await page.locator('.legal').innerText()).includes('Amend §20-58-203(1)')});
  await page.goto(origin+'/safety/science/faq/spoilage/');
@@ -136,7 +377,7 @@ try{
  await page.goto(origin+'/citizens/share/page-2/');
  report.checks.push({name:'Second page contains new factual resource links',pass:await page.locator('main a[href="/citizens/share/post-6/"]').count()===1});
  await page.goto(origin+'/citizens/share/post-6/');
- report.checks.push({name:'New factual resource retains preview sharing gate',pass:await page.locator('.share-post:disabled').count()===1});
+ report.checks.push({name:'UE-065 second-page factual resource sharing enabled',pass:await page.locator('.share-post:enabled').count()===1});
  await page.setViewportSize({width:1366,height:768});
  await page.goto(origin+'/');
  await page.keyboard.press('Tab');
@@ -164,6 +405,16 @@ try{
  await page.waitForFunction(()=>document.querySelectorAll('.scenario-assumptions').length===3);
  await page.locator('.scenario-assumptions summary').first().click();
  report.checks.push({name:'Scenario assumptions accessible on demand',pass:await page.locator('.scenario-assumptions[open]').count()===1&&(await page.locator('.scenario-assumptions[open]').innerText()).includes('annual transition')});
+ await page.goto(origin+'/');
+ await page.goto(origin+'/safety/handling/');
+ const gatheredPhoto=page.locator('img[src="/photos/owner-gathered.jpg"]');
+ report.checks.push({name:'UE-066 owner-approved gathered egg photo',pass:await gatheredPhoto.count()===1&&await gatheredPhoto.evaluate(async im=>{await im.decode();return im.naturalWidth>0;})});
+ await page.goto(origin+'/economics/hand-washing/');
+ await page.locator('#labor-eggs').fill('100');
+ await page.locator('#labor-seconds').fill('60');
+ await page.locator('#labor-days').fill('300');
+ await page.locator('#labor-wage').fill('15');
+ report.checks.push({name:'UE-066 hand-washing labor calculator',pass:(await page.locator('#labor-results').innerText()).includes('1.67 hours')&&(await page.locator('#labor-results').innerText()).includes('500.00')&&(await page.locator('#labor-results').innerText()).includes('$7,500.00')});
  await page.goto(origin+'/');
  const photoRecords=await page.evaluate(async()=>{await Promise.all([...document.images].map(i=>i.decode().catch(()=>{})));return [...document.images].map(i=>({path:new URL(i.src).pathname,sameOrigin:new URL(i.src).origin===location.origin,loaded:i.naturalWidth>0}));});
  report.checks.push({name:'Homepage photographs loaded entirely from local repository assets under CSP',pass:photoRecords.length>0&&photoRecords.every(i=>i.sameOrigin&&i.loaded&&i.path.startsWith('/photos/'))});
@@ -232,7 +483,7 @@ try{
  report.checks.push({name:'Public learning index links all six modules',pass:await page.locator('.learning-grid a').count()===6});
  for(const id of ['law','science','handling','farms','economics','evidence']){
   await page.goto(origin+'/citizens/learn/'+id+'/');
-  report.checks.push({name:'Public module has three source-linked concepts and a local-only self-check: '+id,pass:await page.locator('.lesson-concepts article').count()===3&&await page.locator('.lesson-concepts article a').count()===3&&await page.locator('.lesson-check details').count()===1&&await page.locator('main form').count()===0});
+  report.checks.push({name:'Public module has three source-linked concepts and a local-only self-check: '+id,pass:await page.locator('.learning-reading h2').count()===3&&await page.locator('.learning-reading p a.reading-link').count()===3&&await page.locator('.lesson-check details').count()===1&&await page.locator('main form').count()===0});
  }
  await page.goto(origin+'/citizens/learn/science/');
  await page.locator('.lesson-check summary').focus();
@@ -301,7 +552,7 @@ try{
  report.checks.push({name:'Homepage research snapshot matches canonical inventories',pass:(await page.locator('.home-evidence-grid strong').allTextContents()).join(',')===('4,092,'+stateClassified+' / 50,24,13')});
  await page.setViewportSize({width:320,height:568});
  await page.goto(origin+'/');
- report.checks.push({name:'Compact homepage promotes legislative and citizen routes first',pass:await page.locator('.mobile-directory a:visible').nth(0).getAttribute('href')==='/legislators/'&&await page.locator('.mobile-directory a:visible').nth(1).getAttribute('href')==='/citizens/'});
+ report.checks.push({name:'UE-070 compact homepage begins with readable linked narrative',pass:await page.locator('.home-reading p').count()>=5&&await page.locator('.home-reading a[href="/bill/"]').isVisible()&&await page.locator('.home-reading a[href="/bill/full-text/"]').isVisible()&&await page.locator('.home-depth').count()===0});
  await page.goto(origin+'/research/discovery/topics/science/');
  report.checks.push({name:'Scientific pathway presents three records and all four page links',pass:await page.locator('.discovery-list li').count()===3&&await page.locator('.research-pager').first().locator('a.page-number').count()===4&&(await page.locator('.pathway-count').innerText()).includes('1–3 of 10')});
  const scienceLinks=[];
@@ -334,7 +585,7 @@ try{
  await page.goto(origin+'/legislators/legal/federal/590-50/');
  report.checks.push({name:'UE-049 USDA exemption preserves FDA labeling',pass:(await page.locator('main').innerText()).includes('FDA §101.17(h) labeling remains expressly required')&&await page.locator('main a[href*="govinfo.gov"]').count()===1});
  await page.goto(origin+'/safety/appraisal/');
- report.checks.push({name:'UE-050 eight safeguard review routes remain outstanding',pass:await page.locator('main a[href^="/safety/appraisal/"]').count()===8&&(await page.locator('main').innerText()).includes('Not HACCP certification')});
+ report.checks.push({name:'UE-050 eight safeguard review routes remain outstanding',pass:await page.locator('main .cards a[href^="/safety/appraisal/"]').count()===8&&(await page.locator('main').innerText()).includes('Not HACCP certification')});
  await page.goto(origin+'/safety/appraisal/traceability/');
  report.checks.push({name:'UE-050 traceability appraisal does not claim completed recall or comparative risk',pass:(await page.locator('main').innerText()).includes('no real recall exercise performed')&&await page.locator('main a[href*="outbreak-investigation-salmonella-eggs-july-2026"]').count()===1});
  await page.goto(origin+'/research/studies/sci-018/');
@@ -420,7 +671,7 @@ try{
  report.checks.push({name:'UE-053 direct safeguard appraisal access',pass:await mp.locator('.premium-index a[href="/safety/appraisal/"]').count()===1});
  await mp.setViewportSize({width:320,height:568});
  await mp.goto(origin+'/');
- report.checks.push({name:'UE-053 compact homepage keeps evidence snapshot hidden',pass:!(await mp.locator('.home-evidence').isVisible())});
+ report.checks.push({name:'UE-053 compact homepage keeps evidence readable below narrative',pass:await mp.locator('.home-evidence').isVisible()&&await mp.locator('.home-reading').isVisible()});
  await mp.goto(origin+'/legislators/');
  report.checks.push({name:'UE-053 compact dashboard keeps takeaway hidden and destinations visible',pass:!(await mp.locator('.mobile-research-brief').isVisible())&&await mp.locator('.premium-index a:visible').count()===5});
  await mobile.close();
@@ -430,7 +681,7 @@ try{
  const pm=await (await meta.request.get(origin+'/downloads/publication-manifest.json')).json();
  report.checks.push({name:'UE-057 publication manifest matches compilation date and language',pass:pm.asOf===canonical.asOf&&pm.edition==='1.6'&&pm.documentLanguage==='en-US'&&pm.documents.length===7});
  await pp.goto(origin+'/legislators/packet/');
- report.checks.push({name:'UE-057 collection shows compilation date and retains HTML alternatives',pass:(await pp.locator('.publication-snapshot').innerText()).includes(canonical.asOf)&&await pp.locator('main a[href$="/read/"]').count()===5});
+ report.checks.push({name:'UE-057 collection shows compilation date and retains HTML alternatives',pass:(await pp.locator('.publication-snapshot').innerText()).includes(canonical.asOf)&&await pp.locator('main a[href^="/legislators/papers/"][href$="/read/"]').evaluateAll(es=>new Set(es.map(e=>e.getAttribute('href'))).size)===5});
  await pp.goto(origin+'/citizens/media/fact-sheet/');
  const mm=await (await meta.request.get(origin+'/downloads/media-manifest.json')).json();
  report.checks.push({name:'UE-057 fact sheet and media compilation dates align, original census year preserved',pass:mm.asOf===canonical.asOf&&(await pp.locator('main').innerText()).includes('Research snapshot '+canonical.asOf)&&(await pp.locator('main').innerText()).includes('2022')});

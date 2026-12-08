@@ -1,0 +1,188 @@
+{
+  "source": "Owner-supplied photographs, visually matched against conversation uploads; December 7, 2026",
+  "policy": "No human faces in public imagery; hands are allowed by owner. No original files copied to dist. Strip metadata and retain rights.",
+  "assets": [
+    {
+      "id": "owner-bowl",
+      "assetId": "001",
+      "file": "FB_IMG_1796659037567.jpg",
+      "title": "Multicolored eggs in a pottery bowl",
+      "alt": "Pastel and brown eggs in a pottery bowl",
+      "crop": null,
+      "placement": "Consumer education",
+      "publish": true,
+      "credit": "Project owner — original photography",
+      "rights": "Copyright retained; authorized for this project"
+    },
+    {
+      "id": "owner-carton",
+      "assetId": "002",
+      "file": "FB_IMG_1796658968760.jpg",
+      "title": "Farmhouse carton",
+      "alt": "Multicolored eggs in an open carton beside a farmhouse sign",
+      "crop": null,
+      "placement": "Local food and citizen education",
+      "publish": true,
+      "credit": "Project owner — original photography",
+      "rights": "Copyright retained; authorized for this project"
+    },
+    {
+      "id": "owner-golden",
+      "assetId": "003",
+      "file": "FB_IMG_1796659000716.jpg",
+      "title": "Golden-hour egg basket",
+      "alt": "Four eggs in warm sunlight inside a wire basket",
+      "crop": null,
+      "placement": "Homepage hero",
+      "publish": true,
+      "credit": "Project owner — original photography",
+      "rights": "Copyright retained; authorized for this project"
+    },
+    {
+      "id": "owner-harvest",
+      "assetId": "004",
+      "file": "FB_IMG_1796658924340.jpg",
+      "title": "Egg harvest",
+      "alt": "A basket filled with eggs of different colors",
+      "crop": [
+        0,
+        0.12,
+        0.96,
+        0.97
+      ],
+      "placement": "Farm economics",
+      "publish": true,
+      "credit": "Project owner — original photography",
+      "rights": "Copyright retained; authorized for this project"
+    },
+    {
+      "id": "owner-trays",
+      "assetId": "005",
+      "file": "FB_IMG_1796658990476.jpg",
+      "title": "Production tray",
+      "alt": "Eggs arranged in blue production trays",
+      "crop": [
+        0,
+        0,
+        1,
+        0.8
+      ],
+      "placement": "Packaging and production",
+      "publish": true,
+      "credit": "Project owner — original photography",
+      "rights": "Copyright retained; authorized for this project"
+    },
+    {
+      "id": "owner-washed",
+      "assetId": "006",
+      "file": "FB_IMG_1796658917288.jpg",
+      "title": "Hand-washed eggs",
+      "alt": "Rows of hand-washed eggs resting on paper towels",
+      "crop": null,
+      "placement": "Firsthand labor example",
+      "publish": true,
+      "credit": "Project owner — original photography",
+      "rights": "Copyright retained; authorized for this project",
+      "context": "Hand-washed, according to photographer; not a microbiological observation."
+    },
+    {
+      "id": "owner-washed-close",
+      "assetId": "007",
+      "file": "FB_IMG_1796658876703.jpg",
+      "title": "Hand-washed eggs close-up",
+      "alt": "Two hand-washed olive-colored eggs resting on a paper towel",
+      "crop": null,
+      "placement": "Washing and shell education",
+      "publish": true,
+      "credit": "Project owner — original photography",
+      "rights": "Copyright retained; authorized for this project",
+      "context": "Hand-washed, according to photographer; not a microbiological observation."
+    },
+    {
+      "id": "owner-gathered",
+      "assetId": "008",
+      "file": "FB_IMG_1796658889968.jpg",
+      "title": "Freshly gathered eggs",
+      "alt": "Two eggs held in a hand",
+      "crop": null,
+      "placement": "Fresh egg collection and farm-to-carton education",
+      "publish": true,
+      "credit": "Project owner — original photography",
+      "rights": "Copyright retained; authorized for this project",
+      "context": "Freshly gathered, according to photographer; appearance alone does not establish safety."
+    },
+    {
+      "id": "owner-pasture",
+      "assetId": "009",
+      "file": "FB_IMG_1796658903558.jpg",
+      "title": "Pasture flock",
+      "alt": "Golden chickens foraging in grass",
+      "crop": null,
+      "placement": "Replace stock hen",
+      "publish": true,
+      "credit": "Project owner — original photography",
+      "rights": "Copyright retained; authorized for this project"
+    },
+    {
+      "id": "owner-manager",
+      "assetId": "010",
+      "file": "FB_IMG_1796658849947.jpg",
+      "title": "Production manager",
+      "alt": "Close-up of a white chicken looking at the camera",
+      "crop": null,
+      "placement": "Humorous reaction graphic",
+      "publish": true,
+      "credit": "Project owner — original photography",
+      "rights": "Copyright retained; authorized for this project"
+    },
+    {
+      "id": "owner-rooster",
+      "assetId": "011",
+      "file": "FB_IMG_1796658862972.jpg",
+      "title": "Chief operating rooster",
+      "alt": "Black and gold rooster on a metal surface",
+      "crop": null,
+      "placement": "Humorous graphic",
+      "publish": true,
+      "credit": "Project owner — original photography",
+      "rights": "Copyright retained; authorized for this project"
+    },
+    {
+      "id": "owner-flock",
+      "assetId": "012",
+      "file": "FB_IMG_1796658832467.jpg",
+      "title": "Barnyard assembly",
+      "alt": "Mixed-color chickens outdoors in golden light",
+      "crop": null,
+      "placement": "Agriculture and group humor",
+      "publish": true,
+      "credit": "Project owner — original photography",
+      "rights": "Copyright retained; authorized for this project"
+    },
+    {
+      "id": "owner-rockstar",
+      "assetId": "013",
+      "file": "FB_IMG_1796658822368.jpg",
+      "title": "Barnyard rock star",
+      "alt": "White and black crested rooster",
+      "crop": null,
+      "placement": "Humorous graphic",
+      "publish": true,
+      "credit": "Project owner — original photography",
+      "rights": "Copyright retained; authorized for this project"
+    },
+    {
+      "id": "owner-capitol",
+      "assetId": "014",
+      "file": "FB_IMG_1796662259599.jpg",
+      "title": "Arkansas State Capitol — black and white",
+      "alt": "Black-and-white photograph of the Arkansas State Capitol facade and dome beneath a cloud-filled sky",
+      "crop": null,
+      "placement": "Bill and legislative research headers, legislative history, legal crosswalk and research publication landing pages; replace previous Capitol image site-wide",
+      "publish": true,
+      "credit": "Project owner — original photography",
+      "rights": "Copyright retained; authorized for this project",
+      "context": "Owner-supplied original monochrome architectural photograph. Preserve full composition."
+    }
+  ]
+}

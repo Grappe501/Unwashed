@@ -1,4 +1,5 @@
 import assert from 'node:assert/strict';
+import {createReading} from './reading-narratives.mjs';
 const lessons=[
   {
     "id": "law",
@@ -165,17 +166,17 @@ const lessons=[
 ];
 export function publicEducation({page,h,link,esc}){
  const root='/citizens/learn/';
+ const {article:reading}=createReading({esc,link});
  assert.equal(new Set(lessons.map(x=>x.id)).size,lessons.length);
  const back=(u,t)=>'<div class="breadcrumbs">'+link(u,'← '+t)+'</div>';
  const nav=(items)=>'<div class="actions">'+items.map(([u,t])=>link(u,t,'secondary')).join('')+'</div>';
  const route=l=>root+l.id+'/';
- page(root,'Public learning center','5,000 FT / PUBLIC EDUCATION',back('/citizens/','Citizen center')+h('Understand the issue, step by step','Six independent learning modules. Explore in any order; no personal information is requested.')+
- '<div class="learning-grid">'+lessons.map((l,i)=>'<a class="learning-card" href="'+route(l)+'"><span class="learning-number">'+String(i+1).padStart(2,'0')+'</span><div><h2>'+esc(l.title)+'</h2><p>'+esc(l.summary)+'</p><span class="learning-meta">3 concepts · 1 self-check</span></div><span aria-hidden="true">→</span></a>').join('')+'</div>'+
- '<p class="muted">Discussion draft only. Current law remains in effect; independent specialist review is outstanding. Sources are linked in every module.</p>'+nav([['/citizens/facts/','Fact sheet'],['/research/','Research center'],['/legislators/papers/','Working papers']]));
+ page(root,'Public learning center','5,000 FT / PUBLIC EDUCATION',back('/citizens/','Citizen center')+h('Understand the issue','Read the explanations in any order. Follow highlighted phrases when you want more detail.')+
+ '<div class="learning-grid" aria-label="Six independent learning modules">'+lessons.map((l,i)=>'<a class="learning-card" href="'+route(l)+'"><span class="learning-number">'+String(i+1).padStart(2,'0')+'</span><div><h2>'+esc(l.title)+'</h2><p>'+esc(l.summary)+'</p></div><span aria-hidden="true">→</span></a>').join('')+'</div>'+nav([['/citizens/facts/','Fact sheet'],['/research/','Research center'],['/legislators/papers/','Working papers']]));
  for(const [i,l] of lessons.entries()){
   page(route(l),l.title,'500 FT / PUBLIC LEARNING · '+(i+1)+' OF '+lessons.length,back(root,'Learning center')+h(l.title,l.summary)+
   '<div class="lesson-progress" aria-label="Module '+(i+1)+' of '+lessons.length+'">'+lessons.map((x,j)=>'<a href="'+route(x)+'" aria-label="Module '+(j+1)+': '+esc(x.title)+'"'+(j===i?' aria-current="page"':'')+'>'+String(j+1).padStart(2,'0')+'</a>').join('')+'</div>'+
-  '<div class="lesson-concepts">'+l.sections.map(([t,b,u],j)=>'<article><span class="kicker">CONCEPT '+(j+1)+'</span><h2>'+esc(t)+'</h2><p>'+esc(b)+'</p>'+link(u,'Examine the supporting research →','lesson-source')+'</article>').join('')+'</div>'+
+  reading(l.sections.map(([t,b,u])=>[t,b+' [Read more about '+t.toLowerCase()+']('+u+').']),'learning-reading')+
   '<section class="lesson-check"><span class="kicker">CHECK YOUR UNDERSTANDING</span><h2>'+esc(l.check[0])+'</h2><details><summary>Reveal explanation</summary><p>'+esc(l.check[1])+'</p>'+link(l.check[2],'Read the evidence')+'</details><p class="muted">Self-check only. No answer is submitted or stored.</p></section>'+
   nav([...(i>0?[[route(lessons[i-1]),'Previous module']]:[]),...(i+1<lessons.length?[[route(lessons[i+1]),'Next module →']]:[]),[root,'All modules']]));
  }

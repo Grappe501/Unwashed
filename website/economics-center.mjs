@@ -7,7 +7,7 @@ export function economicsCenter({page,h,link,cards,esc,out}){
  const box=(t,p)=>'<article><h2>'+esc(t)+'</h2><p>'+esc(p)+'</p></article>';
  const data=JSON.parse(fs.readFileSync('research/data/agricultural-economics.json','utf8'));
  const groups=[['evidence','Economic evidence','Published inventories, historical food sales and regional budget assumptions.'],['scenarios','Scenario comparison','Three illustrative outcomes, including an adverse case.'],['sensitivity','Sensitivity analysis','Labor and marginal cash effects.'],['batch','Washing batch worksheet','Calculate measured marginal costs.'],['measurement','Research instruments','Blank producer and consumer research protocols.'],['fiscal','Public fiscal impact','Agency cost worksheet; no official estimate.']];
- page('/economics/intelligence/','Economic intelligence','15,000 FT / ECONOMICS',back('/economics/','Economics')+h('Economic intelligence','Illustrative models and measurement tools, not observed statewide savings.')+cards(groups.map(([id,t,d])=>['/economics/intelligence/'+id+'/','RESEARCH TOOL',t,d])));
+ page('/economics/intelligence/','Economic intelligence','5,000 FT / ECONOMICS',back('/economics/','Economics')+h('Economic intelligence','Illustrative models and measurement tools, not observed statewide savings.')+cards(groups.map(([id,t,d])=>['/economics/intelligence/'+id+'/','RESEARCH TOOL',t,d])));
  const evidenceRoot='/economics/intelligence/evidence/';
  const inv=data.inventory.year2022,band=inv.bands.find(b=>b.min===400),bounds=inventoryThresholdBounds(inv,700),split=thresholdBandBounds(band,700),budget=data.mobileEnterpriseBudget;
  const source=id=>data.sources.find(s=>s.id===id).url;
