@@ -1,7 +1,7 @@
 name: Validate website
 on:
   push:
-    branches: [dev/citizen-website, integration/ue-079-candidate, engineering/ue-079-1-recovery]
+    branches: [dev/citizen-website, integration/ue-079-candidate, engineering/ue-079-1-recovery, integration/ue-079-3-accepted-candidate]
   workflow_dispatch:
   pull_request:
     branches: [main]
