@@ -308,7 +308,7 @@ for(const s of data.sections){
   ['What still needs to be resolved?',s.open+' Independent legal and food-safety review remains outstanding.'+related],
   ['Read the actual language','The relevant provision is '+s.reference+'. You can [read the exact proposed statutory text]('+route+'text/) directly, or examine the [complete working draft](/bill/full-text/).']
  ];
- page(route,s.title,'500 FT / PROVISION EXPLANATION',sub+h(s.title,s.summary)+reading(transactionAnalyses[route]||safeguardAnalyses[route]||implementationAnalyses[route]||sectionStory,'provision-reading')+'<section class="narrative-reading source-reading">'+sources+'</section>');
+ page(route,s.title,'500 FT / PROVISION EXPLANATION',sub+h(s.title,s.summary)+reading(transactionAnalyses[route]||safeguardAnalyses[route]||implementationAnalyses[route]||sectionStory,'provision-reading')+(implementationAnalyses[route]?'<p class="narrative-utilities">'+link(route+'comparison/','Compare current law and the proposed provision','reading-link')+'</p>':'')+'<section class="narrative-reading source-reading">'+sources+'</section>');
  page(route+'comparison/',s.title+' — comparison','500 FT / LEGAL COMPARISON',sub+h(s.title,'How the existing framework differs from the proposed provision.')+reading(transactionAnalyses[route+'comparison/']||safeguardAnalyses[route+'comparison/']||implementationAnalyses[route+'comparison/']||[
   ['The existing framework',s.current],
   ['What the proposed text would change',s.change],
