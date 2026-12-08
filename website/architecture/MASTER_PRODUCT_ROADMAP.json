@@ -834,7 +834,12 @@
         "missingEndpoints": 0,
         "approvedUpper": 42
       },
-      "productionAuthorized": false
+      "productionAuthorized": false,
+      "staticValidation": {
+        "workflow": ".github/workflows/ue-research-static.yml",
+        "scope": "Existing static validation job copied to research-only workflow; no browser matrix or deployment",
+        "status": "execution_pending"
+      }
     }
   },
   "researchPriority": "Completion-first: prioritize consequential source verification and integrated product acceptance; remaining nonessential 5-ft expansion may be post-release, subject to owner approval."
