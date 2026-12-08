@@ -739,6 +739,17 @@ try{
    await pp.screenshot({path:path.join(out,'ue-080-2-'+width+'-'+(route==='/'?'home':route.replaceAll('/','-').replace(/^-|-$/g,''))+'.png'),fullPage:true,timeout:15000});
   }
  }
+ // UE-080.3: depth-aware search and graph navigation, no external requests.
+ await pp.setViewportSize({width:390,height:844});
+ await pp.goto(origin+'/search/?q=refrigeration&category=bill&elevation=500');
+ await pp.waitForFunction(()=>document.querySelector('#search-status').textContent.includes('results'));
+ const searchItems=pp.locator('#search-results li');
+ report.checks.push({name:'UE-080.3 depth and discipline filters',pass:await searchItems.count()>0&&await searchItems.evaluateAll(es=>es.every(e=>e.querySelector('a').pathname.startsWith('/bill/')&&e.querySelector('.search-result-status')?.textContent))});
+ await pp.screenshot({path:path.join(out,'ue-080-3-search-mobile.png'),fullPage:true});
+ await pp.goto(origin+'/bill/eligibility/');
+ report.checks.push({name:'UE-080.3 graph orientation and contextual links',pass:await pp.locator('.research-trail [aria-current=page]').count()===1&&await pp.locator('.research-levels [aria-current=step]').count()===1&&await pp.locator('.related-evidence li a').count()>0});
+ await pp.locator('.related-evidence summary').click();
+ await pp.screenshot({path:path.join(out,'ue-080-3-reading-mobile.png'),fullPage:true});
  await meta.close();
  });
 }catch(e){report.critical.push({reason:'Browser or interaction test: '+e.message});}
