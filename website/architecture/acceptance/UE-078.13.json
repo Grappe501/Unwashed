@@ -7,7 +7,7 @@
       "id": "pathways",
       "route": "/research/states/pathways/",
       "title": "Comparable regulatory pathways",
-      "words": 645,
+      "words": 717,
       "minimum": 500,
       "wordGate": true,
       "sections": [
@@ -16,7 +16,8 @@
         "Cleaning methods and establishment exemptions",
         "Building a comparable transaction matrix",
         "Selection and interpretation",
-        "Decisions still required"
+        "Decisions still required",
+        "Delivery is a separate regulatory channel"
       ],
       "contextualLinks": [
         "/legislators/legal/state/203/",
@@ -42,13 +43,18 @@
         "limitation": true,
         "method": true
       },
-      "disposition": "structural_review_only_primary_source_and_specialist_review_pending"
+      "disposition": "structural_review_only_primary_source_and_specialist_review_pending",
+      "baselineWords": 645,
+      "comparativeReview": {
+        "status": "targeted_agency_source_synthesis_added",
+        "limitations": "No comprehensive current-law or independent counsel certification; no comparative safety inference"
+      }
     },
     {
       "id": "discovery_gaps",
       "route": "/research/discovery/gaps/",
       "title": "Research gaps",
-      "words": 635,
+      "words": 707,
       "minimum": 500,
       "wordGate": true,
       "sections": [
@@ -57,7 +63,8 @@
         "Scientific gaps require endpoint alignment",
         "Economic and geographical dependencies",
         "Dependency-based prioritization",
-        "Closure is a documented decision"
+        "Closure is a documented decision",
+        "Distinguish future rules from operative rules"
       ],
       "contextualLinks": [
         "/research/discovery/method/",
@@ -67,7 +74,8 @@
         "/research/studies/sci-008/",
         "/arkansas/counties/method/",
         "/economics/intelligence/measurement/producer/",
-        "/legislators/review/method/"
+        "/legislators/review/method/",
+        "/research/states/wa/"
       ],
       "deepSourceIds": [
         "discovery_method",
@@ -77,7 +85,8 @@
         "study_sci-008",
         "county_method",
         "econ_measure_producer",
-        "review_method"
+        "review_method",
+        "state_wa"
       ],
       "unmappedLinks": [],
       "missingGraphEdges": [],
@@ -85,13 +94,18 @@
         "limitation": true,
         "method": true
       },
-      "disposition": "structural_review_only_primary_source_and_specialist_review_pending"
+      "disposition": "structural_review_only_primary_source_and_specialist_review_pending",
+      "baselineWords": 635,
+      "comparativeReview": {
+        "status": "targeted_agency_source_synthesis_added",
+        "limitations": "No comprehensive current-law or independent counsel certification; no comparative safety inference"
+      }
     },
     {
       "id": "source_review",
       "route": "/research/discovery/sources/",
       "title": "Source review register",
-      "words": 632,
+      "words": 697,
       "minimum": 500,
       "wordGate": true,
       "sections": [
@@ -100,7 +114,8 @@
         "Legal provenance and operative text",
         "Scientific provenance and measured results",
         "Handling redirects and alternative authorities",
-        "A durable source review process"
+        "A durable source review process",
+        "Authority version and evidence identity"
       ],
       "contextualLinks": [
         "/research/discovery/method/",
@@ -109,7 +124,8 @@
         "/research/studies/sci-003/",
         "/research/studies/sci-005/",
         "/research/states/ny/",
-        "/arkansas/counties/method/"
+        "/arkansas/counties/method/",
+        "/research/states/wa/"
       ],
       "deepSourceIds": [
         "discovery_method",
@@ -118,7 +134,8 @@
         "study_sci-003",
         "study_sci-005",
         "state_ny",
-        "county_method"
+        "county_method",
+        "state_wa"
       ],
       "unmappedLinks": [],
       "missingGraphEdges": [],
@@ -126,13 +143,18 @@
         "limitation": true,
         "method": true
       },
-      "disposition": "structural_review_only_primary_source_and_specialist_review_pending"
+      "disposition": "structural_review_only_primary_source_and_specialist_review_pending",
+      "baselineWords": 632,
+      "comparativeReview": {
+        "status": "targeted_agency_source_synthesis_added",
+        "limitations": "No comprehensive current-law or independent counsel certification; no comparative safety inference"
+      }
     },
     {
       "id": "discovery_topic_law",
       "route": "/research/discovery/topics/law/",
       "title": "Eligibility and legal scope",
-      "words": 622,
+      "words": 683,
       "minimum": 500,
       "wordGate": true,
       "sections": [
@@ -141,7 +163,8 @@
         "Test boundary cases before legislative action",
         "Federal requirements have distinct triggers",
         "Evidence relationships do not decide interpretation",
-        "Disposition and remaining obligations"
+        "Disposition and remaining obligations",
+        "Separate licensing and processing predicates"
       ],
       "contextualLinks": [
         "/legislators/legal/state/202/",
@@ -152,7 +175,8 @@
         "/legislators/legal/federal/118-1/",
         "/legislators/legal/federal/101-17/",
         "/research/discovery/method/",
-        "/legislators/legal/rule/"
+        "/legislators/legal/rule/",
+        "/research/states/il/"
       ],
       "deepSourceIds": [
         "ar_202",
@@ -163,7 +187,8 @@
         "fed_118-1",
         "fed_101-17",
         "discovery_method",
-        "rule"
+        "rule",
+        "state_il"
       ],
       "unmappedLinks": [],
       "missingGraphEdges": [],
@@ -171,13 +196,18 @@
         "limitation": true,
         "method": true
       },
-      "disposition": "structural_review_only_primary_source_and_specialist_review_pending"
+      "disposition": "structural_review_only_primary_source_and_specialist_review_pending",
+      "baselineWords": 622,
+      "comparativeReview": {
+        "status": "targeted_agency_source_synthesis_added",
+        "limitations": "No comprehensive current-law or independent counsel certification; no comparative safety inference"
+      }
     },
     {
       "id": "discovery_topic_science",
       "route": "/research/discovery/topics/science/",
       "title": "Washing and microbial risk",
-      "words": 612,
+      "words": 667,
       "minimum": 500,
       "wordGate": true,
       "sections": [
@@ -186,7 +216,8 @@
         "Competing findings and assay interpretation",
         "Independence and evidence weighting",
         "Comparison of complete handling systems",
-        "Unresolved scientific assessment"
+        "Unresolved scientific assessment",
+        "Regulatory differences do not quantify biological outcomes"
       ],
       "contextualLinks": [
         "/research/claims/cl-01/",
@@ -216,13 +247,18 @@
         "limitation": true,
         "method": true
       },
-      "disposition": "structural_review_only_primary_source_and_specialist_review_pending"
+      "disposition": "structural_review_only_primary_source_and_specialist_review_pending",
+      "baselineWords": 612,
+      "comparativeReview": {
+        "status": "targeted_agency_source_synthesis_added",
+        "limitations": "No comprehensive current-law or independent counsel certification; no comparative safety inference"
+      }
     },
     {
       "id": "discovery_topic_storage",
       "route": "/research/discovery/topics/storage/",
       "title": "Refrigeration and shelf life",
-      "words": 603,
+      "words": 661,
       "minimum": 500,
       "wordGate": true,
       "sections": [
@@ -231,7 +267,8 @@
         "Health-risk modeling is a different evidentiary category",
         "Legal temperature rules and consumer advice",
         "Measurement and operational uncertainty",
-        "Limits of synthesis and remaining decisions"
+        "Limits of synthesis and remaining decisions",
+        "Retain the strictest applicable temperature obligation"
       ],
       "contextualLinks": [
         "/research/claims/cl-03/",
@@ -243,7 +280,8 @@
         "/legislators/legal/federal/115-50/",
         "/research/studies/sci-012/",
         "/legislators/legal/state/210/",
-        "/legislators/legal/federal/590-50/"
+        "/legislators/legal/federal/590-50/",
+        "/research/states/il/"
       ],
       "deepSourceIds": [
         "claim_cl-03",
@@ -255,7 +293,8 @@
         "fed_115-50",
         "study_sci-012",
         "ar_210",
-        "fed_590-50"
+        "fed_590-50",
+        "state_il"
       ],
       "unmappedLinks": [],
       "missingGraphEdges": [],
@@ -263,13 +302,18 @@
         "limitation": true,
         "method": true
       },
-      "disposition": "structural_review_only_primary_source_and_specialist_review_pending"
+      "disposition": "structural_review_only_primary_source_and_specialist_review_pending",
+      "baselineWords": 603,
+      "comparativeReview": {
+        "status": "targeted_agency_source_synthesis_added",
+        "limitations": "No comprehensive current-law or independent counsel certification; no comparative safety inference"
+      }
     },
     {
       "id": "discovery_topic_farms",
       "route": "/research/discovery/topics/farms/",
       "title": "Arkansas farms and economics",
-      "words": 617,
+      "words": 677,
       "minimum": 500,
       "wordGate": true,
       "sections": [
@@ -278,7 +322,8 @@
         "Threshold bounds and historical comparisons",
         "Costs and market evidence",
         "Research design and economic interpretation",
-        "Remaining economic decisions"
+        "Remaining economic decisions",
+        "Do not transfer a scale definition across programs"
       ],
       "contextualLinks": [
         "/arkansas/counties/method/",
@@ -287,7 +332,8 @@
         "/bill/eligibility/text/",
         "/legislators/papers/economics/sources/",
         "/economics/intelligence/measurement/producer/",
-        "/research/claims/cl-10/"
+        "/research/claims/cl-10/",
+        "/research/states/ut/"
       ],
       "deepSourceIds": [
         "county_method",
@@ -296,7 +342,8 @@
         "p_eligibility_text",
         "paper_economics_sources",
         "econ_measure_producer",
-        "claim_cl-10"
+        "claim_cl-10",
+        "state_ut"
       ],
       "unmappedLinks": [],
       "missingGraphEdges": [],
@@ -304,13 +351,18 @@
         "limitation": true,
         "method": true
       },
-      "disposition": "structural_review_only_primary_source_and_specialist_review_pending"
+      "disposition": "structural_review_only_primary_source_and_specialist_review_pending",
+      "baselineWords": 617,
+      "comparativeReview": {
+        "status": "targeted_agency_source_synthesis_added",
+        "limitations": "No comprehensive current-law or independent counsel certification; no comparative safety inference"
+      }
     },
     {
       "id": "discovery_topic_precedents",
       "route": "/research/discovery/topics/precedents/",
       "title": "Regulatory pathways",
-      "words": 617,
+      "words": 680,
       "minimum": 500,
       "wordGate": true,
       "sections": [
@@ -319,7 +371,8 @@
         "Method recognition and statutory exclusion",
         "Unresolved authorities must stay unresolved",
         "Transferability and surrounding controls",
-        "A bounded comparative conclusion"
+        "A bounded comparative conclusion",
+        "Compare exemptions by the duty removed"
       ],
       "contextualLinks": [
         "/legislators/legal/rule/",
@@ -331,7 +384,8 @@
         "/research/states/ak/",
         "/legislators/legal/federal/101-17/",
         "/research/claims/cl-08/",
-        "/legislators/papers/precedents/sources/"
+        "/legislators/papers/precedents/sources/",
+        "/research/states/il/"
       ],
       "deepSourceIds": [
         "rule",
@@ -343,7 +397,8 @@
         "state_ak",
         "fed_101-17",
         "claim_cl-08",
-        "paper_precedents_sources"
+        "paper_precedents_sources",
+        "state_il"
       ],
       "unmappedLinks": [],
       "missingGraphEdges": [],
@@ -351,13 +406,18 @@
         "limitation": true,
         "method": true
       },
-      "disposition": "structural_review_only_primary_source_and_specialist_review_pending"
+      "disposition": "structural_review_only_primary_source_and_specialist_review_pending",
+      "baselineWords": 617,
+      "comparativeReview": {
+        "status": "targeted_agency_source_synthesis_added",
+        "limitations": "No comprehensive current-law or independent counsel certification; no comparative safety inference"
+      }
     },
     {
       "id": "discovery_topic_oversight",
       "route": "/research/discovery/topics/oversight/",
       "title": "Implementation and safeguards",
-      "words": 621,
+      "words": 688,
       "minimum": 500,
       "wordGate": true,
       "sections": [
@@ -366,7 +426,8 @@
         "Hazard-control relationships and residual risk",
         "Validation and verification",
         "Operational evidence and administrative burden",
-        "Accountability and independent disposition"
+        "Accountability and independent disposition",
+        "Version-sensitive implementation oversight"
       ],
       "contextualLinks": [
         "/bill/safety/text/",
@@ -377,7 +438,8 @@
         "/research/studies/sci-018/",
         "/research/claims/cl-06/",
         "/bill/rules/text/",
-        "/legislators/review/method/"
+        "/legislators/review/method/",
+        "/research/states/wa/"
       ],
       "deepSourceIds": [
         "p_safety_text",
@@ -388,7 +450,8 @@
         "study_sci-018",
         "claim_cl-06",
         "p_rules_text",
-        "review_method"
+        "review_method",
+        "state_wa"
       ],
       "unmappedLinks": [],
       "missingGraphEdges": [],
@@ -396,7 +459,12 @@
         "limitation": true,
         "method": true
       },
-      "disposition": "structural_review_only_primary_source_and_specialist_review_pending"
+      "disposition": "structural_review_only_primary_source_and_specialist_review_pending",
+      "baselineWords": 621,
+      "comparativeReview": {
+        "status": "targeted_agency_source_synthesis_added",
+        "limitations": "No comprehensive current-law or independent counsel certification; no comparative safety inference"
+      }
     }
   ],
   "duplicateParagraphs": []

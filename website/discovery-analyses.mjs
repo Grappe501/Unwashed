@@ -24,6 +24,10 @@ export const discoveryAnalyses={
     [
       "Decisions still required",
       "The [comparative illness-risk record](/research/claims/cl-06/) remains unresolved. Legal permission in another jurisdiction cannot substitute for food-safety evidence about the proposed Arkansas pathway. Counsel should identify which specific features are relevant, verify operative text and federal compatibility, and state which obligations survive. Preserve the distinction between a factual description of an external rule and an argument for changing Arkansas law. This pass does not establish regulatory equivalence, approve a handling process, or alter any existing state classification. Independent review and complete channel-specific crosswalks remain necessary before a precedent can support a final legislative decision."
+    ],
+    [
+      "Delivery is a separate regulatory channel",
+      "The [Illinois record](/research/states/il/) requires special attention to online ordering: current agency guidance treats delivery or shipment following virtual retail marketing as off-premises retail, with washing, grading, candling, refrigeration, new packaging and labeling requirements. A direct household destination therefore does not guarantee an on-farm exemption. This contrasts with the proposed Arkansas route, which expressly contemplates direct delivery. Counsel should compare the transaction location and transfer mechanism independently of the identity of the buyer."
     ]
   ],
   "/research/discovery/gaps/": [
@@ -50,6 +54,10 @@ export const discoveryAnalyses={
     [
       "Closure is a documented decision",
       "The [independent review methodology](/legislators/review/method/) supplies the context for a closure record containing the question, qualified reviewer, source evidence, date, rationale and disposition. The record should also identify downstream claims or proposed provisions requiring revision. An answer may support a conclusion, require narrower language, identify a conflict or leave the question unresolved. None of these outcomes should be forced into a binary approval field. Reopening a question may be necessary after a regulatory amendment or new study. This synthesis organizes existing dependencies; it closes none of them. Independent review, observed economic data and comparative safety assessment remain outstanding, regardless of the completeness of website authoring."
+    ],
+    [
+      "Distinguish future rules from operative rules",
+      "The [Washington record](/research/states/wa/) requires a dated follow-up because WSDA reports adoption of chapter 16-104 WAC amendments on November 23, 2026, effective December 24, 2026. On December 7 the announced effective date remains in the future. The agency summary describes differentiated endorsement and inspection requirements for small producer-packers. It does not alone establish a wet-washing exemption. Record the adopted instrument separately from current duties and resolve any discrepancies before changing the archived classification."
     ]
   ],
   "/research/discovery/sources/": [
@@ -76,6 +84,10 @@ export const discoveryAnalyses={
     [
       "A durable source review process",
       "The next substantive audit should distinguish source identity checks from claim-level review, record the date of each attempt and identify any remaining interpretation dependency. Where several articles cite the same underlying publication, repair and evaluate the shared source once while tracking each distinct claim. Record whether full text, selected passages, an abstract or metadata were available, and never infer independent review from successful retrieval. The original exception register remains frozen as a dated dataset. The selected state authorities reopened for this narrative do not constitute a new comprehensive source audit. No historical disposition has been silently upgraded, and the outstanding independent verification requirements remain in place."
+    ],
+    [
+      "Authority version and evidence identity",
+      "An agency rulemaking announcement, adopted text and codified rule are distinct artifacts. For Washington, the official announcement identifies the adoption and future effective dates, but its state-register publication date is also future relative to this review. Preserve that chronology and seek the actual adopted language before interpreting a changed cleaning provision. The [Washington record](/research/states/wa/) must not be silently overwritten by an announcement of future requirements."
     ]
   ],
   "/research/discovery/topics/law/": [
@@ -102,6 +114,10 @@ export const discoveryAnalyses={
     [
       "Disposition and remaining obligations",
       "The [Arkansas egg marketing rule](/legislators/legal/rule/) requires a complete current applicability and conforming-rule review. Independent counsel should determine whether the proposed text coherently preserves applicable duties, identify necessary revisions and provide a dated rationale. Agency clarification may be required for permits, inspection and distribution boundaries. The pathway does not contain a binding legal opinion or confirmed authorization for the contemplated sales. The legislation remains a discussion draft, and existing law continues to govern actual conduct. The discovery framework supports traceable inquiry into the precise legal mechanism without presenting an unresolved interpretation as a settled exemption."
+    ],
+    [
+      "Separate licensing and processing predicates",
+      "The [Illinois record](/research/states/il/) illustrates why exemption from one administrative duty cannot establish exemption from all processing controls. Agency guidance distinguishes off-premises retail requirements even where a retail store itself does not need an egg inspection license. The responsible producer, transaction destination and relevant processing duties must be evaluated independently. The proposed Arkansas exception likewise preserves otherwise applicable permits unless expressly changed."
     ]
   ],
   "/research/discovery/topics/science/": [
@@ -128,6 +144,10 @@ export const discoveryAnalyses={
     [
       "Unresolved scientific assessment",
       "The [comparative illness-risk claim](/research/claims/cl-06/) remains open. Independent specialists should establish what evidence is necessary to validate contemplated controls and assess the remaining uncertainty. This research does not provide an approved alternative cleaning procedure, a quantitative Arkansas illness-rate estimate or a finding of safety equivalence. It identifies the mechanisms, methodological distinctions and evidence relationships relevant to the question. Official food-safety guidance remains applicable regardless of the policy proposal. The appropriate conclusion is that the existing research informs the inquiry but does not settle the comparative health outcome under the contemplated conditions."
+    ],
+    [
+      "Regulatory differences do not quantify biological outcomes",
+      "A jurisdiction may differentiate licensing or inspection frequency by scale and transaction channel without making a comparative illness finding. The [comparative illness-risk claim](/research/claims/cl-06/) therefore remains independent of the national classification inventory. A legal comparison should document what control is required; a scientific comparison should document measured endpoints, exposure and uncertainty. Neither substitutes for the other."
     ]
   ],
   "/research/discovery/topics/storage/": [
@@ -154,6 +174,10 @@ export const discoveryAnalyses={
     [
       "Limits of synthesis and remaining decisions",
       "The discovery graph connects studies, regulatory provisions and claims because they concern related questions. Their relationship is not a finding that the results agree. Independent specialists should identify the endpoints relevant to the contemplated controls, evaluate the evidence under realistic conditions and retain uncertainty where measurements are incomplete. No validated extended household holding period, safe ambient storage duration or comparative illness-risk estimate is established. The research supports a disciplined distinction among quality preservation, microbial safety and regulatory compliance, while retaining existing official guidance. That distinction should remain visible in legislative research, consumer materials and any future discussion of storage practices."
+    ],
+    [
+      "Retain the strictest applicable temperature obligation",
+      "Illinois agency retail guidance distinguishes the egg statute's 45-degree Fahrenheit ceiling from the retail food code's 41-degree ceiling. The [Illinois record](/research/states/il/) should preserve both scopes rather than reporting a single statewide temperature. This distinction matters when comparing delivery, retail holding and household advice; the stricter applicable requirement cannot be discarded merely because another provision has a higher limit."
     ]
   ],
   "/research/discovery/topics/farms/": [
@@ -180,6 +204,10 @@ export const discoveryAnalyses={
     [
       "Remaining economic decisions",
       "The [economic evidence claim](/research/claims/cl-10/) remains limited by the absence of observed Arkansas-specific incremental costs and consumer demand. The discovery graph makes the relationships among inventories, models and source records visible without transforming those relationships into causal evidence. Future independent review should assess the appropriateness of the proposed measurements, identify missing inputs and retain uncertainties. No county economic impact, representative consumer preference, official fiscal estimate or verified seller population is established by this research. The completed county narratives provide a defensible descriptive foundation for additional inquiry, not a prediction of the legislation's economic outcome."
+    ],
+    [
+      "Do not transfer a scale definition across programs",
+      "Utah agency guidance describes small egg producers with fewer than 3,000 laying birds and different notification and labeling considerations by channel. The [Utah record](/research/states/ut/) is not evidence that Arkansas's proposed fewer-than-700-hens criterion measures the same population. Compare bird definition, ownership, buyer and federal applicability independently. A threshold difference alone cannot establish a difference in demand, producer compliance costs or safety."
     ]
   ],
   "/research/discovery/topics/precedents/": [
@@ -206,6 +234,10 @@ export const discoveryAnalyses={
     [
       "A bounded comparative conclusion",
       "The [precedents paper source register](/legislators/papers/precedents/sources/) supports continued review of original authorities. The national dataset screens fifty states and records eighteen scoped classifications, thirty-two unresolved classifications and no completed independent legal reviews. Those figures measure research coverage, not a vote among jurisdictions or a ranking of their safety. Counsel should document the particular features that could inform the proposal, competing interpretations and any necessary conforming changes. This narrative does not alter original classifications or establish that a foreign or interstate rule authorizes an Arkansas transaction. Its contribution is a structured method for evaluating precedent while preserving the limits of the available evidence."
+    ],
+    [
+      "Compare exemptions by the duty removed",
+      "The [Washington record](/research/states/wa/) and [Illinois record](/research/states/il/) illustrate different administrative and channel distinctions. Washington's announced amendments describe on-property endorsement and inspection exemptions and risk-based off-property inspections, while Illinois guidance treats virtual sales with delivery as off-premises retail. Neither description alone establishes universal permission to sell unwashed eggs. A defensible precedent matrix must name the duty removed, duties retained, operative date and unresolved controlling language."
     ]
   ],
   "/research/discovery/topics/oversight/": [
@@ -232,6 +264,10 @@ export const discoveryAnalyses={
     [
       "Accountability and independent disposition",
       "The [independent review methodology](/legislators/review/method/) supplies the context for recording assignments, evidence and eventual dispositions. Each decision should identify the relevant professional expertise, source evidence, date, rationale and any required changes to the proposed text or guidance. An unresolved question should retain that status until qualified review establishes a basis for closure. Legislative authorization, agency interpretation and scientific appraisal cannot substitute for one another. This synthesis neither approves implementation nor closes independent assignments. The current law and official consumer safety guidance remain applicable. A documented decision process is the necessary bridge between research authoring and any later lawful operational implementation."
+    ],
+    [
+      "Version-sensitive implementation oversight",
+      "An agency's announced rule change creates a transition question even when the final policy direction is clear. The [Washington record](/research/states/wa/) provides a concrete example of adoption before effectiveness. An implementation review should record which requirements govern before and after the transition, identify affected operators and preserve dated guidance rather than treating a future rule as already operative. The same discipline applies to the proposed Arkansas operative date."
     ]
   ]
 };

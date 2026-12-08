@@ -17119,6 +17119,48 @@
       "to": "claim_cl-06",
       "phrase": "comparative-risk claim",
       "kind": "optional_contextual_link"
+    },
+    {
+      "from": "discovery_gaps",
+      "to": "state_wa",
+      "phrase": "Washington record",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "source_review",
+      "to": "state_wa",
+      "phrase": "Washington record",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "discovery_topic_law",
+      "to": "state_il",
+      "phrase": "Illinois record",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "discovery_topic_storage",
+      "to": "state_il",
+      "phrase": "Illinois record",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "discovery_topic_farms",
+      "to": "state_ut",
+      "phrase": "Utah record",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "discovery_topic_precedents",
+      "to": "state_il",
+      "phrase": "Illinois record",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "discovery_topic_oversight",
+      "to": "state_wa",
+      "phrase": "Washington record",
+      "kind": "optional_contextual_link"
     }
   ],
   "coveragePolicy": "All remaining generated routes must be classified by the build inventory before narrative conversion; utilities and record-pagination may remain non-narrative.",
