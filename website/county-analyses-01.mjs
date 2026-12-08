@@ -16,6 +16,10 @@ export const countyAnalyses01={
     [
       "Research priorities and source audit",
       "A local follow-up should distinguish household use, lawful sales, actual quantities and handling costs before estimating any policy effect. The [producer observation worksheet](/economics/intelligence/measurement/producer/) is an offline research instrument, not collected evidence. The [county methodology](/arkansas/counties/method/) documents the source conventions and statewide reconciliation. The alternate USDA Table 19 PDF text was reopened on December 7, 2026 and the relevant county entries corroborate the archived transcription; fresh screenshot rendering was unavailable. The original dataset is retained. No local demand, demographic profile, economic impact or historical trend is inferred from this single inventory snapshot."
+    ],
+    [
+      "County-specific comparative research design",
+      "Arkansas has 10 farms in the three smaller bands, compared with 11 in Howard, a county selected for similarity in that count rather than geography or market conditions. Within Arkansas, 1 of those farms report 50–399 layers (10.00 percent of the smaller-band subtotal), and 0 reporting farms are outside the three bands. The published bands exhaust the reporting farm count, but do not identify ownership or sales activity. The disclosed aggregate of 192 layers yields an arithmetic mean of 19.20 per reporting farm; it does not reveal an individual flock size. A follow-up using the [county flock-size evidence](/arkansas/counties/arkansas/bands/) should distinguish inventory composition from actual lawful transactions, rather than assume similar farm counts imply similar demand or costs."
     ]
   ],
   "/arkansas/counties/ashley/": [
@@ -34,6 +38,10 @@ export const countyAnalyses01={
     [
       "Research priorities and source audit",
       "A local follow-up should distinguish household use, lawful sales, actual quantities and handling costs before estimating any policy effect. The [producer observation worksheet](/economics/intelligence/measurement/producer/) is an offline research instrument, not collected evidence. The [county methodology](/arkansas/counties/method/) documents the source conventions and statewide reconciliation. The alternate USDA Table 19 PDF text was reopened on December 7, 2026 and the relevant county entries corroborate the archived transcription; fresh screenshot rendering was unavailable. The original dataset is retained. No local demand, demographic profile, economic impact or historical trend is inferred from this single inventory snapshot."
+    ],
+    [
+      "County-specific comparative research design",
+      "Ashley has 53 farms in the three smaller bands, compared with 56 in Izard, a county selected for similarity in that count rather than geography or market conditions. Within Ashley, 7 of those farms report 50–399 layers (13.21 percent of the smaller-band subtotal), and 7 reporting farms are outside the three bands. The remaining farms cannot be classified against the proposed 700-hen threshold from these bands alone. The disclosed aggregate of 245,346 layers yields an arithmetic mean of 4089.10 per reporting farm; it does not reveal an individual flock size. A follow-up using the [county flock-size evidence](/arkansas/counties/ashley/bands/) should distinguish inventory composition from actual lawful transactions, rather than assume similar farm counts imply similar demand or costs."
     ]
   ],
   "/arkansas/counties/baxter/": [
@@ -52,6 +60,10 @@ export const countyAnalyses01={
     [
       "Research priorities and source audit",
       "A local follow-up should distinguish household use, lawful sales, actual quantities and handling costs before estimating any policy effect. The [producer observation worksheet](/economics/intelligence/measurement/producer/) is an offline research instrument, not collected evidence. The [county methodology](/arkansas/counties/method/) documents the source conventions and statewide reconciliation. The alternate USDA Table 19 PDF text was reopened on December 7, 2026 and the relevant county entries corroborate the archived transcription; fresh screenshot rendering was unavailable. The original dataset is retained. No local demand, demographic profile, economic impact or historical trend is inferred from this single inventory snapshot."
+    ],
+    [
+      "County-specific comparative research design",
+      "Baxter has 63 farms in the three smaller bands, compared with 61 in Saline, a county selected for similarity in that count rather than geography or market conditions. Within Baxter, 6 of those farms report 50–399 layers (9.52 percent of the smaller-band subtotal), and 0 reporting farms are outside the three bands. The published bands exhaust the reporting farm count, but do not identify ownership or sales activity. The disclosed aggregate of 1,456 layers yields an arithmetic mean of 23.11 per reporting farm; it does not reveal an individual flock size. A follow-up using the [county flock-size evidence](/arkansas/counties/baxter/bands/) should distinguish inventory composition from actual lawful transactions, rather than assume similar farm counts imply similar demand or costs."
     ]
   ],
   "/arkansas/counties/benton/": [
@@ -70,6 +82,10 @@ export const countyAnalyses01={
     [
       "Research priorities and source audit",
       "A local follow-up should distinguish household use, lawful sales, actual quantities and handling costs before estimating any policy effect. The [producer observation worksheet](/economics/intelligence/measurement/producer/) is an offline research instrument, not collected evidence. The [county methodology](/arkansas/counties/method/) documents the source conventions and statewide reconciliation. The alternate USDA Table 19 PDF text was reopened on December 7, 2026 and the relevant county entries corroborate the archived transcription; fresh screenshot rendering was unavailable. The original dataset is retained. No local demand, demographic profile, economic impact or historical trend is inferred from this single inventory snapshot."
+    ],
+    [
+      "County-specific comparative research design",
+      "Benton has 258 farms in the three smaller bands, compared with 270 in Washington, a county selected for similarity in that count rather than geography or market conditions. Within Benton, 14 of those farms report 50–399 layers (5.43 percent of the smaller-band subtotal), and 35 reporting farms are outside the three bands. The remaining farms cannot be classified against the proposed 700-hen threshold from these bands alone. The disclosed aggregate of 1,469,123 layers yields an arithmetic mean of 5014.07 per reporting farm; it does not reveal an individual flock size. A follow-up using the [county flock-size evidence](/arkansas/counties/benton/bands/) should distinguish inventory composition from actual lawful transactions, rather than assume similar farm counts imply similar demand or costs."
     ]
   ],
   "/arkansas/counties/boone/": [
@@ -88,6 +104,10 @@ export const countyAnalyses01={
     [
       "Research priorities and source audit",
       "A local follow-up should distinguish household use, lawful sales, actual quantities and handling costs before estimating any policy effect. The [producer observation worksheet](/economics/intelligence/measurement/producer/) is an offline research instrument, not collected evidence. The [county methodology](/arkansas/counties/method/) documents the source conventions and statewide reconciliation. The alternate USDA Table 19 PDF text was reopened on December 7, 2026 and the relevant county entries corroborate the archived transcription; fresh screenshot rendering was unavailable. The original dataset is retained. No local demand, demographic profile, economic impact or historical trend is inferred from this single inventory snapshot."
+    ],
+    [
+      "County-specific comparative research design",
+      "Boone has 129 farms in the three smaller bands, compared with 116 in Crawford, a county selected for similarity in that count rather than geography or market conditions. Within Boone, 17 of those farms report 50–399 layers (13.18 percent of the smaller-band subtotal), and 10 reporting farms are outside the three bands. The remaining farms cannot be classified against the proposed 700-hen threshold from these bands alone. The disclosed aggregate of 290,424 layers yields an arithmetic mean of 2089.38 per reporting farm; it does not reveal an individual flock size. A follow-up using the [county flock-size evidence](/arkansas/counties/boone/bands/) should distinguish inventory composition from actual lawful transactions, rather than assume similar farm counts imply similar demand or costs."
     ]
   ],
   "/arkansas/counties/bradley/": [
@@ -106,6 +126,10 @@ export const countyAnalyses01={
     [
       "Research priorities and source audit",
       "A local follow-up should distinguish household use, lawful sales, actual quantities and handling costs before estimating any policy effect. The [producer observation worksheet](/economics/intelligence/measurement/producer/) is an offline research instrument, not collected evidence. The [county methodology](/arkansas/counties/method/) documents the source conventions and statewide reconciliation. The alternate USDA Table 19 PDF text was reopened on December 7, 2026 and the relevant county entries corroborate the archived transcription; fresh screenshot rendering was unavailable. The original dataset is retained. No local demand, demographic profile, economic impact or historical trend is inferred from this single inventory snapshot."
+    ],
+    [
+      "County-specific comparative research design",
+      "Bradley has 13 farms in the three smaller bands, compared with 13 in Lafayette, a county selected for similarity in that count rather than geography or market conditions. Within Bradley, 2 of those farms report 50–399 layers (15.38 percent of the smaller-band subtotal), and 15 reporting farms are outside the three bands. The remaining farms cannot be classified against the proposed 700-hen threshold from these bands alone. The disclosed aggregate of 547,270 layers yields an arithmetic mean of 19545.36 per reporting farm; it does not reveal an individual flock size. A follow-up using the [county flock-size evidence](/arkansas/counties/bradley/bands/) should distinguish inventory composition from actual lawful transactions, rather than assume similar farm counts imply similar demand or costs."
     ]
   ],
   "/arkansas/counties/calhoun/": [
@@ -124,6 +148,10 @@ export const countyAnalyses01={
     [
       "Research priorities and source audit",
       "A local follow-up should distinguish household use, lawful sales, actual quantities and handling costs before estimating any policy effect. The [producer observation worksheet](/economics/intelligence/measurement/producer/) is an offline research instrument, not collected evidence. The [county methodology](/arkansas/counties/method/) documents the source conventions and statewide reconciliation. The alternate USDA Table 19 PDF text was reopened on December 7, 2026 and the relevant county entries corroborate the archived transcription; fresh screenshot rendering was unavailable. The original dataset is retained. No local demand, demographic profile, economic impact or historical trend is inferred from this single inventory snapshot."
+    ],
+    [
+      "County-specific comparative research design",
+      "Calhoun has 21 farms in the three smaller bands, compared with 20 in Hempstead, a county selected for similarity in that count rather than geography or market conditions. Within Calhoun, 0 of those farms report 50–399 layers (0.00 percent of the smaller-band subtotal), and 0 reporting farms are outside the three bands. The published bands exhaust the reporting farm count, but do not identify ownership or sales activity. The disclosed aggregate of 263 layers yields an arithmetic mean of 12.52 per reporting farm; it does not reveal an individual flock size. A follow-up using the [county flock-size evidence](/arkansas/counties/calhoun/bands/) should distinguish inventory composition from actual lawful transactions, rather than assume similar farm counts imply similar demand or costs."
     ]
   ],
   "/arkansas/counties/carroll/": [
@@ -142,6 +170,10 @@ export const countyAnalyses01={
     [
       "Research priorities and source audit",
       "A local follow-up should distinguish household use, lawful sales, actual quantities and handling costs before estimating any policy effect. The [producer observation worksheet](/economics/intelligence/measurement/producer/) is an offline research instrument, not collected evidence. The [county methodology](/arkansas/counties/method/) documents the source conventions and statewide reconciliation. The alternate USDA Table 19 PDF text was reopened on December 7, 2026 and the relevant county entries corroborate the archived transcription; fresh screenshot rendering was unavailable. The original dataset is retained. No local demand, demographic profile, economic impact or historical trend is inferred from this single inventory snapshot."
+    ],
+    [
+      "County-specific comparative research design",
+      "Carroll has 100 farms in the three smaller bands, compared with 107 in Fulton, a county selected for similarity in that count rather than geography or market conditions. Within Carroll, 11 of those farms report 50–399 layers (11.00 percent of the smaller-band subtotal), and 20 reporting farms are outside the three bands. The remaining farms cannot be classified against the proposed 700-hen threshold from these bands alone. The disclosed aggregate of 1,932,126 layers yields an arithmetic mean of 16101.05 per reporting farm; it does not reveal an individual flock size. A follow-up using the [county flock-size evidence](/arkansas/counties/carroll/bands/) should distinguish inventory composition from actual lawful transactions, rather than assume similar farm counts imply similar demand or costs."
     ]
   ],
   "/arkansas/counties/chicot/": [
@@ -160,6 +192,10 @@ export const countyAnalyses01={
     [
       "Research priorities and source audit",
       "A local follow-up should distinguish household use, lawful sales, actual quantities and handling costs before estimating any policy effect. The [producer observation worksheet](/economics/intelligence/measurement/producer/) is an offline research instrument, not collected evidence. The [county methodology](/arkansas/counties/method/) documents the source conventions and statewide reconciliation. The alternate USDA Table 19 PDF text was reopened on December 7, 2026 and the relevant county entries corroborate the archived transcription; fresh screenshot rendering was unavailable. The original dataset is retained. No local demand, demographic profile, economic impact or historical trend is inferred from this single inventory snapshot."
+    ],
+    [
+      "County-specific comparative research design",
+      "Chicot has 8 farms in the three smaller bands, compared with 8 in Desha, a county selected for similarity in that count rather than geography or market conditions. Within Chicot, 0 of those farms report 50–399 layers (0.00 percent of the smaller-band subtotal), and 0 reporting farms are outside the three bands. The published bands exhaust the reporting farm count, but do not identify ownership or sales activity. The disclosed aggregate of 48 layers yields an arithmetic mean of 6.00 per reporting farm; it does not reveal an individual flock size. A follow-up using the [county flock-size evidence](/arkansas/counties/chicot/bands/) should distinguish inventory composition from actual lawful transactions, rather than assume similar farm counts imply similar demand or costs."
     ]
   ],
   "/arkansas/counties/clark/": [
@@ -178,6 +214,10 @@ export const countyAnalyses01={
     [
       "Research priorities and source audit",
       "A local follow-up should distinguish household use, lawful sales, actual quantities and handling costs before estimating any policy effect. The [producer observation worksheet](/economics/intelligence/measurement/producer/) is an offline research instrument, not collected evidence. The [county methodology](/arkansas/counties/method/) documents the source conventions and statewide reconciliation. The alternate USDA Table 19 PDF text was reopened on December 7, 2026 and the relevant county entries corroborate the archived transcription; fresh screenshot rendering was unavailable. The original dataset is retained. No local demand, demographic profile, economic impact or historical trend is inferred from this single inventory snapshot."
+    ],
+    [
+      "County-specific comparative research design",
+      "Clark has 40 farms in the three smaller bands, compared with 41 in Franklin, a county selected for similarity in that count rather than geography or market conditions. Within Clark, 3 of those farms report 50–399 layers (7.50 percent of the smaller-band subtotal), and 2 reporting farms are outside the three bands. The remaining farms cannot be classified against the proposed 700-hen threshold from these bands alone. The withheld total prevents calculation of mean inventory or a county share of statewide layers; no residual estimate is used. A follow-up using the [county flock-size evidence](/arkansas/counties/clark/bands/) should distinguish inventory composition from actual lawful transactions, rather than assume similar farm counts imply similar demand or costs."
     ]
   ],
   "/arkansas/counties/clay/": [
@@ -196,6 +236,10 @@ export const countyAnalyses01={
     [
       "Research priorities and source audit",
       "A local follow-up should distinguish household use, lawful sales, actual quantities and handling costs before estimating any policy effect. The [producer observation worksheet](/economics/intelligence/measurement/producer/) is an offline research instrument, not collected evidence. The [county methodology](/arkansas/counties/method/) documents the source conventions and statewide reconciliation. The alternate USDA Table 19 PDF text was reopened on December 7, 2026 and the relevant county entries corroborate the archived transcription; fresh screenshot rendering was unavailable. The original dataset is retained. No local demand, demographic profile, economic impact or historical trend is inferred from this single inventory snapshot."
+    ],
+    [
+      "County-specific comparative research design",
+      "Clay has 15 farms in the three smaller bands, compared with 15 in Dallas, a county selected for similarity in that count rather than geography or market conditions. Within Clay, 0 of those farms report 50–399 layers (0.00 percent of the smaller-band subtotal), and 0 reporting farms are outside the three bands. The published bands exhaust the reporting farm count, but do not identify ownership or sales activity. The disclosed aggregate of 251 layers yields an arithmetic mean of 16.73 per reporting farm; it does not reveal an individual flock size. A follow-up using the [county flock-size evidence](/arkansas/counties/clay/bands/) should distinguish inventory composition from actual lawful transactions, rather than assume similar farm counts imply similar demand or costs."
     ]
   ],
   "/arkansas/counties/cleburne/": [
@@ -214,6 +258,10 @@ export const countyAnalyses01={
     [
       "Research priorities and source audit",
       "A local follow-up should distinguish household use, lawful sales, actual quantities and handling costs before estimating any policy effect. The [producer observation worksheet](/economics/intelligence/measurement/producer/) is an offline research instrument, not collected evidence. The [county methodology](/arkansas/counties/method/) documents the source conventions and statewide reconciliation. The alternate USDA Table 19 PDF text was reopened on December 7, 2026 and the relevant county entries corroborate the archived transcription; fresh screenshot rendering was unavailable. The original dataset is retained. No local demand, demographic profile, economic impact or historical trend is inferred from this single inventory snapshot."
+    ],
+    [
+      "County-specific comparative research design",
+      "Cleburne has 85 farms in the three smaller bands, compared with 85 in Hot Spring, a county selected for similarity in that count rather than geography or market conditions. Within Cleburne, 3 of those farms report 50–399 layers (3.53 percent of the smaller-band subtotal), and 2 reporting farms are outside the three bands. The remaining farms cannot be classified against the proposed 700-hen threshold from these bands alone. The withheld total prevents calculation of mean inventory or a county share of statewide layers; no residual estimate is used. A follow-up using the [county flock-size evidence](/arkansas/counties/cleburne/bands/) should distinguish inventory composition from actual lawful transactions, rather than assume similar farm counts imply similar demand or costs."
     ]
   ],
   "/arkansas/counties/cleveland/": [
@@ -232,6 +280,10 @@ export const countyAnalyses01={
     [
       "Research priorities and source audit",
       "A local follow-up should distinguish household use, lawful sales, actual quantities and handling costs before estimating any policy effect. The [producer observation worksheet](/economics/intelligence/measurement/producer/) is an offline research instrument, not collected evidence. The [county methodology](/arkansas/counties/method/) documents the source conventions and statewide reconciliation. The alternate USDA Table 19 PDF text was reopened on December 7, 2026 and the relevant county entries corroborate the archived transcription; fresh screenshot rendering was unavailable. The original dataset is retained. No local demand, demographic profile, economic impact or historical trend is inferred from this single inventory snapshot."
+    ],
+    [
+      "County-specific comparative research design",
+      "Cleveland has 7 farms in the three smaller bands, compared with 8 in Chicot, a county selected for similarity in that count rather than geography or market conditions. Within Cleveland, 0 of those farms report 50–399 layers (0.00 percent of the smaller-band subtotal), and 4 reporting farms are outside the three bands. The remaining farms cannot be classified against the proposed 700-hen threshold from these bands alone. The disclosed aggregate of 100,436 layers yields an arithmetic mean of 9130.55 per reporting farm; it does not reveal an individual flock size. A follow-up using the [county flock-size evidence](/arkansas/counties/cleveland/bands/) should distinguish inventory composition from actual lawful transactions, rather than assume similar farm counts imply similar demand or costs."
     ]
   ],
   "/arkansas/counties/columbia/": [
@@ -250,6 +302,10 @@ export const countyAnalyses01={
     [
       "Research priorities and source audit",
       "A local follow-up should distinguish household use, lawful sales, actual quantities and handling costs before estimating any policy effect. The [producer observation worksheet](/economics/intelligence/measurement/producer/) is an offline research instrument, not collected evidence. The [county methodology](/arkansas/counties/method/) documents the source conventions and statewide reconciliation. The alternate USDA Table 19 PDF text was reopened on December 7, 2026 and the relevant county entries corroborate the archived transcription; fresh screenshot rendering was unavailable. The original dataset is retained. No local demand, demographic profile, economic impact or historical trend is inferred from this single inventory snapshot."
+    ],
+    [
+      "County-specific comparative research design",
+      "Columbia has 28 farms in the three smaller bands, compared with 28 in Craighead, a county selected for similarity in that count rather than geography or market conditions. Within Columbia, 3 of those farms report 50–399 layers (10.71 percent of the smaller-band subtotal), and 2 reporting farms are outside the three bands. The remaining farms cannot be classified against the proposed 700-hen threshold from these bands alone. The disclosed aggregate of 41,550 layers yields an arithmetic mean of 1385.00 per reporting farm; it does not reveal an individual flock size. A follow-up using the [county flock-size evidence](/arkansas/counties/columbia/bands/) should distinguish inventory composition from actual lawful transactions, rather than assume similar farm counts imply similar demand or costs."
     ]
   ],
   "/arkansas/counties/conway/": [
@@ -268,6 +324,10 @@ export const countyAnalyses01={
     [
       "Research priorities and source audit",
       "A local follow-up should distinguish household use, lawful sales, actual quantities and handling costs before estimating any policy effect. The [producer observation worksheet](/economics/intelligence/measurement/producer/) is an offline research instrument, not collected evidence. The [county methodology](/arkansas/counties/method/) documents the source conventions and statewide reconciliation. The alternate USDA Table 19 PDF text was reopened on December 7, 2026 and the relevant county entries corroborate the archived transcription; fresh screenshot rendering was unavailable. The original dataset is retained. No local demand, demographic profile, economic impact or historical trend is inferred from this single inventory snapshot."
+    ],
+    [
+      "County-specific comparative research design",
+      "Conway has 74 farms in the three smaller bands, compared with 75 in Searcy, a county selected for similarity in that count rather than geography or market conditions. Within Conway, 23 of those farms report 50–399 layers (31.08 percent of the smaller-band subtotal), and 1 reporting farms are outside the three bands. The remaining farms cannot be classified against the proposed 700-hen threshold from these bands alone. The withheld total prevents calculation of mean inventory or a county share of statewide layers; no residual estimate is used. A follow-up using the [county flock-size evidence](/arkansas/counties/conway/bands/) should distinguish inventory composition from actual lawful transactions, rather than assume similar farm counts imply similar demand or costs."
     ]
   ]
 };

@@ -8,14 +8,15 @@
       "route": "/arkansas/counties/craighead/",
       "title": "Craighead County",
       "baselineWords": 326,
-      "words": 335,
+      "words": 452,
       "minimum": 250,
       "wordGate": true,
       "sections": [
         "Published inventory and composition",
         "County-specific comparative interpretation",
         "Limits and legislative relevance",
-        "Evidence and research priorities"
+        "Evidence and research priorities",
+        "County-specific comparative research design"
       ],
       "contextualLinks": [
         "/arkansas/counties/craighead/bands/",
@@ -32,21 +33,32 @@
       ],
       "unmappedLinks": [],
       "missingGraphEdges": [],
-      "disposition": "structural_review_only_primary_source_and_specialist_review_pending"
+      "disposition": "structural_review_only_primary_source_and_specialist_review_pending",
+      "preUE083Words": 335,
+      "countyReview": {
+        "sourceLocator": "USDA Table 19 printed page 418",
+        "archiveArithmetic": "reconciled",
+        "freshPrimaryCellVerification": "not completed",
+        "peer": "columbia",
+        "upperSmallBand": 4,
+        "outsideSmallBands": 0,
+        "inventoryStatus": "reported"
+      }
     },
     {
       "id": "county_crawford",
       "route": "/arkansas/counties/crawford/",
       "title": "Crawford County",
       "baselineWords": 335,
-      "words": 335,
+      "words": 452,
       "minimum": 250,
       "wordGate": true,
       "sections": [
         "Published inventory and composition",
         "County-specific comparative interpretation",
         "Limits and legislative relevance",
-        "Evidence and research priorities"
+        "Evidence and research priorities",
+        "County-specific comparative research design"
       ],
       "contextualLinks": [
         "/arkansas/counties/crawford/bands/",
@@ -63,21 +75,32 @@
       ],
       "unmappedLinks": [],
       "missingGraphEdges": [],
-      "disposition": "structural_review_only_primary_source_and_specialist_review_pending"
+      "disposition": "structural_review_only_primary_source_and_specialist_review_pending",
+      "preUE083Words": 335,
+      "countyReview": {
+        "sourceLocator": "USDA Table 19 printed page 418",
+        "archiveArithmetic": "reconciled",
+        "freshPrimaryCellVerification": "not completed",
+        "peer": "sebastian",
+        "upperSmallBand": 3,
+        "outsideSmallBands": 0,
+        "inventoryStatus": "reported"
+      }
     },
     {
       "id": "county_crittenden",
       "route": "/arkansas/counties/crittenden/",
       "title": "Crittenden County",
       "baselineWords": 329,
-      "words": 329,
+      "words": 446,
       "minimum": 250,
       "wordGate": true,
       "sections": [
         "Published inventory and composition",
         "County-specific comparative interpretation",
         "Limits and legislative relevance",
-        "Evidence and research priorities"
+        "Evidence and research priorities",
+        "County-specific comparative research design"
       ],
       "contextualLinks": [
         "/arkansas/counties/crittenden/bands/",
@@ -94,21 +117,32 @@
       ],
       "unmappedLinks": [],
       "missingGraphEdges": [],
-      "disposition": "structural_review_only_primary_source_and_specialist_review_pending"
+      "disposition": "structural_review_only_primary_source_and_specialist_review_pending",
+      "preUE083Words": 329,
+      "countyReview": {
+        "sourceLocator": "USDA Table 19 printed page 418",
+        "archiveArithmetic": "reconciled",
+        "freshPrimaryCellVerification": "not completed",
+        "peer": "lawrence",
+        "upperSmallBand": 6,
+        "outsideSmallBands": 0,
+        "inventoryStatus": "reported"
+      }
     },
     {
       "id": "county_cross",
       "route": "/arkansas/counties/cross/",
       "title": "Cross County",
       "baselineWords": 334,
-      "words": 343,
+      "words": 460,
       "minimum": 250,
       "wordGate": true,
       "sections": [
         "Published inventory and composition",
         "County-specific comparative interpretation",
         "Limits and legislative relevance",
-        "Evidence and research priorities"
+        "Evidence and research priorities",
+        "County-specific comparative research design"
       ],
       "contextualLinks": [
         "/arkansas/counties/cross/bands/",
@@ -125,21 +159,32 @@
       ],
       "unmappedLinks": [],
       "missingGraphEdges": [],
-      "disposition": "structural_review_only_primary_source_and_specialist_review_pending"
+      "disposition": "structural_review_only_primary_source_and_specialist_review_pending",
+      "preUE083Words": 343,
+      "countyReview": {
+        "sourceLocator": "USDA Table 19 printed page 418",
+        "archiveArithmetic": "reconciled",
+        "freshPrimaryCellVerification": "not completed",
+        "peer": "clay",
+        "upperSmallBand": 0,
+        "outsideSmallBands": 0,
+        "inventoryStatus": "reported"
+      }
     },
     {
       "id": "county_dallas",
       "route": "/arkansas/counties/dallas/",
       "title": "Dallas County",
       "baselineWords": 331,
-      "words": 340,
+      "words": 457,
       "minimum": 250,
       "wordGate": true,
       "sections": [
         "Published inventory and composition",
         "County-specific comparative interpretation",
         "Limits and legislative relevance",
-        "Evidence and research priorities"
+        "Evidence and research priorities",
+        "County-specific comparative research design"
       ],
       "contextualLinks": [
         "/arkansas/counties/dallas/bands/",
@@ -156,21 +201,32 @@
       ],
       "unmappedLinks": [],
       "missingGraphEdges": [],
-      "disposition": "structural_review_only_primary_source_and_specialist_review_pending"
+      "disposition": "structural_review_only_primary_source_and_specialist_review_pending",
+      "preUE083Words": 340,
+      "countyReview": {
+        "sourceLocator": "USDA Table 19 printed page 419",
+        "archiveArithmetic": "reconciled",
+        "freshPrimaryCellVerification": "not completed",
+        "peer": "clay",
+        "upperSmallBand": 0,
+        "outsideSmallBands": 0,
+        "inventoryStatus": "reported"
+      }
     },
     {
       "id": "county_desha",
       "route": "/arkansas/counties/desha/",
       "title": "Desha County",
       "baselineWords": 328,
-      "words": 337,
+      "words": 454,
       "minimum": 250,
       "wordGate": true,
       "sections": [
         "Published inventory and composition",
         "County-specific comparative interpretation",
         "Limits and legislative relevance",
-        "Evidence and research priorities"
+        "Evidence and research priorities",
+        "County-specific comparative research design"
       ],
       "contextualLinks": [
         "/arkansas/counties/desha/bands/",
@@ -187,21 +243,32 @@
       ],
       "unmappedLinks": [],
       "missingGraphEdges": [],
-      "disposition": "structural_review_only_primary_source_and_specialist_review_pending"
+      "disposition": "structural_review_only_primary_source_and_specialist_review_pending",
+      "preUE083Words": 337,
+      "countyReview": {
+        "sourceLocator": "USDA Table 19 printed page 419",
+        "archiveArithmetic": "reconciled",
+        "freshPrimaryCellVerification": "not completed",
+        "peer": "chicot",
+        "upperSmallBand": 0,
+        "outsideSmallBands": 0,
+        "inventoryStatus": "reported"
+      }
     },
     {
       "id": "county_drew",
       "route": "/arkansas/counties/drew/",
       "title": "Drew County",
       "baselineWords": 331,
-      "words": 331,
+      "words": 447,
       "minimum": 250,
       "wordGate": true,
       "sections": [
         "Published inventory and composition",
         "County-specific comparative interpretation",
         "Limits and legislative relevance",
-        "Evidence and research priorities"
+        "Evidence and research priorities",
+        "County-specific comparative research design"
       ],
       "contextualLinks": [
         "/arkansas/counties/drew/bands/",
@@ -218,21 +285,32 @@
       ],
       "unmappedLinks": [],
       "missingGraphEdges": [],
-      "disposition": "structural_review_only_primary_source_and_specialist_review_pending"
+      "disposition": "structural_review_only_primary_source_and_specialist_review_pending",
+      "preUE083Words": 331,
+      "countyReview": {
+        "sourceLocator": "USDA Table 19 printed page 419",
+        "archiveArithmetic": "reconciled",
+        "freshPrimaryCellVerification": "not completed",
+        "peer": "miller",
+        "upperSmallBand": 2,
+        "outsideSmallBands": 6,
+        "inventoryStatus": "reported"
+      }
     },
     {
       "id": "county_faulkner",
       "route": "/arkansas/counties/faulkner/",
       "title": "Faulkner County",
       "baselineWords": 332,
-      "words": 332,
+      "words": 449,
       "minimum": 250,
       "wordGate": true,
       "sections": [
         "Published inventory and composition",
         "County-specific comparative interpretation",
         "Limits and legislative relevance",
-        "Evidence and research priorities"
+        "Evidence and research priorities",
+        "County-specific comparative research design"
       ],
       "contextualLinks": [
         "/arkansas/counties/faulkner/bands/",
@@ -249,21 +327,32 @@
       ],
       "unmappedLinks": [],
       "missingGraphEdges": [],
-      "disposition": "structural_review_only_primary_source_and_specialist_review_pending"
+      "disposition": "structural_review_only_primary_source_and_specialist_review_pending",
+      "preUE083Words": 332,
+      "countyReview": {
+        "sourceLocator": "USDA Table 19 printed page 419",
+        "archiveArithmetic": "reconciled",
+        "freshPrimaryCellVerification": "not completed",
+        "peer": "white",
+        "upperSmallBand": 18,
+        "outsideSmallBands": 0,
+        "inventoryStatus": "reported"
+      }
     },
     {
       "id": "county_franklin",
       "route": "/arkansas/counties/franklin/",
       "title": "Franklin County",
       "baselineWords": 327,
-      "words": 327,
+      "words": 443,
       "minimum": 250,
       "wordGate": true,
       "sections": [
         "Published inventory and composition",
         "County-specific comparative interpretation",
         "Limits and legislative relevance",
-        "Evidence and research priorities"
+        "Evidence and research priorities",
+        "County-specific comparative research design"
       ],
       "contextualLinks": [
         "/arkansas/counties/franklin/bands/",
@@ -280,21 +369,32 @@
       ],
       "unmappedLinks": [],
       "missingGraphEdges": [],
-      "disposition": "structural_review_only_primary_source_and_specialist_review_pending"
+      "disposition": "structural_review_only_primary_source_and_specialist_review_pending",
+      "preUE083Words": 327,
+      "countyReview": {
+        "sourceLocator": "USDA Table 19 printed page 419",
+        "archiveArithmetic": "reconciled",
+        "freshPrimaryCellVerification": "not completed",
+        "peer": "clark",
+        "upperSmallBand": 0,
+        "outsideSmallBands": 5,
+        "inventoryStatus": "reported"
+      }
     },
     {
       "id": "county_fulton",
       "route": "/arkansas/counties/fulton/",
       "title": "Fulton County",
       "baselineWords": 329,
-      "words": 329,
+      "words": 445,
       "minimum": 250,
       "wordGate": true,
       "sections": [
         "Published inventory and composition",
         "County-specific comparative interpretation",
         "Limits and legislative relevance",
-        "Evidence and research priorities"
+        "Evidence and research priorities",
+        "County-specific comparative research design"
       ],
       "contextualLinks": [
         "/arkansas/counties/fulton/bands/",
@@ -311,21 +411,32 @@
       ],
       "unmappedLinks": [],
       "missingGraphEdges": [],
-      "disposition": "structural_review_only_primary_source_and_specialist_review_pending"
+      "disposition": "structural_review_only_primary_source_and_specialist_review_pending",
+      "preUE083Words": 329,
+      "countyReview": {
+        "sourceLocator": "USDA Table 19 printed page 419",
+        "archiveArithmetic": "reconciled",
+        "freshPrimaryCellVerification": "not completed",
+        "peer": "logan",
+        "upperSmallBand": 8,
+        "outsideSmallBands": 7,
+        "inventoryStatus": "reported"
+      }
     },
     {
       "id": "county_garland",
       "route": "/arkansas/counties/garland/",
       "title": "Garland County",
       "baselineWords": 318,
-      "words": 318,
+      "words": 431,
       "minimum": 250,
       "wordGate": true,
       "sections": [
         "Published inventory and composition",
         "County-specific comparative interpretation",
         "Limits and legislative relevance",
-        "Evidence and research priorities"
+        "Evidence and research priorities",
+        "County-specific comparative research design"
       ],
       "contextualLinks": [
         "/arkansas/counties/garland/bands/",
@@ -342,21 +453,32 @@
       ],
       "unmappedLinks": [],
       "missingGraphEdges": [],
-      "disposition": "structural_review_only_primary_source_and_specialist_review_pending"
+      "disposition": "structural_review_only_primary_source_and_specialist_review_pending",
+      "preUE083Words": 318,
+      "countyReview": {
+        "sourceLocator": "USDA Table 19 printed page 419",
+        "archiveArithmetic": "reconciled",
+        "freshPrimaryCellVerification": "not completed",
+        "peer": "greene",
+        "upperSmallBand": 3,
+        "outsideSmallBands": 2,
+        "inventoryStatus": "withheld_D"
+      }
     },
     {
       "id": "county_grant",
       "route": "/arkansas/counties/grant/",
       "title": "Grant County",
       "baselineWords": 328,
-      "words": 328,
+      "words": 445,
       "minimum": 250,
       "wordGate": true,
       "sections": [
         "Published inventory and composition",
         "County-specific comparative interpretation",
         "Limits and legislative relevance",
-        "Evidence and research priorities"
+        "Evidence and research priorities",
+        "County-specific comparative research design"
       ],
       "contextualLinks": [
         "/arkansas/counties/grant/bands/",
@@ -373,21 +495,32 @@
       ],
       "unmappedLinks": [],
       "missingGraphEdges": [],
-      "disposition": "structural_review_only_primary_source_and_specialist_review_pending"
+      "disposition": "structural_review_only_primary_source_and_specialist_review_pending",
+      "preUE083Words": 328,
+      "countyReview": {
+        "sourceLocator": "USDA Table 19 printed page 420",
+        "archiveArithmetic": "reconciled",
+        "freshPrimaryCellVerification": "not completed",
+        "peer": "garland",
+        "upperSmallBand": 2,
+        "outsideSmallBands": 0,
+        "inventoryStatus": "reported"
+      }
     },
     {
       "id": "county_greene",
       "route": "/arkansas/counties/greene/",
       "title": "Greene County",
       "baselineWords": 330,
-      "words": 330,
+      "words": 447,
       "minimum": 250,
       "wordGate": true,
       "sections": [
         "Published inventory and composition",
         "County-specific comparative interpretation",
         "Limits and legislative relevance",
-        "Evidence and research priorities"
+        "Evidence and research priorities",
+        "County-specific comparative research design"
       ],
       "contextualLinks": [
         "/arkansas/counties/greene/bands/",
@@ -404,21 +537,32 @@
       ],
       "unmappedLinks": [],
       "missingGraphEdges": [],
-      "disposition": "structural_review_only_primary_source_and_specialist_review_pending"
+      "disposition": "structural_review_only_primary_source_and_specialist_review_pending",
+      "preUE083Words": 330,
+      "countyReview": {
+        "sourceLocator": "USDA Table 19 printed page 420",
+        "archiveArithmetic": "reconciled",
+        "freshPrimaryCellVerification": "not completed",
+        "peer": "garland",
+        "upperSmallBand": 12,
+        "outsideSmallBands": 0,
+        "inventoryStatus": "reported"
+      }
     },
     {
       "id": "county_hempstead",
       "route": "/arkansas/counties/hempstead/",
       "title": "Hempstead County",
       "baselineWords": 330,
-      "words": 330,
+      "words": 446,
       "minimum": 250,
       "wordGate": true,
       "sections": [
         "Published inventory and composition",
         "County-specific comparative interpretation",
         "Limits and legislative relevance",
-        "Evidence and research priorities"
+        "Evidence and research priorities",
+        "County-specific comparative research design"
       ],
       "contextualLinks": [
         "/arkansas/counties/hempstead/bands/",
@@ -435,21 +579,32 @@
       ],
       "unmappedLinks": [],
       "missingGraphEdges": [],
-      "disposition": "structural_review_only_primary_source_and_specialist_review_pending"
+      "disposition": "structural_review_only_primary_source_and_specialist_review_pending",
+      "preUE083Words": 330,
+      "countyReview": {
+        "sourceLocator": "USDA Table 19 printed page 420",
+        "archiveArithmetic": "reconciled",
+        "freshPrimaryCellVerification": "not completed",
+        "peer": "jackson",
+        "upperSmallBand": 1,
+        "outsideSmallBands": 15,
+        "inventoryStatus": "reported"
+      }
     },
     {
       "id": "county_hot-spring",
       "route": "/arkansas/counties/hot-spring/",
       "title": "Hot Spring County",
       "baselineWords": 327,
-      "words": 327,
+      "words": 445,
       "minimum": 250,
       "wordGate": true,
       "sections": [
         "Published inventory and composition",
         "County-specific comparative interpretation",
         "Limits and legislative relevance",
-        "Evidence and research priorities"
+        "Evidence and research priorities",
+        "County-specific comparative research design"
       ],
       "contextualLinks": [
         "/arkansas/counties/hot-spring/bands/",
@@ -466,7 +621,17 @@
       ],
       "unmappedLinks": [],
       "missingGraphEdges": [],
-      "disposition": "structural_review_only_primary_source_and_specialist_review_pending"
+      "disposition": "structural_review_only_primary_source_and_specialist_review_pending",
+      "preUE083Words": 327,
+      "countyReview": {
+        "sourceLocator": "USDA Table 19 printed page 420",
+        "archiveArithmetic": "reconciled",
+        "freshPrimaryCellVerification": "not completed",
+        "peer": "cleburne",
+        "upperSmallBand": 5,
+        "outsideSmallBands": 10,
+        "inventoryStatus": "reported"
+      }
     }
   ],
   "corrections": [
