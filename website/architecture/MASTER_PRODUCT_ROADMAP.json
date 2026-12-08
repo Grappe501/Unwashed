@@ -523,6 +523,70 @@
       "acceptance": "pending",
       "preview": "not deployed",
       "productionAuthorized": false
+    },
+    "ue0804k": {
+      "revision": "279d1d5983dca711f84e5e385efb738e1167f043",
+      "run": 47972349434,
+      "artifacts": {
+        "interactionB": 16129565102,
+        "build": 16129315375,
+        "geometry": 16128726880,
+        "focused": 16127214641,
+        "static": 16129260341
+      },
+      "archive": {
+        "bytes": 29091840,
+        "sha256": "1ca3ccfa7edf4ff996cf9fb5d8fc891b09d730615c4f52cfc5cc58a8f9534f98",
+        "htmlPages": 707,
+        "verified": true
+      },
+      "manifest": {
+        "tasks": 1392,
+        "sha256": "0765cade20127c867abb908ee69055d8f24b611b5731a8156807fb86df0add28",
+        "verified": true
+      },
+      "static": {
+        "routes": 707,
+        "reachable": 707,
+        "searchRecords": 706,
+        "links": 28858,
+        "cssBytes": 98829,
+        "searchBytes": 1718027,
+        "errors": 0,
+        "frozenChecks": 7,
+        "exactProvisions": 11
+      },
+      "focused": {
+        "checks": 35,
+        "passed": 35,
+        "screenshots": 32,
+        "parseNormalizeMs": 23.528846,
+        "meanQueryMs": 0.9175971
+      },
+      "geometry": {
+        "tasks": 24,
+        "complete": true,
+        "critical": 0,
+        "manifestCoverageVerified": true,
+        "buildHashMatches": true
+      },
+      "interactionB": {
+        "checks": 154,
+        "passed": 154,
+        "complete": true,
+        "critical": 0,
+        "manifestCoverageVerified": true,
+        "buildHashMatches": true,
+        "comparisonLinksPassed": [
+          "rules",
+          "implementation",
+          "effective-date"
+        ]
+      },
+      "interactionA": "pending at initial retrieval",
+      "fullAcceptance": "outstanding",
+      "preview": "not deployed",
+      "productionAuthorized": false
     }
   },
   "researchPriority": "Completion-first: prioritize consequential source verification and integrated product acceptance; remaining nonessential 5-ft expansion may be post-release, subject to owner approval."
