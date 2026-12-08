@@ -45,6 +45,11 @@ const law=draft.slice(draft.indexOf('SECTION 1.'),draft.indexOf('## Alternative 
 const out='dist';fs.rmSync(out,{recursive:true,force:true});fs.mkdirSync(out,{recursive:true});
 const routes=new Map();
 const searchRecords=[];
+const navigationGraph=JSON.parse(fs.readFileSync('website/architecture/narrative-map.json','utf8'));
+const graphByRoute=new Map(navigationGraph.nodes.map(n=>[n.route,n]));
+const graphById=new Map(navigationGraph.nodes.map(n=>[n.id,n]));
+const elevationLabels={30000:'Big picture',15000:'Research center',5000:'Subject overview',500:'Advanced analysis',5:'Source detail'};
+const routeLevel=(route,level)=>graphByRoute.get(route)?.level||Number((level.match(/^([\d,]+) FT/)||[])[1]?.replaceAll(',',''))||null;
 const photoManifest=JSON.parse(fs.readFileSync('website/photo-assets.json','utf8'));
 const photos=Object.fromEntries(photoManifest.assets.map(p=>[p.id,p]));
 assert.equal(Object.keys(photos).length,photoManifest.assets.length);
@@ -245,7 +250,7 @@ function page(route,title,level,body,shareMeta=null){
  body=body.replace(/<pre class="legal">/g,'<pre class="legal" tabindex="0" role="region" aria-label="Verbatim legal text; scroll to read the full text">');
  const plain=s=>String(s).replace(/<script\b[^>]*>[\s\S]*?<\/script>/gi,' ').replace(/<[^>]+>/g,' ').replace(/&(?:amp|lt|gt|quot|#39);/g,m=>({'&amp;':'&','&lt;':'<','&gt;':'>','&quot;':'"','&#39;':"'"}[m])).replace(/\s+/g,' ').trim();
  const category=route.split('/')[1]||'home';
- if(!['/search/'].includes(route))searchRecords.push({route,title,level,category,summary:plain(body.match(/<p class="lede">([\s\S]*?)<\/p>/)?.[1]||body).slice(0,230),text:plain(body).slice(0,12000)});
+ if(!['/search/'].includes(route))searchRecords.push({route,title,level,category,summary:plain(body.match(/<p class="lede">([\s\S]*?)<\/p>/)?.[1]||body).slice(0,230),text:plain(body),elevation:routeLevel(route,level),editorialStatus:graphByRoute.get(route)?.editorialStatus||null});
  const premium=['/research/','/arkansas/','/safety/science/','/legislators/','/citizens/'].includes(route);
  const dashboard=['/citizens/','/legislators/','/research/','/safety/science/','/arkansas/','/research/states/map/','/citizens/media/','/arkansas/counties/','/economics/intelligence/scenarios/','/economics/intelligence/sensitivity/','/bill/status/'].includes(route);
  const n=nav.map(([u,t])=>'<a href="'+u+'"'+((u==='/'?route===u:route.startsWith(u))?' aria-current="page"':'')+'>'+t+'</a>').join('');
@@ -387,12 +392,28 @@ mediaCenter({page,h,link,cards,esc,out,sci,states});
 discovery({page,h,link,esc,out,reading,discoveryAnalyses});
 reviewCenter({page,h,link,cards,esc,out,reading,reviewPaperAnalyses});
 execFileSync('python3',['website/publish-pdfs.py',out],{stdio:'inherit'});
-page('/search/','Search the library','RESEARCH / SEARCH',h('Find the evidence','Search bill text and research.')+'<form id="library-search" role="search" class="library-search"><label>Search terms<input name="q" type="search" placeholder="e.g. refrigeration, Arizona, cuticle"></label><label>Category<select name="category"><option value="all">All public pages</option>'+[['bill','Legislation'],['research','Research'],['safety','Food safety'],['economics','Economics'],['arkansas','Arkansas'],['legislators','Legislative papers'],['citizens','Citizen resources']].map(([v,t])=>'<option value="'+v+'">'+t+'</option>').join('')+'</select></label><button type="submit" class="primary">Search</button></form><p id="search-status" role="status" aria-live="polite">Loading the research index…</p><ol id="search-results" class="search-results"></ol><div class="actions search-pager"><button id="search-prev" class="secondary" type="button" disabled>← Previous</button><button id="search-next" class="secondary" type="button" disabled>Next →</button></div><noscript>JavaScript is required for search. Use the primary navigation to browse the library.</noscript><script type="module" src="/search.mjs"></script>');
+page('/search/','Search the library','RESEARCH / SEARCH',h('Find the evidence','Search bill text, working papers and source-linked research. Filter by discipline or research depth.')+'<form id="library-search" role="search" class="library-search"><label>Search terms<input name="q" type="search" placeholder="e.g. refrigeration, Arizona, cuticle"></label><label>Category<select name="category"><option value="all">All public pages</option>'+[['bill','Legislation'],['research','Research'],['safety','Food safety'],['economics','Economics'],['arkansas','Arkansas'],['legislators','Legislative papers'],['citizens','Citizen resources']].map(([v,t])=>'<option value="'+v+'">'+t+'</option>').join('')+'</select></label><label>Research depth<select name="elevation"><option value="all">All levels</option>'+Object.entries(elevationLabels).sort((a,b)=>Number(b[0])-Number(a[0])).map(([v,t])=>'<option value="'+v+'">'+Number(v).toLocaleString('en-US')+' ft · '+esc(t)+'</option>').join('')+'</select></label><button type="submit" class="primary">Search</button></form><p id="search-status" role="status" aria-live="polite">Loading the research index…</p><ol id="search-results" class="search-results"></ol><div class="actions search-pager"><button id="search-prev" class="secondary" type="button" disabled>← Previous</button><button id="search-next" class="secondary" type="button" disabled>Next →</button></div><noscript>JavaScript is required for search. Use the primary navigation to browse the library.</noscript><script type="module" src="/search.mjs"></script>');
 fs.writeFileSync(path.join(out,'search-index.json'),JSON.stringify(searchRecords));
 fs.writeFileSync(path.join(out,'robots.txt'),'# Review edition: HTML and HTTP headers carry noindex. Not an access-control mechanism.\nUser-agent: *\nAllow: /\n');
 fs.writeFileSync(path.join(out,'route-manifest.json'),JSON.stringify({routes:[...routes.keys()],draftVersion:data.draftVersion,asOf:data.asOf,revision:[process.env.COMMIT_REF,process.env.GITHUB_SHA].find(v=>typeof v==='string'&&/^[a-f0-9]{40}$/.test(v))||null}));
 fs.mkdirSync(path.join(out,'downloads'),{recursive:true});
 fs.writeFileSync(path.join(out,'downloads','working-bill.md'),draft);
+// UE-080.3: add graph-backed orientation after all routes exist, without altering authored prose.
+const routeTitles=new Map(searchRecords.map(r=>[r.route,r.title]));
+routeTitles.set('/search/','Search the library');
+for(const [route,html] of routes){
+ if(route==='/'||route==='/search/')continue;
+ const node=graphByRoute.get(route),record=searchRecords.find(r=>r.route===route);
+ const elevation=record?.elevation;
+ const parts=route.split('/').filter(Boolean);
+ const ancestors=['/',...parts.slice(0,-1).map((_,i)=>'/'+parts.slice(0,i+1).join('/')+'/')].filter(u=>routes.has(u));
+ const trail='<nav class="research-trail" aria-label="Research breadcrumb"><ol>'+ancestors.map(u=>'<li>'+link(u,u==='/'?'Home':routeTitles.get(u)||u)+'</li>').join('')+'<li aria-current="page">'+esc(routeTitles.get(route)||route)+'</li></ol></nav>';
+ const targets=node?navigationGraph.edges.filter(e=>e.from===node.id).map(e=>({edge:e,node:graphById.get(e.to)})).filter(x=>x.node&&routes.has(x.node.route)&&x.node.route!==route):[];
+ const unique=[...new Map(targets.map(x=>[x.node.route,x])).values()].slice(0,8);
+ const orientation='<aside class="research-orientation" aria-label="Research depth and related evidence"><div class="research-levels">'+Object.entries(elevationLabels).sort((a,b)=>Number(b[0])-Number(a[0])).map(([n,label])=>'<span'+(Number(n)===elevation?' aria-current="step"':'')+'>'+esc(Number(n).toLocaleString('en-US'))+' ft · '+esc(label)+'</span>').join('')+'</div><div class="research-orientation-links">'+link('/search/','Search all research')+' · '+link('/research/discovery/','Explore research relationships')+'</div>'+(unique.length?'<details class="related-evidence"><summary>Contextual research destinations ('+unique.length+')</summary><ul>'+unique.map(x=>'<li>'+link(x.node.route,x.node.title)+' <small>'+esc(x.edge.phrase)+'</small></li>').join('')+'</ul></details>':'')+'</aside>';
+ // Keep original heading, article and legal text untouched. Navigation sits before the content, evidence panel after it.
+ routes.set(route,html.replace(/(<div class="eyebrow">[^<]*<\/div>)/,'$1'+trail).replace('</main>',orientation+'</main>'));
+}
 for(const [route,html] of routes){const dir=path.join(out,route.slice(1));fs.mkdirSync(dir,{recursive:true});fs.writeFileSync(path.join(dir,'index.html'),html);}
 fs.copyFileSync('website/style.css',path.join(out,'style.css'));
 fs.copyFileSync('website/calculator.mjs',path.join(out,'calculator.mjs'));
