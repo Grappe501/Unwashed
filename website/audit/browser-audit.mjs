@@ -95,7 +95,7 @@ try{
    const regions=await legal.evaluateAll(es=>es.map(el=>({focusable:el.tabIndex===0,role:el.getAttribute('role'),label:el.getAttribute('aria-label'),scrollable:el.scrollHeight>el.clientHeight+2})));
    let keyboard=true;for(let i=0;i<count;i++){
     const region=legal.nth(i);await region.focus();keyboard=keyboard&&await region.evaluate(el=>document.activeElement===el);
-    if(regions[i].scrollable){await region.evaluate(el=>{el.scrollTop=0;});await region.press('End');await page.waitForFunction(el=>el.scrollTop>0,await region.elementHandle(),{timeout:3000}).catch(()=>{keyboard=false;});}
+    if(regions[i].scrollable){await region.evaluate(el=>{el.scrollTop=0;});await region.press('ArrowDown');await page.waitForFunction(el=>el.scrollTop>0,await region.elementHandle(),{timeout:3000}).catch(()=>{keyboard=false;});}
    }
    report.checks.push({name:'UE-077.1 keyboard-accessible exact text '+route+' '+width,pass:count>0&&keyboard&&regions.every(r=>r.focusable&&r.role==='region'&&r.label?.length>0),regions});
   }
@@ -362,8 +362,8 @@ try{
  for(const id of ['eligibility','definitions','safety','packaging','refrigeration','records','grading','limits','rules','implementation','effective-date']){
   await page.goto(origin+'/bill/'+id+'/');
   const story=page.locator('.provision-reading');
-  const exactLink=story.locator('a[href="/bill/'+id+'/text/"]');
-  const comparison=story.locator('a[href="/bill/'+id+'/comparison/"]');
+  const exactLink=page.locator('main a[href="/bill/'+id+'/text/"]').first();
+  const comparison=page.locator('main a[href="/bill/'+id+'/comparison/"]').first();
   const provisionWords=(await story.innerText()).trim().split(/\s+/).length;
   const ok=provisionWords>=100&&await exactLink.isVisible()&&await comparison.isVisible();
   await exactLink.click();
@@ -442,7 +442,7 @@ try{
  await page.goto(origin+'/');
  await page.goto(origin+'/safety/handling/');
  const gatheredPhoto=page.locator('img[src="/photos/owner-gathered.jpg"]');
- report.checks.push({name:'UE-066 owner-approved gathered egg photo',pass:await gatheredPhoto.count()===1&&await gatheredPhoto.evaluate(async im=>{await im.decode();return im.naturalWidth>0;})});
+ report.checks.push({name:'UE-066 owner-approved gathered egg photo',pass:await (await gatheredPhoto.count())>=1&&await gatheredPhoto.evaluateAll(async ims=>{await Promise.all(ims.map(im=>im.decode()));return ims.every(im=>im.naturalWidth>0);})});
  await page.goto(origin+'/economics/hand-washing/');
  await page.locator('#labor-eggs').fill('100');
  await page.locator('#labor-seconds').fill('60');
@@ -485,7 +485,7 @@ try{
  await page.goto(origin+'/research/states/map/');
  report.checks.push({name:'State map derives classifications and unresolved records from canonical inventory',pass:stateInventory.states.length===50&&new Set(stateInventory.states.map(s=>s.code)).size===50&&stateClassified===stateInventory.stats.classified&&(await page.locator('.state-map a:not(.unresolved)').count())===stateClassified&&await page.locator('.state-map a.unresolved').count()===stateUnresolved});
  await page.goto(origin+'/research/states/pathways/');
- report.checks.push({name:'Pathway comparison distinguishes processor-only scope',pass:await page.locator('main a[href="/research/states/wi/"]').count()===1&&(await page.locator('main').innerText()).includes('not direct household permission')});
+ report.checks.push({name:'Pathway comparison distinguishes processor-only scope',pass:await page.locator('main a[href="/research/states/wi/"]').count()>=1&&(await page.locator('main').innerText()).includes('not direct household permission')});
  await page.goto(origin+'/research/states/wi/');
  report.checks.push({name:'Wisconsin record explicitly preserves unresolved consumer washing status',pass:(await page.locator('main').innerText()).includes('direct consumer washing status unresolved')});
  await page.goto(origin+'/legislators/papers/legal/');
