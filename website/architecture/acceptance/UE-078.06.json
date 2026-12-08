@@ -7,7 +7,7 @@
       "id": "appraisal_flock",
       "route": "/safety/appraisal/flock/",
       "title": "Flock environment and internal contamination",
-      "words": 580,
+      "words": 657,
       "minimum": 500,
       "wordGate": true,
       "sections": [
@@ -16,7 +16,8 @@
         "Sources of evidence and inference",
         "Proportionate control appraisal",
         "Illustrative regulatory decision",
-        "Residual risk and verification"
+        "Residual risk and verification",
+        "Distinguish exposure pathways"
       ],
       "contextualLinks": [
         "/bill/safety/text/",
@@ -44,13 +45,18 @@
         "limitation": true,
         "method": true
       },
-      "disposition": "structural_review_only_primary_source_and_specialist_review_pending"
+      "disposition": "structural_review_only_primary_source_and_specialist_review_pending",
+      "baselineWords": 580,
+      "scienceReview": {
+        "status": "control_specific_evidence_synthesis_added",
+        "limitations": "No validated commercial protocol, comparative illness-risk estimate or independent specialist approval"
+      }
     },
     {
       "id": "appraisal_collection",
       "route": "/safety/appraisal/collection/",
       "title": "Collection and screening",
-      "words": 574,
+      "words": 639,
       "minimum": 500,
       "wordGate": true,
       "sections": [
@@ -59,7 +65,8 @@
         "Defining the acceptance decision",
         "Rejected product and segregation",
         "Method performance and feasibility",
-        "Review requirements"
+        "Review requirements",
+        "Screening requires a defined reference standard"
       ],
       "contextualLinks": [
         "/bill/safety/text/",
@@ -68,7 +75,8 @@
         "/research/studies/sci-012/",
         "/legislators/legal/state/206/",
         "/bill/limits/text/",
-        "/research/claims/cl-01/"
+        "/research/claims/cl-01/",
+        "/research/claims/cl-09/"
       ],
       "deepSourceIds": [
         "p_safety_text",
@@ -77,7 +85,8 @@
         "study_sci-012",
         "ar_206",
         "p_limits_text",
-        "claim_cl-01"
+        "claim_cl-01",
+        "claim_cl-09"
       ],
       "unmappedLinks": [],
       "missingGraphEdges": [],
@@ -85,13 +94,18 @@
         "limitation": true,
         "method": true
       },
-      "disposition": "structural_review_only_primary_source_and_specialist_review_pending"
+      "disposition": "structural_review_only_primary_source_and_specialist_review_pending",
+      "baselineWords": 574,
+      "scienceReview": {
+        "status": "control_specific_evidence_synthesis_added",
+        "limitations": "No validated commercial protocol, comparative illness-risk estimate or independent specialist approval"
+      }
     },
     {
       "id": "appraisal_washing",
       "route": "/safety/appraisal/washing/",
       "title": "Washing and cuticle tradeoffs",
-      "words": 576,
+      "words": 642,
       "minimum": 500,
       "wordGate": true,
       "sections": [
@@ -100,7 +114,8 @@
         "Commercial-process counterevidence",
         "Distinguishing the proposed pathway",
         "Evidence necessary for comparison",
-        "Regulatory and residual-risk assessment"
+        "Regulatory and residual-risk assessment",
+        "Compare complete processes without conflating endpoints"
       ],
       "contextualLinks": [
         "/bill/definitions/text/",
@@ -112,7 +127,9 @@
         "/research/claims/cl-05/",
         "/research/claims/cl-02/",
         "/bill/safety/text/",
-        "/research/claims/cl-06/"
+        "/research/claims/cl-06/",
+        "/research/studies/sci-010/",
+        "/research/studies/sci-007/"
       ],
       "deepSourceIds": [
         "p_definitions_text",
@@ -124,7 +141,9 @@
         "claim_cl-05",
         "claim_cl-02",
         "p_safety_text",
-        "claim_cl-06"
+        "claim_cl-06",
+        "study_sci-010",
+        "study_sci-007"
       ],
       "unmappedLinks": [],
       "missingGraphEdges": [],
@@ -132,13 +151,18 @@
         "limitation": true,
         "method": true
       },
-      "disposition": "structural_review_only_primary_source_and_specialist_review_pending"
+      "disposition": "structural_review_only_primary_source_and_specialist_review_pending",
+      "baselineWords": 576,
+      "scienceReview": {
+        "status": "control_specific_evidence_synthesis_added",
+        "limitations": "No validated commercial protocol, comparative illness-risk estimate or independent specialist approval"
+      }
     },
     {
       "id": "appraisal_packaging",
       "route": "/safety/appraisal/packaging/",
       "title": "Packaging and cross-contamination",
-      "words": 572,
+      "words": 639,
       "minimum": 500,
       "wordGate": true,
       "sections": [
@@ -147,7 +171,8 @@
         "Evidence from product tracing",
         "Information continuity",
         "Assessing consumer-facing information",
-        "Validation and unresolved decisions"
+        "Validation and unresolved decisions",
+        "Separate packaging evidence from incident attribution"
       ],
       "contextualLinks": [
         "/bill/packaging/text/",
@@ -173,13 +198,18 @@
         "limitation": true,
         "method": true
       },
-      "disposition": "structural_review_only_primary_source_and_specialist_review_pending"
+      "disposition": "structural_review_only_primary_source_and_specialist_review_pending",
+      "baselineWords": 572,
+      "scienceReview": {
+        "status": "control_specific_evidence_synthesis_added",
+        "limitations": "No validated commercial protocol, comparative illness-risk estimate or independent specialist approval"
+      }
     },
     {
       "id": "appraisal_temperature",
       "route": "/safety/appraisal/temperature/",
       "title": "Cold chain and cooling",
-      "words": 550,
+      "words": 617,
       "minimum": 500,
       "wordGate": true,
       "sections": [
@@ -188,7 +218,8 @@
         "The distinction between ambient and product conditions",
         "Earlier cooling and transition boundaries",
         "Excursions and corrective decisions",
-        "Remaining evidence requirements"
+        "Remaining evidence requirements",
+        "Distinguish quality preservation from hazard control"
       ],
       "contextualLinks": [
         "/bill/refrigeration/text/",
@@ -218,13 +249,18 @@
         "limitation": true,
         "method": true
       },
-      "disposition": "structural_review_only_primary_source_and_specialist_review_pending"
+      "disposition": "structural_review_only_primary_source_and_specialist_review_pending",
+      "baselineWords": 550,
+      "scienceReview": {
+        "status": "control_specific_evidence_synthesis_added",
+        "limitations": "No validated commercial protocol, comparative illness-risk estimate or independent specialist approval"
+      }
     },
     {
       "id": "appraisal_consumer",
       "route": "/safety/appraisal/consumer/",
       "title": "Household disclosure and use",
-      "words": 570,
+      "words": 634,
       "minimum": 500,
       "wordGate": true,
       "sections": [
@@ -233,7 +269,8 @@
         "Household guidance and susceptible consumers",
         "Comprehension as a measurable question",
         "Distribution of responsibilities",
-        "Independent verification and residual risk"
+        "Independent verification and residual risk",
+        "Evaluate comprehension without implying protection"
       ],
       "contextualLinks": [
         "/bill/packaging/text/",
@@ -259,13 +296,18 @@
         "limitation": true,
         "method": true
       },
-      "disposition": "structural_review_only_primary_source_and_specialist_review_pending"
+      "disposition": "structural_review_only_primary_source_and_specialist_review_pending",
+      "baselineWords": 570,
+      "scienceReview": {
+        "status": "control_specific_evidence_synthesis_added",
+        "limitations": "No validated commercial protocol, comparative illness-risk estimate or independent specialist approval"
+      }
     },
     {
       "id": "appraisal_traceability",
       "route": "/safety/appraisal/traceability/",
       "title": "Batch identity and recall readiness",
-      "words": 582,
+      "words": 651,
       "minimum": 500,
       "wordGate": true,
       "sections": [
@@ -274,7 +316,8 @@
         "Hypothetical offline reconstruction",
         "Notification without unnecessary personal data",
         "Retention and enforcement",
-        "Verification and remaining uncertainty"
+        "Verification and remaining uncertainty",
+        "Traceback evidence is not a prevention-rate estimate"
       ],
       "contextualLinks": [
         "/bill/records/text/",
@@ -300,13 +343,18 @@
         "limitation": true,
         "method": true
       },
-      "disposition": "structural_review_only_primary_source_and_specialist_review_pending"
+      "disposition": "structural_review_only_primary_source_and_specialist_review_pending",
+      "baselineWords": 582,
+      "scienceReview": {
+        "status": "control_specific_evidence_synthesis_added",
+        "limitations": "No validated commercial protocol, comparative illness-risk estimate or independent specialist approval"
+      }
     },
     {
       "id": "appraisal_verification",
       "route": "/safety/appraisal/verification/",
       "title": "Independent validation and residual risk",
-      "words": 580,
+      "words": 648,
       "minimum": 500,
       "wordGate": true,
       "sections": [
@@ -315,7 +363,8 @@
         "Comparator systems and study design",
         "Control interactions and residual risk",
         "Independent decision process",
-        "Acceptance boundaries"
+        "Acceptance boundaries",
+        "Require endpoint-specific acceptance"
       ],
       "contextualLinks": [
         "/bill/rules/text/",
@@ -327,7 +376,8 @@
         "/bill/safety/text/",
         "/bill/refrigeration/text/",
         "/legislators/legal/federal/118-1/",
-        "/research/studies/sci-012/"
+        "/research/studies/sci-012/",
+        "/research/claims/cl-13/"
       ],
       "deepSourceIds": [
         "p_rules_text",
@@ -339,7 +389,8 @@
         "p_safety_text",
         "p_refrigeration_text",
         "fed_118-1",
-        "study_sci-012"
+        "study_sci-012",
+        "claim_cl-13"
       ],
       "unmappedLinks": [],
       "missingGraphEdges": [],
@@ -347,7 +398,12 @@
         "limitation": true,
         "method": true
       },
-      "disposition": "structural_review_only_primary_source_and_specialist_review_pending"
+      "disposition": "structural_review_only_primary_source_and_specialist_review_pending",
+      "baselineWords": 580,
+      "scienceReview": {
+        "status": "control_specific_evidence_synthesis_added",
+        "limitations": "No validated commercial protocol, comparative illness-risk estimate or independent specialist approval"
+      }
     }
   ],
   "duplicateParagraphs": []

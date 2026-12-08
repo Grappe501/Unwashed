@@ -16705,6 +16705,30 @@
       "to": "history_2023-598",
       "phrase": "legal authority contextual citation",
       "kind": "optional_contextual_link"
+    },
+    {
+      "from": "appraisal_collection",
+      "to": "claim_cl-09",
+      "phrase": "safeguard evidence and limitation",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "appraisal_washing",
+      "to": "study_sci-010",
+      "phrase": "safeguard evidence and limitation",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "appraisal_washing",
+      "to": "study_sci-007",
+      "phrase": "safeguard evidence and limitation",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "appraisal_verification",
+      "to": "claim_cl-13",
+      "phrase": "safeguard evidence and limitation",
+      "kind": "optional_contextual_link"
     }
   ],
   "coveragePolicy": "All remaining generated routes must be classified by the build inventory before narrative conversion; utilities and record-pagination may remain non-narrative.",

@@ -24,6 +24,10 @@ export const safetyAppraisalAnalyses={
     [
       "Residual risk and verification",
       "The [clean-shell contamination claim](/research/claims/cl-09/) should remain visible when explaining the proposed screening requirement. Independent reviewers should determine whether the current draft adequately addresses upstream hazards or requires additional language. Their assessment should account for variation across flock types and the practical limitations of small operations, while retaining protective objectives. A documented decision should identify the evidence considered, unresolved uncertainties and reasons for accepting or modifying a proposed safeguard. The project has not validated any flock-health program, established a comparative illness-risk estimate or obtained agency approval. Existing legal requirements and official guidance remain applicable."
+    ],
+    [
+      "Distinguish exposure pathways",
+      "The [CDC backyard poultry record](/research/studies/sci-013/) identifies contact with birds and their environment as a separate public-health concern. The [FDA egg safety record](/research/studies/sci-012/) addresses foodborne exposure even when shells appear intact. A review should distinguish environmental contamination, internal contamination before laying and contamination introduced during subsequent handling. Evidence of good flock management is relevant but not equivalent to a microbiological release test. Independent reviewers should specify what observations would establish control performance and what residual uncertainty would remain."
     ]
   ],
   "/safety/appraisal/collection/": [
@@ -50,6 +54,10 @@ export const safetyAppraisalAnalyses={
     [
       "Review requirements",
       "The proposed screening control should be reviewed together with upstream flock conditions, subsequent handling and temperature requirements. Its performance cannot be assessed solely by counting how many eggs pass inspection. Independent reviewers should determine whether the criteria are measurable, whether the method can be applied consistently and what additional controls remain necessary. The record should identify the legal authority for rejection and the process for resolving disagreements. The proposed pathway does not establish that an accepted egg is pathogen-free. No validated screening protocol, approved cleaning procedure or comparative illness-risk conclusion is claimed. Existing law continues to govern actual transactions."
+    ],
+    [
+      "Screening requires a defined reference standard",
+      "The [shell penetration study](/research/studies/sci-019/) examines experimental microbial passage rather than the diagnostic performance of routine visual screening. A screening appraisal needs a defined defect category, reference method and estimates of false acceptance and false rejection. Agreement among observers is a separate property from accuracy. The [clean-shell claim](/research/claims/cl-09/) prevents interpreting a pass as evidence of pathogen absence. No validated acceptance threshold is supplied by this analysis."
     ]
   ],
   "/safety/appraisal/washing/": [
@@ -76,6 +84,10 @@ export const safetyAppraisalAnalyses={
     [
       "Regulatory and residual-risk assessment",
       "The [exact cleanliness provision](/bill/safety/text/) remains a separate safeguard even if washing is not required under a future authorized route. Independent reviewers must determine whether the complete proposed system adequately addresses relevant hazards and whether additional controls are necessary. The agency and counsel should assess the scope of existing washing requirements and any lawful implementing changes. The [comparative illness-risk assessment](/research/claims/cl-06/) remains unresolved. This analysis does not establish universal safety superiority, authorize current unwashed transactions, validate a dry-cleaning method or justify departure from refrigeration and consumer guidance. Its purpose is to define the competing mechanisms and the evidence required for a responsible decision."
+    ],
+    [
+      "Compare complete processes without conflating endpoints",
+      "The [commercial process observation](/research/studies/sci-010/) reports shell-surface microbial changes across multiple stages. The [cuticle and adherence study](/research/studies/sci-007/) reports assay-dependent findings. These results can coexist without contradiction because they examine different outcomes and settings. A responsible comparison must preserve both the potential microbial removal benefit and changes to the natural shell barrier. Neither study establishes the performance of a specific small-farm procedure or a comparative Arkansas illness rate."
     ]
   ],
   "/safety/appraisal/packaging/": [
@@ -102,6 +114,10 @@ export const safetyAppraisalAnalyses={
     [
       "Validation and unresolved decisions",
       "Reviewers should identify packaging materials and use conditions actually contemplated, evaluate evidence concerning their suitability and determine whether the proposed requirements need revision. The assessment should distinguish the physical hazard-control question from the traceability and labeling question. Document the evidence required to support any claim that reuse is acceptable, and identify who would verify compliance. The [proposed rulemaking provision](/bill/rules/text/) is relevant to determining how any additional requirements could lawfully be implemented. Independent food-safety and counsel review remain outstanding. No validated carton sanitation method or conclusion about comparative microbial risk has been established by this research."
+    ],
+    [
+      "Separate packaging evidence from incident attribution",
+      "The [outbreak record](/research/studies/sci-018/) illustrates the value of product identification and traceback, but does not establish that carton reuse caused the outbreak. Packaging appraisal should distinguish material suitability, contamination transfer and continuity of product information. The [FDA safety guidance](/research/studies/sci-012/) provides household handling context rather than a validated reused-carton protocol. A specialist should determine what direct evidence supports the proposed packaging controls and identify any unresolved requirements before implementation."
     ]
   ],
   "/safety/appraisal/temperature/": [
@@ -128,6 +144,10 @@ export const safetyAppraisalAnalyses={
     [
       "Remaining evidence requirements",
       "The [FDA household safety guidance](/research/studies/sci-012/) must remain distinct from experimental storage findings. Independent reviewers should assess cold-chain feasibility, monitoring accuracy, record requirements, earlier cooling duties and the handling of deviations. They should document the evidence for any proposed regulatory conditions and identify residual risks that refrigeration alone cannot eliminate. The [unrefrigerated safety claim](/research/claims/cl-07/) should not be inferred from natural cuticle preservation. The proposal retains refrigeration rather than relying on such an inference. No safe extended household storage period, validated cold-chain operating protocol or quantitative comparative illness-risk estimate is established by this appraisal."
+    ],
+    [
+      "Distinguish quality preservation from hazard control",
+      "The [extended quality study](/research/studies/sci-004/) describes physical attributes rather than a pathogen safety endpoint. The [EFSA risk assessment](/research/studies/sci-011/) addresses modeled risk under different assumptions. These evidence types should not be merged into a single safe-storage duration. The proposed packing-to-transfer condition also differs from household refrigeration advice. Reviewers should identify applicable regulatory intervals and assess measurement uncertainty without inferring that a compliant ambient reading establishes an egg's microbiological condition."
     ]
   ],
   "/safety/appraisal/consumer/": [
@@ -154,6 +174,10 @@ export const safetyAppraisalAnalyses={
     [
       "Independent verification and residual risk",
       "Counsel and specialists should evaluate the proposed disclosure together with applicable federal and state labeling requirements. Consumer researchers should determine whether the information is understood across relevant audiences and whether revisions are necessary. The [unresolved comparative-risk assessment](/research/claims/cl-06/) must remain separate from the label's factual description. No label test, legally approved carton design or comparative illness-rate conclusion has been established here. Existing consumer guidance remains applicable. The intended outcome is a truthful communication system that supports informed decisions while recognizing that information alone cannot eliminate contamination, exposure or the consequences of unsafe handling."
+    ],
+    [
+      "Evaluate comprehension without implying protection",
+      "The [FDA consumer guidance](/research/studies/sci-012/) addresses risk-reducing storage and preparation practices regardless of shell appearance. The proposed washing-status disclosure describes processing history rather than a safety ranking. A comprehension assessment should distinguish whether readers identify the washing status, recognize that contamination remains possible and understand applicable safety advice. A successful label comprehension test would not itself demonstrate adherence to that advice or reduced illness incidence."
     ]
   ],
   "/safety/appraisal/traceability/": [
@@ -180,6 +204,10 @@ export const safetyAppraisalAnalyses={
     [
       "Verification and remaining uncertainty",
       "Independent counsel, regulators and food-safety specialists should establish the criteria for evaluating a hypothetical trace, including completeness, identification accuracy and response responsibilities. The [exact packaging provision](/bill/packaging/text/) should be reviewed alongside the records because product identity connects the two systems. Document any missing fields, ambiguous terms or unresolved notification mechanisms before concluding that the proposed structure is adequate. No real recall exercise, validated traceability performance measure or agency approval has been obtained. The safeguard is best understood as a proposed contribution to investigation and response whose practical performance remains to be demonstrated."
+    ],
+    [
+      "Traceback evidence is not a prevention-rate estimate",
+      "The [2026 outbreak record](/research/studies/sci-018/) documents a real investigation involving epidemiological, laboratory and traceback information. It illustrates why product identity matters, but supplies no comparative measure of the proposed batch-record system. A review should distinguish the ability to reconstruct distribution from the ability to prevent initial contamination. Proposed record adequacy must be evaluated against actual legal duties and incident-response needs rather than inferred from the existence of a packing-date field."
     ]
   ],
   "/safety/appraisal/verification/": [
@@ -206,6 +234,10 @@ export const safetyAppraisalAnalyses={
     [
       "Acceptance boundaries",
       "Before any lawful implementation, the responsible parties should establish appropriate acceptance criteria, evaluate feasibility and determine what additional evidence or safeguards are required. These decisions must be grounded in qualified review rather than a numerical website maturity score. The [FDA consumer safety record](/research/studies/sci-012/) remains relevant regardless of the policy proposal. No comparative Arkansas illness-rate estimate, validated handling protocol, certification or independent food-safety approval exists in the current project record. The purpose of this synthesis is to organize the unresolved questions, identify the limits of existing evidence and support transparent deliberation. The current law and official safety guidance remain in effect."
+    ],
+    [
+      "Require endpoint-specific acceptance",
+      "The [PCR interpretation claim](/research/claims/cl-13/) distinguishes molecular detection from viability, and the [comparative-risk claim](/research/claims/cl-06/) remains unresolved. A specialist review should identify the exact outcome each control is intended to affect and specify evidence adequate to support that outcome. Physical quality, surface recovery, internal contamination and human illness require different evidentiary standards. No composite score or count of supportive studies can substitute for an assessment of the complete proposed pathway."
     ]
   ]
 };
