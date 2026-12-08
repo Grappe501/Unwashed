@@ -230,6 +230,43 @@
       "fullMatrixAcceptance": "not established",
       "preview": "not deployed",
       "productionAuthorized": false
+    },
+    "ue0804b": {
+      "candidate": "ae57ed27221d658062a91f2ceffdcff663c75df1",
+      "run": 47963441235,
+      "originalRun": 47959937477,
+      "originalJobs": {
+        "total": 71,
+        "success": 66,
+        "failure": 3,
+        "skipped": 2,
+        "shardsPassed": 64,
+        "shardsFailed": 3
+      },
+      "failedShards": [
+        "geometry-320-0",
+        "interaction-a",
+        "interaction-b"
+      ],
+      "failedJobIds": [
+        147120218992,
+        147120226016,
+        147120226205
+      ],
+      "overflow": {
+        "route": "/legislators/review/assignment/ar-203/",
+        "width": 320,
+        "pixels": 66
+      },
+      "corrections": [
+        "2d35e0e904822905bc3abff6663b6e9571952160",
+        "2fcff581c2aff37e611aac2f43075387d0b67851",
+        "dc0d63894a8af664493ceece70e43ebf2ba9b300"
+      ],
+      "focusedViewportChecks": 32,
+      "acceptance": "pending fresh evidence; no full aggregate",
+      "preview": "not deployed",
+      "productionAuthorized": false
     }
   },
   "researchPriority": "Completion-first: prioritize consequential source verification and integrated product acceptance; remaining nonessential 5-ft expansion may be post-release, subject to owner approval."
