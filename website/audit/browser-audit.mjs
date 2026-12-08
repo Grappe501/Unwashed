@@ -35,7 +35,7 @@ if(shard!=='all'&&!geometryShard&&!analysisShard&&!['interaction-a','interaction
 report.shard=shard;report.completedTaskIds=[];report.attemptedTaskIds=[];
 let browser;
 try{
- browser=await chromium.launch({headless:true});
+ if(shard!=='manifest')browser=await chromium.launch({headless:true});
  const viewports=[{width:1440,height:900},{width:1366,height:768},{width:390,height:844},{width:320,height:568}];
  const analyticalInventory=loadAnalyticalInventory(root);
  const narrativeInventory=JSON.parse(fs.readFileSync(path.join(root,'downloads','narrative-acceptance-inventory.json'),'utf8'));
@@ -82,7 +82,7 @@ try{
  }
  if(shard==='all')report.checks.push({name:'UE-077 all 42 narratives covered by full browser geometry and accessibility scan at four widths',pass:narrativeInventory.narratives.length===42&&narrativeInventory.narratives.every(n=>viewports.every(v=>report.pages.some(p=>p.route===n.route&&p.viewport.width===v.width&&p.viewport.height===v.height)))});
  if(shard==='all'||shard==='interaction-a')report.checks.push({name:'UE-077 no unresolved mapped route mismatches',pass:narrativeInventory.missingMappedRoutes.length===0,details:narrativeInventory.missingMappedRoutes});
- const page=await browser.newPage({viewport:{width:1366,height:768}});page.setDefaultTimeout(10000);page.setDefaultNavigationTimeout(15000);
+ const page=browser?await browser.newPage({viewport:{width:1366,height:768}}):null;page?.setDefaultTimeout(10000);page?.setDefaultNavigationTimeout(15000);
  if(shard==='all'||shard==='interaction-a')await run('interaction-a',async()=>{
  // UE-077.1: all legal-text regions must accept keyboard focus, and a scrollable draft must scroll with keys.
  for(const width of [1440,390,320]){
@@ -639,7 +639,7 @@ try{
  await page.goto(origin+'/economics/intelligence/fiscal/worklist/');
  report.checks.push({name:'UE-055 eight unmeasured fiscal tasks and no collection',pass:await page.locator('main article').count()===8&&await page.locator('main form').count()===0});
  });
- await page.close();
+ await page?.close();
  if(shard==='all'||shard==='strict')await run('strict',async()=>{
  // Separate strict-CSP contexts; no axe injection or external navigation.
  const secure=await browser.newContext({viewport:{width:320,height:568},reducedMotion:'reduce'});
