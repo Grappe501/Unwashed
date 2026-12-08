@@ -72,7 +72,7 @@
       "title": "Public education and producer experience",
       "assignments": [],
       "exitGate": "Tested audience journeys; current law vs proposal; no signup, no personal data.",
-      "status": "queued"
+      "status": "research_prepared_pending_acceptance"
     },
     {
       "id": "UE-086",
@@ -82,7 +82,7 @@
         "UE-078.15"
       ],
       "exitGate": "Review-ready publications, source traceability, independent counsel/scientific/economic review status; preserve historical editions.",
-      "status": "research_partially_prepared_pending_acceptance"
+      "status": "research_prepared_pending_acceptance"
     },
     {
       "id": "UE-087",

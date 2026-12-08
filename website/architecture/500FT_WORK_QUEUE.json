@@ -1246,75 +1246,91 @@
           "id": "learn_law",
           "route": "/citizens/learn/law/",
           "title": "Public learning — law",
-          "question": "How does this concept affect citizens, and what are the supporting sources?"
+          "question": "How does this concept affect citizens, and what are the supporting sources?",
+          "status": "prepared_pending_acceptance"
         },
         {
           "id": "learn_science",
           "route": "/citizens/learn/science/",
           "title": "Public learning — science",
-          "question": "How does this concept affect citizens, and what are the supporting sources?"
+          "question": "How does this concept affect citizens, and what are the supporting sources?",
+          "status": "prepared_pending_acceptance"
         },
         {
           "id": "learn_handling",
           "route": "/citizens/learn/handling/",
           "title": "Public learning — handling",
-          "question": "How does this concept affect citizens, and what are the supporting sources?"
+          "question": "How does this concept affect citizens, and what are the supporting sources?",
+          "status": "prepared_pending_acceptance"
         },
         {
           "id": "learn_farms",
           "route": "/citizens/learn/farms/",
           "title": "Public learning — farms",
-          "question": "How does this concept affect citizens, and what are the supporting sources?"
+          "question": "How does this concept affect citizens, and what are the supporting sources?",
+          "status": "prepared_pending_acceptance"
         },
         {
           "id": "learn_economics",
           "route": "/citizens/learn/economics/",
           "title": "Public learning — economics",
-          "question": "How does this concept affect citizens, and what are the supporting sources?"
+          "question": "How does this concept affect citizens, and what are the supporting sources?",
+          "status": "prepared_pending_acceptance"
         },
         {
           "id": "learn_evidence",
           "route": "/citizens/learn/evidence/",
           "title": "Public learning — evidence",
-          "question": "How does this concept affect citizens, and what are the supporting sources?"
+          "question": "How does this concept affect citizens, and what are the supporting sources?",
+          "status": "prepared_pending_acceptance"
         },
         {
           "id": "media_editorial",
           "route": "/citizens/media/editorial/",
           "title": "Editorial source desk",
-          "question": "Which evidence and limits apply to public reporting?"
+          "question": "Which evidence and limits apply to public reporting?",
+          "status": "prepared_pending_acceptance"
         },
         {
           "id": "citizen_writing",
           "route": "/citizens/writing/",
           "title": "Writing source pack",
-          "question": "How are research and independent interpretation distinguished?"
+          "question": "How are research and independent interpretation distinguished?",
+          "status": "prepared_pending_acceptance"
         },
         {
           "id": "media_law",
           "route": "/citizens/media/law/",
           "title": "law factual graphic",
-          "question": "What does this graphic establish and not establish?"
+          "question": "What does this graphic establish and not establish?",
+          "status": "prepared_pending_acceptance"
         },
         {
           "id": "media_farms",
           "route": "/citizens/media/farms/",
           "title": "farms factual graphic",
-          "question": "What does this graphic establish and not establish?"
+          "question": "What does this graphic establish and not establish?",
+          "status": "prepared_pending_acceptance"
         },
         {
           "id": "media_safety",
           "route": "/citizens/media/safety/",
           "title": "safety factual graphic",
-          "question": "What does this graphic establish and not establish?"
+          "question": "What does this graphic establish and not establish?",
+          "status": "prepared_pending_acceptance"
         },
         {
           "id": "media_states",
           "route": "/citizens/media/states/",
           "title": "states factual graphic",
-          "question": "What does this graphic establish and not establish?"
+          "question": "What does this graphic establish and not establish?",
+          "status": "prepared_pending_acceptance"
         }
-      ]
+      ],
+      "status": "prepared_pending_critical_browser_acceptance",
+      "preparedArticles": 12,
+      "sourceModule": "website/public-learning-analyses.mjs",
+      "sourceVerification": "Canonical media-center.mjs source records, public resources, existing research appraisals and graph examined; no new independent review or primary-source verification claimed."
     }
   ],
   "productRoadmap": "website/architecture/MASTER_PRODUCT_ROADMAP.json",

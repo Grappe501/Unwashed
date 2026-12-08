@@ -21,6 +21,7 @@ import {discovery} from './discovery.mjs';
 import {discoveryAnalyses} from './discovery-analyses.mjs';
 import {publicResources} from './public-resources.mjs';
 import {reviewPaperAnalyses} from './review-paper-analyses.mjs';
+import {publicLearningAnalyses} from './public-learning-analyses.mjs';
 import {legalIntelligence} from './legal-intelligence.mjs';
 import {scienceCenter} from './science-center.mjs';
 import {scientificAnalyses} from './scientific-analyses.mjs';
@@ -77,6 +78,7 @@ const billVisuals=createBillVisuals({esc,link,manifest:JSON.parse(fs.readFileSyn
 const nav=[['/','Home'],['/bill/','The Bill'],['/research/','Research'],['/safety/','Safety'],['/economics/','Economics'],['/arkansas/','Arkansas'],['/legislators/','Legislators'],['/citizens/','Citizens']];
 function page(route,title,level,body,shareMeta=null){
  assert.ok(!routes.has(route),'Duplicate page '+route);
+ if(publicLearningAnalyses[route]) body+=reading(publicLearningAnalyses[route],'provision-reading');
  if(hubStories[route]&&!scienceSubjectStories[route]){
   const headerEnd=body.match(/<div class="(?:premium-heading|section-hero)[\s\S]*?<div class="section-photo">[\s\S]*?<\/div><\/div>/);
   if(!headerEnd)throw Error('Narrative hub missing photographic header: '+route);
@@ -484,9 +486,13 @@ const verifyDeepAnalyses=analyses=>Object.entries(analyses).map(([route,story])=
  assert.ok(start>=0&&end>start);
  const exactPage=routes.get('/bill/'+provision+'/text/');
  assert.ok(exactPage.includes('>'+esc(law.slice(start,end).trim())+'</pre>'),'Exact provision changed '+provision);
- } else { assert.ok(route==='/bill/redline/'||route==='/bill/redline/retail/'||Object.hasOwn(legalAnalyses,route)||Object.hasOwn(scientificAnalyses,route)||Object.hasOwn(safetyAppraisalAnalyses,route)||Object.hasOwn(economicMethodAnalyses,route)||Object.hasOwn(countyAnalyses01,route)||Object.hasOwn(countyAnalyses02,route)||Object.hasOwn(countyAnalyses03,route)||Object.hasOwn(countyAnalyses04,route)||Object.hasOwn(countyAnalyses05,route)||Object.hasOwn(discoveryAnalyses,route)||Object.hasOwn(reviewPaperAnalyses,route),'Unclassified analytical route '+route); }
+ } else { assert.ok(route==='/bill/redline/'||route==='/bill/redline/retail/'||Object.hasOwn(legalAnalyses,route)||Object.hasOwn(scientificAnalyses,route)||Object.hasOwn(safetyAppraisalAnalyses,route)||Object.hasOwn(economicMethodAnalyses,route)||Object.hasOwn(countyAnalyses01,route)||Object.hasOwn(countyAnalyses02,route)||Object.hasOwn(countyAnalyses03,route)||Object.hasOwn(countyAnalyses04,route)||Object.hasOwn(countyAnalyses05,route)||Object.hasOwn(discoveryAnalyses,route)||Object.hasOwn(reviewPaperAnalyses,route)||Object.hasOwn(publicLearningAnalyses,route),'Unclassified analytical route '+route); }
  return {route,sections:story.length,words:prose.replace(/\[([^\]]+)\]\([^)]+\)/g,(_,label)=>label).trim().split(/\s+/).length,links:expected.length};
 });
+const publicLearningAudit=verifyDeepAnalyses(publicLearningAnalyses);
+assert.deepEqual(publicLearningAudit.map(x=>x.route).sort(),plan500.passes[14].nodes.map(n=>n.route).sort());
+assert.ok(publicLearningAudit.every(x=>x.words>=500));
+fs.writeFileSync(path.join(out,'downloads','public-learning-analysis-inventory.json'),JSON.stringify({scope:'UE-078.15 prepared; independent review and runtime acceptance pending.',articles:publicLearningAudit},null,2)+'\n');
 const reviewPaperAudit=verifyDeepAnalyses(reviewPaperAnalyses);
 assert.deepEqual(reviewPaperAudit.map(x=>x.route).sort(),plan500.passes[13].nodes.map(n=>n.route).sort());
 assert.ok(reviewPaperAudit.every(x=>x.words>=500));

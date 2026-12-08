@@ -3929,7 +3929,7 @@
       "title": "Public learning — law",
       "question": "How does this concept affect citizens, and what are the supporting sources?",
       "kind": "narrative",
-      "editorialStatus": "review_required"
+      "editorialStatus": "prepared_pending_acceptance"
     },
     {
       "id": "learn_science",
@@ -3938,7 +3938,7 @@
       "title": "Public learning — science",
       "question": "How does this concept affect citizens, and what are the supporting sources?",
       "kind": "narrative",
-      "editorialStatus": "review_required"
+      "editorialStatus": "prepared_pending_acceptance"
     },
     {
       "id": "learn_handling",
@@ -3947,7 +3947,7 @@
       "title": "Public learning — handling",
       "question": "How does this concept affect citizens, and what are the supporting sources?",
       "kind": "narrative",
-      "editorialStatus": "review_required"
+      "editorialStatus": "prepared_pending_acceptance"
     },
     {
       "id": "learn_farms",
@@ -3956,7 +3956,7 @@
       "title": "Public learning — farms",
       "question": "How does this concept affect citizens, and what are the supporting sources?",
       "kind": "narrative",
-      "editorialStatus": "review_required"
+      "editorialStatus": "prepared_pending_acceptance"
     },
     {
       "id": "learn_economics",
@@ -3965,7 +3965,7 @@
       "title": "Public learning — economics",
       "question": "How does this concept affect citizens, and what are the supporting sources?",
       "kind": "narrative",
-      "editorialStatus": "review_required"
+      "editorialStatus": "prepared_pending_acceptance"
     },
     {
       "id": "learn_evidence",
@@ -3974,7 +3974,7 @@
       "title": "Public learning — evidence",
       "question": "How does this concept affect citizens, and what are the supporting sources?",
       "kind": "narrative",
-      "editorialStatus": "review_required"
+      "editorialStatus": "prepared_pending_acceptance"
     },
     {
       "id": "calculator",
@@ -4388,7 +4388,7 @@
       "title": "Editorial source desk",
       "question": "Which evidence and limits apply to public reporting?",
       "kind": "narrative",
-      "editorialStatus": "review_required"
+      "editorialStatus": "prepared_pending_acceptance"
     },
     {
       "id": "citizen_writing",
@@ -4397,7 +4397,7 @@
       "title": "Writing source pack",
       "question": "How are research and independent interpretation distinguished?",
       "kind": "narrative",
-      "editorialStatus": "review_required"
+      "editorialStatus": "prepared_pending_acceptance"
     },
     {
       "id": "media_law",
@@ -4406,7 +4406,7 @@
       "title": "law factual graphic",
       "question": "What does this graphic establish and not establish?",
       "kind": "narrative",
-      "editorialStatus": "review_required"
+      "editorialStatus": "prepared_pending_acceptance"
     },
     {
       "id": "media_law_sources",
@@ -4424,7 +4424,7 @@
       "title": "farms factual graphic",
       "question": "What does this graphic establish and not establish?",
       "kind": "narrative",
-      "editorialStatus": "review_required"
+      "editorialStatus": "prepared_pending_acceptance"
     },
     {
       "id": "media_farms_sources",
@@ -4442,7 +4442,7 @@
       "title": "safety factual graphic",
       "question": "What does this graphic establish and not establish?",
       "kind": "narrative",
-      "editorialStatus": "review_required"
+      "editorialStatus": "prepared_pending_acceptance"
     },
     {
       "id": "media_safety_sources",
@@ -4460,7 +4460,7 @@
       "title": "states factual graphic",
       "question": "What does this graphic establish and not establish?",
       "kind": "narrative",
-      "editorialStatus": "review_required"
+      "editorialStatus": "prepared_pending_acceptance"
     },
     {
       "id": "media_states_sources",
@@ -15876,6 +15876,648 @@
       "from": "review_group_publication",
       "to": "paper_science_full",
       "phrase": "complete science reading room",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "learn_law",
+      "to": "ar_203",
+      "phrase": "existing applicability provision",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "learn_law",
+      "to": "p_eligibility_text",
+      "phrase": "exact eligibility language",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "learn_law",
+      "to": "p_limits_text",
+      "phrase": "transaction restrictions",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "learn_law",
+      "to": "ar_206",
+      "phrase": "existing quality standards record",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "learn_law",
+      "to": "ar_212",
+      "phrase": "packaging provision",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "learn_law",
+      "to": "fed_101-17",
+      "phrase": "federal labeling record",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "learn_law",
+      "to": "rule",
+      "phrase": "official rule record",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "learn_law",
+      "to": "paper_legal_sources",
+      "phrase": "legal working paper references",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "learn_science",
+      "to": "claim_cl-01",
+      "phrase": "cuticle claim record",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "learn_science",
+      "to": "study_sci-012",
+      "phrase": "FDA consumer record",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "learn_science",
+      "to": "study_sci-003",
+      "phrase": "2018 storage experiment",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "learn_science",
+      "to": "claim_cl-03",
+      "phrase": "longevity claim assessment",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "learn_science",
+      "to": "study_sci-009",
+      "phrase": "commercial washing challenge",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "learn_science",
+      "to": "study_sci-016",
+      "phrase": "controlled treatment study",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "learn_science",
+      "to": "study_sci-008",
+      "phrase": "penetration experiment",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "learn_science",
+      "to": "claim_cl-06",
+      "phrase": "comparative risk record",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "learn_science",
+      "to": "paper_science_sources",
+      "phrase": "scientific paper references",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "learn_handling",
+      "to": "p_safety_text",
+      "phrase": "exact safety provision",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "learn_handling",
+      "to": "study_sci-012",
+      "phrase": "FDA consumer record",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "learn_handling",
+      "to": "study_sci-013",
+      "phrase": "CDC backyard poultry record",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "learn_handling",
+      "to": "p_packaging_text",
+      "phrase": "exact packaging provision",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "learn_handling",
+      "to": "fed_115-50",
+      "phrase": "federal retail refrigeration record",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "learn_handling",
+      "to": "p_refrigeration_text",
+      "phrase": "exact refrigeration provision",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "learn_handling",
+      "to": "fed_101-17",
+      "phrase": "federal labeling record",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "learn_handling",
+      "to": "p_records_text",
+      "phrase": "exact recordkeeping language",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "learn_handling",
+      "to": "study_sci-018",
+      "phrase": "outbreak investigation record",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "learn_farms",
+      "to": "county_method",
+      "phrase": "county methodology",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "learn_farms",
+      "to": "county_benton_bands",
+      "phrase": "Benton inventory record",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "learn_farms",
+      "to": "county_carroll_bands",
+      "phrase": "Carroll inventory record",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "learn_farms",
+      "to": "county_lee_bands",
+      "phrase": "Lee inventory record",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "learn_farms",
+      "to": "county_white_bands",
+      "phrase": "White inventory record",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "learn_farms",
+      "to": "p_eligibility_text",
+      "phrase": "exact eligibility provision",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "learn_farms",
+      "to": "econ_threshold",
+      "phrase": "threshold analysis",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "learn_farms",
+      "to": "paper_economics_sources",
+      "phrase": "economic paper source register",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "learn_farms",
+      "to": "econ_measure_producer",
+      "phrase": "producer observation worksheet",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "learn_economics",
+      "to": "paper_economics_sources",
+      "phrase": "economic working paper source register",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "learn_economics",
+      "to": "batch",
+      "phrase": "batch worksheet",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "learn_economics",
+      "to": "paper_economics_s4",
+      "phrase": "scenario section",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "learn_economics",
+      "to": "paper_economics_s3",
+      "phrase": "incremental cost section",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "learn_economics",
+      "to": "p_refrigeration_text",
+      "phrase": "exact refrigeration language",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "learn_economics",
+      "to": "econ_measure_consumer",
+      "phrase": "consumer research instrument",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "learn_economics",
+      "to": "paper_economics_s5",
+      "phrase": "fiscal discussion",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "learn_economics",
+      "to": "econ_measure_producer",
+      "phrase": "producer worksheet",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "learn_evidence",
+      "to": "discovery_method",
+      "phrase": "research relationship methodology",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "learn_evidence",
+      "to": "ar_202",
+      "phrase": "Arkansas definitions record",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "learn_evidence",
+      "to": "study_sci-008",
+      "phrase": "penetration study",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "learn_evidence",
+      "to": "claim_cl-06",
+      "phrase": "comparative illness-risk claim",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "learn_evidence",
+      "to": "county_method",
+      "phrase": "county methodology",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "learn_evidence",
+      "to": "paper_economics_s4",
+      "phrase": "economic scenario section",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "learn_evidence",
+      "to": "paper_economics_sources",
+      "phrase": "economic source register",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "learn_evidence",
+      "to": "review_method",
+      "phrase": "independent review protocol",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "media_editorial",
+      "to": "draft",
+      "phrase": "exact working draft",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "media_editorial",
+      "to": "ar_203",
+      "phrase": "Arkansas applicability record",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "media_editorial",
+      "to": "fed_101-17",
+      "phrase": "federal labeling record",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "media_editorial",
+      "to": "paper_science_sources",
+      "phrase": "scientific source register",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "media_editorial",
+      "to": "study_sci-008",
+      "phrase": "penetration experiment",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "media_editorial",
+      "to": "study_sci-012",
+      "phrase": "FDA consumer record",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "media_editorial",
+      "to": "county_method",
+      "phrase": "county methodology",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "media_editorial",
+      "to": "paper_economics_sources",
+      "phrase": "economic paper source register",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "media_editorial",
+      "to": "state_wi",
+      "phrase": "Wisconsin record",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "media_editorial",
+      "to": "review_method",
+      "phrase": "independent review protocol",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "citizen_writing",
+      "to": "draft",
+      "phrase": "exact working draft",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "citizen_writing",
+      "to": "ar_203",
+      "phrase": "applicability record",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "citizen_writing",
+      "to": "p_limits_text",
+      "phrase": "exact transaction limits",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "citizen_writing",
+      "to": "paper_science_sources",
+      "phrase": "scientific source register",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "citizen_writing",
+      "to": "claim_cl-06",
+      "phrase": "comparative risk record",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "citizen_writing",
+      "to": "county_method",
+      "phrase": "county methodology",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "citizen_writing",
+      "to": "paper_economics_s4",
+      "phrase": "economic scenario section",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "citizen_writing",
+      "to": "paper_implementation_sources",
+      "phrase": "implementation paper references",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "citizen_writing",
+      "to": "review_method",
+      "phrase": "independent review protocol",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "media_law",
+      "to": "media_law_sources",
+      "phrase": "graphic source record",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "media_law",
+      "to": "ar_203",
+      "phrase": "Arkansas applicability provision",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "media_law",
+      "to": "p_eligibility_text",
+      "phrase": "exact eligibility provision",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "media_law",
+      "to": "p_limits_text",
+      "phrase": "exact transaction limits",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "media_law",
+      "to": "p_safety_text",
+      "phrase": "exact safety provision",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "media_law",
+      "to": "p_refrigeration_text",
+      "phrase": "exact refrigeration provision",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "media_law",
+      "to": "fed_101-17",
+      "phrase": "federal labeling record",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "media_law",
+      "to": "paper_legal_sources",
+      "phrase": "legal paper reference register",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "media_law",
+      "to": "rule",
+      "phrase": "official rule record",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "media_farms",
+      "to": "media_farms_sources",
+      "phrase": "graphic source record",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "media_farms",
+      "to": "county_method",
+      "phrase": "county methodology",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "media_farms",
+      "to": "county_benton_bands",
+      "phrase": "Benton band record",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "media_farms",
+      "to": "county_carroll_bands",
+      "phrase": "Carroll band record",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "media_farms",
+      "to": "county_lee_bands",
+      "phrase": "Lee band record",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "media_farms",
+      "to": "county_white_bands",
+      "phrase": "White band record",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "media_farms",
+      "to": "econ_threshold",
+      "phrase": "threshold analysis",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "media_farms",
+      "to": "p_eligibility_text",
+      "phrase": "exact eligibility provision",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "media_farms",
+      "to": "econ_measure_producer",
+      "phrase": "producer observation worksheet",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "media_safety",
+      "to": "media_safety_sources",
+      "phrase": "source record",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "media_safety",
+      "to": "study_sci-002",
+      "phrase": "2016 storage study",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "media_safety",
+      "to": "study_sci-003",
+      "phrase": "2018 quality study",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "media_safety",
+      "to": "claim_cl-03",
+      "phrase": "longevity claim record",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "media_safety",
+      "to": "study_sci-007",
+      "phrase": "adherence study",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "media_safety",
+      "to": "study_sci-008",
+      "phrase": "penetration experiment",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "media_safety",
+      "to": "study_sci-012",
+      "phrase": "FDA consumer guidance",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "media_safety",
+      "to": "fed_115-50",
+      "phrase": "federal retail refrigeration record",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "media_safety",
+      "to": "p_refrigeration_text",
+      "phrase": "exact refrigeration provision",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "media_safety",
+      "to": "claim_cl-06",
+      "phrase": "comparative illness-risk assessment",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "media_states",
+      "to": "media_states_sources",
+      "phrase": "graphic source record",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "media_states",
+      "to": "paper_precedents_sources",
+      "phrase": "precedents paper reference register",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "media_states",
+      "to": "state_wi",
+      "phrase": "Wisconsin record",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "media_states",
+      "to": "state_or",
+      "phrase": "Oregon record",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "media_states",
+      "to": "state_wa",
+      "phrase": "Washington record",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "media_states",
+      "to": "state_il",
+      "phrase": "Illinois record",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "media_states",
+      "to": "state_ut",
+      "phrase": "Utah record",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "media_states",
+      "to": "claim_cl-06",
+      "phrase": "comparative risk record",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "media_states",
+      "to": "review_method",
+      "phrase": "independent review protocol",
       "kind": "optional_contextual_link"
     }
   ],
