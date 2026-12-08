@@ -23,7 +23,7 @@
       "title": "Visual experience forensic review",
       "assignments": [],
       "exitGate": "Real desktop/laptop/tablet/mobile screenshots and owner-approved differentiated editorial design; verify accessibility and usability.",
-      "status": "queued"
+      "status": "isolated_visual_implementation_pending_acceptance"
     },
     {
       "id": "UE-081",
@@ -186,6 +186,26 @@
         "Improve research article container spacing",
         "Review actual screenshots across representative routes and four viewport widths"
       ],
+      "productionAuthorized": false
+    },
+    "ue0802": {
+      "branch": "visual/ue-080-1-command-center",
+      "priorRun": 47961718366,
+      "engineeringRun": 47960912686,
+      "panels": [
+        "law",
+        "science",
+        "agriculture",
+        "economics"
+      ],
+      "visualAssertions": 24,
+      "viewportWidths": [
+        1440,
+        1366,
+        390,
+        320
+      ],
+      "acceptance": "pending",
       "productionAuthorized": false
     }
   },
