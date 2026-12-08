@@ -6,7 +6,7 @@
   "graph": {
     "nodes": 499,
     "researchNodes": 475,
-    "relationships": 1975,
+    "relationships": 1982,
     "duplicateNodeIds": 0,
     "duplicateExactEdges": 0,
     "missingEndpoints": 0,
@@ -2590,7 +2590,24 @@
       ],
       "incomingEdges": 8,
       "status": "pending_primary_source_verification",
-      "reviewGate": "Official operative text, effective date, scope, jurisdiction, exact citation"
+      "reviewGate": "Official operative text, effective date, scope, jurisdiction, exact citation",
+      "review": {
+        "status": "archived_record_reviewed_fresh_authority_pending",
+        "date": "2026-12-07",
+        "washingModel": "explicit_unwashed",
+        "threshold": "Any flock size for nest-run sale to licensed processor; separate small-producer route",
+        "channelScope": "Nest-run eggs to a licensed egg handler only; direct consumer washing status unresolved",
+        "refrigeration": "45°F storage/transport producer to processor; 41°F retail per DATCP",
+        "labeling": "Nest-run labeling and registration per DATCP",
+        "originalSources": [
+          "https://datcp.wi.gov/Pages/Programs_Services/FSEggs.aspx"
+        ],
+        "archivedLimitations": "DATCP expressly defines nest-run eggs as not washed, graded or candled and describes a licensed-handler route. This is NOT permission for direct household sales of unwashed eggs. Separate small-flock retail exemption does not itself resolve washing. Primary ATCP 88 crosswalk pending.",
+        "additionalSource": null,
+        "newFinding": null,
+        "gradingPermitReview": "Read archived channel-specific notes; complete operative statute/rule crosswalk outstanding",
+        "independentLegalReview": false
+      }
     },
     {
       "id": "state_ut",
@@ -2603,11 +2620,35 @@
         "discovery_topic_precedents",
         "paper_precedents",
         "review_group_states",
-        "media_states"
+        "media_states",
+        "discovery_topic_farms"
       ],
-      "incomingEdges": 5,
+      "incomingEdges": 6,
       "status": "pending_primary_source_verification",
-      "reviewGate": "Official operative text, effective date, scope, jurisdiction, exact citation"
+      "reviewGate": "Official operative text, effective date, scope, jurisdiction, exact citation",
+      "review": {
+        "status": "official_agency_guidance_retrieved_scope_limited",
+        "date": "2026-12-07",
+        "washingModel": "unresolved",
+        "threshold": "<3,000 egg-laying birds",
+        "channelScope": "Direct consumer and wholesale with different notification duties",
+        "refrigeration": "Keep refrigerated label",
+        "labeling": "Identity, quantity, refrigeration and safe handling; retail facility additions",
+        "originalSources": [
+          "https://ag.utah.gov/regulatory-services/eggs-and-poultry/",
+          "https://www.law.cornell.edu/regulations/utah/Utah-Admin-Code-R70-410-5",
+          "https://rules.utah.gov/publicat/code/r070/r070-410.htm",
+          "https://app.midpage.ai/laws/ut-adc/t70/r410/s4-273774",
+          "https://www.tocquevillelibrary.org/law/us-ut/uac/title-r70/rule-r70-410/section-r70-410-4",
+          "https://ag.utah.gov/regulatory-services/retail-food-regulatory-program/",
+          "https://adminrules.utah.gov/Rule/169"
+        ],
+        "archivedLimitations": "Agency notice framework reviewed. 2024 rule reproduction R70-410-5 recognized dry cleaning for restaurant sales, but later R70-410-4 reproduction (effective September 22, 2025) differs. Current official consolidated rule must be verified before classification. Do not rely on superseded rule. UE-054: agency current retail program points to official eRules R70-410; legacy code URL redirects. Secondary reproduction of September 22, 2025 rule, saved October 17, 2026, rechecked. Section 4(1) addresses wholesale/restaurant cleaning as needed and refrigeration; later clauses discuss water and prohibited cleaning methods. No explicit current dry-method authorization established, nor direct-household rule conclusion. Retain unresolved pending official text and channel-specific verification.",
+        "additionalSource": "https://ag.utah.gov/regulatory-services/eggs-and-poultry/",
+        "newFinding": "Agency describes fewer than 3000 laying birds and channel-specific notification/labels; controlling cleaning rule remains unresolved.",
+        "gradingPermitReview": "Read archived channel-specific notes; complete operative statute/rule crosswalk outstanding",
+        "independentLegalReview": false
+      }
     },
     {
       "id": "state_wa",
@@ -2620,11 +2661,33 @@
         "discovery_topic_precedents",
         "paper_precedents",
         "review_group_states",
-        "media_states"
+        "media_states",
+        "discovery_gaps",
+        "source_review",
+        "discovery_topic_oversight"
       ],
-      "incomingEdges": 7,
+      "incomingEdges": 10,
       "status": "pending_primary_source_verification",
-      "reviewGate": "Official operative text, effective date, scope, jurisdiction, exact citation"
+      "reviewGate": "Official operative text, effective date, scope, jurisdiction, exact citation",
+      "review": {
+        "status": "official_agency_guidance_retrieved_scope_limited",
+        "date": "2026-12-07",
+        "washingModel": "dry_cleaning_recognized",
+        "threshold": null,
+        "channelScope": "Shell egg cleaning operations governed by WAC 16-104-350; direct-sale exemptions not fully reviewed",
+        "refrigeration": null,
+        "labeling": null,
+        "originalSources": [
+          "https://app.leg.wa.gov/WAC/default.aspx?cite=16-104-350",
+          "https://lawfilesext.leg.wa.gov/law/wsr/2026/20/26-20-084.htm",
+          "https://agr.wa.gov/departments/food-safety/food-safety/eggs"
+        ],
+        "archivedLimitations": "Current codified WAC 16-104-350(16) recognizes dry cleaning or washing. October 5, 2026 proposal WSR 26-20-084 also retains dry cleaning recognition; proposed revisions not treated as operative. Channel, license and temperature crosswalk pending. Not a claim that all untouched eggs may be sold.",
+        "additionalSource": "https://agr.wa.gov/services/rulemaking/wac-16-104-eggs-051926",
+        "newFinding": "Agency announces adoption November 23 2026, effective December 24 2026; current and future rules must be distinguished. Adopted text not reviewed; no washing classification change.",
+        "gradingPermitReview": "Read archived channel-specific notes; complete operative statute/rule crosswalk outstanding",
+        "independentLegalReview": false
+      }
     },
     {
       "id": "state_or",
@@ -2640,7 +2703,26 @@
       ],
       "incomingEdges": 6,
       "status": "pending_primary_source_verification",
-      "reviewGate": "Official operative text, effective date, scope, jurisdiction, exact citation"
+      "reviewGate": "Official operative text, effective date, scope, jurisdiction, exact citation",
+      "review": {
+        "status": "archived_record_reviewed_fresh_authority_pending",
+        "date": "2026-12-07",
+        "washingModel": "cleanliness_standard",
+        "threshold": null,
+        "channelScope": "Farm-direct shell eggs to consumers; separate rules for consignment and wholesale",
+        "refrigeration": "45°F or less in Extension guidance",
+        "labeling": "Uninspected establishment/not for resale statements under OAR 603-025-0265; other egg labeling applies",
+        "originalSources": [
+          "https://secure.sos.state.or.us/oard/displayDivisionRules.action?selectedDivision=2714",
+          "https://extension.oregonstate.edu/catalog/em-9350-oregon-farm-direct-marketing-guidelines-selling-eggs",
+          "https://www.oregon.gov/oda/Documents/Publications/FoodSafety/ShellEggProducerRulesRegs.pdf"
+        ],
+        "archivedLimitations": "OAR 603-025-0235(1)(d) establishes scoped license exemption. OSU guidance expressly allows visibly clean eggs needing no cleaning and recognizes dry cleaning; ODA producer guide p.3 visually reviewed and recognizes dry cleaning. No blanket exemption from egg grading, labeling, federal or other food safety duties.",
+        "additionalSource": null,
+        "newFinding": null,
+        "gradingPermitReview": "Read archived channel-specific notes; complete operative statute/rule crosswalk outstanding",
+        "independentLegalReview": false
+      }
     },
     {
       "id": "state_il",
@@ -2651,11 +2733,32 @@
       "dependentNarrativeIds": [
         "pathways",
         "review_group_states",
-        "media_states"
+        "media_states",
+        "discovery_topic_law",
+        "discovery_topic_storage",
+        "discovery_topic_precedents"
       ],
-      "incomingEdges": 4,
+      "incomingEdges": 7,
       "status": "pending_primary_source_verification",
-      "reviewGate": "Official operative text, effective date, scope, jurisdiction, exact citation"
+      "reviewGate": "Official operative text, effective date, scope, jurisdiction, exact citation",
+      "review": {
+        "status": "official_agency_guidance_retrieved_scope_limited",
+        "date": "2026-12-07",
+        "washingModel": "mandatory_wash",
+        "threshold": null,
+        "channelScope": "Virtual retail marketing platform sales delivered or shipped to end consumer (off-premises retail)",
+        "refrigeration": "Agency identifies 45°F ceiling under egg act and 41°F under retail food code; verify applicability",
+        "labeling": "New consumer-size cartons; grade, size and applicable retail labels",
+        "originalSources": [
+          "https://agr.illinois.gov/consumers/egginspection/selling-eggs.html",
+          "https://agr.illinois.gov/consumers/egginspection/illinois-egg-law.html"
+        ],
+        "archivedLimitations": "Illinois Department of Agriculture explicitly lists washing among required retail conditions for virtual-platform eggs delivered or shipped to the end consumer. This classification is limited to that channel; on-premises direct household washing status is not established. Current controlling code and complete applicability review remain outstanding.",
+        "additionalSource": "https://agr.illinois.gov/consumers/egginspection/illinois-egg-law.html",
+        "newFinding": "Virtual-platform delivery is off-premises retail; washing, grade, candle, new cartons, labeling and cold chain apply. Agency distinguishes 45°F egg-act and 41°F retail food code.",
+        "gradingPermitReview": "Read archived channel-specific notes; complete operative statute/rule crosswalk outstanding",
+        "independentLegalReview": false
+      }
     },
     {
       "id": "state_mi",
@@ -2670,7 +2773,26 @@
       ],
       "incomingEdges": 4,
       "status": "pending_primary_source_verification",
-      "reviewGate": "Official operative text, effective date, scope, jurisdiction, exact citation"
+      "reviewGate": "Official operative text, effective date, scope, jurisdiction, exact citation",
+      "review": {
+        "status": "archived_record_reviewed_fresh_authority_pending",
+        "date": "2026-12-07",
+        "washingModel": "cleanliness_standard",
+        "threshold": "<3,000 hens for conditional exclusion from Food Law under MCL 289.7114(10)",
+        "channelScope": "Licensed shell egg processors under MDARD operational requirements; separate small-processor exemption",
+        "refrigeration": "Agency licensed-processor requirements: ambient 45°F or below",
+        "labeling": "Licensed-processor grade, size, responsible party and other labeling; exempt processors have separate uninspected-facility disclosure",
+        "originalSources": [
+          "https://www.michigan.gov/mdard/faqs/food/farmers-markets",
+          "https://www.michigan.gov/mdard/licensing/food/shell-egg-processor",
+          "https://legislature.mi.gov/Laws/MCL?objectName=mcl-289-7114"
+        ],
+        "archivedLimitations": "MDARD licensed shell egg processor guidance specifies clean eggs and describes washing as good practice. This is not an affirmative wet-washing exemption. MCL 289.7114(10), official HTML reviewed 2026-12-06, excludes qualifying producers from the act if they directly produce eggs from fewer than 3,000 hens, sell only directly to consumers or first receivers, disclose the uninspected facility on each container and do not sell by internet, mail order or consignment. This is an act-level conditional exclusion, not merely a license exception. Section 7114(4) addresses official grade/quality examination; subsection (9) specifies 45°F ambient beginning 36 hours after lay subject to its scope and exception. Do not infer that all other sanitation or federal requirements are waived.",
+        "additionalSource": null,
+        "newFinding": null,
+        "gradingPermitReview": "Read archived channel-specific notes; complete operative statute/rule crosswalk outstanding",
+        "independentLegalReview": false
+      }
     },
     {
       "id": "state_ny",
@@ -2685,7 +2807,28 @@
       ],
       "incomingEdges": 3,
       "status": "pending_primary_source_verification",
-      "reviewGate": "Official operative text, effective date, scope, jurisdiction, exact citation"
+      "reviewGate": "Official operative text, effective date, scope, jurisdiction, exact citation",
+      "review": {
+        "status": "archived_record_reviewed_fresh_authority_pending",
+        "date": "2026-12-07",
+        "washingModel": "cleanliness_standard",
+        "threshold": null,
+        "channelScope": "Article 13-A and scoped retail cleanliness standards; own-production grade notification exception; full direct-sale applicability unresolved",
+        "refrigeration": null,
+        "labeling": null,
+        "originalSources": [
+          "https://swnydlfc.cce.cornell.edu/submission.php?crumb=livestock%7C10&id=1117",
+          "https://www.nysenate.gov/legislation/laws/AGM/160-A",
+          "https://www.nysenate.gov/legislation/laws/AGM/160-C",
+          "https://www.law.cornell.edu/regulations/new-york/1-NYCRR-190.7",
+          "https://www.law.cornell.edu/regulations/new-york/1-NYCRR-271-2.2"
+        ],
+        "archivedLimitations": "Prior Cornell Extension article now redirects to general program homepage; retain as historical provenance, not current article access. Official AGM §§160-a and 160-c prohibit unfit eggs and distinguish grade notification for sales other than own production. Secondary 1 NYCRR §§190.7 and 271-2.2(c) define cleanliness and scoped retail requirements. Retain cleanliness-standard classification only within reviewed scope; neither grade notification exception nor cleanliness definition establishes universal wet-washing permission. Counsel and official rule verification outstanding.",
+        "additionalSource": null,
+        "newFinding": null,
+        "gradingPermitReview": "Read archived channel-specific notes; complete operative statute/rule crosswalk outstanding",
+        "independentLegalReview": false
+      }
     },
     {
       "id": "state_ak",
@@ -2699,7 +2842,24 @@
       ],
       "incomingEdges": 2,
       "status": "pending_primary_source_verification",
-      "reviewGate": "Official operative text, effective date, scope, jurisdiction, exact citation"
+      "reviewGate": "Official operative text, effective date, scope, jurisdiction, exact citation",
+      "review": {
+        "status": "archived_record_reviewed_fresh_authority_pending",
+        "date": "2026-12-07",
+        "washingModel": "unresolved",
+        "threshold": null,
+        "channelScope": "Direct sales and qualified homemade food exemption",
+        "refrigeration": null,
+        "labeling": null,
+        "originalSources": [
+          "https://dec.alaska.gov/eh/fss/resources/selling-eggs"
+        ],
+        "archivedLimitations": "DEC distinguishes regulated producer-to-intermediary sales, direct producer sales and the AS 17.20.332 homemade-food route. Regulated sales require cleaning and storage controls; the agency describes wet washing in its recommended practices. The homemade-food route requires in-state production and sale, permitted sellers and direct consumer destination; these eggs cannot be used under a regulated food establishment permit. Neither the exemption nor the recommended washing procedure establishes the exact wet-washing obligation for exempt direct sales. Keep unresolved pending controlling rule and statute crosswalk.",
+        "additionalSource": null,
+        "newFinding": null,
+        "gradingPermitReview": "Read archived channel-specific notes; complete operative statute/rule crosswalk outstanding",
+        "independentLegalReview": false
+      }
     },
     {
       "id": "state_al",
@@ -2712,7 +2872,24 @@
       ],
       "incomingEdges": 1,
       "status": "pending_primary_source_verification",
-      "reviewGate": "Official operative text, effective date, scope, jurisdiction, exact citation"
+      "reviewGate": "Official operative text, effective date, scope, jurisdiction, exact citation",
+      "review": {
+        "status": "archived_record_reviewed_fresh_authority_pending",
+        "date": "2026-12-07",
+        "washingModel": "unresolved",
+        "threshold": null,
+        "channelScope": "Farmers markets",
+        "refrigeration": null,
+        "labeling": "Packer name/address, packing date and grade",
+        "originalSources": [
+          "https://admincode.legislature.state.al.us/administrative-code/80-7-1-.04"
+        ],
+        "archivedLimitations": "Market-specific rule; washing and on-farm scope require review.",
+        "additionalSource": null,
+        "newFinding": null,
+        "gradingPermitReview": "Read archived channel-specific notes; complete operative statute/rule crosswalk outstanding",
+        "independentLegalReview": false
+      }
     },
     {
       "id": "state_ar",
@@ -2725,7 +2902,24 @@
       ],
       "incomingEdges": 2,
       "status": "pending_primary_source_verification",
-      "reviewGate": "Official operative text, effective date, scope, jurisdiction, exact citation"
+      "reviewGate": "Official operative text, effective date, scope, jurisdiction, exact citation",
+      "review": {
+        "status": "archived_record_reviewed_fresh_authority_pending",
+        "date": "2026-12-07",
+        "washingModel": "mandatory_wash",
+        "threshold": "<700 hens",
+        "channelScope": "Retailer purchasing directly from producer",
+        "refrigeration": "45°F maximum",
+        "labeling": "Ungraded; producer name/address; remove prior carton identity",
+        "originalSources": [
+          "https://codeofarrules.arkansas.gov/Rules/Rule?chapterID=3&levelType=section&partID=211&sectionID=23265&subChapterID=9&subPartID=3794&titleID=2"
+        ],
+        "archivedLimitations": "Explicit wet-wash and cleanliness requirement; own-flock scope needs clarification.",
+        "additionalSource": null,
+        "newFinding": null,
+        "gradingPermitReview": "Read archived channel-specific notes; complete operative statute/rule crosswalk outstanding",
+        "independentLegalReview": false
+      }
     },
     {
       "id": "state_az",
@@ -2738,7 +2932,26 @@
       ],
       "incomingEdges": 2,
       "status": "pending_primary_source_verification",
-      "reviewGate": "Official operative text, effective date, scope, jurisdiction, exact citation"
+      "reviewGate": "Official operative text, effective date, scope, jurisdiction, exact citation",
+      "review": {
+        "status": "archived_record_reviewed_fresh_authority_pending",
+        "date": "2026-12-07",
+        "washingModel": "explicit_unwashed",
+        "threshold": "750 dozen/year",
+        "channelScope": "Own production to retailers or consumers",
+        "refrigeration": null,
+        "labeling": "Nest run designation; advance notice; invoices",
+        "originalSources": [
+          "https://www.azleg.gov/ars/3/00715.htm",
+          "https://www.azleg.gov/ars/3/00701.htm",
+          "https://www.azleg.gov/ars/3/00718.htm"
+        ],
+        "archivedLimitations": "ARS 3-715 permits 25 cases annually from own production, requires written notice and nest-run markings, and restricts simultaneous graded/nest-run sales. ARS 3-701(5), (20) defines a case as 30 dozen and nest-run eggs as not washed, sized or candled for quality. ARS 3-718 specifies invoices. Primary provisions reopened 2026-12-06; refrigeration and complete applicability review remain outstanding.",
+        "additionalSource": null,
+        "newFinding": null,
+        "gradingPermitReview": "Read archived channel-specific notes; complete operative statute/rule crosswalk outstanding",
+        "independentLegalReview": false
+      }
     },
     {
       "id": "state_ca",
@@ -2751,7 +2964,24 @@
       ],
       "incomingEdges": 1,
       "status": "pending_primary_source_verification",
-      "reviewGate": "Official operative text, effective date, scope, jurisdiction, exact citation"
+      "reviewGate": "Official operative text, effective date, scope, jurisdiction, exact citation",
+      "review": {
+        "status": "archived_record_reviewed_fresh_authority_pending",
+        "date": "2026-12-07",
+        "washingModel": "unresolved",
+        "threshold": null,
+        "channelScope": null,
+        "refrigeration": null,
+        "labeling": null,
+        "originalSources": [
+          "https://www.cdfa.ca.gov/AHFSS/MPES/ESQM.html"
+        ],
+        "archivedLimitations": "State egg safety/registration and small flock outreach program located; exact washing obligations unresolved.",
+        "additionalSource": null,
+        "newFinding": null,
+        "gradingPermitReview": "Read archived channel-specific notes; complete operative statute/rule crosswalk outstanding",
+        "independentLegalReview": false
+      }
     },
     {
       "id": "state_co",
@@ -2764,7 +2994,26 @@
       ],
       "incomingEdges": 1,
       "status": "pending_primary_source_verification",
-      "reviewGate": "Official operative text, effective date, scope, jurisdiction, exact citation"
+      "reviewGate": "Official operative text, effective date, scope, jurisdiction, exact citation",
+      "review": {
+        "status": "archived_record_reviewed_fresh_authority_pending",
+        "date": "2026-12-07",
+        "washingModel": "mandatory_wash",
+        "threshold": "<250 dozen/month is a separate limited sales/grade exemption; not washing exemption",
+        "channelScope": "Class I dealers and producers selling at farmers markets or community-supported agricultural organizations under 8 CCR 1202-10 §2.2",
+        "refrigeration": "Rule 1.1.1: 33–41°F ambient for dealers, subject to USDA-handler exception in 1.1.2",
+        "labeling": "Producer identification and pack date; limited size/grade exception in §3.4",
+        "originalSources": [
+          "https://cofarmtomarket.com/raw-agricultural-products/eggs/",
+          "https://www.sos.state.co.us/CCR/GenerateRulePdf.do?fileName=8+CCR+1202-10&ruleVersionId=5976",
+          "https://www.law.cornell.edu/regulations/colorado/8-CCR-1202-10-2.0"
+        ],
+        "archivedLimitations": "Official Colorado Secretary of State rule version 5976, printed pages 1–2 visually examined on 2026-12-06. Section 2.2 applies washing and sanitation requirements to Class I dealers and producers selling at farmers markets or community-supported agricultural organizations. Rule history records whole-rule effective date 2014-11-14. Separate limited grading/licensing exceptions do not waive §2.2. Do not generalize to all on-farm transactions; current consolidated statutory and federal scope review remains outstanding. Agency test-domain guidance was also read but not relied upon as controlling law.",
+        "additionalSource": null,
+        "newFinding": null,
+        "gradingPermitReview": "Read archived channel-specific notes; complete operative statute/rule crosswalk outstanding",
+        "independentLegalReview": false
+      }
     },
     {
       "id": "state_ct",
@@ -2777,7 +3026,24 @@
       ],
       "incomingEdges": 1,
       "status": "pending_primary_source_verification",
-      "reviewGate": "Official operative text, effective date, scope, jurisdiction, exact citation"
+      "reviewGate": "Official operative text, effective date, scope, jurisdiction, exact citation",
+      "review": {
+        "status": "archived_record_reviewed_fresh_authority_pending",
+        "date": "2026-12-07",
+        "washingModel": "unresolved",
+        "threshold": null,
+        "channelScope": "Egg grading plant receiving Connecticut producer eggs",
+        "refrigeration": null,
+        "labeling": null,
+        "originalSources": [
+          "https://portal.ct.gov/doag/licensing/licenses/egg-grading-plant-registration"
+        ],
+        "archivedLimitations": "Registration and voluntary small plant inspection program located; direct sales and washing not established.",
+        "additionalSource": null,
+        "newFinding": null,
+        "gradingPermitReview": "Read archived channel-specific notes; complete operative statute/rule crosswalk outstanding",
+        "independentLegalReview": false
+      }
     },
     {
       "id": "state_de",
@@ -2790,7 +3056,24 @@
       ],
       "incomingEdges": 1,
       "status": "pending_primary_source_verification",
-      "reviewGate": "Official operative text, effective date, scope, jurisdiction, exact citation"
+      "reviewGate": "Official operative text, effective date, scope, jurisdiction, exact citation",
+      "review": {
+        "status": "archived_record_reviewed_fresh_authority_pending",
+        "date": "2026-12-07",
+        "washingModel": "unresolved",
+        "threshold": null,
+        "channelScope": "Own flock, subject to §3510 location and advertising conditions",
+        "refrigeration": null,
+        "labeling": "Scoped grade/label exemption",
+        "originalSources": [
+          "https://delcode.delaware.gov/title3/c035/index.html"
+        ],
+        "archivedLimitations": "§3510 exempts §§3503–3504 only; other sanitation laws remain.",
+        "additionalSource": null,
+        "newFinding": null,
+        "gradingPermitReview": "Read archived channel-specific notes; complete operative statute/rule crosswalk outstanding",
+        "independentLegalReview": false
+      }
     },
     {
       "id": "state_fl",
@@ -2803,7 +3086,26 @@
       ],
       "incomingEdges": 1,
       "status": "pending_primary_source_verification",
-      "reviewGate": "Official operative text, effective date, scope, jurisdiction, exact citation"
+      "reviewGate": "Official operative text, effective date, scope, jurisdiction, exact citation",
+      "review": {
+        "status": "archived_record_reviewed_fresh_authority_pending",
+        "date": "2026-12-07",
+        "washingModel": "unresolved",
+        "threshold": "Agency describes up to 1,000 laying hens annually; older rule reproduction says fewer than 1,000; confirm latest operative text",
+        "channelScope": "Permitted limited poultry and egg farm operation",
+        "refrigeration": null,
+        "labeling": null,
+        "originalSources": [
+          "https://www.law.cornell.edu/regulations/florida/Fla-Admin-Code-Ann-R-5K-4-033",
+          "https://flrules.org/gateway/ruleNo.asp?id=5K-4.033",
+          "https://www.fdacs.gov/Business-Services/Food/Food-Establishments/Limited-Poultry-and-Egg-Farms"
+        ],
+        "archivedLimitations": "Official rule index identifies 5K-4.033 amendment effective 2025-11-11. FDACS program page describes a food establishment permit and up to 1,000 laying hens annually. Cornell reproduction contains older adopted references and less-than-1,000 language; latest controlling text must be reconciled before deciding the boundary or washing requirements. Keep unresolved; no blanket permit exemption.",
+        "additionalSource": null,
+        "newFinding": null,
+        "gradingPermitReview": "Read archived channel-specific notes; complete operative statute/rule crosswalk outstanding",
+        "independentLegalReview": false
+      }
     },
     {
       "id": "state_ga",
@@ -2816,7 +3118,24 @@
       ],
       "incomingEdges": 1,
       "status": "pending_primary_source_verification",
-      "reviewGate": "Official operative text, effective date, scope, jurisdiction, exact citation"
+      "reviewGate": "Official operative text, effective date, scope, jurisdiction, exact citation",
+      "review": {
+        "status": "archived_record_reviewed_fresh_authority_pending",
+        "date": "2026-12-07",
+        "washingModel": "unresolved",
+        "threshold": null,
+        "channelScope": "Direct end consumer",
+        "refrigeration": null,
+        "labeling": null,
+        "originalSources": [
+          "https://agr.state.ga.us/egg-candling-certification"
+        ],
+        "archivedLimitations": "Agency page has conflicting current candling language and repeal notice; verify SB551 and operative rules.",
+        "additionalSource": null,
+        "newFinding": null,
+        "gradingPermitReview": "Read archived channel-specific notes; complete operative statute/rule crosswalk outstanding",
+        "independentLegalReview": false
+      }
     },
     {
       "id": "state_hi",
@@ -2829,7 +3148,24 @@
       ],
       "incomingEdges": 1,
       "status": "pending_primary_source_verification",
-      "reviewGate": "Official operative text, effective date, scope, jurisdiction, exact citation"
+      "reviewGate": "Official operative text, effective date, scope, jurisdiction, exact citation",
+      "review": {
+        "status": "archived_record_reviewed_fresh_authority_pending",
+        "date": "2026-12-07",
+        "washingModel": "unresolved",
+        "threshold": null,
+        "channelScope": "Retail",
+        "refrigeration": null,
+        "labeling": null,
+        "originalSources": [
+          "https://dab.hawaii.gov/qad/commodities-branch/"
+        ],
+        "archivedLimitations": "Agency retail egg guidance located; full washing rule and direct-sale exemption unresolved.",
+        "additionalSource": null,
+        "newFinding": null,
+        "gradingPermitReview": "Read archived channel-specific notes; complete operative statute/rule crosswalk outstanding",
+        "independentLegalReview": false
+      }
     },
     {
       "id": "state_ia",
@@ -2842,7 +3178,24 @@
       ],
       "incomingEdges": 1,
       "status": "pending_primary_source_verification",
-      "reviewGate": "Official operative text, effective date, scope, jurisdiction, exact citation"
+      "reviewGate": "Official operative text, effective date, scope, jurisdiction, exact citation",
+      "review": {
+        "status": "archived_record_reviewed_fresh_authority_pending",
+        "date": "2026-12-07",
+        "washingModel": "unresolved",
+        "threshold": null,
+        "channelScope": "Restaurant, bakery, grocery and transportation subject to handler rules",
+        "refrigeration": null,
+        "labeling": null,
+        "originalSources": [
+          "https://iowaagriculture.gov/commercial-feed-and-fertilizer-bureau/egg-program"
+        ],
+        "archivedLimitations": "Registration and handler scope reviewed; wash requirement unresolved.",
+        "additionalSource": null,
+        "newFinding": null,
+        "gradingPermitReview": "Read archived channel-specific notes; complete operative statute/rule crosswalk outstanding",
+        "independentLegalReview": false
+      }
     },
     {
       "id": "state_id",
@@ -2855,7 +3208,25 @@
       ],
       "incomingEdges": 1,
       "status": "pending_primary_source_verification",
-      "reviewGate": "Official operative text, effective date, scope, jurisdiction, exact citation"
+      "reviewGate": "Official operative text, effective date, scope, jurisdiction, exact citation",
+      "review": {
+        "status": "archived_record_reviewed_fresh_authority_pending",
+        "date": "2026-12-07",
+        "washingModel": "unresolved",
+        "threshold": null,
+        "channelScope": "In-state informed end consumer under applicable laws",
+        "refrigeration": null,
+        "labeling": null,
+        "originalSources": [
+          "https://legislature.idaho.gov/statutesrules/idstat/Title37/T37CH2/SECT37-205/",
+          "https://legislature.idaho.gov/bills/2026-S1342/"
+        ],
+        "archivedLimitations": "Direct-to-consumer framework subject to other laws. S1342 household egg proposal passed Senate but official record shows House referral, not enactment.",
+        "additionalSource": null,
+        "newFinding": null,
+        "gradingPermitReview": "Read archived channel-specific notes; complete operative statute/rule crosswalk outstanding",
+        "independentLegalReview": false
+      }
     },
     {
       "id": "state_in",
@@ -2868,7 +3239,24 @@
       ],
       "incomingEdges": 1,
       "status": "pending_primary_source_verification",
-      "reviewGate": "Official operative text, effective date, scope, jurisdiction, exact citation"
+      "reviewGate": "Official operative text, effective date, scope, jurisdiction, exact citation",
+      "review": {
+        "status": "archived_record_reviewed_fresh_authority_pending",
+        "date": "2026-12-07",
+        "washingModel": "unresolved",
+        "threshold": null,
+        "channelScope": null,
+        "refrigeration": null,
+        "labeling": null,
+        "originalSources": [
+          "https://www.in.gov/boah/species-information/avianbirds/small-flock-and-exhibition-poultry/"
+        ],
+        "archivedLimitations": "Indiana Egg Board registration identified; shell egg cleaning scope not established.",
+        "additionalSource": null,
+        "newFinding": null,
+        "gradingPermitReview": "Read archived channel-specific notes; complete operative statute/rule crosswalk outstanding",
+        "independentLegalReview": false
+      }
     },
     {
       "id": "state_ks",
@@ -2881,7 +3269,25 @@
       ],
       "incomingEdges": 2,
       "status": "pending_primary_source_verification",
-      "reviewGate": "Official operative text, effective date, scope, jurisdiction, exact citation"
+      "reviewGate": "Official operative text, effective date, scope, jurisdiction, exact citation",
+      "review": {
+        "status": "archived_record_reviewed_fresh_authority_pending",
+        "date": "2026-12-07",
+        "washingModel": "mandatory_wash",
+        "threshold": "50 or fewer hens: separate act exemption for own-flock ungraded eggs; more than 50 but fewer than 250: conditional exemption under KSA 2-2508(d)(1)(B)",
+        "channelScope": "Own-flock ungraded eggs, consumer-only sales under KSA 2-2508(d)(1)(B); washing classification applies to 51–249 hens only",
+        "refrigeration": "45°F or below under (d)(1)(B)(vi)",
+        "labeling": "Prepackaged, ungraded, producer name/address; reused cartons subject to removal of prior identifiers and foreign material",
+        "originalSources": [
+          "https://www.agriculture.ks.gov/licenses/egg-applications-and-licenses",
+          "https://www.kslegislature.gov/b2025_26/laws/////002_000_0000_chapter/002_025_0000_article/002_025_0008_section/002_025_0008_k/"
+        ],
+        "archivedLimitations": "Official 2026 Kansas Statutes §2-2508(d) rechecked 2026-12-07. The 51–249-hen conditional exemption expressly requires washing and cleanliness, consumer-only sales, packaging and refrigeration. The separate 50-or-fewer-hen clause exempts own-flock ungraded sales from this act; other legal requirements remain to be verified. Agency license page describes 250 or fewer hens, which differs from the statutory fewer-than-250 wording. Preserve the statutory boundary and seek agency reconciliation; no conclusion for exactly 250 hens. History shows last listed amendment effective July 1, 2006. No blanket washing classification or independent legal review.",
+        "additionalSource": null,
+        "newFinding": null,
+        "gradingPermitReview": "Read archived channel-specific notes; complete operative statute/rule crosswalk outstanding",
+        "independentLegalReview": false
+      }
     },
     {
       "id": "state_ky",
@@ -2894,7 +3300,24 @@
       ],
       "incomingEdges": 1,
       "status": "pending_primary_source_verification",
-      "reviewGate": "Official operative text, effective date, scope, jurisdiction, exact citation"
+      "reviewGate": "Official operative text, effective date, scope, jurisdiction, exact citation",
+      "review": {
+        "status": "archived_record_reviewed_fresh_authority_pending",
+        "date": "2026-12-07",
+        "washingModel": "unresolved",
+        "threshold": "≤60 dozen/calendar week",
+        "channelScope": "Direct consumer only for license exemption",
+        "refrigeration": null,
+        "labeling": null,
+        "originalSources": [
+          "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=12596"
+        ],
+        "archivedLimitations": "KRS 260.550(1)(e), visually checked p1. License exception is not a washing exemption; other requirements remain.",
+        "additionalSource": null,
+        "newFinding": null,
+        "gradingPermitReview": "Read archived channel-specific notes; complete operative statute/rule crosswalk outstanding",
+        "independentLegalReview": false
+      }
     },
     {
       "id": "state_la",
@@ -2907,7 +3330,27 @@
       ],
       "incomingEdges": 1,
       "status": "pending_primary_source_verification",
-      "reviewGate": "Official operative text, effective date, scope, jurisdiction, exact citation"
+      "reviewGate": "Official operative text, effective date, scope, jurisdiction, exact citation",
+      "review": {
+        "status": "archived_record_reviewed_fresh_authority_pending",
+        "date": "2026-12-07",
+        "washingModel": "unresolved",
+        "threshold": "<500 hens for on-farm direct licensing and assessment exemption (RS 3:845)",
+        "channelScope": "Direct from farm to consumer for exemption; retail distribution separate",
+        "refrigeration": null,
+        "labeling": "Retail food code safe handling; other requirements pending",
+        "originalSources": [
+          "https://legis.la.gov/legis/Law.aspx?d=86646",
+          "https://www.legis.la.gov/legis/Law.aspx?d=86868",
+          "https://www.ldaf.la.gov/food/selling/eggs",
+          "https://regulations.justia.com/states/louisiana/title-51/part-xxiii/chapter-11/section-xxiii-1119/"
+        ],
+        "archivedLimitations": "License/assessment exemption does not repeal candling/inedible-egg controls or retail food requirements. Official RS 3:845 and candling statute reviewed. Washing status unresolved.",
+        "additionalSource": null,
+        "newFinding": null,
+        "gradingPermitReview": "Read archived channel-specific notes; complete operative statute/rule crosswalk outstanding",
+        "independentLegalReview": false
+      }
     },
     {
       "id": "state_ma",
@@ -2920,7 +3363,24 @@
       ],
       "incomingEdges": 1,
       "status": "pending_primary_source_verification",
-      "reviewGate": "Official operative text, effective date, scope, jurisdiction, exact citation"
+      "reviewGate": "Official operative text, effective date, scope, jurisdiction, exact citation",
+      "review": {
+        "status": "archived_record_reviewed_fresh_authority_pending",
+        "date": "2026-12-07",
+        "washingModel": "unresolved",
+        "threshold": null,
+        "channelScope": "Retail and wholesale",
+        "refrigeration": null,
+        "labeling": null,
+        "originalSources": [
+          "https://malegislature.gov/Laws/GeneralLaws/PartI/TitleXV/Chapter94/Section90A"
+        ],
+        "archivedLimitations": "Grade-related marketing restrictions screened; small-producer cleaning and exemption not established.",
+        "additionalSource": null,
+        "newFinding": null,
+        "gradingPermitReview": "Read archived channel-specific notes; complete operative statute/rule crosswalk outstanding",
+        "independentLegalReview": false
+      }
     },
     {
       "id": "state_md",
@@ -2933,7 +3393,24 @@
       ],
       "incomingEdges": 1,
       "status": "pending_primary_source_verification",
-      "reviewGate": "Official operative text, effective date, scope, jurisdiction, exact citation"
+      "reviewGate": "Official operative text, effective date, scope, jurisdiction, exact citation",
+      "review": {
+        "status": "archived_record_reviewed_fresh_authority_pending",
+        "date": "2026-12-07",
+        "washingModel": "dry_cleaning_recognized",
+        "threshold": null,
+        "channelScope": "Small producer/packer sales under MDA guidance, including markets and fairs",
+        "refrigeration": "Agency guidance: 45°F or below",
+        "labeling": "Grade A or AA, size, packer registration and lot identification; other required labels apply",
+        "originalSources": [
+          "https://mda.maryland.gov/food-quality-marketing/food-quality-assurance/egg-quality-assurance-inspections/guidelines-small-egg-producers"
+        ],
+        "archivedLimitations": "Maryland Department of Agriculture small-producer guidance recognizes light sanding as an alternative to washing lightly soiled eggs; it expressly directs that sanded eggs not be washed. Clean eggs, minimum Grade A, new cartons, refrigeration and annual producer/packer registration remain part of the guidance. This is agency guidance, not a completed statutory exemption analysis or general unwashed-sales permission.",
+        "additionalSource": null,
+        "newFinding": null,
+        "gradingPermitReview": "Read archived channel-specific notes; complete operative statute/rule crosswalk outstanding",
+        "independentLegalReview": false
+      }
     },
     {
       "id": "state_me",
@@ -2946,7 +3423,24 @@
       ],
       "incomingEdges": 1,
       "status": "pending_primary_source_verification",
-      "reviewGate": "Official operative text, effective date, scope, jurisdiction, exact citation"
+      "reviewGate": "Official operative text, effective date, scope, jurisdiction, exact citation",
+      "review": {
+        "status": "archived_record_reviewed_fresh_authority_pending",
+        "date": "2026-12-07",
+        "washingModel": "unresolved",
+        "threshold": null,
+        "channelScope": "Own production direct to consumers exempt from §§631-A–635",
+        "refrigeration": null,
+        "labeling": null,
+        "originalSources": [
+          "https://mainelegislature.org/statutes/7/title7sec636.html"
+        ],
+        "archivedLimitations": "Separate food safety and washing rules pending.",
+        "additionalSource": null,
+        "newFinding": null,
+        "gradingPermitReview": "Read archived channel-specific notes; complete operative statute/rule crosswalk outstanding",
+        "independentLegalReview": false
+      }
     },
     {
       "id": "state_mn",
@@ -2959,7 +3453,24 @@
       ],
       "incomingEdges": 1,
       "status": "pending_primary_source_verification",
-      "reviewGate": "Official operative text, effective date, scope, jurisdiction, exact citation"
+      "reviewGate": "Official operative text, effective date, scope, jurisdiction, exact citation",
+      "review": {
+        "status": "archived_record_reviewed_fresh_authority_pending",
+        "date": "2026-12-07",
+        "washingModel": "dry_cleaning_recognized",
+        "threshold": "<3000 layers for on-farm inspection exemption",
+        "channelScope": "Own farm; off-farm sales have grading and other requirements",
+        "refrigeration": "45°F after grading for off-farm sales",
+        "labeling": "Off-farm: grade/size, identity, dates, refrigeration and handling statement",
+        "originalSources": [
+          "https://www.mda.state.mn.us/sale-eggs-minnesota"
+        ],
+        "archivedLimitations": "Agency recommends dry cleaning; prohibits hand wet wiping; approved cleaning methods and grade rules apply off-farm.",
+        "additionalSource": null,
+        "newFinding": null,
+        "gradingPermitReview": "Read archived channel-specific notes; complete operative statute/rule crosswalk outstanding",
+        "independentLegalReview": false
+      }
     },
     {
       "id": "state_mo",
@@ -2972,7 +3483,27 @@
       ],
       "incomingEdges": 2,
       "status": "pending_primary_source_verification",
-      "reviewGate": "Official operative text, effective date, scope, jurisdiction, exact citation"
+      "reviewGate": "Official operative text, effective date, scope, jurisdiction, exact citation",
+      "review": {
+        "status": "archived_record_reviewed_fresh_authority_pending",
+        "date": "2026-12-07",
+        "washingModel": "unresolved",
+        "threshold": "No flock limit identified in §196.313 own-flock licensing exception",
+        "channelScope": "Own-flock sales except at established business off premises; markets subject to licensing",
+        "refrigeration": null,
+        "labeling": null,
+        "originalSources": [
+          "https://www.revisor.mo.gov/main/OneSection.aspx?bid=10170&section=196.313",
+          "https://www.revisor.mo.gov/main/OneChapterRng.aspx?tb1=196.311+to+196.361",
+          "https://agriculture.mo.gov/weights/device/",
+          "https://extension.missouri.edu/publications/g6223"
+        ],
+        "archivedLimitations": "§196.313 is a license exception only. MU Extension and agency resources differ in description of market license types; confirm current limited retailer/dealer requirements. No explicit wet-washing exemption established.",
+        "additionalSource": null,
+        "newFinding": null,
+        "gradingPermitReview": "Read archived channel-specific notes; complete operative statute/rule crosswalk outstanding",
+        "independentLegalReview": false
+      }
     },
     {
       "id": "state_ms",
@@ -2985,7 +3516,25 @@
       ],
       "incomingEdges": 1,
       "status": "pending_primary_source_verification",
-      "reviewGate": "Official operative text, effective date, scope, jurisdiction, exact citation"
+      "reviewGate": "Official operative text, effective date, scope, jurisdiction, exact citation",
+      "review": {
+        "status": "archived_record_reviewed_fresh_authority_pending",
+        "date": "2026-12-07",
+        "washingModel": "unresolved",
+        "threshold": "≤500 laying hens or pullets for off-farm unclassified pathway",
+        "channelScope": "Own production directly to consumers off farm; $10 annual sanitation license under reviewed rule; NPIP testing requirement",
+        "refrigeration": "Within 36 hours after laying; ambient ≤45°F until sale; thermometer",
+        "labeling": "Producer name/address, keep refrigerated, safe handling; full carton requirements pending",
+        "originalSources": [
+          "https://regulations.justia.com/states/mississippi/title-2/part-1/subpart-4/chapter-01/egg-producers-selling-unclassified-eggs-of-their-own-production-off-the-farm-directly-to-consumers/section-2-1-4-01-108/",
+          "https://www.mdac.ms.gov/bureaus-departments/regulatory-services/consumer-protection/"
+        ],
+        "archivedLimitations": "Rule 2-1-4-01-108 permits agency or industry-accepted cleaning methods; not proof of optional wet washing. Confirm recognized dry methods and on-farm requirements.",
+        "additionalSource": null,
+        "newFinding": null,
+        "gradingPermitReview": "Read archived channel-specific notes; complete operative statute/rule crosswalk outstanding",
+        "independentLegalReview": false
+      }
     },
     {
       "id": "state_mt",
@@ -2998,7 +3547,24 @@
       ],
       "incomingEdges": 1,
       "status": "pending_primary_source_verification",
-      "reviewGate": "Official operative text, effective date, scope, jurisdiction, exact citation"
+      "reviewGate": "Official operative text, effective date, scope, jurisdiction, exact citation",
+      "review": {
+        "status": "archived_record_reviewed_fresh_authority_pending",
+        "date": "2026-12-07",
+        "washingModel": "unresolved",
+        "threshold": "Agency FAQ: grading license if resale channel or more than 25 cases (750 dozen) monthly",
+        "channelScope": "Backyard flock direct farm/home sales versus resale and higher-volume sales",
+        "refrigeration": null,
+        "labeling": null,
+        "originalSources": [
+          "https://liv.mt.gov/meat-milk-inspection/milk-and-egg-bureau/FAQ"
+        ],
+        "archivedLimitations": "Montana Department of Livestock FAQ reopened. Backyard flock direct farm/home sales to friends and neighbors described as license-free. Resale or monthly volume above 25 cases requires grading license under the guidance. Retail eggs must be graded. Exact wet-washing duties for direct household transactions remain unresolved; the FAQ is not an exhaustive statutory crosswalk.",
+        "additionalSource": null,
+        "newFinding": null,
+        "gradingPermitReview": "Read archived channel-specific notes; complete operative statute/rule crosswalk outstanding",
+        "independentLegalReview": false
+      }
     },
     {
       "id": "state_nc",
@@ -3011,7 +3577,24 @@
       ],
       "incomingEdges": 1,
       "status": "pending_primary_source_verification",
-      "reviewGate": "Official operative text, effective date, scope, jurisdiction, exact citation"
+      "reviewGate": "Official operative text, effective date, scope, jurisdiction, exact citation",
+      "review": {
+        "status": "archived_record_reviewed_fresh_authority_pending",
+        "date": "2026-12-07",
+        "washingModel": "cleanliness_standard",
+        "threshold": "Own production on premises OR ungraded sales ≤30 dozen/week (grading exemption)",
+        "channelScope": "Own production; channel conditions pending",
+        "refrigeration": null,
+        "labeling": "Ungraded identification; producer identity",
+        "originalSources": [
+          "https://growingsmallfarms.ces.ncsu.edu/growingsmallfarms-meatandeggs/"
+        ],
+        "archivedLimitations": "Extension explicitly says clean, not necessarily washed. Statutory grading exemption is separate.",
+        "additionalSource": null,
+        "newFinding": null,
+        "gradingPermitReview": "Read archived channel-specific notes; complete operative statute/rule crosswalk outstanding",
+        "independentLegalReview": false
+      }
     },
     {
       "id": "state_nd",
@@ -3024,7 +3607,24 @@
       ],
       "incomingEdges": 1,
       "status": "pending_primary_source_verification",
-      "reviewGate": "Official operative text, effective date, scope, jurisdiction, exact citation"
+      "reviewGate": "Official operative text, effective date, scope, jurisdiction, exact citation",
+      "review": {
+        "status": "archived_record_reviewed_fresh_authority_pending",
+        "date": "2026-12-07",
+        "washingModel": "unresolved",
+        "threshold": null,
+        "channelScope": "End consumer",
+        "refrigeration": null,
+        "labeling": "Scoped candling/labeling exemption",
+        "originalSources": [
+          "https://ndlegis.gov/prod/cencode/t04-1c19.pdf"
+        ],
+        "archivedLimitations": "§4.1-19-06(1), visually checked p1; end consumer exemption from specified requirements; commissioner rule authority remains; washing unresolved.",
+        "additionalSource": null,
+        "newFinding": null,
+        "gradingPermitReview": "Read archived channel-specific notes; complete operative statute/rule crosswalk outstanding",
+        "independentLegalReview": false
+      }
     },
     {
       "id": "state_ne",
@@ -3037,7 +3637,24 @@
       ],
       "incomingEdges": 1,
       "status": "pending_primary_source_verification",
-      "reviewGate": "Official operative text, effective date, scope, jurisdiction, exact citation"
+      "reviewGate": "Official operative text, effective date, scope, jurisdiction, exact citation",
+      "review": {
+        "status": "archived_record_reviewed_fresh_authority_pending",
+        "date": "2026-12-07",
+        "washingModel": "unresolved",
+        "threshold": "<3,000 hens",
+        "channelScope": "Own production",
+        "refrigeration": null,
+        "labeling": null,
+        "originalSources": [
+          "https://nda.nebraska.gov/fscp/foods/cottagefood"
+        ],
+        "archivedLimitations": "Agency directs producers to obtain egg number; washing not established.",
+        "additionalSource": null,
+        "newFinding": null,
+        "gradingPermitReview": "Read archived channel-specific notes; complete operative statute/rule crosswalk outstanding",
+        "independentLegalReview": false
+      }
     },
     {
       "id": "state_nh",
@@ -3050,7 +3667,24 @@
       ],
       "incomingEdges": 1,
       "status": "pending_primary_source_verification",
-      "reviewGate": "Official operative text, effective date, scope, jurisdiction, exact citation"
+      "reviewGate": "Official operative text, effective date, scope, jurisdiction, exact citation",
+      "review": {
+        "status": "archived_record_reviewed_fresh_authority_pending",
+        "date": "2026-12-07",
+        "washingModel": "unresolved",
+        "threshold": null,
+        "channelScope": "Residence, farm store/stand or local stores/establishments",
+        "refrigeration": null,
+        "labeling": "RSA 428:23",
+        "originalSources": [
+          "https://gc.nh.gov/rsa/html/XL/428/428-24-a.htm"
+        ],
+        "archivedLimitations": "New exemption effective August 4, 2026; retains labeling. Other washing and federal obligations unresolved.",
+        "additionalSource": null,
+        "newFinding": null,
+        "gradingPermitReview": "Read archived channel-specific notes; complete operative statute/rule crosswalk outstanding",
+        "independentLegalReview": false
+      }
     },
     {
       "id": "state_nj",
@@ -3063,7 +3697,24 @@
       ],
       "incomingEdges": 1,
       "status": "pending_primary_source_verification",
-      "reviewGate": "Official operative text, effective date, scope, jurisdiction, exact citation"
+      "reviewGate": "Official operative text, effective date, scope, jurisdiction, exact citation",
+      "review": {
+        "status": "archived_record_reviewed_fresh_authority_pending",
+        "date": "2026-12-07",
+        "washingModel": "unresolved",
+        "threshold": null,
+        "channelScope": "Consumers, institutions and retailers",
+        "refrigeration": null,
+        "labeling": null,
+        "originalSources": [
+          "https://www.law.cornell.edu/regulations/new-jersey/N-J-A-C-2-71-1-23"
+        ],
+        "archivedLimitations": "Consumer grade requirement and restricted egg exceptions by federal reference; no washing conclusion.",
+        "additionalSource": null,
+        "newFinding": null,
+        "gradingPermitReview": "Read archived channel-specific notes; complete operative statute/rule crosswalk outstanding",
+        "independentLegalReview": false
+      }
     },
     {
       "id": "state_nm",
@@ -3076,7 +3727,25 @@
       ],
       "incomingEdges": 1,
       "status": "pending_primary_source_verification",
-      "reviewGate": "Official operative text, effective date, scope, jurisdiction, exact citation"
+      "reviewGate": "Official operative text, effective date, scope, jurisdiction, exact citation",
+      "review": {
+        "status": "archived_record_reviewed_fresh_authority_pending",
+        "date": "2026-12-07",
+        "washingModel": "unresolved",
+        "threshold": "<3,000 birds",
+        "channelScope": "Own production, sold ungraded",
+        "refrigeration": null,
+        "labeling": "Ungraded",
+        "originalSources": [
+          "https://law.justia.com/codes/new-mexico/chapter-25/article-6/section-25-6-6/",
+          "https://nmdeptag.nmsu.edu/licensing-and-registrations/egg-licensing.html"
+        ],
+        "archivedLimitations": "Grading act exemption and advance department notification; cleaning and channel details pending.",
+        "additionalSource": null,
+        "newFinding": null,
+        "gradingPermitReview": "Read archived channel-specific notes; complete operative statute/rule crosswalk outstanding",
+        "independentLegalReview": false
+      }
     },
     {
       "id": "state_nv",
@@ -3089,7 +3758,24 @@
       ],
       "incomingEdges": 1,
       "status": "pending_primary_source_verification",
-      "reviewGate": "Official operative text, effective date, scope, jurisdiction, exact citation"
+      "reviewGate": "Official operative text, effective date, scope, jurisdiction, exact citation",
+      "review": {
+        "status": "archived_record_reviewed_fresh_authority_pending",
+        "date": "2026-12-07",
+        "washingModel": "unresolved",
+        "threshold": null,
+        "channelScope": "Own production under producer certification",
+        "refrigeration": null,
+        "labeling": null,
+        "originalSources": [
+          "https://agri.nv.gov/producer_certificate/"
+        ],
+        "archivedLimitations": "Producer certificate requirement; cage-free exemptions are separate from washing.",
+        "additionalSource": null,
+        "newFinding": null,
+        "gradingPermitReview": "Read archived channel-specific notes; complete operative statute/rule crosswalk outstanding",
+        "independentLegalReview": false
+      }
     },
     {
       "id": "state_oh",
@@ -3102,7 +3788,24 @@
       ],
       "incomingEdges": 1,
       "status": "pending_primary_source_verification",
-      "reviewGate": "Official operative text, effective date, scope, jurisdiction, exact citation"
+      "reviewGate": "Official operative text, effective date, scope, jurisdiction, exact citation",
+      "review": {
+        "status": "archived_record_reviewed_fresh_authority_pending",
+        "date": "2026-12-07",
+        "washingModel": "unresolved",
+        "threshold": "500 or fewer birds annually",
+        "channelScope": "Excluded from statutory food processing establishment definition; other sales requirements unresolved",
+        "refrigeration": null,
+        "labeling": null,
+        "originalSources": [
+          "https://codes.ohio.gov/ohio-revised-code/section-3715.021"
+        ],
+        "archivedLimitations": "ORC 3715.021(A), effective September 30, 2025, excludes small egg producers maintaining 500 or fewer birds annually from the food processing establishment definition. Both previously cited agency guidance addresses returned 404 to the automated audit and are retired pending verification. No washing or blanket licensing exemption inferred.",
+        "additionalSource": null,
+        "newFinding": null,
+        "gradingPermitReview": "Read archived channel-specific notes; complete operative statute/rule crosswalk outstanding",
+        "independentLegalReview": false
+      }
     },
     {
       "id": "state_ok",
@@ -3115,7 +3818,26 @@
       ],
       "incomingEdges": 1,
       "status": "pending_primary_source_verification",
-      "reviewGate": "Official operative text, effective date, scope, jurisdiction, exact citation"
+      "reviewGate": "Official operative text, effective date, scope, jurisdiction, exact citation",
+      "review": {
+        "status": "archived_record_reviewed_fresh_authority_pending",
+        "date": "2026-12-07",
+        "washingModel": "unresolved",
+        "threshold": "≤150 dozen/month, own-flock ungraded pathway (effective 2026-11-01)",
+        "channelScope": "On-farm, farmers markets, other direct-to-consumer sales; own production",
+        "refrigeration": null,
+        "labeling": null,
+        "originalSources": [
+          "https://www.oklegislature.gov/BillInfo.aspx?Bill=SB2110&Session=2600",
+          "https://www.oklegislature.gov/cf_pdf/2025-26%20ENR/SB/SB2110%20ENR.PDF",
+          "https://ag.ok.gov/divisions/food-safety/"
+        ],
+        "archivedLimitations": "SB2110 amended 2 O.S. §10-78; final enrolled bill pages 1–2 visually verified. Governor approved 2026-05-12 per official history. Separate washing and federal requirements unresolved. Older on-farm-only agency guidance predates amendment.",
+        "additionalSource": null,
+        "newFinding": null,
+        "gradingPermitReview": "Read archived channel-specific notes; complete operative statute/rule crosswalk outstanding",
+        "independentLegalReview": false
+      }
     },
     {
       "id": "state_pa",
@@ -3128,7 +3850,25 @@
       ],
       "incomingEdges": 1,
       "status": "pending_primary_source_verification",
-      "reviewGate": "Official operative text, effective date, scope, jurisdiction, exact citation"
+      "reviewGate": "Official operative text, effective date, scope, jurisdiction, exact citation",
+      "review": {
+        "status": "archived_record_reviewed_fresh_authority_pending",
+        "date": "2026-12-07",
+        "washingModel": "cleanliness_standard",
+        "threshold": "Fewer than 3,000 laying hens",
+        "channelScope": "Small-flock own production, on farm or within 100 miles; off-farm retail licensing and other conditions apply",
+        "refrigeration": "45°F ambient or less within 24 hours of lay through sale",
+        "labeling": "Producer name/address, lay date, identity, quantity, refrigeration, safe handling; unclassified if not graded",
+        "originalSources": [
+          "https://www.pa.gov/agencies/pda/food/food-safety/eggs",
+          "https://www.pa.gov/content/dam/copapwp-pagov/en/pda/documents/consumer_protection/foodsafety/eggs/documents/eggs%20from%20small%20flock%20producers.pdf"
+        ],
+        "archivedLimitations": "PDA Eggs from Small Flock Producers, May 2026, pp.1–2 visually reviewed. Reject dirty, leaking and loss eggs; washing and sanitizing described conditionally. Minimum Grade B applies. Off-farm retail license and establishment registration rules distinguished on p.2. Earlier five-day condition not stated in revised guidance; do not infer repeal without statute review. Full legal crosswalk pending.",
+        "additionalSource": null,
+        "newFinding": null,
+        "gradingPermitReview": "Read archived channel-specific notes; complete operative statute/rule crosswalk outstanding",
+        "independentLegalReview": false
+      }
     },
     {
       "id": "state_ri",
@@ -3141,7 +3881,24 @@
       ],
       "incomingEdges": 1,
       "status": "pending_primary_source_verification",
-      "reviewGate": "Official operative text, effective date, scope, jurisdiction, exact citation"
+      "reviewGate": "Official operative text, effective date, scope, jurisdiction, exact citation",
+      "review": {
+        "status": "archived_record_reviewed_fresh_authority_pending",
+        "date": "2026-12-07",
+        "washingModel": "unresolved",
+        "threshold": null,
+        "channelScope": "Egg sales subject to applicable grade/size rules",
+        "refrigeration": null,
+        "labeling": "Grade and size",
+        "originalSources": [
+          "https://rules.sos.ri.gov/regulations/part/250-40-20-7"
+        ],
+        "archivedLimitations": "Rule 7.5 screened; producer exemptions and washing not established.",
+        "additionalSource": null,
+        "newFinding": null,
+        "gradingPermitReview": "Read archived channel-specific notes; complete operative statute/rule crosswalk outstanding",
+        "independentLegalReview": false
+      }
     },
     {
       "id": "state_sc",
@@ -3154,7 +3911,24 @@
       ],
       "incomingEdges": 1,
       "status": "pending_primary_source_verification",
-      "reviewGate": "Official operative text, effective date, scope, jurisdiction, exact citation"
+      "reviewGate": "Official operative text, effective date, scope, jurisdiction, exact citation",
+      "review": {
+        "status": "archived_record_reviewed_fresh_authority_pending",
+        "date": "2026-12-07",
+        "washingModel": "mandatory_wash",
+        "threshold": null,
+        "channelScope": "Off grower's residence or farm",
+        "refrigeration": "≤45°F",
+        "labeling": "Grade, size, identity; new cartons",
+        "originalSources": [
+          "https://agriculture.sc.gov/permits-and-inspections/wholesale-food-safety/"
+        ],
+        "archivedLimitations": "Explicit washing requirement for off-farm route only. On-farm washing status unresolved.",
+        "additionalSource": null,
+        "newFinding": null,
+        "gradingPermitReview": "Read archived channel-specific notes; complete operative statute/rule crosswalk outstanding",
+        "independentLegalReview": false
+      }
     },
     {
       "id": "state_sd",
@@ -3167,7 +3941,27 @@
       ],
       "incomingEdges": 1,
       "status": "pending_primary_source_verification",
-      "reviewGate": "Official operative text, effective date, scope, jurisdiction, exact citation"
+      "reviewGate": "Official operative text, effective date, scope, jurisdiction, exact citation",
+      "review": {
+        "status": "archived_record_reviewed_fresh_authority_pending",
+        "date": "2026-12-07",
+        "washingModel": "unresolved",
+        "threshold": null,
+        "channelScope": "Own-production direct-to-consumer delivery licensing exception; separate egg-cleaning rule",
+        "refrigeration": null,
+        "labeling": null,
+        "originalSources": [
+          "https://danr.sd.gov/Agriculture/Livestock/DairyEggs/eggs.aspx",
+          "https://sdlegislature.gov/api/Statutes/39-11-2.html",
+          "https://sdlegislature.gov/Rules/Administrative/12%3A26%3A12%3A01",
+          "https://regulations.justia.com/states/south-dakota/title-12/article-12-26/chapter-12-26-12/section-12-26-12-01/"
+        ],
+        "archivedLimitations": "Official SDCL 39-11-2(2) exempts producers selling and delivering only their own production to consumers from specified licensing. ARSD 12:26:12:01 secondary reproduction describes cleaning methods for eggs requiring cleaning; official rule page could not be fully rendered. The scope of washing for the exempt direct-consumer route is not resolved. No classification change.",
+        "additionalSource": null,
+        "newFinding": null,
+        "gradingPermitReview": "Read archived channel-specific notes; complete operative statute/rule crosswalk outstanding",
+        "independentLegalReview": false
+      }
     },
     {
       "id": "state_tn",
@@ -3180,7 +3974,26 @@
       ],
       "incomingEdges": 1,
       "status": "pending_primary_source_verification",
-      "reviewGate": "Official operative text, effective date, scope, jurisdiction, exact citation"
+      "reviewGate": "Official operative text, effective date, scope, jurisdiction, exact citation",
+      "review": {
+        "status": "archived_record_reviewed_fresh_authority_pending",
+        "date": "2026-12-07",
+        "washingModel": "cleanliness_standard",
+        "threshold": "<3000 laying hens, own flock and own packing (federal exemption discussed by UT; not a state ceiling)",
+        "channelScope": "UT guidance describes direct and commercial markets for qualifying producers; current food establishment requirements pending",
+        "refrigeration": "Retain applicable federal retail refrigeration; UT guidance interpretation requires reconciliation with 21 CFR 115.50",
+        "labeling": "FDA safe handling instructions; verify exact presentation",
+        "originalSources": [
+          "https://wapp.capitol.tn.gov/apps/BillInfo/Default?BillNumber=SB2140&ga=111",
+          "https://solutions.tennessee.edu/publication/PB1898/",
+          "https://solutions.tennessee.edu/?view_pub_pdf=457"
+        ],
+        "archivedLimitations": "2020 Public Chapter 727 repealed Tennessee Egg Law. UT PB1898 pp.1–2 explicitly describes cleaning/sanitizing as not additionally mandated for scoped producer exemption; recommended as safety practice. Do not infer all sales are exempt from federal refrigeration. This classification is preliminary and scoped, not a statewide blanket permission.",
+        "additionalSource": null,
+        "newFinding": null,
+        "gradingPermitReview": "Read archived channel-specific notes; complete operative statute/rule crosswalk outstanding",
+        "independentLegalReview": false
+      }
     },
     {
       "id": "state_tx",
@@ -3193,7 +4006,28 @@
       ],
       "incomingEdges": 1,
       "status": "pending_primary_source_verification",
-      "reviewGate": "Official operative text, effective date, scope, jurisdiction, exact citation"
+      "reviewGate": "Official operative text, effective date, scope, jurisdiction, exact citation",
+      "review": {
+        "status": "archived_record_reviewed_fresh_authority_pending",
+        "date": "2026-12-07",
+        "washingModel": "unresolved",
+        "threshold": "Own-flock ungraded licensing exemption; <120 dozen/week exception in §132.047(b) for uncartoned display provision only",
+        "channelScope": "Own-flock to end user; farmers markets require applicable temporary food establishment license; local rules may differ",
+        "refrigeration": "Ambient ≤45°F at markets",
+        "labeling": "Ungraded, safe handling; other label details pending",
+        "originalSources": [
+          "https://tcss.legis.texas.gov/resources/AG/htm/AG.132.htm",
+          "https://texasagriculture.gov/Regulatory-Programs/Egg-Quality-Program",
+          "https://www.dshs.texas.gov/retail-food-establishments/texas-farmers-market",
+          "https://regulations.justia.com/states/texas/title-25/part-1/chapter-228/subchapter-c/section-228-62/",
+          "https://healthyfoodsystems.org/eggs/"
+        ],
+        "archivedLimitations": "DSHS market guidance does not expressly mandate washing, and receiving rule §228.62 requires clean/sound eggs. Advocacy source expressly reports optional washing but no controlling rule or agency statement establishing that scope yet; leave unresolved. Do not generalize uncartoned display exemption into a wholesale license.",
+        "additionalSource": null,
+        "newFinding": null,
+        "gradingPermitReview": "Read archived channel-specific notes; complete operative statute/rule crosswalk outstanding",
+        "independentLegalReview": false
+      }
     },
     {
       "id": "state_va",
@@ -3206,7 +4040,26 @@
       ],
       "incomingEdges": 1,
       "status": "pending_primary_source_verification",
-      "reviewGate": "Official operative text, effective date, scope, jurisdiction, exact citation"
+      "reviewGate": "Official operative text, effective date, scope, jurisdiction, exact citation",
+      "review": {
+        "status": "archived_record_reviewed_fresh_authority_pending",
+        "date": "2026-12-07",
+        "washingModel": "dry_cleaning_recognized",
+        "threshold": "≤150 dozen own eggs/week; purchased eggs ≤60 dozen/week",
+        "channelScope": "Small-flock sales described by VDACS handbook recommended handling practices; not a current controlling-rule determination of direct household sales",
+        "refrigeration": "VDACS handbook recommends 45°F or below; retail and other applicable rules independently apply",
+        "labeling": "Handbook recommends Grade A or better and new clean cartons; statutory quality representation and applicable labeling duties remain",
+        "originalSources": [
+          "https://law.lis.virginia.gov/vacode/title3.2/subtitleIV/chapter53/section3.2-5305/",
+          "https://www.vdacs.virginia.gov/pdf/va-food-handbook.pdf#page=123",
+          "https://law.lis.virginia.gov/admincode/title2/agency5/chapter585/section360/"
+        ],
+        "archivedLimitations": "Official §3.2-5305 rechecked 2026-12-07: conditional exemption for own production up to 150 dozen/week or purchased eggs up to 60 dozen/week, with edible quality and truthful quality representation. VDACS older Handbook for Small Food Businesses PDF page 123 visually examined: its recommended practices for small-flock sales explicitly recognize light sanding as an alternative to wet washing lightly soiled eggs and distinguish the two methods. This classification concerns agency guidance, not binding permission for all sales. 2VAC5-585-360 separately describes clean/sound receiving standards. Current handbook applicability and full law/rule crosswalk remain outstanding; no household storage duration recommendation inferred.",
+        "additionalSource": null,
+        "newFinding": null,
+        "gradingPermitReview": "Read archived channel-specific notes; complete operative statute/rule crosswalk outstanding",
+        "independentLegalReview": false
+      }
     },
     {
       "id": "state_vt",
@@ -3219,7 +4072,24 @@
       ],
       "incomingEdges": 1,
       "status": "pending_primary_source_verification",
-      "reviewGate": "Official operative text, effective date, scope, jurisdiction, exact citation"
+      "reviewGate": "Official operative text, effective date, scope, jurisdiction, exact citation",
+      "review": {
+        "status": "archived_record_reviewed_fresh_authority_pending",
+        "date": "2026-12-07",
+        "washingModel": "cleanliness_standard",
+        "threshold": null,
+        "channelScope": "Farm and direct sales; broader scope pending",
+        "refrigeration": null,
+        "labeling": "Producer identity; ungraded or nest run recognized",
+        "originalSources": [
+          "https://agriculture.vermont.gov/new-egg-labeling-guide-helps-producers-correctly-label-eggs"
+        ],
+        "archivedLimitations": "Agency expressly says washing not required; visibly clean intact shells.",
+        "additionalSource": null,
+        "newFinding": null,
+        "gradingPermitReview": "Read archived channel-specific notes; complete operative statute/rule crosswalk outstanding",
+        "independentLegalReview": false
+      }
     },
     {
       "id": "state_wv",
@@ -3232,7 +4102,24 @@
       ],
       "incomingEdges": 1,
       "status": "pending_primary_source_verification",
-      "reviewGate": "Official operative text, effective date, scope, jurisdiction, exact citation"
+      "reviewGate": "Official operative text, effective date, scope, jurisdiction, exact citation",
+      "review": {
+        "status": "archived_record_reviewed_fresh_authority_pending",
+        "date": "2026-12-07",
+        "washingModel": "unresolved",
+        "threshold": "150 dozen or less per week of own production (agency small-producer description)",
+        "channelScope": "Small egg producer route",
+        "refrigeration": "Above freezing to 45°F ambient; state guidance describes transport exception, federal scope unresolved",
+        "labeling": "Ungraded, pack date, producer identity",
+        "originalSources": [
+          "https://agriculture.wv.gov/divisions/regulatory-and-environmental-affairs/food-products-aquaculture/"
+        ],
+        "archivedLimitations": "State agency labeling and refrigeration conditions reviewed; cleaning scope unresolved. Agency page reopened on 2026-12-06 despite earlier HTTP 503. Its small-producer description confirms a 150-dozen-or-less own-production weekly threshold and fee exemption; this is not a complete permit exemption or washing classification. Controlling rule and federal overlap remain unresolved.",
+        "additionalSource": null,
+        "newFinding": null,
+        "gradingPermitReview": "Read archived channel-specific notes; complete operative statute/rule crosswalk outstanding",
+        "independentLegalReview": false
+      }
     },
     {
       "id": "state_wy",
@@ -3245,7 +4132,24 @@
       ],
       "incomingEdges": 1,
       "status": "pending_primary_source_verification",
-      "reviewGate": "Official operative text, effective date, scope, jurisdiction, exact citation"
+      "reviewGate": "Official operative text, effective date, scope, jurisdiction, exact citation",
+      "review": {
+        "status": "archived_record_reviewed_fresh_authority_pending",
+        "date": "2026-12-07",
+        "washingModel": "unresolved",
+        "threshold": null,
+        "channelScope": "Food Freedom Act pathway",
+        "refrigeration": null,
+        "labeling": null,
+        "originalSources": [
+          "https://www.wyoleg.gov/Legislation/2021/HB0118"
+        ],
+        "archivedLimitations": "Historical bill record identifies egg sales pathway; current consolidated statute and washing scope require review.",
+        "additionalSource": null,
+        "newFinding": null,
+        "gradingPermitReview": "Read archived channel-specific notes; complete operative statute/rule crosswalk outstanding",
+        "independentLegalReview": false
+      }
     },
     {
       "id": "county_method",
@@ -7054,6 +7958,26 @@
     "staticStatus": "pending_exact_revision_validation",
     "freshPrimarySourceVerification": false,
     "observedPolicyEffect": false,
+    "productionAuthorized": false
+  },
+  "comparativeIntegration": {
+    "revision": "1411313f859ee2bb4ad8118f814f96ae8ac779ea",
+    "narratives": 9,
+    "originalWords": 5604,
+    "bodyWords": 6177,
+    "totalAnalyticalWords": 87607,
+    "states": 50,
+    "freshAgencyRecords": 3,
+    "archivedOnly": 47,
+    "classified": 18,
+    "unresolved": 32,
+    "independentLegalReviews": 0,
+    "priorStatic": {
+      "run": 47988872511,
+      "revision": "d0285359e133f89b811c6f1a42039826126f593a",
+      "conclusion": "success"
+    },
+    "staticStatus": "pending",
     "productionAuthorized": false
   }
 }

@@ -905,6 +905,26 @@
       "freshPrimarySourceVerification": false,
       "observedPolicyEffect": false,
       "productionAuthorized": false
+    },
+    "ue084": {
+      "revision": "1411313f859ee2bb4ad8118f814f96ae8ac779ea",
+      "narratives": 9,
+      "originalWords": 5604,
+      "bodyWords": 6177,
+      "totalAnalyticalWords": 87607,
+      "states": 50,
+      "freshAgencyRecords": 3,
+      "archivedOnly": 47,
+      "classified": 18,
+      "unresolved": 32,
+      "independentLegalReviews": 0,
+      "priorStatic": {
+        "run": 47988872511,
+        "revision": "d0285359e133f89b811c6f1a42039826126f593a",
+        "conclusion": "success"
+      },
+      "staticStatus": "pending",
+      "productionAuthorized": false
     }
   },
   "researchPriority": "Completion-first: prioritize consequential source verification and integrated product acceptance; remaining nonessential 5-ft expansion may be post-release, subject to owner approval."
