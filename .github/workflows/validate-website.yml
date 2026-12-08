@@ -1,7 +1,7 @@
 name: Validate website
 on:
   push:
-    branches: [dev/citizen-website, integration/ue-079-candidate, engineering/ue-079-1-recovery, integration/ue-079-3-accepted-candidate, visual/ue-080-1-command-center]
+    branches: [dev/citizen-website, integration/ue-079-candidate, engineering/ue-079-1-recovery, integration/ue-079-3-accepted-candidate, visual/ue-080-1-command-center, integration/ue-080-4a-closeout]
   workflow_dispatch:
   pull_request:
     branches: [main]
@@ -48,6 +48,7 @@ jobs:
       - run: node --test research/models/egg-economics.test.mjs research/models/advanced-economics.test.mjs
       - run: node --test website/audit/release-governance.test.mjs website/audit/source-destination.test.mjs
   browser-manifest:
+    if: github.ref_name != 'integration/ue-080-4a-closeout'
     runs-on: ubuntu-24.04
     needs: validate
     outputs:
@@ -162,3 +163,28 @@ jobs:
           path: audit-output/release-readiness.json
           if-no-files-found: warn
           retention-days: 14
+
+  focused-closeout:
+    if: github.ref_name == 'integration/ue-080-4a-closeout'
+    needs: validate
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python3 -m pip install -r website/requirements-pdf.txt
+      - run: node website/build.mjs
+      - run: npm install --no-save --no-package-lock playwright@1.51.1 axe-core@4.10.3
+      - run: npx playwright install --with-deps chromium
+      - run: node website/audit/focused-closeout.mjs
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: focused-closeout
+          path: audit-output/focused/
+          if-no-files-found: error
