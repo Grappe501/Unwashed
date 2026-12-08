@@ -1,0 +1,502 @@
+{
+  "pass": "UE-078.11",
+  "sourceModule": "website/county-analyses-04.mjs",
+  "baseline": "4efdb547fba0f89a7279e9ed1e1006352aaae4ca",
+  "rows": [
+    {
+      "id": "county_miller",
+      "route": "/arkansas/counties/miller/",
+      "title": "Miller County",
+      "baselineWords": 298,
+      "words": 298,
+      "minimum": 250,
+      "wordGate": true,
+      "sections": [
+        "Published inventory and composition",
+        "County-specific comparative interpretation",
+        "Threshold and legislative interpretation",
+        "Evidence and research priorities"
+      ],
+      "contextualLinks": [
+        "/arkansas/counties/miller/bands/",
+        "/bill/eligibility/text/",
+        "/economics/intelligence/evidence/threshold/",
+        "/economics/intelligence/measurement/producer/",
+        "/arkansas/counties/method/"
+      ],
+      "deepSourceIds": [
+        "county_miller_bands",
+        "p_eligibility_text",
+        "econ_measure_producer",
+        "county_method"
+      ],
+      "unmappedLinks": [],
+      "missingGraphEdges": [],
+      "disposition": "structural_review_only_primary_source_and_specialist_review_pending"
+    },
+    {
+      "id": "county_mississippi",
+      "route": "/arkansas/counties/mississippi/",
+      "title": "Mississippi County",
+      "baselineWords": 295,
+      "words": 295,
+      "minimum": 250,
+      "wordGate": true,
+      "sections": [
+        "Published inventory and composition",
+        "County-specific comparative interpretation",
+        "Threshold and legislative interpretation",
+        "Evidence and research priorities"
+      ],
+      "contextualLinks": [
+        "/arkansas/counties/mississippi/bands/",
+        "/bill/eligibility/text/",
+        "/economics/intelligence/evidence/threshold/",
+        "/economics/intelligence/measurement/producer/",
+        "/arkansas/counties/method/"
+      ],
+      "deepSourceIds": [
+        "county_mississippi_bands",
+        "p_eligibility_text",
+        "econ_measure_producer",
+        "county_method"
+      ],
+      "unmappedLinks": [],
+      "missingGraphEdges": [],
+      "disposition": "structural_review_only_primary_source_and_specialist_review_pending"
+    },
+    {
+      "id": "county_monroe",
+      "route": "/arkansas/counties/monroe/",
+      "title": "Monroe County",
+      "baselineWords": 297,
+      "words": 297,
+      "minimum": 250,
+      "wordGate": true,
+      "sections": [
+        "Published inventory and composition",
+        "County-specific comparative interpretation",
+        "Threshold and legislative interpretation",
+        "Evidence and research priorities"
+      ],
+      "contextualLinks": [
+        "/arkansas/counties/monroe/bands/",
+        "/bill/eligibility/text/",
+        "/economics/intelligence/evidence/threshold/",
+        "/economics/intelligence/measurement/producer/",
+        "/arkansas/counties/method/"
+      ],
+      "deepSourceIds": [
+        "county_monroe_bands",
+        "p_eligibility_text",
+        "econ_measure_producer",
+        "county_method"
+      ],
+      "unmappedLinks": [],
+      "missingGraphEdges": [],
+      "disposition": "structural_review_only_primary_source_and_specialist_review_pending"
+    },
+    {
+      "id": "county_montgomery",
+      "route": "/arkansas/counties/montgomery/",
+      "title": "Montgomery County",
+      "baselineWords": 299,
+      "words": 299,
+      "minimum": 250,
+      "wordGate": true,
+      "sections": [
+        "Published inventory and composition",
+        "County-specific comparative interpretation",
+        "Threshold and legislative interpretation",
+        "Evidence and research priorities"
+      ],
+      "contextualLinks": [
+        "/arkansas/counties/montgomery/bands/",
+        "/bill/eligibility/text/",
+        "/economics/intelligence/evidence/threshold/",
+        "/economics/intelligence/measurement/producer/",
+        "/arkansas/counties/method/"
+      ],
+      "deepSourceIds": [
+        "county_montgomery_bands",
+        "p_eligibility_text",
+        "econ_measure_producer",
+        "county_method"
+      ],
+      "unmappedLinks": [],
+      "missingGraphEdges": [],
+      "disposition": "structural_review_only_primary_source_and_specialist_review_pending"
+    },
+    {
+      "id": "county_nevada",
+      "route": "/arkansas/counties/nevada/",
+      "title": "Nevada County",
+      "baselineWords": 292,
+      "words": 292,
+      "minimum": 250,
+      "wordGate": true,
+      "sections": [
+        "Published inventory and composition",
+        "County-specific comparative interpretation",
+        "Threshold and legislative interpretation",
+        "Evidence and research priorities"
+      ],
+      "contextualLinks": [
+        "/arkansas/counties/nevada/bands/",
+        "/bill/eligibility/text/",
+        "/economics/intelligence/evidence/threshold/",
+        "/economics/intelligence/measurement/producer/",
+        "/arkansas/counties/method/"
+      ],
+      "deepSourceIds": [
+        "county_nevada_bands",
+        "p_eligibility_text",
+        "econ_measure_producer",
+        "county_method"
+      ],
+      "unmappedLinks": [],
+      "missingGraphEdges": [],
+      "disposition": "structural_review_only_primary_source_and_specialist_review_pending"
+    },
+    {
+      "id": "county_newton",
+      "route": "/arkansas/counties/newton/",
+      "title": "Newton County",
+      "baselineWords": 295,
+      "words": 295,
+      "minimum": 250,
+      "wordGate": true,
+      "sections": [
+        "Published inventory and composition",
+        "County-specific comparative interpretation",
+        "Threshold and legislative interpretation",
+        "Evidence and research priorities"
+      ],
+      "contextualLinks": [
+        "/arkansas/counties/newton/bands/",
+        "/bill/eligibility/text/",
+        "/economics/intelligence/evidence/threshold/",
+        "/economics/intelligence/measurement/producer/",
+        "/arkansas/counties/method/"
+      ],
+      "deepSourceIds": [
+        "county_newton_bands",
+        "p_eligibility_text",
+        "econ_measure_producer",
+        "county_method"
+      ],
+      "unmappedLinks": [],
+      "missingGraphEdges": [],
+      "disposition": "structural_review_only_primary_source_and_specialist_review_pending"
+    },
+    {
+      "id": "county_ouachita",
+      "route": "/arkansas/counties/ouachita/",
+      "title": "Ouachita County",
+      "baselineWords": 293,
+      "words": 293,
+      "minimum": 250,
+      "wordGate": true,
+      "sections": [
+        "Published inventory and composition",
+        "County-specific comparative interpretation",
+        "Threshold and legislative interpretation",
+        "Evidence and research priorities"
+      ],
+      "contextualLinks": [
+        "/arkansas/counties/ouachita/bands/",
+        "/bill/eligibility/text/",
+        "/economics/intelligence/evidence/threshold/",
+        "/economics/intelligence/measurement/producer/",
+        "/arkansas/counties/method/"
+      ],
+      "deepSourceIds": [
+        "county_ouachita_bands",
+        "p_eligibility_text",
+        "econ_measure_producer",
+        "county_method"
+      ],
+      "unmappedLinks": [],
+      "missingGraphEdges": [],
+      "disposition": "structural_review_only_primary_source_and_specialist_review_pending"
+    },
+    {
+      "id": "county_perry",
+      "route": "/arkansas/counties/perry/",
+      "title": "Perry County",
+      "baselineWords": 371,
+      "words": 371,
+      "minimum": 250,
+      "wordGate": true,
+      "sections": [
+        "Published inventory and composition",
+        "County-specific comparative interpretation",
+        "Threshold and legislative interpretation",
+        "Evidence and research priorities"
+      ],
+      "contextualLinks": [
+        "/arkansas/counties/perry/bands/",
+        "/bill/eligibility/text/",
+        "/economics/intelligence/evidence/threshold/",
+        "/economics/intelligence/measurement/producer/",
+        "/arkansas/counties/method/"
+      ],
+      "deepSourceIds": [
+        "county_perry_bands",
+        "p_eligibility_text",
+        "econ_measure_producer",
+        "county_method"
+      ],
+      "unmappedLinks": [],
+      "missingGraphEdges": [],
+      "disposition": "structural_review_only_primary_source_and_specialist_review_pending"
+    },
+    {
+      "id": "county_phillips",
+      "route": "/arkansas/counties/phillips/",
+      "title": "Phillips County",
+      "baselineWords": 298,
+      "words": 298,
+      "minimum": 250,
+      "wordGate": true,
+      "sections": [
+        "Published inventory and composition",
+        "County-specific comparative interpretation",
+        "Threshold and legislative interpretation",
+        "Evidence and research priorities"
+      ],
+      "contextualLinks": [
+        "/arkansas/counties/phillips/bands/",
+        "/bill/eligibility/text/",
+        "/economics/intelligence/evidence/threshold/",
+        "/economics/intelligence/measurement/producer/",
+        "/arkansas/counties/method/"
+      ],
+      "deepSourceIds": [
+        "county_phillips_bands",
+        "p_eligibility_text",
+        "econ_measure_producer",
+        "county_method"
+      ],
+      "unmappedLinks": [],
+      "missingGraphEdges": [],
+      "disposition": "structural_review_only_primary_source_and_specialist_review_pending"
+    },
+    {
+      "id": "county_pike",
+      "route": "/arkansas/counties/pike/",
+      "title": "Pike County",
+      "baselineWords": 293,
+      "words": 293,
+      "minimum": 250,
+      "wordGate": true,
+      "sections": [
+        "Published inventory and composition",
+        "County-specific comparative interpretation",
+        "Threshold and legislative interpretation",
+        "Evidence and research priorities"
+      ],
+      "contextualLinks": [
+        "/arkansas/counties/pike/bands/",
+        "/bill/eligibility/text/",
+        "/economics/intelligence/evidence/threshold/",
+        "/economics/intelligence/measurement/producer/",
+        "/arkansas/counties/method/"
+      ],
+      "deepSourceIds": [
+        "county_pike_bands",
+        "p_eligibility_text",
+        "econ_measure_producer",
+        "county_method"
+      ],
+      "unmappedLinks": [],
+      "missingGraphEdges": [],
+      "disposition": "structural_review_only_primary_source_and_specialist_review_pending"
+    },
+    {
+      "id": "county_poinsett",
+      "route": "/arkansas/counties/poinsett/",
+      "title": "Poinsett County",
+      "baselineWords": 304,
+      "words": 304,
+      "minimum": 250,
+      "wordGate": true,
+      "sections": [
+        "Published inventory and composition",
+        "County-specific comparative interpretation",
+        "Threshold and legislative interpretation",
+        "Evidence and research priorities"
+      ],
+      "contextualLinks": [
+        "/arkansas/counties/poinsett/bands/",
+        "/bill/eligibility/text/",
+        "/economics/intelligence/evidence/threshold/",
+        "/economics/intelligence/measurement/producer/",
+        "/arkansas/counties/method/"
+      ],
+      "deepSourceIds": [
+        "county_poinsett_bands",
+        "p_eligibility_text",
+        "econ_measure_producer",
+        "county_method"
+      ],
+      "unmappedLinks": [],
+      "missingGraphEdges": [],
+      "disposition": "structural_review_only_primary_source_and_specialist_review_pending"
+    },
+    {
+      "id": "county_polk",
+      "route": "/arkansas/counties/polk/",
+      "title": "Polk County",
+      "baselineWords": 294,
+      "words": 294,
+      "minimum": 250,
+      "wordGate": true,
+      "sections": [
+        "Published inventory and composition",
+        "County-specific comparative interpretation",
+        "Threshold and legislative interpretation",
+        "Evidence and research priorities"
+      ],
+      "contextualLinks": [
+        "/arkansas/counties/polk/bands/",
+        "/bill/eligibility/text/",
+        "/economics/intelligence/evidence/threshold/",
+        "/economics/intelligence/measurement/producer/",
+        "/arkansas/counties/method/"
+      ],
+      "deepSourceIds": [
+        "county_polk_bands",
+        "p_eligibility_text",
+        "econ_measure_producer",
+        "county_method"
+      ],
+      "unmappedLinks": [],
+      "missingGraphEdges": [],
+      "disposition": "structural_review_only_primary_source_and_specialist_review_pending"
+    },
+    {
+      "id": "county_pope",
+      "route": "/arkansas/counties/pope/",
+      "title": "Pope County",
+      "baselineWords": 294,
+      "words": 294,
+      "minimum": 250,
+      "wordGate": true,
+      "sections": [
+        "Published inventory and composition",
+        "County-specific comparative interpretation",
+        "Threshold and legislative interpretation",
+        "Evidence and research priorities"
+      ],
+      "contextualLinks": [
+        "/arkansas/counties/pope/bands/",
+        "/bill/eligibility/text/",
+        "/economics/intelligence/evidence/threshold/",
+        "/economics/intelligence/measurement/producer/",
+        "/arkansas/counties/method/"
+      ],
+      "deepSourceIds": [
+        "county_pope_bands",
+        "p_eligibility_text",
+        "econ_measure_producer",
+        "county_method"
+      ],
+      "unmappedLinks": [],
+      "missingGraphEdges": [],
+      "disposition": "structural_review_only_primary_source_and_specialist_review_pending"
+    },
+    {
+      "id": "county_prairie",
+      "route": "/arkansas/counties/prairie/",
+      "title": "Prairie County",
+      "baselineWords": 293,
+      "words": 293,
+      "minimum": 250,
+      "wordGate": true,
+      "sections": [
+        "Published inventory and composition",
+        "County-specific comparative interpretation",
+        "Threshold and legislative interpretation",
+        "Evidence and research priorities"
+      ],
+      "contextualLinks": [
+        "/arkansas/counties/prairie/bands/",
+        "/bill/eligibility/text/",
+        "/economics/intelligence/evidence/threshold/",
+        "/economics/intelligence/measurement/producer/",
+        "/arkansas/counties/method/"
+      ],
+      "deepSourceIds": [
+        "county_prairie_bands",
+        "p_eligibility_text",
+        "econ_measure_producer",
+        "county_method"
+      ],
+      "unmappedLinks": [],
+      "missingGraphEdges": [],
+      "disposition": "structural_review_only_primary_source_and_specialist_review_pending"
+    },
+    {
+      "id": "county_pulaski",
+      "route": "/arkansas/counties/pulaski/",
+      "title": "Pulaski County",
+      "baselineWords": 301,
+      "words": 301,
+      "minimum": 250,
+      "wordGate": true,
+      "sections": [
+        "Published inventory and composition",
+        "County-specific comparative interpretation",
+        "Threshold and legislative interpretation",
+        "Evidence and research priorities"
+      ],
+      "contextualLinks": [
+        "/arkansas/counties/pulaski/bands/",
+        "/bill/eligibility/text/",
+        "/economics/intelligence/evidence/threshold/",
+        "/economics/intelligence/measurement/producer/",
+        "/arkansas/counties/method/"
+      ],
+      "deepSourceIds": [
+        "county_pulaski_bands",
+        "p_eligibility_text",
+        "econ_measure_producer",
+        "county_method"
+      ],
+      "unmappedLinks": [],
+      "missingGraphEdges": [],
+      "disposition": "structural_review_only_primary_source_and_specialist_review_pending"
+    }
+  ],
+  "corrections": [],
+  "duplicateParagraphs": [
+    {
+      "paragraph": "The producer observation worksheet supports future lawful observations of quantities, time and costs, but no local observations have been collected. The county methodology records zero and suppression conventions. On December 7, 2026, original USDA Table 19 text corroborated the five archived fields and mixed-band count; printed page 422 was also visually inspected. Original records remain unchanged. Current flock counts, household sales, demographics, demand and economic effects remain unmeasured. A local research program should distinguish actual transactions and handling costs from the historical inventory before drawing policy conclusions.",
+      "narrativeIds": [
+        "county_miller",
+        "county_mississippi"
+      ],
+      "disposition": "retain common methodological caveat; review local specificity"
+    },
+    {
+      "paragraph": "The producer observation worksheet supports future lawful observations of quantities, time and costs, but no local observations have been collected. The county methodology records zero and suppression conventions. On December 7, 2026, original USDA Table 19 text corroborated the five archived fields and mixed-band count; fresh screenshot rendering for this page failed. Original records remain unchanged. Current flock counts, household sales, demographics, demand and economic effects remain unmeasured. A local research program should distinguish actual transactions and handling costs from the historical inventory before drawing policy conclusions.",
+      "narrativeIds": [
+        "county_monroe",
+        "county_montgomery",
+        "county_nevada",
+        "county_newton",
+        "county_ouachita",
+        "county_perry",
+        "county_phillips",
+        "county_pike",
+        "county_poinsett",
+        "county_polk",
+        "county_pope",
+        "county_prairie",
+        "county_pulaski"
+      ],
+      "disposition": "retain common methodological caveat; review local specificity"
+    }
+  ]
+}

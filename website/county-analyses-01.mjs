@@ -11,7 +11,7 @@ export const countyAnalyses01={
     ],
     [
       "Limits and legislative relevance",
-      "The county accounts for 0.00 percent of statewide reported layers. This ratio concerns inventory, not annual egg output, and cannot be assigned to the smaller bands. The [exact eligibility language](/bill/eligibility/text/) includes a threshold below 700 hens and other transaction conditions. The census categories do not establish own-flock sales, household buyers or current eligibility. The [statewide threshold analysis](/economics/intelligence/evidence/threshold/) explains the mixed-band limitation."
+      "The county accounts for less than 0.005 percent of statewide reported layers (rounds to 0.00 percent, not zero). This ratio concerns inventory, not annual egg output, and cannot be assigned to the smaller bands. The [exact eligibility language](/bill/eligibility/text/) includes a threshold below 700 hens and other transaction conditions. The census categories do not establish own-flock sales, household buyers or current eligibility. The [statewide threshold analysis](/economics/intelligence/evidence/threshold/) explains the mixed-band limitation."
     ],
     [
       "Research priorities and source audit",
@@ -119,7 +119,7 @@ export const countyAnalyses01={
     ],
     [
       "Limits and legislative relevance",
-      "The county accounts for 0.00 percent of statewide reported layers. This ratio concerns inventory, not annual egg output, and cannot be assigned to the smaller bands. The [exact eligibility language](/bill/eligibility/text/) includes a threshold below 700 hens and other transaction conditions. The census categories do not establish own-flock sales, household buyers or current eligibility. The [statewide threshold analysis](/economics/intelligence/evidence/threshold/) explains the mixed-band limitation."
+      "The county accounts for less than 0.005 percent of statewide reported layers (rounds to 0.00 percent, not zero). This ratio concerns inventory, not annual egg output, and cannot be assigned to the smaller bands. The [exact eligibility language](/bill/eligibility/text/) includes a threshold below 700 hens and other transaction conditions. The census categories do not establish own-flock sales, household buyers or current eligibility. The [statewide threshold analysis](/economics/intelligence/evidence/threshold/) explains the mixed-band limitation."
     ],
     [
       "Research priorities and source audit",
@@ -155,7 +155,7 @@ export const countyAnalyses01={
     ],
     [
       "Limits and legislative relevance",
-      "The county accounts for 0.00 percent of statewide reported layers. This ratio concerns inventory, not annual egg output, and cannot be assigned to the smaller bands. The [exact eligibility language](/bill/eligibility/text/) includes a threshold below 700 hens and other transaction conditions. The census categories do not establish own-flock sales, household buyers or current eligibility. The [statewide threshold analysis](/economics/intelligence/evidence/threshold/) explains the mixed-band limitation."
+      "The county accounts for less than 0.005 percent of statewide reported layers (rounds to 0.00 percent, not zero). This ratio concerns inventory, not annual egg output, and cannot be assigned to the smaller bands. The [exact eligibility language](/bill/eligibility/text/) includes a threshold below 700 hens and other transaction conditions. The census categories do not establish own-flock sales, household buyers or current eligibility. The [statewide threshold analysis](/economics/intelligence/evidence/threshold/) explains the mixed-band limitation."
     ],
     [
       "Research priorities and source audit",
@@ -191,7 +191,7 @@ export const countyAnalyses01={
     ],
     [
       "Limits and legislative relevance",
-      "The county accounts for 0.00 percent of statewide reported layers. This ratio concerns inventory, not annual egg output, and cannot be assigned to the smaller bands. The [exact eligibility language](/bill/eligibility/text/) includes a threshold below 700 hens and other transaction conditions. The census categories do not establish own-flock sales, household buyers or current eligibility. The [statewide threshold analysis](/economics/intelligence/evidence/threshold/) explains the mixed-band limitation."
+      "The county accounts for less than 0.005 percent of statewide reported layers (rounds to 0.00 percent, not zero). This ratio concerns inventory, not annual egg output, and cannot be assigned to the smaller bands. The [exact eligibility language](/bill/eligibility/text/) includes a threshold below 700 hens and other transaction conditions. The census categories do not establish own-flock sales, household buyers or current eligibility. The [statewide threshold analysis](/economics/intelligence/evidence/threshold/) explains the mixed-band limitation."
     ],
     [
       "Research priorities and source audit",

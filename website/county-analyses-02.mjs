@@ -11,7 +11,7 @@ export const countyAnalyses02={
     ],
     [
       "Limits and legislative relevance",
-      "The reported county inventory represents 0.00 percent of statewide layers. This is not a share of annual production or sales and cannot be assigned to small-band farms. The [exact eligibility wording](/bill/eligibility/text/) imposes conditions beyond flock size. Table 19 shows no farms in the mixed 400–3,199 band for this county; the smaller-band count therefore also equals the count below 700 in this census snapshot, not the count of legally eligible sellers. The [statewide threshold analysis](/economics/intelligence/evidence/threshold/) explains why the statewide calculation differs."
+      "The reported county inventory represents less than 0.005 percent of statewide reported layers (rounds to 0.00 percent, not zero). This is not a share of annual production or sales and cannot be assigned to small-band farms. The [exact eligibility wording](/bill/eligibility/text/) imposes conditions beyond flock size. Table 19 shows no farms in the mixed 400–3,199 band for this county; the smaller-band count therefore also equals the count below 700 in this census snapshot, not the count of legally eligible sellers. The [statewide threshold analysis](/economics/intelligence/evidence/threshold/) explains why the statewide calculation differs."
     ],
     [
       "Evidence and research priorities",
@@ -65,7 +65,7 @@ export const countyAnalyses02={
     ],
     [
       "Limits and legislative relevance",
-      "The reported county inventory represents 0.00 percent of statewide layers. This is not a share of annual production or sales and cannot be assigned to small-band farms. The [exact eligibility wording](/bill/eligibility/text/) imposes conditions beyond flock size. Table 19 shows no farms in the mixed 400–3,199 band for this county; the smaller-band count therefore also equals the count below 700 in this census snapshot, not the count of legally eligible sellers. The [statewide threshold analysis](/economics/intelligence/evidence/threshold/) explains why the statewide calculation differs."
+      "The reported county inventory represents less than 0.005 percent of statewide reported layers (rounds to 0.00 percent, not zero). This is not a share of annual production or sales and cannot be assigned to small-band farms. The [exact eligibility wording](/bill/eligibility/text/) imposes conditions beyond flock size. Table 19 shows no farms in the mixed 400–3,199 band for this county; the smaller-band count therefore also equals the count below 700 in this census snapshot, not the count of legally eligible sellers. The [statewide threshold analysis](/economics/intelligence/evidence/threshold/) explains why the statewide calculation differs."
     ],
     [
       "Evidence and research priorities",
@@ -83,7 +83,7 @@ export const countyAnalyses02={
     ],
     [
       "Limits and legislative relevance",
-      "The reported county inventory represents 0.00 percent of statewide layers. This is not a share of annual production or sales and cannot be assigned to small-band farms. The [exact eligibility wording](/bill/eligibility/text/) imposes conditions beyond flock size. Table 19 shows no farms in the mixed 400–3,199 band for this county; the smaller-band count therefore also equals the count below 700 in this census snapshot, not the count of legally eligible sellers. The [statewide threshold analysis](/economics/intelligence/evidence/threshold/) explains why the statewide calculation differs."
+      "The reported county inventory represents less than 0.005 percent of statewide reported layers (rounds to 0.00 percent, not zero). This is not a share of annual production or sales and cannot be assigned to small-band farms. The [exact eligibility wording](/bill/eligibility/text/) imposes conditions beyond flock size. Table 19 shows no farms in the mixed 400–3,199 band for this county; the smaller-band count therefore also equals the count below 700 in this census snapshot, not the count of legally eligible sellers. The [statewide threshold analysis](/economics/intelligence/evidence/threshold/) explains why the statewide calculation differs."
     ],
     [
       "Evidence and research priorities",
@@ -101,7 +101,7 @@ export const countyAnalyses02={
     ],
     [
       "Limits and legislative relevance",
-      "The reported county inventory represents 0.00 percent of statewide layers. This is not a share of annual production or sales and cannot be assigned to small-band farms. The [exact eligibility wording](/bill/eligibility/text/) imposes conditions beyond flock size. Table 19 shows no farms in the mixed 400–3,199 band for this county; the smaller-band count therefore also equals the count below 700 in this census snapshot, not the count of legally eligible sellers. The [statewide threshold analysis](/economics/intelligence/evidence/threshold/) explains why the statewide calculation differs."
+      "The reported county inventory represents less than 0.005 percent of statewide reported layers (rounds to 0.00 percent, not zero). This is not a share of annual production or sales and cannot be assigned to small-band farms. The [exact eligibility wording](/bill/eligibility/text/) imposes conditions beyond flock size. Table 19 shows no farms in the mixed 400–3,199 band for this county; the smaller-band count therefore also equals the count below 700 in this census snapshot, not the count of legally eligible sellers. The [statewide threshold analysis](/economics/intelligence/evidence/threshold/) explains why the statewide calculation differs."
     ],
     [
       "Evidence and research priorities",

@@ -1,0 +1,537 @@
+{
+  "pass": "UE-078.09",
+  "sourceModule": "website/county-analyses-02.mjs",
+  "baseline": "4efdb547fba0f89a7279e9ed1e1006352aaae4ca",
+  "rows": [
+    {
+      "id": "county_craighead",
+      "route": "/arkansas/counties/craighead/",
+      "title": "Craighead County",
+      "baselineWords": 326,
+      "words": 335,
+      "minimum": 250,
+      "wordGate": true,
+      "sections": [
+        "Published inventory and composition",
+        "County-specific comparative interpretation",
+        "Limits and legislative relevance",
+        "Evidence and research priorities"
+      ],
+      "contextualLinks": [
+        "/arkansas/counties/craighead/bands/",
+        "/bill/eligibility/text/",
+        "/economics/intelligence/evidence/threshold/",
+        "/economics/intelligence/measurement/producer/",
+        "/arkansas/counties/method/"
+      ],
+      "deepSourceIds": [
+        "county_craighead_bands",
+        "p_eligibility_text",
+        "econ_measure_producer",
+        "county_method"
+      ],
+      "unmappedLinks": [],
+      "missingGraphEdges": [],
+      "disposition": "structural_review_only_primary_source_and_specialist_review_pending"
+    },
+    {
+      "id": "county_crawford",
+      "route": "/arkansas/counties/crawford/",
+      "title": "Crawford County",
+      "baselineWords": 335,
+      "words": 335,
+      "minimum": 250,
+      "wordGate": true,
+      "sections": [
+        "Published inventory and composition",
+        "County-specific comparative interpretation",
+        "Limits and legislative relevance",
+        "Evidence and research priorities"
+      ],
+      "contextualLinks": [
+        "/arkansas/counties/crawford/bands/",
+        "/bill/eligibility/text/",
+        "/economics/intelligence/evidence/threshold/",
+        "/economics/intelligence/measurement/producer/",
+        "/arkansas/counties/method/"
+      ],
+      "deepSourceIds": [
+        "county_crawford_bands",
+        "p_eligibility_text",
+        "econ_measure_producer",
+        "county_method"
+      ],
+      "unmappedLinks": [],
+      "missingGraphEdges": [],
+      "disposition": "structural_review_only_primary_source_and_specialist_review_pending"
+    },
+    {
+      "id": "county_crittenden",
+      "route": "/arkansas/counties/crittenden/",
+      "title": "Crittenden County",
+      "baselineWords": 329,
+      "words": 329,
+      "minimum": 250,
+      "wordGate": true,
+      "sections": [
+        "Published inventory and composition",
+        "County-specific comparative interpretation",
+        "Limits and legislative relevance",
+        "Evidence and research priorities"
+      ],
+      "contextualLinks": [
+        "/arkansas/counties/crittenden/bands/",
+        "/bill/eligibility/text/",
+        "/economics/intelligence/evidence/threshold/",
+        "/economics/intelligence/measurement/producer/",
+        "/arkansas/counties/method/"
+      ],
+      "deepSourceIds": [
+        "county_crittenden_bands",
+        "p_eligibility_text",
+        "econ_measure_producer",
+        "county_method"
+      ],
+      "unmappedLinks": [],
+      "missingGraphEdges": [],
+      "disposition": "structural_review_only_primary_source_and_specialist_review_pending"
+    },
+    {
+      "id": "county_cross",
+      "route": "/arkansas/counties/cross/",
+      "title": "Cross County",
+      "baselineWords": 334,
+      "words": 343,
+      "minimum": 250,
+      "wordGate": true,
+      "sections": [
+        "Published inventory and composition",
+        "County-specific comparative interpretation",
+        "Limits and legislative relevance",
+        "Evidence and research priorities"
+      ],
+      "contextualLinks": [
+        "/arkansas/counties/cross/bands/",
+        "/bill/eligibility/text/",
+        "/economics/intelligence/evidence/threshold/",
+        "/economics/intelligence/measurement/producer/",
+        "/arkansas/counties/method/"
+      ],
+      "deepSourceIds": [
+        "county_cross_bands",
+        "p_eligibility_text",
+        "econ_measure_producer",
+        "county_method"
+      ],
+      "unmappedLinks": [],
+      "missingGraphEdges": [],
+      "disposition": "structural_review_only_primary_source_and_specialist_review_pending"
+    },
+    {
+      "id": "county_dallas",
+      "route": "/arkansas/counties/dallas/",
+      "title": "Dallas County",
+      "baselineWords": 331,
+      "words": 340,
+      "minimum": 250,
+      "wordGate": true,
+      "sections": [
+        "Published inventory and composition",
+        "County-specific comparative interpretation",
+        "Limits and legislative relevance",
+        "Evidence and research priorities"
+      ],
+      "contextualLinks": [
+        "/arkansas/counties/dallas/bands/",
+        "/bill/eligibility/text/",
+        "/economics/intelligence/evidence/threshold/",
+        "/economics/intelligence/measurement/producer/",
+        "/arkansas/counties/method/"
+      ],
+      "deepSourceIds": [
+        "county_dallas_bands",
+        "p_eligibility_text",
+        "econ_measure_producer",
+        "county_method"
+      ],
+      "unmappedLinks": [],
+      "missingGraphEdges": [],
+      "disposition": "structural_review_only_primary_source_and_specialist_review_pending"
+    },
+    {
+      "id": "county_desha",
+      "route": "/arkansas/counties/desha/",
+      "title": "Desha County",
+      "baselineWords": 328,
+      "words": 337,
+      "minimum": 250,
+      "wordGate": true,
+      "sections": [
+        "Published inventory and composition",
+        "County-specific comparative interpretation",
+        "Limits and legislative relevance",
+        "Evidence and research priorities"
+      ],
+      "contextualLinks": [
+        "/arkansas/counties/desha/bands/",
+        "/bill/eligibility/text/",
+        "/economics/intelligence/evidence/threshold/",
+        "/economics/intelligence/measurement/producer/",
+        "/arkansas/counties/method/"
+      ],
+      "deepSourceIds": [
+        "county_desha_bands",
+        "p_eligibility_text",
+        "econ_measure_producer",
+        "county_method"
+      ],
+      "unmappedLinks": [],
+      "missingGraphEdges": [],
+      "disposition": "structural_review_only_primary_source_and_specialist_review_pending"
+    },
+    {
+      "id": "county_drew",
+      "route": "/arkansas/counties/drew/",
+      "title": "Drew County",
+      "baselineWords": 331,
+      "words": 331,
+      "minimum": 250,
+      "wordGate": true,
+      "sections": [
+        "Published inventory and composition",
+        "County-specific comparative interpretation",
+        "Limits and legislative relevance",
+        "Evidence and research priorities"
+      ],
+      "contextualLinks": [
+        "/arkansas/counties/drew/bands/",
+        "/bill/eligibility/text/",
+        "/economics/intelligence/evidence/threshold/",
+        "/economics/intelligence/measurement/producer/",
+        "/arkansas/counties/method/"
+      ],
+      "deepSourceIds": [
+        "county_drew_bands",
+        "p_eligibility_text",
+        "econ_measure_producer",
+        "county_method"
+      ],
+      "unmappedLinks": [],
+      "missingGraphEdges": [],
+      "disposition": "structural_review_only_primary_source_and_specialist_review_pending"
+    },
+    {
+      "id": "county_faulkner",
+      "route": "/arkansas/counties/faulkner/",
+      "title": "Faulkner County",
+      "baselineWords": 332,
+      "words": 332,
+      "minimum": 250,
+      "wordGate": true,
+      "sections": [
+        "Published inventory and composition",
+        "County-specific comparative interpretation",
+        "Limits and legislative relevance",
+        "Evidence and research priorities"
+      ],
+      "contextualLinks": [
+        "/arkansas/counties/faulkner/bands/",
+        "/bill/eligibility/text/",
+        "/economics/intelligence/evidence/threshold/",
+        "/economics/intelligence/measurement/producer/",
+        "/arkansas/counties/method/"
+      ],
+      "deepSourceIds": [
+        "county_faulkner_bands",
+        "p_eligibility_text",
+        "econ_measure_producer",
+        "county_method"
+      ],
+      "unmappedLinks": [],
+      "missingGraphEdges": [],
+      "disposition": "structural_review_only_primary_source_and_specialist_review_pending"
+    },
+    {
+      "id": "county_franklin",
+      "route": "/arkansas/counties/franklin/",
+      "title": "Franklin County",
+      "baselineWords": 327,
+      "words": 327,
+      "minimum": 250,
+      "wordGate": true,
+      "sections": [
+        "Published inventory and composition",
+        "County-specific comparative interpretation",
+        "Limits and legislative relevance",
+        "Evidence and research priorities"
+      ],
+      "contextualLinks": [
+        "/arkansas/counties/franklin/bands/",
+        "/bill/eligibility/text/",
+        "/economics/intelligence/evidence/threshold/",
+        "/economics/intelligence/measurement/producer/",
+        "/arkansas/counties/method/"
+      ],
+      "deepSourceIds": [
+        "county_franklin_bands",
+        "p_eligibility_text",
+        "econ_measure_producer",
+        "county_method"
+      ],
+      "unmappedLinks": [],
+      "missingGraphEdges": [],
+      "disposition": "structural_review_only_primary_source_and_specialist_review_pending"
+    },
+    {
+      "id": "county_fulton",
+      "route": "/arkansas/counties/fulton/",
+      "title": "Fulton County",
+      "baselineWords": 329,
+      "words": 329,
+      "minimum": 250,
+      "wordGate": true,
+      "sections": [
+        "Published inventory and composition",
+        "County-specific comparative interpretation",
+        "Limits and legislative relevance",
+        "Evidence and research priorities"
+      ],
+      "contextualLinks": [
+        "/arkansas/counties/fulton/bands/",
+        "/bill/eligibility/text/",
+        "/economics/intelligence/evidence/threshold/",
+        "/economics/intelligence/measurement/producer/",
+        "/arkansas/counties/method/"
+      ],
+      "deepSourceIds": [
+        "county_fulton_bands",
+        "p_eligibility_text",
+        "econ_measure_producer",
+        "county_method"
+      ],
+      "unmappedLinks": [],
+      "missingGraphEdges": [],
+      "disposition": "structural_review_only_primary_source_and_specialist_review_pending"
+    },
+    {
+      "id": "county_garland",
+      "route": "/arkansas/counties/garland/",
+      "title": "Garland County",
+      "baselineWords": 318,
+      "words": 318,
+      "minimum": 250,
+      "wordGate": true,
+      "sections": [
+        "Published inventory and composition",
+        "County-specific comparative interpretation",
+        "Limits and legislative relevance",
+        "Evidence and research priorities"
+      ],
+      "contextualLinks": [
+        "/arkansas/counties/garland/bands/",
+        "/bill/eligibility/text/",
+        "/economics/intelligence/evidence/threshold/",
+        "/economics/intelligence/measurement/producer/",
+        "/arkansas/counties/method/"
+      ],
+      "deepSourceIds": [
+        "county_garland_bands",
+        "p_eligibility_text",
+        "econ_measure_producer",
+        "county_method"
+      ],
+      "unmappedLinks": [],
+      "missingGraphEdges": [],
+      "disposition": "structural_review_only_primary_source_and_specialist_review_pending"
+    },
+    {
+      "id": "county_grant",
+      "route": "/arkansas/counties/grant/",
+      "title": "Grant County",
+      "baselineWords": 328,
+      "words": 328,
+      "minimum": 250,
+      "wordGate": true,
+      "sections": [
+        "Published inventory and composition",
+        "County-specific comparative interpretation",
+        "Limits and legislative relevance",
+        "Evidence and research priorities"
+      ],
+      "contextualLinks": [
+        "/arkansas/counties/grant/bands/",
+        "/bill/eligibility/text/",
+        "/economics/intelligence/evidence/threshold/",
+        "/economics/intelligence/measurement/producer/",
+        "/arkansas/counties/method/"
+      ],
+      "deepSourceIds": [
+        "county_grant_bands",
+        "p_eligibility_text",
+        "econ_measure_producer",
+        "county_method"
+      ],
+      "unmappedLinks": [],
+      "missingGraphEdges": [],
+      "disposition": "structural_review_only_primary_source_and_specialist_review_pending"
+    },
+    {
+      "id": "county_greene",
+      "route": "/arkansas/counties/greene/",
+      "title": "Greene County",
+      "baselineWords": 330,
+      "words": 330,
+      "minimum": 250,
+      "wordGate": true,
+      "sections": [
+        "Published inventory and composition",
+        "County-specific comparative interpretation",
+        "Limits and legislative relevance",
+        "Evidence and research priorities"
+      ],
+      "contextualLinks": [
+        "/arkansas/counties/greene/bands/",
+        "/bill/eligibility/text/",
+        "/economics/intelligence/evidence/threshold/",
+        "/economics/intelligence/measurement/producer/",
+        "/arkansas/counties/method/"
+      ],
+      "deepSourceIds": [
+        "county_greene_bands",
+        "p_eligibility_text",
+        "econ_measure_producer",
+        "county_method"
+      ],
+      "unmappedLinks": [],
+      "missingGraphEdges": [],
+      "disposition": "structural_review_only_primary_source_and_specialist_review_pending"
+    },
+    {
+      "id": "county_hempstead",
+      "route": "/arkansas/counties/hempstead/",
+      "title": "Hempstead County",
+      "baselineWords": 330,
+      "words": 330,
+      "minimum": 250,
+      "wordGate": true,
+      "sections": [
+        "Published inventory and composition",
+        "County-specific comparative interpretation",
+        "Limits and legislative relevance",
+        "Evidence and research priorities"
+      ],
+      "contextualLinks": [
+        "/arkansas/counties/hempstead/bands/",
+        "/bill/eligibility/text/",
+        "/economics/intelligence/evidence/threshold/",
+        "/economics/intelligence/measurement/producer/",
+        "/arkansas/counties/method/"
+      ],
+      "deepSourceIds": [
+        "county_hempstead_bands",
+        "p_eligibility_text",
+        "econ_measure_producer",
+        "county_method"
+      ],
+      "unmappedLinks": [],
+      "missingGraphEdges": [],
+      "disposition": "structural_review_only_primary_source_and_specialist_review_pending"
+    },
+    {
+      "id": "county_hot-spring",
+      "route": "/arkansas/counties/hot-spring/",
+      "title": "Hot Spring County",
+      "baselineWords": 327,
+      "words": 327,
+      "minimum": 250,
+      "wordGate": true,
+      "sections": [
+        "Published inventory and composition",
+        "County-specific comparative interpretation",
+        "Limits and legislative relevance",
+        "Evidence and research priorities"
+      ],
+      "contextualLinks": [
+        "/arkansas/counties/hot-spring/bands/",
+        "/bill/eligibility/text/",
+        "/economics/intelligence/evidence/threshold/",
+        "/economics/intelligence/measurement/producer/",
+        "/arkansas/counties/method/"
+      ],
+      "deepSourceIds": [
+        "county_hot-spring_bands",
+        "p_eligibility_text",
+        "econ_measure_producer",
+        "county_method"
+      ],
+      "unmappedLinks": [],
+      "missingGraphEdges": [],
+      "disposition": "structural_review_only_primary_source_and_specialist_review_pending"
+    }
+  ],
+  "corrections": [
+    {
+      "id": "county_craighead",
+      "before": "The reported county inventory represents 0.00 percent of statewide layers. This is not a share of annual production or sales and cannot be assigned to small-band farms. The [exact eligibility wording](/bill/eligibility/text/) imposes conditions beyond flock size. Table 19 shows no farms in the mixed 400–3,199 band for this county; the smaller-band count therefore also equals the count below 700 in this census snapshot, not the count of legally eligible sellers. The [statewide threshold analysis](/economics/intelligence/evidence/threshold/) explains why the statewide calculation differs.",
+      "after": "The reported county inventory represents less than 0.005 percent of statewide reported layers (rounds to 0.00 percent, not zero). This is not a share of annual production or sales and cannot be assigned to small-band farms. The [exact eligibility wording](/bill/eligibility/text/) imposes conditions beyond flock size. Table 19 shows no farms in the mixed 400–3,199 band for this county; the smaller-band count therefore also equals the count below 700 in this census snapshot, not the count of legally eligible sellers. The [statewide threshold analysis](/economics/intelligence/evidence/threshold/) explains why the statewide calculation differs."
+    },
+    {
+      "id": "county_cross",
+      "before": "The reported county inventory represents 0.00 percent of statewide layers. This is not a share of annual production or sales and cannot be assigned to small-band farms. The [exact eligibility wording](/bill/eligibility/text/) imposes conditions beyond flock size. Table 19 shows no farms in the mixed 400–3,199 band for this county; the smaller-band count therefore also equals the count below 700 in this census snapshot, not the count of legally eligible sellers. The [statewide threshold analysis](/economics/intelligence/evidence/threshold/) explains why the statewide calculation differs.",
+      "after": "The reported county inventory represents less than 0.005 percent of statewide reported layers (rounds to 0.00 percent, not zero). This is not a share of annual production or sales and cannot be assigned to small-band farms. The [exact eligibility wording](/bill/eligibility/text/) imposes conditions beyond flock size. Table 19 shows no farms in the mixed 400–3,199 band for this county; the smaller-band count therefore also equals the count below 700 in this census snapshot, not the count of legally eligible sellers. The [statewide threshold analysis](/economics/intelligence/evidence/threshold/) explains why the statewide calculation differs."
+    },
+    {
+      "id": "county_dallas",
+      "before": "The reported county inventory represents 0.00 percent of statewide layers. This is not a share of annual production or sales and cannot be assigned to small-band farms. The [exact eligibility wording](/bill/eligibility/text/) imposes conditions beyond flock size. Table 19 shows no farms in the mixed 400–3,199 band for this county; the smaller-band count therefore also equals the count below 700 in this census snapshot, not the count of legally eligible sellers. The [statewide threshold analysis](/economics/intelligence/evidence/threshold/) explains why the statewide calculation differs.",
+      "after": "The reported county inventory represents less than 0.005 percent of statewide reported layers (rounds to 0.00 percent, not zero). This is not a share of annual production or sales and cannot be assigned to small-band farms. The [exact eligibility wording](/bill/eligibility/text/) imposes conditions beyond flock size. Table 19 shows no farms in the mixed 400–3,199 band for this county; the smaller-band count therefore also equals the count below 700 in this census snapshot, not the count of legally eligible sellers. The [statewide threshold analysis](/economics/intelligence/evidence/threshold/) explains why the statewide calculation differs."
+    },
+    {
+      "id": "county_desha",
+      "before": "The reported county inventory represents 0.00 percent of statewide layers. This is not a share of annual production or sales and cannot be assigned to small-band farms. The [exact eligibility wording](/bill/eligibility/text/) imposes conditions beyond flock size. Table 19 shows no farms in the mixed 400–3,199 band for this county; the smaller-band count therefore also equals the count below 700 in this census snapshot, not the count of legally eligible sellers. The [statewide threshold analysis](/economics/intelligence/evidence/threshold/) explains why the statewide calculation differs.",
+      "after": "The reported county inventory represents less than 0.005 percent of statewide reported layers (rounds to 0.00 percent, not zero). This is not a share of annual production or sales and cannot be assigned to small-band farms. The [exact eligibility wording](/bill/eligibility/text/) imposes conditions beyond flock size. Table 19 shows no farms in the mixed 400–3,199 band for this county; the smaller-band count therefore also equals the count below 700 in this census snapshot, not the count of legally eligible sellers. The [statewide threshold analysis](/economics/intelligence/evidence/threshold/) explains why the statewide calculation differs."
+    }
+  ],
+  "duplicateParagraphs": [
+    {
+      "paragraph": "The reported county inventory represents less than 0.005 percent of statewide reported layers (rounds to 0.00 percent, not zero). This is not a share of annual production or sales and cannot be assigned to small-band farms. The exact eligibility wording imposes conditions beyond flock size. Table 19 shows no farms in the mixed 400–3,199 band for this county; the smaller-band count therefore also equals the count below 700 in this census snapshot, not the count of legally eligible sellers. The statewide threshold analysis explains why the statewide calculation differs.",
+      "narrativeIds": [
+        "county_craighead",
+        "county_cross",
+        "county_dallas",
+        "county_desha"
+      ],
+      "disposition": "review repeated interpretation for county-specific value"
+    },
+    {
+      "paragraph": "The producer observation worksheet provides a framework for future lawful observations of actual quantities, time and cost, but no local observations have been collected. The county methodology documents the source conventions, including suppression and zero counts. On December 7, 2026 the official USDA Table 19 extracted text was reopened and all five archived inventory fields for this county matched; fresh screenshot rendering failed. No original data were modified. Current flock counts, actual household sales, demand, producer demographics and incremental economic effects remain unmeasured. The 2022 inventory is a historical cross-section rather than a current market census.",
+      "narrativeIds": [
+        "county_craighead",
+        "county_crawford",
+        "county_crittenden",
+        "county_cross",
+        "county_dallas",
+        "county_desha",
+        "county_drew",
+        "county_faulkner",
+        "county_franklin",
+        "county_fulton",
+        "county_garland",
+        "county_grant",
+        "county_greene",
+        "county_hempstead",
+        "county_hot-spring"
+      ],
+      "disposition": "retain common methodological caveat; review local specificity"
+    },
+    {
+      "paragraph": "The reported county inventory represents 0.01 percent of statewide layers. This is not a share of annual production or sales and cannot be assigned to small-band farms. The exact eligibility wording imposes conditions beyond flock size. Table 19 shows no farms in the mixed 400–3,199 band for this county; the smaller-band count therefore also equals the count below 700 in this census snapshot, not the count of legally eligible sellers. The statewide threshold analysis explains why the statewide calculation differs.",
+      "narrativeIds": [
+        "county_crawford",
+        "county_crittenden",
+        "county_grant",
+        "county_greene"
+      ],
+      "disposition": "review repeated interpretation for county-specific value"
+    }
+  ]
+}

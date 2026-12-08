@@ -1,0 +1,536 @@
+{
+  "pass": "UE-078.08",
+  "sourceModule": "website/county-analyses-01.mjs",
+  "baseline": "4efdb547fba0f89a7279e9ed1e1006352aaae4ca",
+  "rows": [
+    {
+      "id": "county_arkansas",
+      "route": "/arkansas/counties/arkansas/",
+      "title": "Arkansas County",
+      "baselineWords": 312,
+      "words": 320,
+      "minimum": 250,
+      "wordGate": true,
+      "sections": [
+        "Published inventory and composition",
+        "Comparative interpretation",
+        "Limits and legislative relevance",
+        "Research priorities and source audit"
+      ],
+      "contextualLinks": [
+        "/arkansas/counties/arkansas/bands/",
+        "/bill/eligibility/text/",
+        "/economics/intelligence/evidence/threshold/",
+        "/economics/intelligence/measurement/producer/",
+        "/arkansas/counties/method/"
+      ],
+      "deepSourceIds": [
+        "county_arkansas_bands",
+        "p_eligibility_text",
+        "econ_measure_producer",
+        "county_method"
+      ],
+      "unmappedLinks": [],
+      "missingGraphEdges": [],
+      "disposition": "structural_review_only_primary_source_and_specialist_review_pending"
+    },
+    {
+      "id": "county_ashley",
+      "route": "/arkansas/counties/ashley/",
+      "title": "Ashley County",
+      "baselineWords": 307,
+      "words": 307,
+      "minimum": 250,
+      "wordGate": true,
+      "sections": [
+        "Published inventory and composition",
+        "Comparative interpretation",
+        "Limits and legislative relevance",
+        "Research priorities and source audit"
+      ],
+      "contextualLinks": [
+        "/arkansas/counties/ashley/bands/",
+        "/bill/eligibility/text/",
+        "/economics/intelligence/evidence/threshold/",
+        "/economics/intelligence/measurement/producer/",
+        "/arkansas/counties/method/"
+      ],
+      "deepSourceIds": [
+        "county_ashley_bands",
+        "p_eligibility_text",
+        "econ_measure_producer",
+        "county_method"
+      ],
+      "unmappedLinks": [],
+      "missingGraphEdges": [],
+      "disposition": "structural_review_only_primary_source_and_specialist_review_pending"
+    },
+    {
+      "id": "county_baxter",
+      "route": "/arkansas/counties/baxter/",
+      "title": "Baxter County",
+      "baselineWords": 304,
+      "words": 304,
+      "minimum": 250,
+      "wordGate": true,
+      "sections": [
+        "Published inventory and composition",
+        "Comparative interpretation",
+        "Limits and legislative relevance",
+        "Research priorities and source audit"
+      ],
+      "contextualLinks": [
+        "/arkansas/counties/baxter/bands/",
+        "/bill/eligibility/text/",
+        "/economics/intelligence/evidence/threshold/",
+        "/economics/intelligence/measurement/producer/",
+        "/arkansas/counties/method/"
+      ],
+      "deepSourceIds": [
+        "county_baxter_bands",
+        "p_eligibility_text",
+        "econ_measure_producer",
+        "county_method"
+      ],
+      "unmappedLinks": [],
+      "missingGraphEdges": [],
+      "disposition": "structural_review_only_primary_source_and_specialist_review_pending"
+    },
+    {
+      "id": "county_benton",
+      "route": "/arkansas/counties/benton/",
+      "title": "Benton County",
+      "baselineWords": 303,
+      "words": 303,
+      "minimum": 250,
+      "wordGate": true,
+      "sections": [
+        "Published inventory and composition",
+        "Comparative interpretation",
+        "Limits and legislative relevance",
+        "Research priorities and source audit"
+      ],
+      "contextualLinks": [
+        "/arkansas/counties/benton/bands/",
+        "/bill/eligibility/text/",
+        "/economics/intelligence/evidence/threshold/",
+        "/economics/intelligence/measurement/producer/",
+        "/arkansas/counties/method/"
+      ],
+      "deepSourceIds": [
+        "county_benton_bands",
+        "p_eligibility_text",
+        "econ_measure_producer",
+        "county_method"
+      ],
+      "unmappedLinks": [],
+      "missingGraphEdges": [],
+      "disposition": "structural_review_only_primary_source_and_specialist_review_pending"
+    },
+    {
+      "id": "county_boone",
+      "route": "/arkansas/counties/boone/",
+      "title": "Boone County",
+      "baselineWords": 306,
+      "words": 306,
+      "minimum": 250,
+      "wordGate": true,
+      "sections": [
+        "Published inventory and composition",
+        "Comparative interpretation",
+        "Limits and legislative relevance",
+        "Research priorities and source audit"
+      ],
+      "contextualLinks": [
+        "/arkansas/counties/boone/bands/",
+        "/bill/eligibility/text/",
+        "/economics/intelligence/evidence/threshold/",
+        "/economics/intelligence/measurement/producer/",
+        "/arkansas/counties/method/"
+      ],
+      "deepSourceIds": [
+        "county_boone_bands",
+        "p_eligibility_text",
+        "econ_measure_producer",
+        "county_method"
+      ],
+      "unmappedLinks": [],
+      "missingGraphEdges": [],
+      "disposition": "structural_review_only_primary_source_and_specialist_review_pending"
+    },
+    {
+      "id": "county_bradley",
+      "route": "/arkansas/counties/bradley/",
+      "title": "Bradley County",
+      "baselineWords": 305,
+      "words": 305,
+      "minimum": 250,
+      "wordGate": true,
+      "sections": [
+        "Published inventory and composition",
+        "Comparative interpretation",
+        "Limits and legislative relevance",
+        "Research priorities and source audit"
+      ],
+      "contextualLinks": [
+        "/arkansas/counties/bradley/bands/",
+        "/bill/eligibility/text/",
+        "/economics/intelligence/evidence/threshold/",
+        "/economics/intelligence/measurement/producer/",
+        "/arkansas/counties/method/"
+      ],
+      "deepSourceIds": [
+        "county_bradley_bands",
+        "p_eligibility_text",
+        "econ_measure_producer",
+        "county_method"
+      ],
+      "unmappedLinks": [],
+      "missingGraphEdges": [],
+      "disposition": "structural_review_only_primary_source_and_specialist_review_pending"
+    },
+    {
+      "id": "county_calhoun",
+      "route": "/arkansas/counties/calhoun/",
+      "title": "Calhoun County",
+      "baselineWords": 301,
+      "words": 309,
+      "minimum": 250,
+      "wordGate": true,
+      "sections": [
+        "Published inventory and composition",
+        "Comparative interpretation",
+        "Limits and legislative relevance",
+        "Research priorities and source audit"
+      ],
+      "contextualLinks": [
+        "/arkansas/counties/calhoun/bands/",
+        "/bill/eligibility/text/",
+        "/economics/intelligence/evidence/threshold/",
+        "/economics/intelligence/measurement/producer/",
+        "/arkansas/counties/method/"
+      ],
+      "deepSourceIds": [
+        "county_calhoun_bands",
+        "p_eligibility_text",
+        "econ_measure_producer",
+        "county_method"
+      ],
+      "unmappedLinks": [],
+      "missingGraphEdges": [],
+      "disposition": "structural_review_only_primary_source_and_specialist_review_pending"
+    },
+    {
+      "id": "county_carroll",
+      "route": "/arkansas/counties/carroll/",
+      "title": "Carroll County",
+      "baselineWords": 307,
+      "words": 307,
+      "minimum": 250,
+      "wordGate": true,
+      "sections": [
+        "Published inventory and composition",
+        "Comparative interpretation",
+        "Limits and legislative relevance",
+        "Research priorities and source audit"
+      ],
+      "contextualLinks": [
+        "/arkansas/counties/carroll/bands/",
+        "/bill/eligibility/text/",
+        "/economics/intelligence/evidence/threshold/",
+        "/economics/intelligence/measurement/producer/",
+        "/arkansas/counties/method/"
+      ],
+      "deepSourceIds": [
+        "county_carroll_bands",
+        "p_eligibility_text",
+        "econ_measure_producer",
+        "county_method"
+      ],
+      "unmappedLinks": [],
+      "missingGraphEdges": [],
+      "disposition": "structural_review_only_primary_source_and_specialist_review_pending"
+    },
+    {
+      "id": "county_chicot",
+      "route": "/arkansas/counties/chicot/",
+      "title": "Chicot County",
+      "baselineWords": 303,
+      "words": 311,
+      "minimum": 250,
+      "wordGate": true,
+      "sections": [
+        "Published inventory and composition",
+        "Comparative interpretation",
+        "Limits and legislative relevance",
+        "Research priorities and source audit"
+      ],
+      "contextualLinks": [
+        "/arkansas/counties/chicot/bands/",
+        "/bill/eligibility/text/",
+        "/economics/intelligence/evidence/threshold/",
+        "/economics/intelligence/measurement/producer/",
+        "/arkansas/counties/method/"
+      ],
+      "deepSourceIds": [
+        "county_chicot_bands",
+        "p_eligibility_text",
+        "econ_measure_producer",
+        "county_method"
+      ],
+      "unmappedLinks": [],
+      "missingGraphEdges": [],
+      "disposition": "structural_review_only_primary_source_and_specialist_review_pending"
+    },
+    {
+      "id": "county_clark",
+      "route": "/arkansas/counties/clark/",
+      "title": "Clark County",
+      "baselineWords": 300,
+      "words": 300,
+      "minimum": 250,
+      "wordGate": true,
+      "sections": [
+        "Published inventory and composition",
+        "Comparative interpretation",
+        "Limits and legislative relevance",
+        "Research priorities and source audit"
+      ],
+      "contextualLinks": [
+        "/arkansas/counties/clark/bands/",
+        "/bill/eligibility/text/",
+        "/economics/intelligence/evidence/threshold/",
+        "/economics/intelligence/measurement/producer/",
+        "/arkansas/counties/method/"
+      ],
+      "deepSourceIds": [
+        "county_clark_bands",
+        "p_eligibility_text",
+        "econ_measure_producer",
+        "county_method"
+      ],
+      "unmappedLinks": [],
+      "missingGraphEdges": [],
+      "disposition": "structural_review_only_primary_source_and_specialist_review_pending"
+    },
+    {
+      "id": "county_clay",
+      "route": "/arkansas/counties/clay/",
+      "title": "Clay County",
+      "baselineWords": 301,
+      "words": 309,
+      "minimum": 250,
+      "wordGate": true,
+      "sections": [
+        "Published inventory and composition",
+        "Comparative interpretation",
+        "Limits and legislative relevance",
+        "Research priorities and source audit"
+      ],
+      "contextualLinks": [
+        "/arkansas/counties/clay/bands/",
+        "/bill/eligibility/text/",
+        "/economics/intelligence/evidence/threshold/",
+        "/economics/intelligence/measurement/producer/",
+        "/arkansas/counties/method/"
+      ],
+      "deepSourceIds": [
+        "county_clay_bands",
+        "p_eligibility_text",
+        "econ_measure_producer",
+        "county_method"
+      ],
+      "unmappedLinks": [],
+      "missingGraphEdges": [],
+      "disposition": "structural_review_only_primary_source_and_specialist_review_pending"
+    },
+    {
+      "id": "county_cleburne",
+      "route": "/arkansas/counties/cleburne/",
+      "title": "Cleburne County",
+      "baselineWords": 303,
+      "words": 303,
+      "minimum": 250,
+      "wordGate": true,
+      "sections": [
+        "Published inventory and composition",
+        "Comparative interpretation",
+        "Limits and legislative relevance",
+        "Research priorities and source audit"
+      ],
+      "contextualLinks": [
+        "/arkansas/counties/cleburne/bands/",
+        "/bill/eligibility/text/",
+        "/economics/intelligence/evidence/threshold/",
+        "/economics/intelligence/measurement/producer/",
+        "/arkansas/counties/method/"
+      ],
+      "deepSourceIds": [
+        "county_cleburne_bands",
+        "p_eligibility_text",
+        "econ_measure_producer",
+        "county_method"
+      ],
+      "unmappedLinks": [],
+      "missingGraphEdges": [],
+      "disposition": "structural_review_only_primary_source_and_specialist_review_pending"
+    },
+    {
+      "id": "county_cleveland",
+      "route": "/arkansas/counties/cleveland/",
+      "title": "Cleveland County",
+      "baselineWords": 305,
+      "words": 305,
+      "minimum": 250,
+      "wordGate": true,
+      "sections": [
+        "Published inventory and composition",
+        "Comparative interpretation",
+        "Limits and legislative relevance",
+        "Research priorities and source audit"
+      ],
+      "contextualLinks": [
+        "/arkansas/counties/cleveland/bands/",
+        "/bill/eligibility/text/",
+        "/economics/intelligence/evidence/threshold/",
+        "/economics/intelligence/measurement/producer/",
+        "/arkansas/counties/method/"
+      ],
+      "deepSourceIds": [
+        "county_cleveland_bands",
+        "p_eligibility_text",
+        "econ_measure_producer",
+        "county_method"
+      ],
+      "unmappedLinks": [],
+      "missingGraphEdges": [],
+      "disposition": "structural_review_only_primary_source_and_specialist_review_pending"
+    },
+    {
+      "id": "county_columbia",
+      "route": "/arkansas/counties/columbia/",
+      "title": "Columbia County",
+      "baselineWords": 304,
+      "words": 304,
+      "minimum": 250,
+      "wordGate": true,
+      "sections": [
+        "Published inventory and composition",
+        "Comparative interpretation",
+        "Limits and legislative relevance",
+        "Research priorities and source audit"
+      ],
+      "contextualLinks": [
+        "/arkansas/counties/columbia/bands/",
+        "/bill/eligibility/text/",
+        "/economics/intelligence/evidence/threshold/",
+        "/economics/intelligence/measurement/producer/",
+        "/arkansas/counties/method/"
+      ],
+      "deepSourceIds": [
+        "county_columbia_bands",
+        "p_eligibility_text",
+        "econ_measure_producer",
+        "county_method"
+      ],
+      "unmappedLinks": [],
+      "missingGraphEdges": [],
+      "disposition": "structural_review_only_primary_source_and_specialist_review_pending"
+    },
+    {
+      "id": "county_conway",
+      "route": "/arkansas/counties/conway/",
+      "title": "Conway County",
+      "baselineWords": 300,
+      "words": 300,
+      "minimum": 250,
+      "wordGate": true,
+      "sections": [
+        "Published inventory and composition",
+        "Comparative interpretation",
+        "Limits and legislative relevance",
+        "Research priorities and source audit"
+      ],
+      "contextualLinks": [
+        "/arkansas/counties/conway/bands/",
+        "/bill/eligibility/text/",
+        "/economics/intelligence/evidence/threshold/",
+        "/economics/intelligence/measurement/producer/",
+        "/arkansas/counties/method/"
+      ],
+      "deepSourceIds": [
+        "county_conway_bands",
+        "p_eligibility_text",
+        "econ_measure_producer",
+        "county_method"
+      ],
+      "unmappedLinks": [],
+      "missingGraphEdges": [],
+      "disposition": "structural_review_only_primary_source_and_specialist_review_pending"
+    }
+  ],
+  "corrections": [
+    {
+      "id": "county_arkansas",
+      "before": "The county accounts for 0.00 percent of statewide reported layers. This ratio concerns inventory, not annual egg output, and cannot be assigned to the smaller bands. The [exact eligibility language](/bill/eligibility/text/) includes a threshold below 700 hens and other transaction conditions. The census categories do not establish own-flock sales, household buyers or current eligibility. The [statewide threshold analysis](/economics/intelligence/evidence/threshold/) explains the mixed-band limitation.",
+      "after": "The county accounts for less than 0.005 percent of statewide reported layers (rounds to 0.00 percent, not zero). This ratio concerns inventory, not annual egg output, and cannot be assigned to the smaller bands. The [exact eligibility language](/bill/eligibility/text/) includes a threshold below 700 hens and other transaction conditions. The census categories do not establish own-flock sales, household buyers or current eligibility. The [statewide threshold analysis](/economics/intelligence/evidence/threshold/) explains the mixed-band limitation."
+    },
+    {
+      "id": "county_calhoun",
+      "before": "The county accounts for 0.00 percent of statewide reported layers. This ratio concerns inventory, not annual egg output, and cannot be assigned to the smaller bands. The [exact eligibility language](/bill/eligibility/text/) includes a threshold below 700 hens and other transaction conditions. The census categories do not establish own-flock sales, household buyers or current eligibility. The [statewide threshold analysis](/economics/intelligence/evidence/threshold/) explains the mixed-band limitation.",
+      "after": "The county accounts for less than 0.005 percent of statewide reported layers (rounds to 0.00 percent, not zero). This ratio concerns inventory, not annual egg output, and cannot be assigned to the smaller bands. The [exact eligibility language](/bill/eligibility/text/) includes a threshold below 700 hens and other transaction conditions. The census categories do not establish own-flock sales, household buyers or current eligibility. The [statewide threshold analysis](/economics/intelligence/evidence/threshold/) explains the mixed-band limitation."
+    },
+    {
+      "id": "county_chicot",
+      "before": "The county accounts for 0.00 percent of statewide reported layers. This ratio concerns inventory, not annual egg output, and cannot be assigned to the smaller bands. The [exact eligibility language](/bill/eligibility/text/) includes a threshold below 700 hens and other transaction conditions. The census categories do not establish own-flock sales, household buyers or current eligibility. The [statewide threshold analysis](/economics/intelligence/evidence/threshold/) explains the mixed-band limitation.",
+      "after": "The county accounts for less than 0.005 percent of statewide reported layers (rounds to 0.00 percent, not zero). This ratio concerns inventory, not annual egg output, and cannot be assigned to the smaller bands. The [exact eligibility language](/bill/eligibility/text/) includes a threshold below 700 hens and other transaction conditions. The census categories do not establish own-flock sales, household buyers or current eligibility. The [statewide threshold analysis](/economics/intelligence/evidence/threshold/) explains the mixed-band limitation."
+    },
+    {
+      "id": "county_clay",
+      "before": "The county accounts for 0.00 percent of statewide reported layers. This ratio concerns inventory, not annual egg output, and cannot be assigned to the smaller bands. The [exact eligibility language](/bill/eligibility/text/) includes a threshold below 700 hens and other transaction conditions. The census categories do not establish own-flock sales, household buyers or current eligibility. The [statewide threshold analysis](/economics/intelligence/evidence/threshold/) explains the mixed-band limitation.",
+      "after": "The county accounts for less than 0.005 percent of statewide reported layers (rounds to 0.00 percent, not zero). This ratio concerns inventory, not annual egg output, and cannot be assigned to the smaller bands. The [exact eligibility language](/bill/eligibility/text/) includes a threshold below 700 hens and other transaction conditions. The census categories do not establish own-flock sales, household buyers or current eligibility. The [statewide threshold analysis](/economics/intelligence/evidence/threshold/) explains the mixed-band limitation."
+    }
+  ],
+  "duplicateParagraphs": [
+    {
+      "paragraph": "The county accounts for less than 0.005 percent of statewide reported layers (rounds to 0.00 percent, not zero). This ratio concerns inventory, not annual egg output, and cannot be assigned to the smaller bands. The exact eligibility language includes a threshold below 700 hens and other transaction conditions. The census categories do not establish own-flock sales, household buyers or current eligibility. The statewide threshold analysis explains the mixed-band limitation.",
+      "narrativeIds": [
+        "county_arkansas",
+        "county_calhoun",
+        "county_chicot",
+        "county_clay"
+      ],
+      "disposition": "review repeated interpretation for county-specific value"
+    },
+    {
+      "paragraph": "A local follow-up should distinguish household use, lawful sales, actual quantities and handling costs before estimating any policy effect. The producer observation worksheet is an offline research instrument, not collected evidence. The county methodology documents the source conventions and statewide reconciliation. The alternate USDA Table 19 PDF text was reopened on December 7, 2026 and the relevant county entries corroborate the archived transcription; fresh screenshot rendering was unavailable. The original dataset is retained. No local demand, demographic profile, economic impact or historical trend is inferred from this single inventory snapshot.",
+      "narrativeIds": [
+        "county_arkansas",
+        "county_ashley",
+        "county_baxter",
+        "county_benton",
+        "county_boone",
+        "county_bradley",
+        "county_calhoun",
+        "county_carroll",
+        "county_chicot",
+        "county_clark",
+        "county_clay",
+        "county_cleburne",
+        "county_cleveland",
+        "county_columbia",
+        "county_conway"
+      ],
+      "disposition": "retain common methodological caveat; review local specificity"
+    },
+    {
+      "paragraph": "No county layer share or mean can be calculated from the withheld total. Suppression is retained without imputation or attempted reconstruction. The exact eligibility language includes a threshold below 700 hens and other transaction conditions. The census categories do not establish own-flock sales, household buyers or current eligibility. The statewide threshold analysis explains the mixed-band limitation.",
+      "narrativeIds": [
+        "county_clark",
+        "county_cleburne",
+        "county_conway"
+      ],
+      "disposition": "retain common methodological caveat; review local specificity"
+    }
+  ]
+}
