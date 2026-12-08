@@ -27,7 +27,7 @@ export const legalAnalyses={
     ],
     [
       "Reconstruct the statutory amendment chain",
-      "A reliable consolidated-code crosswalk needs separate entries for Act 467 section 1, Act 598 sections 1–7, and Act 285 section 1. The first two revise the threshold within the existing retailer pathway; the third modifies a retail container-transfer prohibition. Act 598 also changes definitions, administrative duties, permits and direct-delivery obligations. The current administrative text cannot substitute for a complete consolidated-code check. Record approval dates separately from operative dates and request counsel verification of subsequent amendments before treating this crosswalk as final."
+      "A reliable consolidated-code crosswalk needs separate entries for [Act 467](/bill/history/2023-467/) section 1, [Act 598](/bill/history/2023-598/) sections 1–7, and [Act 285](/bill/history/2025-285/) section 1. The first two revise the threshold within the existing retailer pathway; the third modifies a retail container-transfer prohibition. Act 598 also changes definitions, administrative duties, permits and direct-delivery obligations. The current administrative text cannot substitute for a complete consolidated-code check. Record approval dates separately from operative dates and request counsel verification of subsequent amendments before treating this crosswalk as final."
     ]
   ],
   "/legislators/legal/federal/": [
@@ -87,7 +87,7 @@ export const legalAnalyses={
     ],
     [
       "Maintain a discrepancy and decision register",
-      "The most concrete source discrepancy is between Act 285's limited replacement exception and the general prohibition still displayed in 2 CAR 157-103(c). Document the act, rule, affected actor and matching-product conditions without declaring the rule invalid. Obtain the agency's current interpretation and counsel's account of applicable legal hierarchy. Track this separately from the proposed household pathway so a resolution of one question cannot silently broaden the other. Mark the official consolidated-code review and historical operative-date determination as incomplete."
+      "The most concrete source discrepancy is between [Act 285](/bill/history/2025-285/)'s limited replacement exception and the general prohibition still displayed in [2 CAR 157-103](/legislators/legal/rule/)(c). Document the act, rule, affected actor and matching-product conditions without declaring the rule invalid. Obtain the agency's current interpretation and counsel's account of applicable legal hierarchy. Track this separately from the proposed household pathway so a resolution of one question cannot silently broaden the other. Mark the official consolidated-code review and historical operative-date determination as incomplete."
     ]
   ],
   "/legislators/legal/findings/retailer/": [
@@ -117,7 +117,7 @@ export const legalAnalyses={
     ],
     [
       "Identify the producer in the threshold test",
-      "The enacted language of Act 467 section 1 and Act 598 section 2 attaches the flock-size limit to the supplying producer, despite the phrasing of the SB338 title. Under the current retailer rule, acquisition directly from a qualifying producer is accompanied by an origin invoice and other conditions. The proposed household exception instead evaluates the seller and household purchaser. Counsel should assess the present direct-sale framework on its own terms and avoid treating the historic retailer exception as evidence that the proposed route is already available."
+      "The enacted language of [Act 467](/bill/history/2023-467/) section 1 and [Act 598](/bill/history/2023-598/) section 2 attaches the flock-size limit to the supplying producer, despite the phrasing of the SB338 title. Under the current retailer rule, acquisition directly from a qualifying producer is accompanied by an origin invoice and other conditions. The proposed household exception instead evaluates the seller and household purchaser. Counsel should assess the present direct-sale framework on its own terms and avoid treating the historic retailer exception as evidence that the proposed route is already available."
     ]
   ],
   "/legislators/legal/findings/repackaging/": [
@@ -147,7 +147,7 @@ export const legalAnalyses={
     ],
     [
       "Specify the discrepancy rather than assume implied repeal",
-      "Act 285, approved March 12, 2025, amended section 20-58-207(e) to allow replacement of missing or broken eggs subject to matching packer, grade, size, date or lot identifier, brand and visible cleanliness. The official rule retrieved for this review still states a general transfer prohibition. A retailer's proposed action should be evaluated against the precise statutory conditions, not a broad paraphrase of the act. Obtain the operative date and agency reconciliation; neither unrestricted repacking nor unwashed acquisition follows from the amendment."
+      "[Act 285](/bill/history/2025-285/), approved March 12, 2025, amended section 20-58-207(e) to allow replacement of missing or broken eggs subject to matching packer, grade, size, date or lot identifier, brand and visible cleanliness. The official rule retrieved for this review still states a general transfer prohibition. A retailer's proposed action should be evaluated against the precise statutory conditions, not a broad paraphrase of the act. Obtain the operative date and agency reconciliation; neither unrestricted repacking nor unwashed acquisition follows from the amendment."
     ]
   ],
   "/legislators/legal/findings/grading/": [
@@ -177,7 +177,7 @@ export const legalAnalyses={
     ],
     [
       "Check freshness language independently of grade",
-      "Act 598 section 4 modifies section 20-58-207(b)(3), retaining the restriction on representing eggs as fresh unless the required grade standard is met. Section 6 restates grade and size display in section 20-58-208(a). The draft names specific cross-references for the household exception. Review whether these references cover all intended truthful washing and grading descriptions without changing freshness claims. A processing-history label is not an assertion about measured grade, microbiological safety or time since laying."
+      "[Act 598](/bill/history/2023-598/) section 4 modifies section 20-58-207(b)(3), retaining the restriction on representing eggs as fresh unless the required grade standard is met. Section 6 restates grade and size display in section 20-58-208(a). The draft names specific cross-references for the household exception. Review whether these references cover all intended truthful washing and grading descriptions without changing freshness claims. A processing-history label is not an assertion about measured grade, microbiological safety or time since laying."
     ]
   ],
   "/legislators/legal/findings/permit/": [
@@ -207,7 +207,7 @@ export const legalAnalyses={
     ],
     [
       "Separate permits from the flock-size exception",
-      "Act 598 section 6 changed the permit terminology in section 20-58-209, while subsection (d) refers to specified processing and candling facilities. The text also addresses permit posting, annual permit periods and relocation with departmental consent. These features do not resolve whether an ordinary farm packing arrangement falls within a permit category. Request a written classification of actual operations and distinguish facility approval from transaction eligibility. The proposed household exception expressly preserves otherwise applicable permits."
+      "[Act 598](/bill/history/2023-598/) section 6 changed the permit terminology in section 20-58-209, while subsection (d) refers to specified processing and candling facilities. The text also addresses permit posting, annual permit periods and relocation with departmental consent. These features do not resolve whether an ordinary farm packing arrangement falls within a permit category. Request a written classification of actual operations and distinguish facility approval from transaction eligibility. The proposed household exception expressly preserves otherwise applicable permits."
     ]
   ],
   "/legislators/legal/findings/federal/": [
@@ -237,7 +237,7 @@ export const legalAnalyses={
     ],
     [
       "Separate production and distribution tests",
-      "A farm's exclusion from the scope of 21 CFR part 118 is not sufficient to establish exclusion from 21 CFR 115.50 or 101.17(h). The FDA retail guidance describes refrigerated holding and applicable package safe-handling statements. The USDA producer-packer exemption under 9 CFR 590.50(b) does not eliminate the expressly retained FDA labeling requirement. Document whether each operation involves production, packing, retail distribution or transport before applying a threshold; do not substitute a single flock-size answer for this analysis."
+      "A farm's exclusion from the scope of [21 CFR part 118](/legislators/legal/federal/118-1/) is not sufficient to establish exclusion from [21 CFR 115.50](/legislators/legal/federal/115-50/) or 101.17(h). The FDA retail guidance describes refrigerated holding and applicable package safe-handling statements. The USDA producer-packer exemption under [9 CFR 590.50(b)](/legislators/legal/federal/590-50/) does not eliminate the expressly retained FDA labeling requirement. Document whether each operation involves production, packing, retail distribution or transport before applying a threshold; do not substitute a single flock-size answer for this analysis."
     ]
   ],
   "/legislators/legal/findings/food-freedom/": [
@@ -268,6 +268,10 @@ export const legalAnalyses={
     [
       "Require an express food-freedom crosswalk",
       "The egg-specific 2023 and 2025 amendments demonstrate that changes to particular transactions have been addressed through precise provisions of the Egg Marketing Act. They do not establish that a general food-freedom framework overrides that act. Counsel should retrieve the current food-freedom provisions, examine product exclusions, definitions, preemption and cross-references, and identify any agency guidance addressing shell eggs. Until that separate inquiry is complete, neither the existing general law nor the proposed household exception should be represented as a blanket exemption."
+    ],
+    [
+      "Food Freedom Act: product classification",
+      "The 2025 secondary reproductions of Arkansas Code [§20-57-503](https://law.justia.com/codes/arkansas/title-20/subtitle-4/chapter-57/subchapter-5/section-20-57-503/) and [§20-57-504](https://law.justia.com/codes/arkansas/title-20/subtitle-4/chapter-57/subchapter-5/section-20-57-504/) distinguish qualifying non-time/temperature-control-for-safety homemade foods from products requiring such controls. The definition includes raw animal foods, subject to its stated exceptions. The [approved 2021 Act 1040](https://www.arkleg.state.ar.us/Home/FTPDocument?path=%2FACTS%2F2021R%2FPublic%2FACT1040.pdf) supplies legislative provenance, not a substitute for current consolidated text. Counsel and the agency must resolve shell-egg classification and the interaction with egg-specific duties; a direct farm sale alone does not establish an exemption."
     ]
   ]
 };

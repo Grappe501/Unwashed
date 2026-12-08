@@ -28,7 +28,7 @@ export const transactionAnalyses={
     ],
     [
       "Apply the historical threshold to the correct actor",
-      "Act 467 of 2023, section 1, page 1, attaches the numerical condition to the supplying producer rather than the purchasing retailer. Act 598, section 2, repeats that structure. Consider a retailer purchasing from two separate producers with 400 hens each: the historical threshold cannot be tested by summing those independent flocks merely because they supply the same store. Option B instead tests the ownership and common-control circumstances of the seller. Counsel must decide what evidence establishes common control without treating separate businesses as one solely because they share a customer."
+      "[Act 467 of 2023](/bill/history/2023-467/), section 1, page 1, attaches the numerical condition to the supplying producer rather than the purchasing retailer. [Act 598](/bill/history/2023-598/), section 2, repeats that structure. Consider a retailer purchasing from two separate producers with 400 hens each: the historical threshold cannot be tested by summing those independent flocks merely because they supply the same store. Option B instead tests the ownership and common-control circumstances of the seller. Counsel must decide what evidence establishes common control without treating separate businesses as one solely because they share a customer."
     ]
   ],
   "/bill/eligibility/comparison/": [
@@ -59,7 +59,7 @@ export const transactionAnalyses={
     ],
     [
       "Reconstruct the amendment in chronological order",
-      "The approved texts of Act 467 (April 4, 2023) and Act 598 (April 11, 2023) both alter the same numerical condition. These approval dates establish the legislative sequence, not their operative dates. A comparison should reconstruct the consolidated provision from both amendments and then test the proposed household exception separately. The current administrative rule adds an origin-invoice obligation to the retailer pathway. Counsel should determine how that rule would continue to operate alongside a distinct household batch-record system."
+      "The approved texts of [Act 467](/bill/history/2023-467/) (April 4, 2023) and [Act 598](/bill/history/2023-598/) (April 11, 2023) both alter the same numerical condition. These approval dates establish the legislative sequence, not their operative dates. A comparison should reconstruct the consolidated provision from both amendments and then test the proposed household exception separately. The current administrative rule adds an origin-invoice obligation to the retailer pathway. Counsel should determine how that rule would continue to operate alongside a distinct household batch-record system."
     ]
   ],
   "/bill/definitions/": [
@@ -87,7 +87,7 @@ export const transactionAnalyses={
     ],
     [
       "Separate the draft definition from existing container terminology",
-      "Act 598, section 1, changed the immediate-container definition to encompass packaging for household or other ultimate consumers. Option B uses a narrower household purchaser category for eligibility. A carton satisfying the historical definition is therefore not evidence that the buyer satisfies the proposed definition. Counsel should confirm that the new defined terms operate only within subsection (b), and examine whether mixed washing histories in a single carton require an express rule. The draft does not resolve that operational question."
+      "[Act 598](/bill/history/2023-598/), section 1, changed the immediate-container definition to encompass packaging for household or other ultimate consumers. Option B uses a narrower household purchaser category for eligibility. A carton satisfying the historical definition is therefore not evidence that the buyer satisfies the proposed definition. Counsel should confirm that the new defined terms operate only within subsection (b), and examine whether mixed washing histories in a single carton require an express rule. The draft does not resolve that operational question."
     ]
   ],
   "/bill/definitions/comparison/": [
@@ -118,7 +118,7 @@ export const transactionAnalyses={
     ],
     [
       "Use separate classification fields",
-      "A legal transaction inventory should record product species, producer ownership, washing history, packaging purpose and final purchaser as separate fields. Act 598, section 1, addresses the packaging concept, not the proposed washing-process definition. A pack intended for an institutional ultimate consumer may satisfy the former concept yet fail Option B eligibility. Counsel should review whether the existing consumer definition needs a conforming cross-reference rather than silently importing it into the proposed household-only route."
+      "A legal transaction inventory should record product species, producer ownership, washing history, packaging purpose and final purchaser as separate fields. [Act 598](/bill/history/2023-598/), section 1, addresses the packaging concept, not the proposed washing-process definition. A pack intended for an institutional ultimate consumer may satisfy the former concept yet fail Option B eligibility. Counsel should review whether the existing consumer definition needs a conforming cross-reference rather than silently importing it into the proposed household-only route."
     ]
   ],
   "/bill/limits/": [
@@ -149,7 +149,7 @@ export const transactionAnalyses={
     ],
     [
       "Distinguish delivery from resale",
-      "The direct-delivery amendment in Act 598, section 6, added a temperature and dry-delivery condition in section 20-58-210(e). That duty describes handling during delivery; it does not itself establish which transactions qualify under the proposed exception. A restaurant order delivered directly by the farm would still fall outside Option B. A household delivery through an independent carrier raises a different question about who performs the sale and which transport obligations attach. Neither example can be settled by the word direct alone."
+      "The direct-delivery amendment in [Act 598](/bill/history/2023-598/), section 6, added a temperature and dry-delivery condition in section 20-58-210(e). That duty describes handling during delivery; it does not itself establish which transactions qualify under the proposed exception. A restaurant order delivered directly by the farm would still fall outside Option B. A household delivery through an independent carrier raises a different question about who performs the sale and which transport obligations attach. Neither example can be settled by the word direct alone."
     ]
   ],
   "/bill/limits/comparison/": [
@@ -180,7 +180,7 @@ export const transactionAnalyses={
     ],
     [
       "Test exclusions against the existing retail exception",
-      "Act 285 of 2025, section 1, permits limited replacement of missing or broken retail eggs under matching-product conditions. This does not turn a household sale into a resale authorization or allow another producer's eggs under Option B. The administrative container-transfer rule still presents an apparent discrepancy with the amended statute. Counsel should resolve that discrepancy within the retail pathway separately from the proposed exclusions, retaining applicable food-safety and federal obligations in both channels."
+      "[Act 285 of 2025](/bill/history/2025-285/), section 1, permits limited replacement of missing or broken retail eggs under matching-product conditions. This does not turn a household sale into a resale authorization or allow another producer's eggs under Option B. The administrative container-transfer rule still presents an apparent discrepancy with the amended statute. Counsel should resolve that discrepancy within the retail pathway separately from the proposed exclusions, retaining applicable food-safety and federal obligations in both channels."
     ]
   ]
 };

@@ -26,13 +26,17 @@
         "/bill/definitions/",
         "/legislators/legal/state/210/",
         "/economics/intelligence/evidence/threshold/",
-        "/bill/eligibility/comparison/"
+        "/bill/eligibility/comparison/",
+        "/bill/history/2023-467/",
+        "/bill/history/2023-598/"
       ],
       "deepSourceIds": [
         "p_eligibility_text",
         "p_definitions_text",
         "p_limits_text",
-        "ar_210"
+        "ar_210",
+        "history_2023-467",
+        "history_2023-598"
       ],
       "unmappedLinks": [],
       "missingGraphEdges": [],
@@ -43,7 +47,7 @@
       "disposition": "structural_review_only_primary_source_and_specialist_review_pending",
       "baselineWords": 570,
       "legalReview": {
-        "status": "targeted_primary_act_reconciliation_added",
+        "status": "contextual_evidence_integrated_counsel_pending",
         "authorities": [
           "Act 467 §1",
           "Act 598 §§1,2,6",
@@ -101,7 +105,7 @@
       "disposition": "structural_review_only_primary_source_and_specialist_review_pending",
       "baselineWords": 551,
       "legalReview": {
-        "status": "targeted_primary_act_reconciliation_added",
+        "status": "contextual_evidence_integrated_counsel_pending",
         "authorities": [
           "Act 467 §1",
           "Act 598 §§1,2,6",
@@ -134,7 +138,8 @@
         "/bill/eligibility/text/",
         "/legislators/legal/state/202/",
         "/bill/records/text/",
-        "/bill/definitions/comparison/"
+        "/bill/definitions/comparison/",
+        "/bill/history/2023-598/"
       ],
       "deepSourceIds": [
         "p_definitions_text",
@@ -143,7 +148,8 @@
         "p_limits_text",
         "p_eligibility_text",
         "ar_202",
-        "p_records_text"
+        "p_records_text",
+        "history_2023-598"
       ],
       "unmappedLinks": [],
       "missingGraphEdges": [],
@@ -154,7 +160,7 @@
       "disposition": "structural_review_only_primary_source_and_specialist_review_pending",
       "baselineWords": 569,
       "legalReview": {
-        "status": "targeted_primary_act_reconciliation_added",
+        "status": "contextual_evidence_integrated_counsel_pending",
         "authorities": [
           "Act 467 §1",
           "Act 598 §§1,2,6",
@@ -189,7 +195,8 @@
         "/bill/grading/text/",
         "/legislators/legal/state/203/",
         "/legislators/legal/findings/permit/",
-        "/legislators/legal/findings/retailer/"
+        "/legislators/legal/findings/retailer/",
+        "/bill/history/2023-598/"
       ],
       "deepSourceIds": [
         "ar_202",
@@ -197,7 +204,8 @@
         "rule",
         "p_packaging_text",
         "p_grading_text",
-        "ar_203"
+        "ar_203",
+        "history_2023-598"
       ],
       "unmappedLinks": [],
       "missingGraphEdges": [],
@@ -208,7 +216,7 @@
       "disposition": "structural_review_only_primary_source_and_specialist_review_pending",
       "baselineWords": 563,
       "legalReview": {
-        "status": "targeted_primary_act_reconciliation_added",
+        "status": "contextual_evidence_integrated_counsel_pending",
         "authorities": [
           "Act 467 §1",
           "Act 598 §§1,2,6",
@@ -242,7 +250,8 @@
         "/bill/grading/text/",
         "/legislators/legal/state/209/",
         "/legislators/legal/federal/",
-        "/bill/limits/comparison/"
+        "/bill/limits/comparison/",
+        "/bill/history/2023-598/"
       ],
       "deepSourceIds": [
         "p_limits_text",
@@ -250,7 +259,8 @@
         "rule",
         "ar_202",
         "p_grading_text",
-        "ar_209"
+        "ar_209",
+        "history_2023-598"
       ],
       "unmappedLinks": [],
       "missingGraphEdges": [],
@@ -261,7 +271,7 @@
       "disposition": "structural_review_only_primary_source_and_specialist_review_pending",
       "baselineWords": 576,
       "legalReview": {
-        "status": "targeted_primary_act_reconciliation_added",
+        "status": "contextual_evidence_integrated_counsel_pending",
         "authorities": [
           "Act 467 §1",
           "Act 598 §§1,2,6",
@@ -301,7 +311,8 @@
         "/legislators/legal/findings/federal/",
         "/legislators/legal/findings/food-freedom/",
         "/bill/full-text/",
-        "/legislators/review/legal/"
+        "/legislators/review/legal/",
+        "/bill/history/2025-285/"
       ],
       "deepSourceIds": [
         "p_limits_text",
@@ -312,7 +323,8 @@
         "ar_202",
         "ar_210",
         "ar_209",
-        "draft"
+        "draft",
+        "history_2025-285"
       ],
       "unmappedLinks": [],
       "missingGraphEdges": [],
@@ -323,7 +335,7 @@
       "disposition": "structural_review_only_primary_source_and_specialist_review_pending",
       "baselineWords": 535,
       "legalReview": {
-        "status": "targeted_primary_act_reconciliation_added",
+        "status": "contextual_evidence_integrated_counsel_pending",
         "authorities": [
           "Act 467 §1",
           "Act 598 §§1,2,6",

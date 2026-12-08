@@ -31,7 +31,7 @@ export const implementationAnalyses={
     ],
     [
       "Reconcile delegated enforcement with Act 598",
-      "Section 7 of Act 598 amended section 20-58-214, including inspection and stop-sale powers, and deleted the earlier ninety-day rule-effective language. The proposed subsection (c) limits a particular washing mandate, not the entire enforcement framework. Counsel should identify the current allocation of authority after subsequent agency reorganizations, specify procedures for suspected violations, and determine which actions require notice or review. A narrow constraint on washing rules should not disable otherwise lawful responses to contaminated or inedible eggs."
+      "Section 7 of [Act 598](/bill/history/2023-598/) amended section 20-58-214, including inspection and stop-sale powers, and deleted the earlier ninety-day rule-effective language. The proposed subsection (c) limits a particular washing mandate, not the entire enforcement framework. Counsel should identify the current allocation of authority after subsequent agency reorganizations, specify procedures for suspected violations, and determine which actions require notice or review. A narrow constraint on washing rules should not disable otherwise lawful responses to contaminated or inedible eggs."
     ]
   ],
   "/bill/rules/comparison/": [
@@ -65,7 +65,7 @@ export const implementationAnalyses={
     ],
     [
       "Distinguish the source of each regulatory power",
-      "The original Act 598 amendments to sections 20-58-205 and 214 address different institutional functions. The former assigns administrative duties; the latter addresses enforcement and rules. A conforming rule inventory should map both to the currently authorized agency before attributing powers to the proposed Board of Animal Health. The removal of the former ninety-day language in Act 598 is not evidence that ordinary administrative procedure can be bypassed. Counsel must verify subsequent enactments and applicable rulemaking timelines."
+      "The original [Act 598](/bill/history/2023-598/) amendments to sections 20-58-205 and 214 address different institutional functions. The former assigns administrative duties; the latter addresses enforcement and rules. A conforming rule inventory should map both to the currently authorized agency before attributing powers to the proposed Board of Animal Health. The removal of the former ninety-day language in Act 598 is not evidence that ordinary administrative procedure can be bypassed. Counsel must verify subsequent enactments and applicable rulemaking timelines."
     ]
   ],
   "/bill/implementation/": [
@@ -99,7 +99,7 @@ export const implementationAnalyses={
     ],
     [
       "Build an implementation dependency register",
-      "Two concrete rule dependencies appear in the current official Part 157: the retailer-purchase conditions in section 157-101 and the refrigeration and delivery conditions in section 157-103. Neither should simply be overwritten by household-sales guidance. Separate retained requirements, conforming changes and questions about application to the proposed channel. Include the existing container-transfer discrepancy arising from Act 285 in a separate agency work item so that implementing the household route does not inadvertently broaden the retail replacement exception."
+      "Two concrete rule dependencies appear in the current official Part 157: the retailer-purchase conditions in section 157-101 and the refrigeration and delivery conditions in section 157-103. Neither should simply be overwritten by household-sales guidance. Separate retained requirements, conforming changes and questions about application to the proposed channel. Include the existing container-transfer discrepancy arising from [Act 285](/bill/history/2025-285/) in a separate agency work item so that implementing the household route does not inadvertently broaden the retail replacement exception."
     ]
   ],
   "/bill/implementation/comparison/": [
@@ -167,7 +167,11 @@ export const implementationAnalyses={
     ],
     [
       "Keep approval and operative dates separate",
-      "Act 467 bears an approval date of April 4, 2023; Act 598 bears April 11, 2023; and Act 285 bears March 12, 2025. These dates identify approved instruments, not necessarily their legal effective dates. The proposed January 1, 2028 date is expressly provisional and concerns Section 1 becoming operative. Counsel should verify constitutional effective-date mechanics, any emergency or referendum considerations, and the timing of Section 2 before calculating the actual implementation interval."
+      "[Act 467](/bill/history/2023-467/) bears an approval date of April 4, 2023; [Act 598](/bill/history/2023-598/) bears April 11, 2023; and [Act 285](/bill/history/2025-285/) bears March 12, 2025. These dates identify approved instruments, not necessarily their legal effective dates. The proposed January 1, 2028 date is expressly provisional and concerns Section 1 becoming operative. Counsel should verify constitutional effective-date mechanics, any emergency or referendum considerations, and the timing of Section 2 before calculating the actual implementation interval."
+    ],
+    [
+      "Qualified historical comparison",
+      "The default session effective dates recorded in the legal evidence ledger are August 1, 2023 for Acts 467 and 598 and August 5, 2025 for Act 285. These are inferred from the general session rules and approved instruments, not independently certified act-specific operative dates. Counsel must confirm exceptions before using them as compliance dates. The proposed January 2028 date is unchanged."
     ]
   ],
   "/bill/effective-date/comparison/": [
@@ -235,7 +239,7 @@ export const implementationAnalyses={
     ],
     [
       "Compare amendment locations, not just outcomes",
-      "Acts 467 and 598 amended section 20-58-203 while preserving its retailer-purchase structure. Alternative A would change that structure's washing condition, whereas Option B adds a distinct household channel. Act 285 amended a different provision, section 20-58-207(e), to address a particular retail replacement practice. Its narrow conditions do not accomplish either proposed washing amendment. A counsel-prepared comparison should identify each affected subsection and any surviving cross-references before describing the options as interchangeable."
+      "Acts 467 and 598 amended section 20-58-203 while preserving its retailer-purchase structure. Alternative A would change that structure's washing condition, whereas Option B adds a distinct household channel. [Act 285](/bill/history/2025-285/) amended a different provision, section 20-58-207(e), to address a particular retail replacement practice. Its narrow conditions do not accomplish either proposed washing amendment. A counsel-prepared comparison should identify each affected subsection and any surviving cross-references before describing the options as interchangeable."
     ]
   ],
   "/bill/redline/retail/": [
@@ -269,7 +273,7 @@ export const implementationAnalyses={
     ],
     [
       "Retail extension requires its own compliance matrix",
-      "Act 285 provides a useful example of legislation addressing a limited retail activity through matching product and traceability conditions. It does not authorize a retailer to purchase unwashed eggs outside current applicable requirements. A future Option C must separately evaluate the origin invoice under 2 CAR 157-101, the container-transfer discrepancy under 157-103(c), grade and size obligations and applicable federal labeling and refrigeration. Resolve the acquisition and resale transaction first, before designing any later replacement policy."
+      "[Act 285](/bill/history/2025-285/) provides a useful example of legislation addressing a limited retail activity through matching product and traceability conditions. It does not authorize a retailer to purchase unwashed eggs outside current applicable requirements. A future Option C must separately evaluate the origin invoice under [2 CAR 157-101](/legislators/legal/rule/), the container-transfer discrepancy under 157-103(c), grade and size obligations and applicable federal labeling and refrigeration. Resolve the acquisition and resale transaction first, before designing any later replacement policy."
     ]
   ]
 };

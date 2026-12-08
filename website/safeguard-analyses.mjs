@@ -27,7 +27,7 @@ export const safeguardAnalyses={
     ],
     [
       "Visible cleanliness is not microbiological clearance",
-      "Act 285 section 1(e)(2)(E) establishes a visible-cleanliness condition for replacement eggs in a retail container. It does not establish a validated microbiological endpoint or remove the washing condition in section 20-58-203. The draft uses observable shell condition as one screening layer rather than proof of pathogen absence. Counsel and food-safety reviewers should separately establish acceptable inspection methods, reject criteria and procedures when contamination is suspected."
+      "[Act 285](/bill/history/2025-285/) section 1(e)(2)(E) establishes a visible-cleanliness condition for replacement eggs in a retail container. It does not establish a validated microbiological endpoint or remove the washing condition in section 20-58-203. The draft uses observable shell condition as one screening layer rather than proof of pathogen absence. Counsel and food-safety reviewers should separately establish acceptable inspection methods, reject criteria and procedures when contamination is suspected."
     ]
   ],
   "/bill/safety/comparison/": [
@@ -57,7 +57,7 @@ export const safeguardAnalyses={
     ],
     [
       "Keep the statutory settings separate",
-      "The current rule, 2 CAR 157-101(a)(1), retains washing and cleanliness as distinct requirements for the covered retailer purchase. Act 285's later visible-cleanliness criterion addresses replacement of missing or broken retail eggs, not the initial supply transaction. The presence of that criterion in another subsection cannot be used to imply that washing is optional. Any proposed exemption should identify its exact statutory scope while preserving fitness requirements and independent disease-control authority."
+      "The current rule, [2 CAR 157-101](/legislators/legal/rule/)(a)(1), retains washing and cleanliness as distinct requirements for the covered retailer purchase. [Act 285](/bill/history/2025-285/)'s later visible-cleanliness criterion addresses replacement of missing or broken retail eggs, not the initial supply transaction. The presence of that criterion in another subsection cannot be used to imply that washing is optional. Any proposed exemption should identify its exact statutory scope while preserving fitness requirements and independent disease-control authority."
     ]
   ],
   "/bill/packaging/": [
@@ -87,7 +87,7 @@ export const safeguardAnalyses={
     ],
     [
       "Producer carton reuse versus retailer replacement",
-      "The proposed carton rule concerns a producer packing its own eggs before sale. The 2025 amendment concerns a retailer replacing missing or broken eggs after receipt. Those actions differ in actor, timing and traceability. Under Act 285 section 1, the replacement conditions include product identity and matching date or lot information. A producer's removal of prior carton identification should not be interpreted as permission for a retailer to combine mismatched inventory. Establish separate review criteria for each operation."
+      "The proposed carton rule concerns a producer packing its own eggs before sale. The 2025 amendment concerns a retailer replacing missing or broken eggs after receipt. Those actions differ in actor, timing and traceability. Under [Act 285](/bill/history/2025-285/) section 1, the replacement conditions include product identity and matching date or lot information. A producer's removal of prior carton identification should not be interpreted as permission for a retailer to combine mismatched inventory. Establish separate review criteria for each operation."
     ]
   ],
   "/bill/packaging/comparison/": [
@@ -117,7 +117,7 @@ export const safeguardAnalyses={
     ],
     [
       "Resolve the container-transfer discrepancy",
-      "The official online 2 CAR 157-103(c) still states the general retail container-transfer prohibition. Act 285, approved March 12, 2025, amended section 20-58-207(e) to add a narrow exception. Counsel should record the operative date, determine whether subsequent rulemaking exists and request an authoritative agency reconciliation. The apparent mismatch is not itself permission for unrestricted repacking. Preserve the distinction between state refrigeration labels and the applicable federal safe-handling statement under 21 CFR 101.17(h)."
+      "The official online [2 CAR 157-103](/legislators/legal/rule/)(c) still states the general retail container-transfer prohibition. [Act 285](/bill/history/2025-285/), approved March 12, 2025, amended section 20-58-207(e) to add a narrow exception. Counsel should record the operative date, determine whether subsequent rulemaking exists and request an authoritative agency reconciliation. The apparent mismatch is not itself permission for unrestricted repacking. Preserve the distinction between state refrigeration labels and the applicable federal safe-handling statement under [21 CFR 101.17(h)](/legislators/legal/federal/101-17/)."
     ]
   ],
   "/bill/refrigeration/": [
@@ -147,7 +147,7 @@ export const safeguardAnalyses={
     ],
     [
       "Measure the delivery condition separately",
-      "Act 598 section 6 added section 20-58-210(e), imposing ambient-temperature and dry-delivery duties during direct delivery. The current 2 CAR 157-103(d) reiterates both. Option B additionally specifies a packing-to-transfer interval. A validation plan should distinguish time of packing, departure, arrival and transfer, including the method of measuring ambient conditions. This analysis identifies regulatory checkpoints rather than establishing a validated cooling protocol or a permissible prepacking interval."
+      "[Act 598](/bill/history/2023-598/) section 6 added section 20-58-210(e), imposing ambient-temperature and dry-delivery duties during direct delivery. The current [2 CAR 157-103](/legislators/legal/rule/)(d) reiterates both. Option B additionally specifies a packing-to-transfer interval. A validation plan should distinguish time of packing, departure, arrival and transfer, including the method of measuring ambient conditions. This analysis identifies regulatory checkpoints rather than establishing a validated cooling protocol or a permissible prepacking interval."
     ]
   ],
   "/bill/refrigeration/comparison/": [
@@ -177,7 +177,7 @@ export const safeguardAnalyses={
     ],
     [
       "Do not equate state and federal exemptions",
-      "The USDA producer-packer exemption in 9 CFR 590.50(b) is limited to the requirements of that section and retains FDA safe-handling labeling expressly. The separate FDA retail-distribution rule at 21 CFR 115.50 has its own scope. A qualifying flock size does not by itself remove the Arkansas direct-delivery duty. The comparison should document the authority, actor and interval for each requirement before estimating any incremental refrigeration expense."
+      "The USDA producer-packer exemption in [9 CFR 590.50(b)](/legislators/legal/federal/590-50/) is limited to the requirements of that section and retains FDA safe-handling labeling expressly. The separate FDA retail-distribution rule at [21 CFR 115.50](/legislators/legal/federal/115-50/) has its own scope. A qualifying flock size does not by itself remove the Arkansas direct-delivery duty. The comparison should document the authority, actor and interval for each requirement before estimating any incremental refrigeration expense."
     ]
   ],
   "/bill/records/": [
@@ -267,7 +267,7 @@ export const safeguardAnalyses={
     ],
     [
       "Audit the exact grading cross-references",
-      "Act 598 section 4 amended section 20-58-207(b)(3) concerning freshness terminology, while section 6 restated grade and size display duties in section 20-58-208(a). The draft's targeted notwithstanding language names several provisions and does not eliminate all prohibited descriptions. Counsel should check whether the proposed unwashed and ungraded designations are adequately distinguished from claims about freshness or grade. A truthful processing designation must not be treated as a quality certification."
+      "[Act 598](/bill/history/2023-598/) section 4 amended section 20-58-207(b)(3) concerning freshness terminology, while section 6 restated grade and size display duties in section 20-58-208(a). The draft's targeted notwithstanding language names several provisions and does not eliminate all prohibited descriptions. Counsel should check whether the proposed unwashed and ungraded designations are adequately distinguished from claims about freshness or grade. A truthful processing designation must not be treated as a quality certification."
     ]
   ],
   "/bill/grading/comparison/": [
@@ -297,7 +297,7 @@ export const safeguardAnalyses={
     ],
     [
       "Retain the retail grading conditions",
-      "Act 285's replacement exception requires matching grade and size among its conditions. That is evidence of the continuing importance of grade information in that retail setting, not authority to remove grading obligations across channels. The existing retailer purchase pathway uses an ungraded designation under section 20-58-203. The proposed household pathway requires its own precise relationship to grade, size, fitness and prohibited acts. Counsel should resolve the remaining cross-references rather than infer a broad exemption from an unrelated retail amendment."
+      "[Act 285](/bill/history/2025-285/)'s replacement exception requires matching grade and size among its conditions. That is evidence of the continuing importance of grade information in that retail setting, not authority to remove grading obligations across channels. The existing retailer purchase pathway uses an ungraded designation under section 20-58-203. The proposed household pathway requires its own precise relationship to grade, size, fitness and prohibited acts. Counsel should resolve the remaining cross-references rather than infer a broad exemption from an unrelated retail amendment."
     ]
   ]
 };

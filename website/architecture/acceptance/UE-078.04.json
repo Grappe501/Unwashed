@@ -30,7 +30,10 @@
         "/legislators/legal/state/210/",
         "/legislators/legal/state/209/",
         "/legislators/legal/state/214/",
-        "/legislators/legal/state/215/"
+        "/legislators/legal/state/215/",
+        "/bill/history/2023-467/",
+        "/bill/history/2023-598/",
+        "/bill/history/2025-285/"
       ],
       "deepSourceIds": [
         "ar_202",
@@ -43,7 +46,10 @@
         "ar_210",
         "ar_209",
         "ar_214",
-        "ar_215"
+        "ar_215",
+        "history_2023-467",
+        "history_2023-598",
+        "history_2025-285"
       ],
       "unmappedLinks": [],
       "missingGraphEdges": [],
@@ -54,7 +60,7 @@
       "disposition": "structural_review_only_primary_source_and_specialist_review_pending",
       "baselineWords": 605,
       "legalReview": {
-        "status": "targeted_primary_act_rule_and_federal_reconciliation_added",
+        "status": "contextual_evidence_integrated_counsel_pending",
         "authorities": [
           "Act 467 §1",
           "Act 598 §§1–7",
@@ -108,7 +114,7 @@
       "disposition": "structural_review_only_primary_source_and_specialist_review_pending",
       "baselineWords": 584,
       "legalReview": {
-        "status": "targeted_primary_act_rule_and_federal_reconciliation_added",
+        "status": "contextual_evidence_integrated_counsel_pending",
         "authorities": [
           "Act 467 §1",
           "Act 598 §§1–7",
@@ -147,7 +153,8 @@
         "/legislators/legal/state/212/",
         "/legislators/legal/state/209/",
         "/legislators/legal/federal/115-50/",
-        "/legislators/legal/federal/101-17/"
+        "/legislators/legal/federal/101-17/",
+        "/bill/history/2025-285/"
       ],
       "deepSourceIds": [
         "ar_203",
@@ -159,7 +166,8 @@
         "ar_212",
         "ar_209",
         "fed_115-50",
-        "fed_101-17"
+        "fed_101-17",
+        "history_2025-285"
       ],
       "unmappedLinks": [],
       "missingGraphEdges": [],
@@ -170,7 +178,7 @@
       "disposition": "structural_review_only_primary_source_and_specialist_review_pending",
       "baselineWords": 574,
       "legalReview": {
-        "status": "targeted_primary_act_rule_and_federal_reconciliation_added",
+        "status": "contextual_evidence_integrated_counsel_pending",
         "authorities": [
           "Act 467 §1",
           "Act 598 §§1–7",
@@ -206,7 +214,9 @@
         "/legislators/legal/state/202/",
         "/legislators/legal/state/211/",
         "/legislators/legal/state/210/",
-        "/legislators/legal/federal/101-17/"
+        "/legislators/legal/federal/101-17/",
+        "/bill/history/2023-467/",
+        "/bill/history/2023-598/"
       ],
       "deepSourceIds": [
         "ar_203",
@@ -215,7 +225,9 @@
         "ar_202",
         "ar_211",
         "ar_210",
-        "fed_101-17"
+        "fed_101-17",
+        "history_2023-467",
+        "history_2023-598"
       ],
       "unmappedLinks": [],
       "missingGraphEdges": [],
@@ -226,7 +238,7 @@
       "disposition": "structural_review_only_primary_source_and_specialist_review_pending",
       "baselineWords": 589,
       "legalReview": {
-        "status": "targeted_primary_act_rule_and_federal_reconciliation_added",
+        "status": "contextual_evidence_integrated_counsel_pending",
         "authorities": [
           "Act 467 §1",
           "Act 598 §§1–7",
@@ -261,7 +273,8 @@
         "/legislators/legal/state/212/",
         "/legislators/legal/state/211/",
         "/bill/redline/direct/",
-        "/legislators/legal/federal/101-17/"
+        "/legislators/legal/federal/101-17/",
+        "/bill/history/2025-285/"
       ],
       "deepSourceIds": [
         "ar_207",
@@ -269,7 +282,8 @@
         "ar_212",
         "ar_211",
         "option_b",
-        "fed_101-17"
+        "fed_101-17",
+        "history_2025-285"
       ],
       "unmappedLinks": [],
       "missingGraphEdges": [],
@@ -280,7 +294,7 @@
       "disposition": "structural_review_only_primary_source_and_specialist_review_pending",
       "baselineWords": 567,
       "legalReview": {
-        "status": "targeted_primary_act_rule_and_federal_reconciliation_added",
+        "status": "contextual_evidence_integrated_counsel_pending",
         "authorities": [
           "Act 467 §1",
           "Act 598 §§1–7",
@@ -316,7 +330,8 @@
         "/legislators/legal/state/212/",
         "/bill/redline/direct/",
         "/legislators/legal/federal/57-100/",
-        "/legislators/legal/federal/101-17/"
+        "/legislators/legal/federal/101-17/",
+        "/bill/history/2023-598/"
       ],
       "deepSourceIds": [
         "ar_206",
@@ -325,7 +340,8 @@
         "ar_212",
         "option_b",
         "fed_57-100",
-        "fed_101-17"
+        "fed_101-17",
+        "history_2023-598"
       ],
       "unmappedLinks": [],
       "missingGraphEdges": [],
@@ -336,7 +352,7 @@
       "disposition": "structural_review_only_primary_source_and_specialist_review_pending",
       "baselineWords": 563,
       "legalReview": {
-        "status": "targeted_primary_act_rule_and_federal_reconciliation_added",
+        "status": "contextual_evidence_integrated_counsel_pending",
         "authorities": [
           "Act 467 §1",
           "Act 598 §§1–7",
@@ -372,7 +388,8 @@
         "/legislators/legal/state/216/",
         "/legislators/legal/state/215/",
         "/bill/redline/direct/",
-        "/legislators/legal/state/204/"
+        "/legislators/legal/state/204/",
+        "/bill/history/2023-598/"
       ],
       "deepSourceIds": [
         "ar_209",
@@ -381,7 +398,8 @@
         "ar_216",
         "ar_215",
         "option_b",
-        "ar_204"
+        "ar_204",
+        "history_2023-598"
       ],
       "unmappedLinks": [],
       "missingGraphEdges": [],
@@ -392,7 +410,7 @@
       "disposition": "structural_review_only_primary_source_and_specialist_review_pending",
       "baselineWords": 568,
       "legalReview": {
-        "status": "targeted_primary_act_rule_and_federal_reconciliation_added",
+        "status": "contextual_evidence_integrated_counsel_pending",
         "authorities": [
           "Act 467 §1",
           "Act 598 §§1–7",
@@ -448,7 +466,7 @@
       "disposition": "structural_review_only_primary_source_and_specialist_review_pending",
       "baselineWords": 553,
       "legalReview": {
-        "status": "targeted_primary_act_rule_and_federal_reconciliation_added",
+        "status": "contextual_evidence_integrated_counsel_pending",
         "authorities": [
           "Act 467 §1",
           "Act 598 §§1–7",
@@ -465,7 +483,7 @@
       "id": "finding_food-freedom",
       "route": "/legislators/legal/findings/food-freedom/",
       "title": "Food Freedom Act is separate",
-      "words": 645,
+      "words": 715,
       "minimum": 500,
       "wordGate": true,
       "sections": [
@@ -475,7 +493,8 @@
         "Practical scope test",
         "Federal and state protective requirements",
         "Counsel questions and legislative choice",
-        "Require an express food-freedom crosswalk"
+        "Require an express food-freedom crosswalk",
+        "Food Freedom Act: product classification"
       ],
       "contextualLinks": [
         "/legislators/legal/state/203/",
@@ -483,7 +502,10 @@
         "/bill/redline/direct/",
         "/legislators/legal/rule/",
         "/legislators/legal/federal/115-50/",
-        "/legislators/legal/federal/101-17/"
+        "/legislators/legal/federal/101-17/",
+        "https://law.justia.com/codes/arkansas/title-20/subtitle-4/chapter-57/subchapter-5/section-20-57-503/",
+        "https://law.justia.com/codes/arkansas/title-20/subtitle-4/chapter-57/subchapter-5/section-20-57-504/",
+        "https://www.arkleg.state.ar.us/Home/FTPDocument?path=%2FACTS%2F2021R%2FPublic%2FACT1040.pdf"
       ],
       "deepSourceIds": [
         "ar_203",
@@ -502,7 +524,7 @@
       "disposition": "structural_review_only_primary_source_and_specialist_review_pending",
       "baselineWords": 565,
       "legalReview": {
-        "status": "targeted_primary_act_rule_and_federal_reconciliation_added",
+        "status": "contextual_evidence_integrated_counsel_pending",
         "authorities": [
           "Act 467 §1",
           "Act 598 §§1–7",

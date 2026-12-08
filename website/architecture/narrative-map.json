@@ -16519,6 +16519,192 @@
       "to": "review_method",
       "phrase": "independent review protocol",
       "kind": "optional_contextual_link"
+    },
+    {
+      "from": "p_eligibility",
+      "to": "history_2023-467",
+      "phrase": "legal authority contextual citation",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "p_eligibility",
+      "to": "history_2023-598",
+      "phrase": "legal authority contextual citation",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "p_definitions",
+      "to": "history_2023-598",
+      "phrase": "legal authority contextual citation",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "p_definitions_compare",
+      "to": "history_2023-598",
+      "phrase": "legal authority contextual citation",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "p_limits",
+      "to": "history_2023-598",
+      "phrase": "legal authority contextual citation",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "p_limits_compare",
+      "to": "history_2025-285",
+      "phrase": "legal authority contextual citation",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "p_safety",
+      "to": "history_2025-285",
+      "phrase": "legal authority contextual citation",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "p_safety_compare",
+      "to": "history_2025-285",
+      "phrase": "legal authority contextual citation",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "p_packaging",
+      "to": "history_2025-285",
+      "phrase": "legal authority contextual citation",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "p_refrigeration",
+      "to": "history_2023-598",
+      "phrase": "legal authority contextual citation",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "p_refrigeration",
+      "to": "rule",
+      "phrase": "legal authority contextual citation",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "p_grading",
+      "to": "history_2023-598",
+      "phrase": "legal authority contextual citation",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "p_grading_compare",
+      "to": "history_2025-285",
+      "phrase": "legal authority contextual citation",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "p_rules",
+      "to": "history_2023-598",
+      "phrase": "legal authority contextual citation",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "p_rules_compare",
+      "to": "history_2023-598",
+      "phrase": "legal authority contextual citation",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "p_implementation",
+      "to": "history_2025-285",
+      "phrase": "legal authority contextual citation",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "p_effective_date",
+      "to": "history_2023-467",
+      "phrase": "legal authority contextual citation",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "p_effective_date",
+      "to": "history_2023-598",
+      "phrase": "legal authority contextual citation",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "p_effective_date",
+      "to": "history_2025-285",
+      "phrase": "legal authority contextual citation",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "option_redline",
+      "to": "history_2025-285",
+      "phrase": "legal authority contextual citation",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "option_c",
+      "to": "history_2025-285",
+      "phrase": "legal authority contextual citation",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "option_c",
+      "to": "rule",
+      "phrase": "legal authority contextual citation",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "ar_statutes",
+      "to": "history_2023-467",
+      "phrase": "legal authority contextual citation",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "ar_statutes",
+      "to": "history_2023-598",
+      "phrase": "legal authority contextual citation",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "ar_statutes",
+      "to": "history_2025-285",
+      "phrase": "legal authority contextual citation",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "findings",
+      "to": "history_2025-285",
+      "phrase": "legal authority contextual citation",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "finding_retailer",
+      "to": "history_2023-467",
+      "phrase": "legal authority contextual citation",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "finding_retailer",
+      "to": "history_2023-598",
+      "phrase": "legal authority contextual citation",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "finding_repackaging",
+      "to": "history_2025-285",
+      "phrase": "legal authority contextual citation",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "finding_grading",
+      "to": "history_2023-598",
+      "phrase": "legal authority contextual citation",
+      "kind": "optional_contextual_link"
+    },
+    {
+      "from": "finding_permit",
+      "to": "history_2023-598",
+      "phrase": "legal authority contextual citation",
+      "kind": "optional_contextual_link"
     }
   ],
   "coveragePolicy": "All remaining generated routes must be classified by the build inventory before narrative conversion; utilities and record-pagination may remain non-narrative.",

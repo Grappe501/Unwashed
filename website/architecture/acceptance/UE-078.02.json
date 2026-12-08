@@ -30,7 +30,8 @@
         "/legislators/legal/state/209/",
         "/legislators/legal/state/206/",
         "/bill/safety/comparison/",
-        "/safety/appraisal/verification/"
+        "/safety/appraisal/verification/",
+        "/bill/history/2025-285/"
       ],
       "deepSourceIds": [
         "p_safety_text",
@@ -39,7 +40,8 @@
         "study_sci-001",
         "study_sci-009",
         "ar_209",
-        "ar_206"
+        "ar_206",
+        "history_2025-285"
       ],
       "unmappedLinks": [],
       "missingGraphEdges": [],
@@ -50,7 +52,7 @@
       "disposition": "structural_review_only_primary_source_and_specialist_review_pending",
       "baselineWords": 532,
       "legalReview": {
-        "status": "targeted_primary_act_and_rule_reconciliation_added",
+        "status": "contextual_evidence_integrated_counsel_pending",
         "authorities": [
           "Act 598 §§4–6",
           "Act 285 §1",
@@ -90,7 +92,8 @@
         "/safety/appraisal/washing/",
         "/legislators/legal/findings/permit/",
         "/bill/rules/text/",
-        "/safety/appraisal/verification/"
+        "/safety/appraisal/verification/",
+        "/bill/history/2025-285/"
       ],
       "deepSourceIds": [
         "ar_203",
@@ -102,7 +105,8 @@
         "option_b",
         "study_sci-007",
         "study_sci-008",
-        "p_rules_text"
+        "p_rules_text",
+        "history_2025-285"
       ],
       "unmappedLinks": [],
       "missingGraphEdges": [],
@@ -113,7 +117,7 @@
       "disposition": "structural_review_only_primary_source_and_specialist_review_pending",
       "baselineWords": 524,
       "legalReview": {
-        "status": "targeted_primary_act_and_rule_reconciliation_added",
+        "status": "contextual_evidence_integrated_counsel_pending",
         "authorities": [
           "Act 598 §§4–6",
           "Act 285 §1",
@@ -149,7 +153,8 @@
         "/legislators/legal/state/210/",
         "/safety/appraisal/consumer/",
         "/bill/records/text/",
-        "/bill/packaging/comparison/"
+        "/bill/packaging/comparison/",
+        "/bill/history/2025-285/"
       ],
       "deepSourceIds": [
         "p_packaging_text",
@@ -157,7 +162,8 @@
         "p_grading_text",
         "fed_101-17",
         "ar_210",
-        "p_records_text"
+        "p_records_text",
+        "history_2025-285"
       ],
       "unmappedLinks": [],
       "missingGraphEdges": [],
@@ -168,7 +174,7 @@
       "disposition": "structural_review_only_primary_source_and_specialist_review_pending",
       "baselineWords": 536,
       "legalReview": {
-        "status": "targeted_primary_act_and_rule_reconciliation_added",
+        "status": "contextual_evidence_integrated_counsel_pending",
         "authorities": [
           "Act 598 §§4–6",
           "Act 285 §1",
@@ -229,7 +235,7 @@
       "disposition": "structural_review_only_primary_source_and_specialist_review_pending",
       "baselineWords": 519,
       "legalReview": {
-        "status": "targeted_primary_act_and_rule_reconciliation_added",
+        "status": "contextual_evidence_integrated_counsel_pending",
         "authorities": [
           "Act 598 §§4–6",
           "Act 285 §1",
@@ -265,7 +271,9 @@
         "/legislators/legal/state/210/",
         "/legislators/legal/federal/115-50/",
         "/research/studies/sci-012/",
-        "/bill/refrigeration/comparison/"
+        "/bill/refrigeration/comparison/",
+        "/bill/history/2023-598/",
+        "/legislators/legal/rule/"
       ],
       "deepSourceIds": [
         "p_refrigeration_text",
@@ -274,7 +282,9 @@
         "study_sci-011",
         "ar_210",
         "fed_115-50",
-        "study_sci-012"
+        "study_sci-012",
+        "history_2023-598",
+        "rule"
       ],
       "unmappedLinks": [],
       "missingGraphEdges": [],
@@ -285,7 +295,7 @@
       "disposition": "structural_review_only_primary_source_and_specialist_review_pending",
       "baselineWords": 524,
       "legalReview": {
-        "status": "targeted_primary_act_and_rule_reconciliation_added",
+        "status": "contextual_evidence_integrated_counsel_pending",
         "authorities": [
           "Act 598 §§4–6",
           "Act 285 §1",
@@ -345,7 +355,7 @@
       "disposition": "structural_review_only_primary_source_and_specialist_review_pending",
       "baselineWords": 536,
       "legalReview": {
-        "status": "targeted_primary_act_and_rule_reconciliation_added",
+        "status": "contextual_evidence_integrated_counsel_pending",
         "authorities": [
           "Act 598 §§4–6",
           "Act 285 §1",
@@ -397,7 +407,7 @@
       "disposition": "structural_review_only_primary_source_and_specialist_review_pending",
       "baselineWords": 533,
       "legalReview": {
-        "status": "targeted_primary_act_and_rule_reconciliation_added",
+        "status": "contextual_evidence_integrated_counsel_pending",
         "authorities": [
           "Act 598 §§4–6",
           "Act 285 §1",
@@ -457,7 +467,7 @@
       "disposition": "structural_review_only_primary_source_and_specialist_review_pending",
       "baselineWords": 538,
       "legalReview": {
-        "status": "targeted_primary_act_and_rule_reconciliation_added",
+        "status": "contextual_evidence_integrated_counsel_pending",
         "authorities": [
           "Act 598 §§4–6",
           "Act 285 §1",
@@ -496,7 +506,8 @@
         "/bill/safety/text/",
         "/economics/costs/",
         "/bill/grading/comparison/",
-        "/legislators/legal/findings/grading/"
+        "/legislators/legal/findings/grading/",
+        "/bill/history/2023-598/"
       ],
       "deepSourceIds": [
         "p_grading_text",
@@ -507,7 +518,8 @@
         "ar_207",
         "ar_208",
         "ar_212",
-        "p_safety_text"
+        "p_safety_text",
+        "history_2023-598"
       ],
       "unmappedLinks": [],
       "missingGraphEdges": [],
@@ -518,7 +530,7 @@
       "disposition": "structural_review_only_primary_source_and_specialist_review_pending",
       "baselineWords": 522,
       "legalReview": {
-        "status": "targeted_primary_act_and_rule_reconciliation_added",
+        "status": "contextual_evidence_integrated_counsel_pending",
         "authorities": [
           "Act 598 §§4–6",
           "Act 285 §1",
@@ -556,7 +568,8 @@
         "/legislators/legal/rule/",
         "/bill/redline/minimum/",
         "/legislators/legal/findings/grading/",
-        "/legislators/legal/findings/permit/"
+        "/legislators/legal/findings/permit/",
+        "/bill/history/2025-285/"
       ],
       "deepSourceIds": [
         "p_grading_text",
@@ -567,7 +580,8 @@
         "fed_101-17",
         "p_packaging_text",
         "rule",
-        "option_a"
+        "option_a",
+        "history_2025-285"
       ],
       "unmappedLinks": [],
       "missingGraphEdges": [],
@@ -578,7 +592,7 @@
       "disposition": "structural_review_only_primary_source_and_specialist_review_pending",
       "baselineWords": 509,
       "legalReview": {
-        "status": "targeted_primary_act_and_rule_reconciliation_added",
+        "status": "contextual_evidence_integrated_counsel_pending",
         "authorities": [
           "Act 598 §§4–6",
           "Act 285 §1",

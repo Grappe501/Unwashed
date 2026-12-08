@@ -28,7 +28,8 @@
         "/bill/safety/text/",
         "/legislators/legal/state/209/",
         "/legislators/legal/federal/118-1/",
-        "/bill/redline/direct/"
+        "/bill/redline/direct/",
+        "/bill/history/2023-598/"
       ],
       "deepSourceIds": [
         "p_rules_text",
@@ -38,7 +39,8 @@
         "p_safety_text",
         "ar_209",
         "fed_118-1",
-        "option_b"
+        "option_b",
+        "history_2023-598"
       ],
       "unmappedLinks": [],
       "missingGraphEdges": [],
@@ -49,7 +51,7 @@
       "disposition": "structural_review_only_primary_source_and_specialist_review_pending",
       "baselineWords": 639,
       "legalReview": {
-        "status": "targeted_primary_act_and_rule_reconciliation_added",
+        "status": "contextual_evidence_integrated_counsel_pending",
         "authorities": [
           "Act 467 §1",
           "Act 598 §§2,3,6,7",
@@ -85,7 +87,8 @@
         "/bill/safety/text/",
         "/bill/grading/text/",
         "/bill/records/text/",
-        "/bill/full-text/"
+        "/bill/full-text/",
+        "/bill/history/2023-598/"
       ],
       "deepSourceIds": [
         "ar_214",
@@ -96,7 +99,8 @@
         "p_safety_text",
         "p_grading_text",
         "p_records_text",
-        "draft"
+        "draft",
+        "history_2023-598"
       ],
       "unmappedLinks": [],
       "missingGraphEdges": [],
@@ -107,7 +111,7 @@
       "disposition": "structural_review_only_primary_source_and_specialist_review_pending",
       "baselineWords": 637,
       "legalReview": {
-        "status": "targeted_primary_act_and_rule_reconciliation_added",
+        "status": "contextual_evidence_integrated_counsel_pending",
         "authorities": [
           "Act 467 §1",
           "Act 598 §§2,3,6,7",
@@ -141,7 +145,8 @@
         "/legislators/legal/state/209/",
         "/bill/packaging/text/",
         "/bill/effective-date/text/",
-        "/legislators/legal/state/214/"
+        "/legislators/legal/state/214/",
+        "/bill/history/2025-285/"
       ],
       "deepSourceIds": [
         "p_implementation_text",
@@ -150,7 +155,8 @@
         "ar_209",
         "p_packaging_text",
         "p_effective_date_text",
-        "ar_214"
+        "ar_214",
+        "history_2025-285"
       ],
       "unmappedLinks": [],
       "missingGraphEdges": [],
@@ -161,7 +167,7 @@
       "disposition": "structural_review_only_primary_source_and_specialist_review_pending",
       "baselineWords": 604,
       "legalReview": {
-        "status": "targeted_primary_act_and_rule_reconciliation_added",
+        "status": "contextual_evidence_integrated_counsel_pending",
         "authorities": [
           "Act 467 §1",
           "Act 598 §§2,3,6,7",
@@ -217,7 +223,7 @@
       "disposition": "structural_review_only_primary_source_and_specialist_review_pending",
       "baselineWords": 592,
       "legalReview": {
-        "status": "targeted_primary_act_and_rule_reconciliation_added",
+        "status": "contextual_evidence_integrated_counsel_pending",
         "authorities": [
           "Act 467 §1",
           "Act 598 §§2,3,6,7",
@@ -231,7 +237,7 @@
       "id": "p_effective_date",
       "route": "/bill/effective-date/",
       "title": "Effective date",
-      "words": 689,
+      "words": 750,
       "minimum": 500,
       "wordGate": true,
       "sections": [
@@ -242,7 +248,8 @@
         "What if administrative preparation is delayed?",
         "Verification and public communication",
         "Additional review consideration",
-        "Keep approval and operative dates separate"
+        "Keep approval and operative dates separate",
+        "Qualified historical comparison"
       ],
       "contextualLinks": [
         "/bill/effective-date/text/",
@@ -250,7 +257,10 @@
         "/bill/implementation/text/",
         "/bill/rules/text/",
         "/bill/eligibility/text/",
-        "/legislators/legal/rule/"
+        "/legislators/legal/rule/",
+        "/bill/history/2023-467/",
+        "/bill/history/2023-598/",
+        "/bill/history/2025-285/"
       ],
       "deepSourceIds": [
         "p_effective_date_text",
@@ -258,7 +268,10 @@
         "p_implementation_text",
         "p_rules_text",
         "p_eligibility_text",
-        "rule"
+        "rule",
+        "history_2023-467",
+        "history_2023-598",
+        "history_2025-285"
       ],
       "unmappedLinks": [],
       "missingGraphEdges": [],
@@ -269,7 +282,7 @@
       "disposition": "structural_review_only_primary_source_and_specialist_review_pending",
       "baselineWords": 617,
       "legalReview": {
-        "status": "targeted_primary_act_and_rule_reconciliation_added",
+        "status": "contextual_evidence_integrated_counsel_pending",
         "authorities": [
           "Act 467 §1",
           "Act 598 §§2,3,6,7",
@@ -325,7 +338,7 @@
       "disposition": "structural_review_only_primary_source_and_specialist_review_pending",
       "baselineWords": 607,
       "legalReview": {
-        "status": "targeted_primary_act_and_rule_reconciliation_added",
+        "status": "contextual_evidence_integrated_counsel_pending",
         "authorities": [
           "Act 467 §1",
           "Act 598 §§2,3,6,7",
@@ -360,7 +373,8 @@
         "/legislators/legal/state/212/",
         "/bill/limits/text/",
         "/legislators/legal/state/206/",
-        "/legislators/legal/state/214/"
+        "/legislators/legal/state/214/",
+        "/bill/history/2025-285/"
       ],
       "deepSourceIds": [
         "ar_203",
@@ -370,7 +384,8 @@
         "ar_212",
         "p_limits_text",
         "ar_206",
-        "ar_214"
+        "ar_214",
+        "history_2025-285"
       ],
       "unmappedLinks": [],
       "missingGraphEdges": [],
@@ -381,7 +396,7 @@
       "disposition": "structural_review_only_primary_source_and_specialist_review_pending",
       "baselineWords": 605,
       "legalReview": {
-        "status": "targeted_primary_act_and_rule_reconciliation_added",
+        "status": "contextual_evidence_integrated_counsel_pending",
         "authorities": [
           "Act 467 §1",
           "Act 598 §§2,3,6,7",
@@ -417,7 +432,9 @@
         "/legislators/legal/state/212/",
         "/legislators/legal/state/210/",
         "/legislators/legal/federal/115-50/",
-        "/legislators/legal/state/209/"
+        "/legislators/legal/state/209/",
+        "/bill/history/2025-285/",
+        "/legislators/legal/rule/"
       ],
       "deepSourceIds": [
         "draft",
@@ -428,7 +445,9 @@
         "ar_212",
         "ar_210",
         "fed_115-50",
-        "ar_209"
+        "ar_209",
+        "history_2025-285",
+        "rule"
       ],
       "unmappedLinks": [],
       "missingGraphEdges": [],
@@ -439,7 +458,7 @@
       "disposition": "structural_review_only_primary_source_and_specialist_review_pending",
       "baselineWords": 617,
       "legalReview": {
-        "status": "targeted_primary_act_and_rule_reconciliation_added",
+        "status": "contextual_evidence_integrated_counsel_pending",
         "authorities": [
           "Act 467 §1",
           "Act 598 §§2,3,6,7",
