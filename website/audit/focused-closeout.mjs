@@ -20,7 +20,7 @@ check('Search index budget and coverage',report.search.bytes<=5000000&&index.len
 check('CSS budget',fs.statSync('dist/style.css').size<=100000);
 await new Promise(resolve=>server.listen(0,'127.0.0.1',resolve));const origin='http://127.0.0.1:'+server.address().port;
 browser=await chromium.launch({headless:true});const page=await browser.newPage();
-const routes=[['/','.command-pathways a',6],['/research/','.command-pathways a',6],['/legislators/','.discipline-law .discipline-paper-grid a',5],['/safety/science/','.discipline-science .intel-bar',4],['/arkansas/','.discipline-agriculture .intel-bar',2],['/economics/','.discipline-economics .intel-bar',2],['/search/','#library-search',1]];
+const routes=[['/','.command-pathways a',6],['/research/','.command-pathways a',6],['/legislators/','.discipline-law .discipline-paper-grid a',5],['/safety/science/','.discipline-science .intel-bar',4],['/arkansas/','.discipline-agriculture .intel-bar',2],['/economics/','.discipline-economics .intel-bar',2],['/search/','#library-search',1],['/legislators/review/assignment/ar-203/','h1',1]];
 for(const width of [1440,1366,390,320]){await page.setViewportSize({width,height:width>=1366?900:844});for(const [route,selector,count] of routes){
 const errors=[];const handler=e=>errors.push(e.message);page.on('pageerror',handler);
 try{const res=await page.goto(origin+route,{waitUntil:'domcontentloaded',timeout:15000});if(route==='/search/')await page.waitForFunction(()=>!document.querySelector('#search-status').textContent.includes('Loading'));
