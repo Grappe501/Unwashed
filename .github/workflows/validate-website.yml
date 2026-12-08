@@ -1,5 +1,6 @@
 name: Validate website
 on:
+  workflow_dispatch:
   push:
     branches: [dev/citizen-website, integration/ue-079-candidate, engineering/ue-079-1-recovery, integration/ue-079-3-accepted-candidate]
   workflow_dispatch:
