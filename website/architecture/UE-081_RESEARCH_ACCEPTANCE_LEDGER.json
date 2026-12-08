@@ -1,0 +1,4597 @@
+{
+  "schemaVersion": 1,
+  "baseline": "4efdb547fba0f89a7279e9ed1e1006352aaae4ca",
+  "approvedMain": "9f842796d30319f749d2f4a2bc40c55fcd8c3f74",
+  "scope": "Structural measurement and prioritized review queue; not factual or specialist approval",
+  "graph": {
+    "nodes": 499,
+    "researchNodes": 475,
+    "relationships": 1875,
+    "duplicateNodeIds": 0,
+    "duplicateExactEdges": 0,
+    "missingEndpoints": 0,
+    "approvedUpper": 42
+  },
+  "batches": [
+    {
+      "id": "legislative",
+      "passes": [
+        "UE-078.01",
+        "UE-078.02",
+        "UE-078.03",
+        "UE-078.04"
+      ],
+      "narrativeIds": [
+        "p_eligibility",
+        "p_eligibility_compare",
+        "p_definitions",
+        "p_definitions_compare",
+        "p_limits",
+        "p_limits_compare",
+        "p_safety",
+        "p_safety_compare",
+        "p_packaging",
+        "p_packaging_compare",
+        "p_refrigeration",
+        "p_refrigeration_compare",
+        "p_records",
+        "p_records_compare",
+        "p_grading",
+        "p_grading_compare",
+        "p_rules",
+        "p_rules_compare",
+        "p_implementation",
+        "p_implementation_compare",
+        "p_effective_date",
+        "p_effective_date_compare",
+        "option_redline",
+        "option_c",
+        "ar_statutes",
+        "federal",
+        "findings",
+        "finding_retailer",
+        "finding_repackaging",
+        "finding_grading",
+        "finding_permit",
+        "finding_federal",
+        "finding_food-freedom"
+      ],
+      "gate": "Primary-source verification, specialist review where necessary, owner editorial approval, applicable engineering acceptance"
+    },
+    {
+      "id": "science",
+      "passes": [
+        "UE-078.05",
+        "UE-078.06"
+      ],
+      "narrativeIds": [
+        "science_anatomy",
+        "science_methods",
+        "science_storage",
+        "science_risk",
+        "science_international",
+        "appraisal_flock",
+        "appraisal_collection",
+        "appraisal_washing",
+        "appraisal_packaging",
+        "appraisal_temperature",
+        "appraisal_consumer",
+        "appraisal_traceability",
+        "appraisal_verification"
+      ],
+      "gate": "Primary-source verification, specialist review where necessary, owner editorial approval, applicable engineering acceptance"
+    },
+    {
+      "id": "economics",
+      "passes": [
+        "UE-078.07"
+      ],
+      "narrativeIds": [
+        "econ_threshold",
+        "econ_markets",
+        "econ_budget",
+        "econ_production",
+        "econ_measurement",
+        "econ_fiscal",
+        "atlas_distribution",
+        "atlas_history"
+      ],
+      "gate": "Primary-source verification, specialist review where necessary, owner editorial approval, applicable engineering acceptance"
+    },
+    {
+      "id": "counties",
+      "passes": [
+        "UE-078.08",
+        "UE-078.09",
+        "UE-078.10",
+        "UE-078.11",
+        "UE-078.12"
+      ],
+      "narrativeIds": [
+        "county_arkansas",
+        "county_ashley",
+        "county_baxter",
+        "county_benton",
+        "county_boone",
+        "county_bradley",
+        "county_calhoun",
+        "county_carroll",
+        "county_chicot",
+        "county_clark",
+        "county_clay",
+        "county_cleburne",
+        "county_cleveland",
+        "county_columbia",
+        "county_conway",
+        "county_craighead",
+        "county_crawford",
+        "county_crittenden",
+        "county_cross",
+        "county_dallas",
+        "county_desha",
+        "county_drew",
+        "county_faulkner",
+        "county_franklin",
+        "county_fulton",
+        "county_garland",
+        "county_grant",
+        "county_greene",
+        "county_hempstead",
+        "county_hot-spring",
+        "county_howard",
+        "county_independence",
+        "county_izard",
+        "county_jackson",
+        "county_jefferson",
+        "county_johnson",
+        "county_lafayette",
+        "county_lawrence",
+        "county_lee",
+        "county_lincoln",
+        "county_little-river",
+        "county_logan",
+        "county_lonoke",
+        "county_madison",
+        "county_marion",
+        "county_miller",
+        "county_mississippi",
+        "county_monroe",
+        "county_montgomery",
+        "county_nevada",
+        "county_newton",
+        "county_ouachita",
+        "county_perry",
+        "county_phillips",
+        "county_pike",
+        "county_poinsett",
+        "county_polk",
+        "county_pope",
+        "county_prairie",
+        "county_pulaski",
+        "county_randolph",
+        "county_st-francis",
+        "county_saline",
+        "county_scott",
+        "county_searcy",
+        "county_sebastian",
+        "county_sevier",
+        "county_sharp",
+        "county_stone",
+        "county_union",
+        "county_van-buren",
+        "county_washington",
+        "county_white",
+        "county_woodruff",
+        "county_yell"
+      ],
+      "gate": "Primary-source verification, specialist review where necessary, owner editorial approval, applicable engineering acceptance"
+    },
+    {
+      "id": "regulation",
+      "passes": [
+        "UE-078.13"
+      ],
+      "narrativeIds": [
+        "pathways",
+        "discovery_gaps",
+        "source_review",
+        "discovery_topic_law",
+        "discovery_topic_science",
+        "discovery_topic_storage",
+        "discovery_topic_farms",
+        "discovery_topic_precedents",
+        "discovery_topic_oversight"
+      ],
+      "gate": "Primary-source verification, specialist review where necessary, owner editorial approval, applicable engineering acceptance"
+    },
+    {
+      "id": "papers_review",
+      "passes": [
+        "UE-078.14"
+      ],
+      "narrativeIds": [
+        "paper_legal",
+        "paper_science",
+        "paper_economics",
+        "paper_precedents",
+        "paper_implementation",
+        "review_group_legal",
+        "review_group_science",
+        "review_group_states",
+        "review_group_economics",
+        "review_group_data",
+        "review_group_implementation",
+        "review_group_publication"
+      ],
+      "gate": "Primary-source verification, specialist review where necessary, owner editorial approval, applicable engineering acceptance"
+    },
+    {
+      "id": "public_learning",
+      "passes": [
+        "UE-078.15"
+      ],
+      "narrativeIds": [
+        "learn_law",
+        "learn_science",
+        "learn_handling",
+        "learn_farms",
+        "learn_economics",
+        "learn_evidence",
+        "media_editorial",
+        "citizen_writing",
+        "media_law",
+        "media_farms",
+        "media_safety",
+        "media_states"
+      ],
+      "gate": "Primary-source verification, specialist review where necessary, owner editorial approval, applicable engineering acceptance"
+    }
+  ],
+  "sourceQueue": [
+    {
+      "id": "p_eligibility_text",
+      "route": "/bill/eligibility/text/",
+      "title": "Who qualifies? — exact wording",
+      "category": "legal",
+      "priority": 1,
+      "dependentNarrativeIds": [
+        "p_eligibility",
+        "p_eligibility_compare",
+        "p_definitions",
+        "p_refrigeration_compare",
+        "p_implementation",
+        "p_effective_date",
+        "econ_threshold",
+        "econ_production",
+        "atlas_distribution",
+        "atlas_history",
+        "county_arkansas",
+        "county_ashley",
+        "county_baxter",
+        "county_benton",
+        "county_boone",
+        "county_bradley",
+        "county_calhoun",
+        "county_carroll",
+        "county_chicot",
+        "county_clark",
+        "county_clay",
+        "county_cleburne",
+        "county_cleveland",
+        "county_columbia",
+        "county_conway",
+        "county_craighead",
+        "county_crawford",
+        "county_crittenden",
+        "county_cross",
+        "county_dallas",
+        "county_desha",
+        "county_drew",
+        "county_faulkner",
+        "county_franklin",
+        "county_fulton",
+        "county_garland",
+        "county_grant",
+        "county_greene",
+        "county_hempstead",
+        "county_hot-spring",
+        "county_howard",
+        "county_independence",
+        "county_izard",
+        "county_jackson",
+        "county_jefferson",
+        "county_johnson",
+        "county_lafayette",
+        "county_lawrence",
+        "county_lee",
+        "county_lincoln",
+        "county_little-river",
+        "county_logan",
+        "county_lonoke",
+        "county_madison",
+        "county_marion",
+        "county_miller",
+        "county_mississippi",
+        "county_monroe",
+        "county_montgomery",
+        "county_nevada",
+        "county_newton",
+        "county_ouachita",
+        "county_perry",
+        "county_phillips",
+        "county_pike",
+        "county_poinsett",
+        "county_polk",
+        "county_pope",
+        "county_prairie",
+        "county_pulaski",
+        "county_randolph",
+        "county_st-francis",
+        "county_saline",
+        "county_scott",
+        "county_searcy",
+        "county_sebastian",
+        "county_sevier",
+        "county_sharp",
+        "county_stone",
+        "county_union",
+        "county_van-buren",
+        "county_washington",
+        "county_white",
+        "county_woodruff",
+        "county_yell",
+        "discovery_topic_farms",
+        "review_group_legal",
+        "review_group_data",
+        "learn_law",
+        "learn_farms",
+        "media_law",
+        "media_farms"
+      ],
+      "incomingEdges": 93,
+      "status": "pending_primary_source_verification",
+      "reviewGate": "Official operative text, effective date, scope, jurisdiction, exact citation"
+    },
+    {
+      "id": "rule",
+      "route": "/legislators/legal/rule/",
+      "title": "Arkansas Egg Marketing Rule",
+      "category": "legal",
+      "priority": 1,
+      "dependentNarrativeIds": [
+        "p_rules",
+        "p_eligibility_compare",
+        "p_definitions_compare",
+        "p_limits",
+        "p_limits_compare",
+        "p_safety_compare",
+        "p_packaging_compare",
+        "p_refrigeration_compare",
+        "p_records_compare",
+        "p_grading_compare",
+        "p_rules_compare",
+        "p_implementation_compare",
+        "p_effective_date",
+        "p_effective_date_compare",
+        "ar_statutes",
+        "findings",
+        "finding_retailer",
+        "finding_repackaging",
+        "finding_food-freedom",
+        "discovery_topic_law",
+        "discovery_topic_precedents",
+        "learn_law",
+        "media_law"
+      ],
+      "incomingEdges": 27,
+      "status": "pending_primary_source_verification",
+      "reviewGate": "Official operative text, effective date, scope, jurisdiction, exact citation"
+    },
+    {
+      "id": "study_sci-012",
+      "route": "/research/studies/sci-012/",
+      "title": "What You Need to Know About Egg Safety",
+      "category": "science",
+      "priority": 1,
+      "dependentNarrativeIds": [
+        "p_refrigeration",
+        "p_refrigeration_compare",
+        "p_grading",
+        "science_anatomy",
+        "science_storage",
+        "science_risk",
+        "science_international",
+        "appraisal_flock",
+        "appraisal_collection",
+        "appraisal_packaging",
+        "appraisal_temperature",
+        "appraisal_consumer",
+        "appraisal_verification",
+        "discovery_topic_science",
+        "discovery_topic_storage",
+        "discovery_topic_oversight",
+        "paper_science",
+        "review_group_science",
+        "review_group_implementation",
+        "learn_science",
+        "learn_handling",
+        "media_editorial",
+        "media_safety"
+      ],
+      "incomingEdges": 33,
+      "status": "pending_primary_source_verification",
+      "reviewGate": "Original study, endpoint, comparator, methods, limitations, competing evidence"
+    },
+    {
+      "id": "fed_101-17",
+      "route": "/legislators/legal/federal/101-17/",
+      "title": "21 CFR 101.17(h) Safe handling label",
+      "category": "legal",
+      "priority": 1,
+      "dependentNarrativeIds": [
+        "federal",
+        "p_packaging",
+        "p_packaging_compare",
+        "p_refrigeration_compare",
+        "p_grading_compare",
+        "findings",
+        "finding_retailer",
+        "finding_repackaging",
+        "finding_grading",
+        "finding_federal",
+        "finding_food-freedom",
+        "science_international",
+        "appraisal_packaging",
+        "appraisal_consumer",
+        "discovery_topic_law",
+        "discovery_topic_precedents",
+        "paper_legal",
+        "review_group_legal",
+        "learn_law",
+        "learn_handling",
+        "media_editorial",
+        "media_law"
+      ],
+      "incomingEdges": 23,
+      "status": "pending_primary_source_verification",
+      "reviewGate": "Official operative text, effective date, scope, jurisdiction, exact citation"
+    },
+    {
+      "id": "ar_203",
+      "route": "/legislators/legal/state/203/",
+      "title": "§ 20-58-203 Applicability",
+      "category": "legal",
+      "priority": 1,
+      "dependentNarrativeIds": [
+        "ar_statutes",
+        "p_eligibility_compare",
+        "p_definitions_compare",
+        "p_limits",
+        "p_limits_compare",
+        "p_safety_compare",
+        "p_records_compare",
+        "p_effective_date_compare",
+        "option_redline",
+        "findings",
+        "finding_retailer",
+        "finding_food-freedom",
+        "pathways",
+        "discovery_gaps",
+        "discovery_topic_law",
+        "review_group_legal",
+        "learn_law",
+        "media_editorial",
+        "citizen_writing",
+        "media_law"
+      ],
+      "incomingEdges": 24,
+      "status": "pending_primary_source_verification",
+      "reviewGate": "Official operative text, effective date, scope, jurisdiction, exact citation"
+    },
+    {
+      "id": "ar_209",
+      "route": "/legislators/legal/state/209/",
+      "title": "§ 20-58-209 Egg handler permit",
+      "category": "legal",
+      "priority": 1,
+      "dependentNarrativeIds": [
+        "ar_statutes",
+        "p_limits",
+        "p_limits_compare",
+        "p_safety",
+        "p_rules",
+        "p_implementation",
+        "p_implementation_compare",
+        "option_c",
+        "findings",
+        "finding_permit",
+        "econ_fiscal",
+        "discovery_gaps",
+        "discovery_topic_oversight",
+        "paper_legal",
+        "paper_implementation",
+        "review_group_legal",
+        "review_group_implementation"
+      ],
+      "incomingEdges": 18,
+      "status": "pending_primary_source_verification",
+      "reviewGate": "Official operative text, effective date, scope, jurisdiction, exact citation"
+    },
+    {
+      "id": "claim_cl-06",
+      "route": "/research/claims/cl-06/",
+      "title": "Clean unwashed eggs are safer or equally safe than washed eggs in Arkansas direct sales.",
+      "category": "science",
+      "priority": 1,
+      "dependentNarrativeIds": [
+        "science_risk",
+        "appraisal_washing",
+        "appraisal_consumer",
+        "appraisal_verification",
+        "pathways",
+        "discovery_gaps",
+        "discovery_topic_science",
+        "discovery_topic_oversight",
+        "paper_science",
+        "review_group_states",
+        "learn_science",
+        "learn_evidence",
+        "citizen_writing",
+        "media_safety",
+        "media_states"
+      ],
+      "incomingEdges": 19,
+      "status": "pending_primary_source_verification",
+      "reviewGate": "Original study, endpoint, comparator, methods, limitations, competing evidence"
+    },
+    {
+      "id": "fed_115-50",
+      "route": "/legislators/legal/federal/115-50/",
+      "title": "21 CFR 115.50 Retail refrigeration",
+      "category": "legal",
+      "priority": 1,
+      "dependentNarrativeIds": [
+        "federal",
+        "p_refrigeration",
+        "p_refrigeration_compare",
+        "p_rules_compare",
+        "option_c",
+        "findings",
+        "finding_federal",
+        "finding_food-freedom",
+        "science_international",
+        "appraisal_temperature",
+        "source_review",
+        "discovery_topic_storage",
+        "review_group_legal",
+        "learn_handling",
+        "media_safety"
+      ],
+      "incomingEdges": 16,
+      "status": "pending_primary_source_verification",
+      "reviewGate": "Official operative text, effective date, scope, jurisdiction, exact citation"
+    },
+    {
+      "id": "option_b",
+      "route": "/bill/redline/direct/",
+      "title": "Option B — preferred draft",
+      "category": "legal",
+      "priority": 1,
+      "dependentNarrativeIds": [
+        "p_eligibility_compare",
+        "p_safety_compare",
+        "p_rules",
+        "p_effective_date_compare",
+        "option_redline",
+        "option_c",
+        "ar_statutes",
+        "federal",
+        "findings",
+        "finding_retailer",
+        "finding_repackaging",
+        "finding_grading",
+        "finding_permit",
+        "finding_federal",
+        "finding_food-freedom"
+      ],
+      "incomingEdges": 16,
+      "status": "pending_primary_source_verification",
+      "reviewGate": "Official operative text, effective date, scope, jurisdiction, exact citation"
+    },
+    {
+      "id": "ar_214",
+      "route": "/legislators/legal/state/214/",
+      "title": "§ 20-58-214 Enforcement",
+      "category": "legal",
+      "priority": 1,
+      "dependentNarrativeIds": [
+        "ar_statutes",
+        "p_records_compare",
+        "p_rules",
+        "p_rules_compare",
+        "p_implementation",
+        "p_implementation_compare",
+        "option_redline",
+        "finding_permit",
+        "appraisal_flock",
+        "appraisal_traceability",
+        "econ_fiscal",
+        "discovery_topic_oversight",
+        "paper_implementation",
+        "review_group_implementation"
+      ],
+      "incomingEdges": 15,
+      "status": "pending_primary_source_verification",
+      "reviewGate": "Official operative text, effective date, scope, jurisdiction, exact citation"
+    },
+    {
+      "id": "p_limits_text",
+      "route": "/bill/limits/text/",
+      "title": "What is excluded? — exact wording",
+      "category": "legal",
+      "priority": 1,
+      "dependentNarrativeIds": [
+        "p_eligibility",
+        "p_eligibility_compare",
+        "p_definitions",
+        "p_limits",
+        "p_limits_compare",
+        "p_records",
+        "p_records_compare",
+        "option_redline",
+        "appraisal_collection",
+        "appraisal_traceability",
+        "econ_markets",
+        "learn_law",
+        "citizen_writing",
+        "media_law"
+      ],
+      "incomingEdges": 14,
+      "status": "pending_primary_source_verification",
+      "reviewGate": "Official operative text, effective date, scope, jurisdiction, exact citation"
+    },
+    {
+      "id": "p_safety_text",
+      "route": "/bill/safety/text/",
+      "title": "Cleanliness and inspection — exact wording",
+      "category": "legal",
+      "priority": 1,
+      "dependentNarrativeIds": [
+        "p_safety",
+        "p_safety_compare",
+        "p_grading",
+        "p_rules",
+        "p_rules_compare",
+        "appraisal_flock",
+        "appraisal_collection",
+        "appraisal_washing",
+        "appraisal_verification",
+        "econ_measurement",
+        "discovery_topic_oversight",
+        "review_group_implementation",
+        "learn_handling",
+        "media_law"
+      ],
+      "incomingEdges": 14,
+      "status": "pending_primary_source_verification",
+      "reviewGate": "Official operative text, effective date, scope, jurisdiction, exact citation"
+    },
+    {
+      "id": "ar_202",
+      "route": "/legislators/legal/state/202/",
+      "title": "§ 20-58-202 Definitions",
+      "category": "legal",
+      "priority": 1,
+      "dependentNarrativeIds": [
+        "ar_statutes",
+        "p_definitions",
+        "p_definitions_compare",
+        "p_limits",
+        "p_limits_compare",
+        "findings",
+        "finding_retailer",
+        "finding_permit",
+        "finding_food-freedom",
+        "source_review",
+        "discovery_topic_law",
+        "review_group_legal",
+        "learn_evidence"
+      ],
+      "incomingEdges": 14,
+      "status": "pending_primary_source_verification",
+      "reviewGate": "Official operative text, effective date, scope, jurisdiction, exact citation"
+    },
+    {
+      "id": "p_packaging_text",
+      "route": "/bill/packaging/text/",
+      "title": "Packaging and disclosure — exact wording",
+      "category": "legal",
+      "priority": 1,
+      "dependentNarrativeIds": [
+        "p_definitions_compare",
+        "p_packaging",
+        "p_packaging_compare",
+        "p_records",
+        "p_records_compare",
+        "p_grading",
+        "p_grading_compare",
+        "p_implementation",
+        "p_effective_date_compare",
+        "appraisal_packaging",
+        "appraisal_consumer",
+        "appraisal_traceability",
+        "learn_handling"
+      ],
+      "incomingEdges": 13,
+      "status": "pending_primary_source_verification",
+      "reviewGate": "Official operative text, effective date, scope, jurisdiction, exact citation"
+    },
+    {
+      "id": "p_refrigeration_text",
+      "route": "/bill/refrigeration/text/",
+      "title": "Refrigeration — exact wording",
+      "category": "legal",
+      "priority": 1,
+      "dependentNarrativeIds": [
+        "p_refrigeration",
+        "p_refrigeration_compare",
+        "p_rules",
+        "appraisal_temperature",
+        "appraisal_consumer",
+        "appraisal_verification",
+        "econ_budget",
+        "paper_implementation",
+        "review_group_implementation",
+        "learn_handling",
+        "learn_economics",
+        "media_law",
+        "media_safety"
+      ],
+      "incomingEdges": 13,
+      "status": "pending_primary_source_verification",
+      "reviewGate": "Official operative text, effective date, scope, jurisdiction, exact citation"
+    },
+    {
+      "id": "study_sci-008",
+      "route": "/research/studies/sci-008/",
+      "title": "Effect of egg washing and correlation between eggshell characteristics and egg penetration by various Salmonella Typhimurium strains",
+      "category": "science",
+      "priority": 1,
+      "dependentNarrativeIds": [
+        "science_methods",
+        "science_risk",
+        "p_safety_compare",
+        "appraisal_washing",
+        "appraisal_verification",
+        "discovery_gaps",
+        "discovery_topic_science",
+        "paper_science",
+        "review_group_science",
+        "learn_science",
+        "learn_evidence",
+        "media_editorial",
+        "media_safety"
+      ],
+      "incomingEdges": 19,
+      "status": "pending_primary_source_verification",
+      "reviewGate": "Original study, endpoint, comparator, methods, limitations, competing evidence"
+    },
+    {
+      "id": "ar_206",
+      "route": "/legislators/legal/state/206/",
+      "title": "§ 20-58-206 Quality standards",
+      "category": "legal",
+      "priority": 1,
+      "dependentNarrativeIds": [
+        "ar_statutes",
+        "p_safety",
+        "p_safety_compare",
+        "p_grading",
+        "p_grading_compare",
+        "option_redline",
+        "option_c",
+        "findings",
+        "finding_grading",
+        "appraisal_collection",
+        "discovery_topic_law",
+        "learn_law"
+      ],
+      "incomingEdges": 13,
+      "status": "pending_primary_source_verification",
+      "reviewGate": "Official operative text, effective date, scope, jurisdiction, exact citation"
+    },
+    {
+      "id": "ar_210",
+      "route": "/legislators/legal/state/210/",
+      "title": "§ 20-58-210 Refrigeration and labeling",
+      "category": "legal",
+      "priority": 1,
+      "dependentNarrativeIds": [
+        "ar_statutes",
+        "p_eligibility",
+        "p_limits_compare",
+        "p_packaging",
+        "p_packaging_compare",
+        "p_refrigeration",
+        "p_refrigeration_compare",
+        "option_c",
+        "finding_retailer",
+        "finding_federal",
+        "appraisal_temperature",
+        "discovery_topic_storage"
+      ],
+      "incomingEdges": 13,
+      "status": "pending_primary_source_verification",
+      "reviewGate": "Official operative text, effective date, scope, jurisdiction, exact citation"
+    },
+    {
+      "id": "ar_212",
+      "route": "/legislators/legal/state/212/",
+      "title": "§ 20-58-212 Retail packaging",
+      "category": "legal",
+      "priority": 1,
+      "dependentNarrativeIds": [
+        "ar_statutes",
+        "p_packaging_compare",
+        "p_grading",
+        "p_grading_compare",
+        "option_redline",
+        "option_c",
+        "findings",
+        "finding_repackaging",
+        "finding_grading",
+        "appraisal_packaging",
+        "discovery_topic_law",
+        "learn_law"
+      ],
+      "incomingEdges": 12,
+      "status": "pending_primary_source_verification",
+      "reviewGate": "Official operative text, effective date, scope, jurisdiction, exact citation"
+    },
+    {
+      "id": "fed_118-1",
+      "route": "/legislators/legal/federal/118-1/",
+      "title": "21 CFR 118.1 Production rule scope",
+      "category": "legal",
+      "priority": 1,
+      "dependentNarrativeIds": [
+        "federal",
+        "p_refrigeration_compare",
+        "p_rules",
+        "p_rules_compare",
+        "p_implementation_compare",
+        "finding_federal",
+        "science_international",
+        "appraisal_flock",
+        "appraisal_temperature",
+        "appraisal_verification",
+        "discovery_topic_law",
+        "paper_legal"
+      ],
+      "incomingEdges": 13,
+      "status": "pending_primary_source_verification",
+      "reviewGate": "Official operative text, effective date, scope, jurisdiction, exact citation"
+    },
+    {
+      "id": "p_records_text",
+      "route": "/bill/records/text/",
+      "title": "Traceability — exact wording",
+      "category": "legal",
+      "priority": 1,
+      "dependentNarrativeIds": [
+        "p_definitions",
+        "p_packaging",
+        "p_packaging_compare",
+        "p_records",
+        "p_records_compare",
+        "p_rules_compare",
+        "p_implementation_compare",
+        "p_effective_date_compare",
+        "appraisal_packaging",
+        "appraisal_traceability",
+        "discovery_topic_oversight",
+        "learn_handling"
+      ],
+      "incomingEdges": 12,
+      "status": "pending_primary_source_verification",
+      "reviewGate": "Official operative text, effective date, scope, jurisdiction, exact citation"
+    },
+    {
+      "id": "p_rules_text",
+      "route": "/bill/rules/text/",
+      "title": "Rulemaking and enforcement — exact wording",
+      "category": "legal",
+      "priority": 1,
+      "dependentNarrativeIds": [
+        "p_rules",
+        "p_rules_compare",
+        "p_safety_compare",
+        "p_implementation",
+        "p_effective_date",
+        "p_effective_date_compare",
+        "appraisal_washing",
+        "appraisal_packaging",
+        "appraisal_verification",
+        "econ_fiscal",
+        "discovery_topic_oversight",
+        "review_group_implementation"
+      ],
+      "incomingEdges": 14,
+      "status": "pending_primary_source_verification",
+      "reviewGate": "Official operative text, effective date, scope, jurisdiction, exact citation"
+    },
+    {
+      "id": "study_sci-018",
+      "route": "/research/studies/sci-018/",
+      "title": "Salmonella outbreak linked to shell eggs — July 2026",
+      "category": "science",
+      "priority": 1,
+      "dependentNarrativeIds": [
+        "science_risk",
+        "p_records",
+        "p_records_compare",
+        "appraisal_flock",
+        "appraisal_packaging",
+        "appraisal_traceability",
+        "appraisal_verification",
+        "econ_fiscal",
+        "discovery_topic_oversight",
+        "learn_handling"
+      ],
+      "incomingEdges": 14,
+      "status": "pending_primary_source_verification",
+      "reviewGate": "Original study, endpoint, comparator, methods, limitations, competing evidence"
+    },
+    {
+      "id": "ar_207",
+      "route": "/legislators/legal/state/207/",
+      "title": "§ 20-58-207 Prohibited acts",
+      "category": "legal",
+      "priority": 1,
+      "dependentNarrativeIds": [
+        "ar_statutes",
+        "p_limits_compare",
+        "p_safety_compare",
+        "p_grading",
+        "p_grading_compare",
+        "option_c",
+        "findings",
+        "finding_repackaging",
+        "finding_grading"
+      ],
+      "incomingEdges": 10,
+      "status": "pending_primary_source_verification",
+      "reviewGate": "Official operative text, effective date, scope, jurisdiction, exact citation"
+    },
+    {
+      "id": "study_sci-003",
+      "route": "/research/studies/sci-003/",
+      "title": "Impact of egg handling and conditions during extended storage on egg quality",
+      "category": "science",
+      "priority": 1,
+      "dependentNarrativeIds": [
+        "science_storage",
+        "p_refrigeration",
+        "science_international",
+        "source_review",
+        "discovery_topic_storage",
+        "paper_science",
+        "review_group_science",
+        "learn_science",
+        "media_safety"
+      ],
+      "incomingEdges": 14,
+      "status": "pending_primary_source_verification",
+      "reviewGate": "Original study, endpoint, comparator, methods, limitations, competing evidence"
+    },
+    {
+      "id": "ar_211",
+      "route": "/legislators/legal/state/211/",
+      "title": "§ 20-58-211 Invoices",
+      "category": "legal",
+      "priority": 1,
+      "dependentNarrativeIds": [
+        "ar_statutes",
+        "p_limits_compare",
+        "p_records_compare",
+        "option_redline",
+        "option_c",
+        "finding_retailer",
+        "finding_repackaging",
+        "appraisal_traceability"
+      ],
+      "incomingEdges": 8,
+      "status": "pending_primary_source_verification",
+      "reviewGate": "Official operative text, effective date, scope, jurisdiction, exact citation"
+    },
+    {
+      "id": "p_definitions_text",
+      "route": "/bill/definitions/text/",
+      "title": "Definitions and scope — exact wording",
+      "category": "legal",
+      "priority": 1,
+      "dependentNarrativeIds": [
+        "p_eligibility",
+        "p_definitions",
+        "p_definitions_compare",
+        "p_safety",
+        "p_packaging",
+        "p_grading",
+        "appraisal_washing",
+        "discovery_topic_law"
+      ],
+      "incomingEdges": 8,
+      "status": "pending_primary_source_verification",
+      "reviewGate": "Official operative text, effective date, scope, jurisdiction, exact citation"
+    },
+    {
+      "id": "p_grading_text",
+      "route": "/bill/grading/text/",
+      "title": "Grading and truthful labels — exact wording",
+      "category": "legal",
+      "priority": 1,
+      "dependentNarrativeIds": [
+        "p_eligibility_compare",
+        "p_definitions_compare",
+        "p_limits",
+        "p_packaging",
+        "p_packaging_compare",
+        "p_grading",
+        "p_grading_compare",
+        "p_rules_compare"
+      ],
+      "incomingEdges": 8,
+      "status": "pending_primary_source_verification",
+      "reviewGate": "Official operative text, effective date, scope, jurisdiction, exact citation"
+    },
+    {
+      "id": "study_sci-016",
+      "route": "/research/studies/sci-016/",
+      "title": "Evaluation of Washing with Sodium Hypochlorite, Ultraviolet Irradiation, and Storage Temperature on Shell Egg Quality During Storage",
+      "category": "science",
+      "priority": 1,
+      "dependentNarrativeIds": [
+        "science_methods",
+        "science_storage",
+        "science_risk",
+        "appraisal_washing",
+        "appraisal_verification",
+        "discovery_topic_science",
+        "review_group_science",
+        "learn_science"
+      ],
+      "incomingEdges": 14,
+      "status": "pending_primary_source_verification",
+      "reviewGate": "Original study, endpoint, comparator, methods, limitations, competing evidence"
+    },
+    {
+      "id": "draft",
+      "route": "/bill/full-text/",
+      "title": "Complete working draft",
+      "category": "legal",
+      "priority": 1,
+      "dependentNarrativeIds": [
+        "p_limits_compare",
+        "p_rules_compare",
+        "p_implementation_compare",
+        "p_effective_date",
+        "option_c",
+        "media_editorial",
+        "citizen_writing"
+      ],
+      "incomingEdges": 26,
+      "status": "pending_primary_source_verification",
+      "reviewGate": "Official operative text, effective date, scope, jurisdiction, exact citation"
+    },
+    {
+      "id": "study_sci-007",
+      "route": "/research/studies/sci-007/",
+      "title": "Effect of Egg Washing and Hen Age on Cuticle Quality and Bacterial Adherence in Table Eggs",
+      "category": "science",
+      "priority": 1,
+      "dependentNarrativeIds": [
+        "science_anatomy",
+        "science_methods",
+        "p_safety_compare",
+        "discovery_topic_science",
+        "review_group_science",
+        "media_safety"
+      ],
+      "incomingEdges": 14,
+      "status": "pending_primary_source_verification",
+      "reviewGate": "Original study, endpoint, comparator, methods, limitations, competing evidence"
+    },
+    {
+      "id": "study_sci-009",
+      "route": "/research/studies/sci-009/",
+      "title": "An assessment of the microbiological risks involved with egg washing under commercial conditions",
+      "category": "science",
+      "priority": 1,
+      "dependentNarrativeIds": [
+        "science_methods",
+        "science_risk",
+        "p_safety",
+        "appraisal_washing",
+        "appraisal_verification",
+        "learn_science"
+      ],
+      "incomingEdges": 12,
+      "status": "pending_primary_source_verification",
+      "reviewGate": "Original study, endpoint, comparator, methods, limitations, competing evidence"
+    },
+    {
+      "id": "study_sci-011",
+      "route": "/research/studies/sci-011/",
+      "title": "Scientific Opinion on the public health risks of table eggs due to deterioration and development of pathogens",
+      "category": "science",
+      "priority": 1,
+      "dependentNarrativeIds": [
+        "science_risk",
+        "p_refrigeration",
+        "science_storage",
+        "science_international",
+        "appraisal_temperature",
+        "discovery_topic_storage"
+      ],
+      "incomingEdges": 10,
+      "status": "pending_primary_source_verification",
+      "reviewGate": "Original study, endpoint, comparator, methods, limitations, competing evidence"
+    },
+    {
+      "id": "study_sci-013",
+      "route": "/research/studies/sci-013/",
+      "title": "Backyard Poultry",
+      "category": "science",
+      "priority": 1,
+      "dependentNarrativeIds": [
+        "p_safety",
+        "science_risk",
+        "appraisal_flock",
+        "appraisal_collection",
+        "appraisal_consumer",
+        "learn_handling"
+      ],
+      "incomingEdges": 7,
+      "status": "pending_primary_source_verification",
+      "reviewGate": "Original study, endpoint, comparator, methods, limitations, competing evidence"
+    },
+    {
+      "id": "claim_cl-01",
+      "route": "/research/claims/cl-01/",
+      "title": "The cuticle contributes to the shell's natural microbial barrier.",
+      "category": "science",
+      "priority": 1,
+      "dependentNarrativeIds": [
+        "science_anatomy",
+        "appraisal_collection",
+        "discovery_topic_science",
+        "review_group_science",
+        "learn_science"
+      ],
+      "incomingEdges": 7,
+      "status": "pending_primary_source_verification",
+      "reviewGate": "Original study, endpoint, comparator, methods, limitations, competing evidence"
+    },
+    {
+      "id": "fed_590-50",
+      "route": "/legislators/legal/federal/590-50/",
+      "title": "9 CFR 590.50 USDA temperature and label rule",
+      "category": "legal",
+      "priority": 1,
+      "dependentNarrativeIds": [
+        "federal",
+        "p_packaging_compare",
+        "p_refrigeration_compare",
+        "finding_federal",
+        "discovery_topic_storage"
+      ],
+      "incomingEdges": 6,
+      "status": "pending_primary_source_verification",
+      "reviewGate": "Official operative text, effective date, scope, jurisdiction, exact citation"
+    },
+    {
+      "id": "p_effective_date_text",
+      "route": "/bill/effective-date/text/",
+      "title": "Effective date — exact wording",
+      "category": "legal",
+      "priority": 1,
+      "dependentNarrativeIds": [
+        "p_effective_date",
+        "p_effective_date_compare",
+        "p_implementation",
+        "p_implementation_compare",
+        "review_group_implementation"
+      ],
+      "incomingEdges": 7,
+      "status": "pending_primary_source_verification",
+      "reviewGate": "Official operative text, effective date, scope, jurisdiction, exact citation"
+    },
+    {
+      "id": "ar_208",
+      "route": "/legislators/legal/state/208/",
+      "title": "§ 20-58-208 Grade and size display",
+      "category": "legal",
+      "priority": 1,
+      "dependentNarrativeIds": [
+        "ar_statutes",
+        "p_grading",
+        "p_grading_compare",
+        "finding_grading"
+      ],
+      "incomingEdges": 5,
+      "status": "pending_primary_source_verification",
+      "reviewGate": "Official operative text, effective date, scope, jurisdiction, exact citation"
+    },
+    {
+      "id": "ar_215",
+      "route": "/legislators/legal/state/215/",
+      "title": "§ 20-58-215 Inspection fees",
+      "category": "legal",
+      "priority": 1,
+      "dependentNarrativeIds": [
+        "ar_statutes",
+        "finding_permit",
+        "econ_fiscal",
+        "review_group_economics"
+      ],
+      "incomingEdges": 5,
+      "status": "pending_primary_source_verification",
+      "reviewGate": "Official operative text, effective date, scope, jurisdiction, exact citation"
+    },
+    {
+      "id": "claim_cl-03",
+      "route": "/research/claims/cl-03/",
+      "title": "Unwashed eggs always last longer than washed eggs.",
+      "category": "science",
+      "priority": 1,
+      "dependentNarrativeIds": [
+        "science_storage",
+        "discovery_topic_storage",
+        "learn_science",
+        "media_safety"
+      ],
+      "incomingEdges": 5,
+      "status": "pending_primary_source_verification",
+      "reviewGate": "Original study, endpoint, comparator, methods, limitations, competing evidence"
+    },
+    {
+      "id": "option_a",
+      "route": "/bill/redline/minimum/",
+      "title": "Option A — amendment excerpt",
+      "category": "legal",
+      "priority": 1,
+      "dependentNarrativeIds": [
+        "p_eligibility_compare",
+        "p_safety_compare",
+        "p_grading_compare",
+        "option_redline"
+      ],
+      "incomingEdges": 5,
+      "status": "pending_primary_source_verification",
+      "reviewGate": "Official operative text, effective date, scope, jurisdiction, exact citation"
+    },
+    {
+      "id": "p_implementation_text",
+      "route": "/bill/implementation/text/",
+      "title": "Implementation — exact wording",
+      "category": "legal",
+      "priority": 1,
+      "dependentNarrativeIds": [
+        "p_implementation",
+        "p_implementation_compare",
+        "p_effective_date",
+        "p_effective_date_compare"
+      ],
+      "incomingEdges": 6,
+      "status": "pending_primary_source_verification",
+      "reviewGate": "Official operative text, effective date, scope, jurisdiction, exact citation"
+    },
+    {
+      "id": "study_sci-002",
+      "route": "/research/studies/sci-002/",
+      "title": "Effects of egg washing and storage temperature on the quality of eggshell cuticle and eggs",
+      "category": "science",
+      "priority": 1,
+      "dependentNarrativeIds": [
+        "science_methods",
+        "science_storage",
+        "p_definitions",
+        "media_safety"
+      ],
+      "incomingEdges": 10,
+      "status": "pending_primary_source_verification",
+      "reviewGate": "Original study, endpoint, comparator, methods, limitations, competing evidence"
+    },
+    {
+      "id": "study_sci-004",
+      "route": "/research/studies/sci-004/",
+      "title": "The impact of egg handling and storage temperature on shell eggs stored for 27 weeks: Egg quality",
+      "category": "science",
+      "priority": 1,
+      "dependentNarrativeIds": [
+        "science_storage",
+        "p_refrigeration",
+        "appraisal_temperature",
+        "discovery_topic_storage"
+      ],
+      "incomingEdges": 11,
+      "status": "pending_primary_source_verification",
+      "reviewGate": "Original study, endpoint, comparator, methods, limitations, competing evidence"
+    },
+    {
+      "id": "study_sci-019",
+      "route": "/research/studies/sci-019/",
+      "title": "Eggshell factors influencing eggshell penetration and whole egg contamination by different bacteria, including Salmonella enteritidis",
+      "category": "science",
+      "priority": 1,
+      "dependentNarrativeIds": [
+        "science_anatomy",
+        "science_risk",
+        "appraisal_flock",
+        "appraisal_collection"
+      ],
+      "incomingEdges": 8,
+      "status": "pending_primary_source_verification",
+      "reviewGate": "Original study, endpoint, comparator, methods, limitations, competing evidence"
+    },
+    {
+      "id": "ar_216",
+      "route": "/legislators/legal/state/216/",
+      "title": "§ 20-58-216 Audits",
+      "category": "legal",
+      "priority": 1,
+      "dependentNarrativeIds": [
+        "ar_statutes",
+        "finding_permit",
+        "appraisal_traceability"
+      ],
+      "incomingEdges": 3,
+      "status": "pending_primary_source_verification",
+      "reviewGate": "Official operative text, effective date, scope, jurisdiction, exact citation"
+    },
+    {
+      "id": "claim_cl-05",
+      "route": "/research/claims/cl-05/",
+      "title": "Proper commercial washing can reduce shell bacterial contamination.",
+      "category": "science",
+      "priority": 1,
+      "dependentNarrativeIds": [
+        "science_methods",
+        "appraisal_washing",
+        "discovery_topic_science"
+      ],
+      "incomingEdges": 4,
+      "status": "pending_primary_source_verification",
+      "reviewGate": "Original study, endpoint, comparator, methods, limitations, competing evidence"
+    },
+    {
+      "id": "claim_cl-07",
+      "route": "/research/claims/cl-07/",
+      "title": "An intact bloom makes unrefrigerated retail sale or extended household storage safe.",
+      "category": "science",
+      "priority": 1,
+      "dependentNarrativeIds": [
+        "appraisal_temperature",
+        "appraisal_consumer",
+        "discovery_topic_storage"
+      ],
+      "incomingEdges": 3,
+      "status": "pending_primary_source_verification",
+      "reviewGate": "Original study, endpoint, comparator, methods, limitations, competing evidence"
+    },
+    {
+      "id": "fed_57-100",
+      "route": "/legislators/legal/federal/57-100/",
+      "title": "7 CFR 57.100 Restricted egg exemptions",
+      "category": "legal",
+      "priority": 1,
+      "dependentNarrativeIds": [
+        "federal",
+        "finding_grading",
+        "finding_federal"
+      ],
+      "incomingEdges": 4,
+      "status": "pending_primary_source_verification",
+      "reviewGate": "Official operative text, effective date, scope, jurisdiction, exact citation"
+    },
+    {
+      "id": "study_sci-001",
+      "route": "/research/studies/sci-001/",
+      "title": "Properties, Genetics and Innate Immune Function of the Cuticle in Egg-Laying Species",
+      "category": "science",
+      "priority": 1,
+      "dependentNarrativeIds": [
+        "science_anatomy",
+        "p_definitions",
+        "p_safety"
+      ],
+      "incomingEdges": 7,
+      "status": "pending_primary_source_verification",
+      "reviewGate": "Original study, endpoint, comparator, methods, limitations, competing evidence"
+    },
+    {
+      "id": "study_sci-005",
+      "route": "/research/studies/sci-005/",
+      "title": "Impact of egg handling and storage temperature on the growth of spoilage organisms in shell eggs stored for 27 weeks",
+      "category": "science",
+      "priority": 1,
+      "dependentNarrativeIds": [
+        "science_storage",
+        "source_review",
+        "discovery_topic_storage"
+      ],
+      "incomingEdges": 8,
+      "status": "pending_primary_source_verification",
+      "reviewGate": "Original study, endpoint, comparator, methods, limitations, competing evidence"
+    },
+    {
+      "id": "study_sci-017",
+      "route": "/research/studies/sci-017/",
+      "title": "Effects of egg shell quality and washing on Salmonella Infantis penetration",
+      "category": "science",
+      "priority": 1,
+      "dependentNarrativeIds": [
+        "science_methods",
+        "science_risk",
+        "appraisal_washing"
+      ],
+      "incomingEdges": 7,
+      "status": "pending_primary_source_verification",
+      "reviewGate": "Original study, endpoint, comparator, methods, limitations, competing evidence"
+    },
+    {
+      "id": "study_sci-022",
+      "route": "/research/studies/sci-022/",
+      "title": "Identification of Enterobacteriaceae from washed and unwashed commercial shell eggs",
+      "category": "science",
+      "priority": 1,
+      "dependentNarrativeIds": [
+        "science_methods",
+        "science_storage",
+        "science_risk"
+      ],
+      "incomingEdges": 6,
+      "status": "pending_primary_source_verification",
+      "reviewGate": "Original study, endpoint, comparator, methods, limitations, competing evidence"
+    },
+    {
+      "id": "ar_204",
+      "route": "/legislators/legal/state/204/",
+      "title": "§ 20-58-204 Penalties",
+      "category": "legal",
+      "priority": 1,
+      "dependentNarrativeIds": [
+        "ar_statutes",
+        "finding_permit"
+      ],
+      "incomingEdges": 2,
+      "status": "pending_primary_source_verification",
+      "reviewGate": "Official operative text, effective date, scope, jurisdiction, exact citation"
+    },
+    {
+      "id": "claim_cl-02",
+      "route": "/research/claims/cl-02/",
+      "title": "Washing can reduce cuticle coverage, but effects are protocol dependent.",
+      "category": "science",
+      "priority": 1,
+      "dependentNarrativeIds": [
+        "science_methods",
+        "appraisal_washing"
+      ],
+      "incomingEdges": 3,
+      "status": "pending_primary_source_verification",
+      "reviewGate": "Original study, endpoint, comparator, methods, limitations, competing evidence"
+    },
+    {
+      "id": "claim_cl-08",
+      "route": "/research/claims/cl-08/",
+      "title": "Other regulatory systems recognize nonwashed eggs.",
+      "category": "science",
+      "priority": 1,
+      "dependentNarrativeIds": [
+        "science_international",
+        "discovery_topic_precedents"
+      ],
+      "incomingEdges": 3,
+      "status": "pending_primary_source_verification",
+      "reviewGate": "Original study, endpoint, comparator, methods, limitations, competing evidence"
+    },
+    {
+      "id": "study_sci-006",
+      "route": "/research/studies/sci-006/",
+      "title": "Effect of egg washing on the cuticle quality of brown and white table eggs",
+      "category": "science",
+      "priority": 1,
+      "dependentNarrativeIds": [
+        "science_methods",
+        "science_international"
+      ],
+      "incomingEdges": 5,
+      "status": "pending_primary_source_verification",
+      "reviewGate": "Original study, endpoint, comparator, methods, limitations, competing evidence"
+    },
+    {
+      "id": "study_sci-015",
+      "route": "/research/studies/sci-015/",
+      "title": "Effects of genotype and age on eggshell cuticle coverage and color profile in modern laying hen strains",
+      "category": "science",
+      "priority": 1,
+      "dependentNarrativeIds": [
+        "science_anatomy",
+        "discovery_topic_science"
+      ],
+      "incomingEdges": 5,
+      "status": "pending_primary_source_verification",
+      "reviewGate": "Original study, endpoint, comparator, methods, limitations, competing evidence"
+    },
+    {
+      "id": "study_sci-020",
+      "route": "/research/studies/sci-020/",
+      "title": "Cuticle deposition improves the biosecurity of eggs through the laying cycle and can be measured on hatching eggs without compromising embryonic development",
+      "category": "science",
+      "priority": 1,
+      "dependentNarrativeIds": [
+        "science_anatomy",
+        "science_risk"
+      ],
+      "incomingEdges": 4,
+      "status": "pending_primary_source_verification",
+      "reviewGate": "Original study, endpoint, comparator, methods, limitations, competing evidence"
+    },
+    {
+      "id": "study_sci-021",
+      "route": "/research/studies/sci-021/",
+      "title": "Effect of egg washing and correlation between cuticle and egg penetration by various Salmonella strains",
+      "category": "science",
+      "priority": 1,
+      "dependentNarrativeIds": [
+        "science_methods",
+        "science_risk"
+      ],
+      "incomingEdges": 6,
+      "status": "pending_primary_source_verification",
+      "reviewGate": "Original study, endpoint, comparator, methods, limitations, competing evidence"
+    },
+    {
+      "id": "study_sci-023",
+      "route": "/research/studies/sci-023/",
+      "title": "Enterobacteriaceae and related organisms isolated from shell eggs collected during commercial processing",
+      "category": "science",
+      "priority": 1,
+      "dependentNarrativeIds": [
+        "science_methods",
+        "science_risk"
+      ],
+      "incomingEdges": 5,
+      "status": "pending_primary_source_verification",
+      "reviewGate": "Original study, endpoint, comparator, methods, limitations, competing evidence"
+    },
+    {
+      "id": "study_sci-024",
+      "route": "/research/studies/sci-024/",
+      "title": "A Comprehensive Study of Chicken Eggs Quality in Short- and Long-Term Storage Under Different Temperatures",
+      "category": "science",
+      "priority": 1,
+      "dependentNarrativeIds": [
+        "science_storage",
+        "appraisal_temperature"
+      ],
+      "incomingEdges": 5,
+      "status": "pending_primary_source_verification",
+      "reviewGate": "Original study, endpoint, comparator, methods, limitations, competing evidence"
+    },
+    {
+      "id": "ar_201",
+      "route": "/legislators/legal/state/201/",
+      "title": "§ 20-58-201 Title",
+      "category": "legal",
+      "priority": 1,
+      "dependentNarrativeIds": [
+        "ar_statutes"
+      ],
+      "incomingEdges": 1,
+      "status": "pending_primary_source_verification",
+      "reviewGate": "Official operative text, effective date, scope, jurisdiction, exact citation"
+    },
+    {
+      "id": "ar_205",
+      "route": "/legislators/legal/state/205/",
+      "title": "§ 20-58-205 Agency duties",
+      "category": "legal",
+      "priority": 1,
+      "dependentNarrativeIds": [
+        "ar_statutes"
+      ],
+      "incomingEdges": 1,
+      "status": "pending_primary_source_verification",
+      "reviewGate": "Official operative text, effective date, scope, jurisdiction, exact citation"
+    },
+    {
+      "id": "ar_213",
+      "route": "/legislators/legal/state/213/",
+      "title": "§ 20-58-213 Possession",
+      "category": "legal",
+      "priority": 1,
+      "dependentNarrativeIds": [
+        "ar_statutes"
+      ],
+      "incomingEdges": 1,
+      "status": "pending_primary_source_verification",
+      "reviewGate": "Official operative text, effective date, scope, jurisdiction, exact citation"
+    },
+    {
+      "id": "claim_cl-09",
+      "route": "/research/claims/cl-09/",
+      "title": "Clean intact eggs can still contain Salmonella.",
+      "category": "science",
+      "priority": 1,
+      "dependentNarrativeIds": [
+        "appraisal_flock"
+      ],
+      "incomingEdges": 2,
+      "status": "pending_primary_source_verification",
+      "reviewGate": "Original study, endpoint, comparator, methods, limitations, competing evidence"
+    },
+    {
+      "id": "claim_cl-10",
+      "route": "/research/claims/cl-10/",
+      "title": "Small-farm customers want unwashed eggs and will pay a premium.",
+      "category": "science",
+      "priority": 1,
+      "dependentNarrativeIds": [
+        "discovery_topic_farms"
+      ],
+      "incomingEdges": 3,
+      "status": "pending_primary_source_verification",
+      "reviewGate": "Original study, endpoint, comparator, methods, limitations, competing evidence"
+    },
+    {
+      "id": "claim_cl-11",
+      "route": "/research/claims/cl-11/",
+      "title": "Natural cuticle coverage varies by hen genotype and age.",
+      "category": "science",
+      "priority": 1,
+      "dependentNarrativeIds": [
+        "science_anatomy"
+      ],
+      "incomingEdges": 1,
+      "status": "pending_primary_source_verification",
+      "reviewGate": "Original study, endpoint, comparator, methods, limitations, competing evidence"
+    },
+    {
+      "id": "claim_cl-13",
+      "route": "/research/claims/cl-13/",
+      "title": "A positive PCR result establishes viable Salmonella and consumer illness risk.",
+      "category": "science",
+      "priority": 1,
+      "dependentNarrativeIds": [
+        "science_risk"
+      ],
+      "incomingEdges": 2,
+      "status": "pending_primary_source_verification",
+      "reviewGate": "Original study, endpoint, comparator, methods, limitations, competing evidence"
+    },
+    {
+      "id": "history_2023-467",
+      "route": "/bill/history/2023-467/",
+      "title": "Act 467 / SB338",
+      "category": "legal",
+      "priority": 1,
+      "dependentNarrativeIds": [
+        "p_eligibility_compare"
+      ],
+      "incomingEdges": 2,
+      "status": "pending_primary_source_verification",
+      "reviewGate": "Official operative text, effective date, scope, jurisdiction, exact citation"
+    },
+    {
+      "id": "history_2023-598",
+      "route": "/bill/history/2023-598/",
+      "title": "Act 598 / HB1788",
+      "category": "legal",
+      "priority": 1,
+      "dependentNarrativeIds": [
+        "p_eligibility_compare"
+      ],
+      "incomingEdges": 2,
+      "status": "pending_primary_source_verification",
+      "reviewGate": "Official operative text, effective date, scope, jurisdiction, exact citation"
+    },
+    {
+      "id": "history_2025-285",
+      "route": "/bill/history/2025-285/",
+      "title": "Act 285 / HB1279",
+      "category": "legal",
+      "priority": 1,
+      "dependentNarrativeIds": [
+        "p_packaging_compare"
+      ],
+      "incomingEdges": 2,
+      "status": "pending_primary_source_verification",
+      "reviewGate": "Official operative text, effective date, scope, jurisdiction, exact citation"
+    },
+    {
+      "id": "study_sci-010",
+      "route": "/research/studies/sci-010/",
+      "title": "Impact of commercial processing on the microbiology of shell eggs",
+      "category": "science",
+      "priority": 1,
+      "dependentNarrativeIds": [
+        "science_methods"
+      ],
+      "incomingEdges": 4,
+      "status": "pending_primary_source_verification",
+      "reviewGate": "Original study, endpoint, comparator, methods, limitations, competing evidence"
+    },
+    {
+      "id": "study_sci-014",
+      "route": "/research/studies/sci-014/",
+      "title": "Commission Delegated Regulation (EU) 2023/2465",
+      "category": "science",
+      "priority": 1,
+      "dependentNarrativeIds": [
+        "science_international"
+      ],
+      "incomingEdges": 3,
+      "status": "pending_primary_source_verification",
+      "reviewGate": "Original study, endpoint, comparator, methods, limitations, competing evidence"
+    },
+    {
+      "id": "claim_cl-04",
+      "route": "/research/claims/cl-04/",
+      "title": "Refrigeration preserves egg quality across washing treatments.",
+      "category": "science",
+      "priority": 1,
+      "dependentNarrativeIds": [],
+      "incomingEdges": 2,
+      "status": "pending_primary_source_verification",
+      "reviewGate": "Original study, endpoint, comparator, methods, limitations, competing evidence"
+    },
+    {
+      "id": "claim_cl-12",
+      "route": "/research/claims/cl-12/",
+      "title": "The 2026 spoilage experiment establishes safe storage for six months.",
+      "category": "science",
+      "priority": 1,
+      "dependentNarrativeIds": [],
+      "incomingEdges": 1,
+      "status": "pending_primary_source_verification",
+      "reviewGate": "Original study, endpoint, comparator, methods, limitations, competing evidence"
+    },
+    {
+      "id": "history_1969-220",
+      "route": "/bill/history/1969-220/",
+      "title": "Act 220",
+      "category": "legal",
+      "priority": 1,
+      "dependentNarrativeIds": [],
+      "incomingEdges": 1,
+      "status": "pending_primary_source_verification",
+      "reviewGate": "Official operative text, effective date, scope, jurisdiction, exact citation"
+    },
+    {
+      "id": "history_1997-700",
+      "route": "/bill/history/1997-700/",
+      "title": "Act 700 / HB1598",
+      "category": "legal",
+      "priority": 1,
+      "dependentNarrativeIds": [],
+      "incomingEdges": 1,
+      "status": "pending_primary_source_verification",
+      "reviewGate": "Official operative text, effective date, scope, jurisdiction, exact citation"
+    },
+    {
+      "id": "history_2025-703",
+      "route": "/bill/history/2025-703/",
+      "title": "Act 703 / SB550",
+      "category": "legal",
+      "priority": 1,
+      "dependentNarrativeIds": [],
+      "incomingEdges": 1,
+      "status": "pending_primary_source_verification",
+      "reviewGate": "Official operative text, effective date, scope, jurisdiction, exact citation"
+    },
+    {
+      "id": "status_method",
+      "route": "/bill/status/method/",
+      "title": "Official filing review method",
+      "category": "legal",
+      "priority": 1,
+      "dependentNarrativeIds": [],
+      "incomingEdges": 1,
+      "status": "pending_primary_source_verification",
+      "reviewGate": "Official operative text, effective date, scope, jurisdiction, exact citation"
+    },
+    {
+      "id": "state_wi",
+      "route": "/research/states/wi/",
+      "title": "Wisconsin",
+      "category": "regulation",
+      "priority": 2,
+      "dependentNarrativeIds": [
+        "pathways",
+        "discovery_topic_precedents",
+        "paper_precedents",
+        "review_group_states",
+        "media_editorial",
+        "media_states"
+      ],
+      "incomingEdges": 8,
+      "status": "pending_primary_source_verification",
+      "reviewGate": "Official operative text, effective date, scope, jurisdiction, exact citation"
+    },
+    {
+      "id": "state_ut",
+      "route": "/research/states/ut/",
+      "title": "Utah",
+      "category": "regulation",
+      "priority": 2,
+      "dependentNarrativeIds": [
+        "pathways",
+        "discovery_topic_precedents",
+        "paper_precedents",
+        "review_group_states",
+        "media_states"
+      ],
+      "incomingEdges": 5,
+      "status": "pending_primary_source_verification",
+      "reviewGate": "Official operative text, effective date, scope, jurisdiction, exact citation"
+    },
+    {
+      "id": "state_wa",
+      "route": "/research/states/wa/",
+      "title": "Washington",
+      "category": "regulation",
+      "priority": 2,
+      "dependentNarrativeIds": [
+        "pathways",
+        "discovery_topic_precedents",
+        "paper_precedents",
+        "review_group_states",
+        "media_states"
+      ],
+      "incomingEdges": 7,
+      "status": "pending_primary_source_verification",
+      "reviewGate": "Official operative text, effective date, scope, jurisdiction, exact citation"
+    },
+    {
+      "id": "state_or",
+      "route": "/research/states/or/",
+      "title": "Oregon",
+      "category": "regulation",
+      "priority": 2,
+      "dependentNarrativeIds": [
+        "pathways",
+        "discovery_topic_precedents",
+        "review_group_states",
+        "media_states"
+      ],
+      "incomingEdges": 6,
+      "status": "pending_primary_source_verification",
+      "reviewGate": "Official operative text, effective date, scope, jurisdiction, exact citation"
+    },
+    {
+      "id": "state_il",
+      "route": "/research/states/il/",
+      "title": "Illinois",
+      "category": "regulation",
+      "priority": 2,
+      "dependentNarrativeIds": [
+        "pathways",
+        "review_group_states",
+        "media_states"
+      ],
+      "incomingEdges": 4,
+      "status": "pending_primary_source_verification",
+      "reviewGate": "Official operative text, effective date, scope, jurisdiction, exact citation"
+    },
+    {
+      "id": "state_mi",
+      "route": "/research/states/mi/",
+      "title": "Michigan",
+      "category": "regulation",
+      "priority": 2,
+      "dependentNarrativeIds": [
+        "pathways",
+        "discovery_topic_precedents",
+        "paper_precedents"
+      ],
+      "incomingEdges": 4,
+      "status": "pending_primary_source_verification",
+      "reviewGate": "Official operative text, effective date, scope, jurisdiction, exact citation"
+    },
+    {
+      "id": "state_ny",
+      "route": "/research/states/ny/",
+      "title": "New York",
+      "category": "regulation",
+      "priority": 2,
+      "dependentNarrativeIds": [
+        "pathways",
+        "source_review",
+        "review_group_states"
+      ],
+      "incomingEdges": 3,
+      "status": "pending_primary_source_verification",
+      "reviewGate": "Official operative text, effective date, scope, jurisdiction, exact citation"
+    },
+    {
+      "id": "state_ak",
+      "route": "/research/states/ak/",
+      "title": "Alaska",
+      "category": "regulation",
+      "priority": 2,
+      "dependentNarrativeIds": [
+        "pathways",
+        "discovery_topic_precedents"
+      ],
+      "incomingEdges": 2,
+      "status": "pending_primary_source_verification",
+      "reviewGate": "Official operative text, effective date, scope, jurisdiction, exact citation"
+    },
+    {
+      "id": "state_al",
+      "route": "/research/states/al/",
+      "title": "Alabama",
+      "category": "regulation",
+      "priority": 2,
+      "dependentNarrativeIds": [
+        "pathways"
+      ],
+      "incomingEdges": 1,
+      "status": "pending_primary_source_verification",
+      "reviewGate": "Official operative text, effective date, scope, jurisdiction, exact citation"
+    },
+    {
+      "id": "state_ar",
+      "route": "/research/states/ar/",
+      "title": "Arkansas",
+      "category": "regulation",
+      "priority": 2,
+      "dependentNarrativeIds": [
+        "pathways"
+      ],
+      "incomingEdges": 2,
+      "status": "pending_primary_source_verification",
+      "reviewGate": "Official operative text, effective date, scope, jurisdiction, exact citation"
+    },
+    {
+      "id": "state_az",
+      "route": "/research/states/az/",
+      "title": "Arizona",
+      "category": "regulation",
+      "priority": 2,
+      "dependentNarrativeIds": [
+        "pathways"
+      ],
+      "incomingEdges": 2,
+      "status": "pending_primary_source_verification",
+      "reviewGate": "Official operative text, effective date, scope, jurisdiction, exact citation"
+    },
+    {
+      "id": "state_ca",
+      "route": "/research/states/ca/",
+      "title": "California",
+      "category": "regulation",
+      "priority": 2,
+      "dependentNarrativeIds": [
+        "pathways"
+      ],
+      "incomingEdges": 1,
+      "status": "pending_primary_source_verification",
+      "reviewGate": "Official operative text, effective date, scope, jurisdiction, exact citation"
+    },
+    {
+      "id": "state_co",
+      "route": "/research/states/co/",
+      "title": "Colorado",
+      "category": "regulation",
+      "priority": 2,
+      "dependentNarrativeIds": [
+        "pathways"
+      ],
+      "incomingEdges": 1,
+      "status": "pending_primary_source_verification",
+      "reviewGate": "Official operative text, effective date, scope, jurisdiction, exact citation"
+    },
+    {
+      "id": "state_ct",
+      "route": "/research/states/ct/",
+      "title": "Connecticut",
+      "category": "regulation",
+      "priority": 2,
+      "dependentNarrativeIds": [
+        "pathways"
+      ],
+      "incomingEdges": 1,
+      "status": "pending_primary_source_verification",
+      "reviewGate": "Official operative text, effective date, scope, jurisdiction, exact citation"
+    },
+    {
+      "id": "state_de",
+      "route": "/research/states/de/",
+      "title": "Delaware",
+      "category": "regulation",
+      "priority": 2,
+      "dependentNarrativeIds": [
+        "pathways"
+      ],
+      "incomingEdges": 1,
+      "status": "pending_primary_source_verification",
+      "reviewGate": "Official operative text, effective date, scope, jurisdiction, exact citation"
+    },
+    {
+      "id": "state_fl",
+      "route": "/research/states/fl/",
+      "title": "Florida",
+      "category": "regulation",
+      "priority": 2,
+      "dependentNarrativeIds": [
+        "pathways"
+      ],
+      "incomingEdges": 1,
+      "status": "pending_primary_source_verification",
+      "reviewGate": "Official operative text, effective date, scope, jurisdiction, exact citation"
+    },
+    {
+      "id": "state_ga",
+      "route": "/research/states/ga/",
+      "title": "Georgia",
+      "category": "regulation",
+      "priority": 2,
+      "dependentNarrativeIds": [
+        "pathways"
+      ],
+      "incomingEdges": 1,
+      "status": "pending_primary_source_verification",
+      "reviewGate": "Official operative text, effective date, scope, jurisdiction, exact citation"
+    },
+    {
+      "id": "state_hi",
+      "route": "/research/states/hi/",
+      "title": "Hawaii",
+      "category": "regulation",
+      "priority": 2,
+      "dependentNarrativeIds": [
+        "pathways"
+      ],
+      "incomingEdges": 1,
+      "status": "pending_primary_source_verification",
+      "reviewGate": "Official operative text, effective date, scope, jurisdiction, exact citation"
+    },
+    {
+      "id": "state_ia",
+      "route": "/research/states/ia/",
+      "title": "Iowa",
+      "category": "regulation",
+      "priority": 2,
+      "dependentNarrativeIds": [
+        "pathways"
+      ],
+      "incomingEdges": 1,
+      "status": "pending_primary_source_verification",
+      "reviewGate": "Official operative text, effective date, scope, jurisdiction, exact citation"
+    },
+    {
+      "id": "state_id",
+      "route": "/research/states/id/",
+      "title": "Idaho",
+      "category": "regulation",
+      "priority": 2,
+      "dependentNarrativeIds": [
+        "pathways"
+      ],
+      "incomingEdges": 1,
+      "status": "pending_primary_source_verification",
+      "reviewGate": "Official operative text, effective date, scope, jurisdiction, exact citation"
+    },
+    {
+      "id": "state_in",
+      "route": "/research/states/in/",
+      "title": "Indiana",
+      "category": "regulation",
+      "priority": 2,
+      "dependentNarrativeIds": [
+        "pathways"
+      ],
+      "incomingEdges": 1,
+      "status": "pending_primary_source_verification",
+      "reviewGate": "Official operative text, effective date, scope, jurisdiction, exact citation"
+    },
+    {
+      "id": "state_ks",
+      "route": "/research/states/ks/",
+      "title": "Kansas",
+      "category": "regulation",
+      "priority": 2,
+      "dependentNarrativeIds": [
+        "pathways"
+      ],
+      "incomingEdges": 2,
+      "status": "pending_primary_source_verification",
+      "reviewGate": "Official operative text, effective date, scope, jurisdiction, exact citation"
+    },
+    {
+      "id": "state_ky",
+      "route": "/research/states/ky/",
+      "title": "Kentucky",
+      "category": "regulation",
+      "priority": 2,
+      "dependentNarrativeIds": [
+        "pathways"
+      ],
+      "incomingEdges": 1,
+      "status": "pending_primary_source_verification",
+      "reviewGate": "Official operative text, effective date, scope, jurisdiction, exact citation"
+    },
+    {
+      "id": "state_la",
+      "route": "/research/states/la/",
+      "title": "Louisiana",
+      "category": "regulation",
+      "priority": 2,
+      "dependentNarrativeIds": [
+        "pathways"
+      ],
+      "incomingEdges": 1,
+      "status": "pending_primary_source_verification",
+      "reviewGate": "Official operative text, effective date, scope, jurisdiction, exact citation"
+    },
+    {
+      "id": "state_ma",
+      "route": "/research/states/ma/",
+      "title": "Massachusetts",
+      "category": "regulation",
+      "priority": 2,
+      "dependentNarrativeIds": [
+        "pathways"
+      ],
+      "incomingEdges": 1,
+      "status": "pending_primary_source_verification",
+      "reviewGate": "Official operative text, effective date, scope, jurisdiction, exact citation"
+    },
+    {
+      "id": "state_md",
+      "route": "/research/states/md/",
+      "title": "Maryland",
+      "category": "regulation",
+      "priority": 2,
+      "dependentNarrativeIds": [
+        "pathways"
+      ],
+      "incomingEdges": 1,
+      "status": "pending_primary_source_verification",
+      "reviewGate": "Official operative text, effective date, scope, jurisdiction, exact citation"
+    },
+    {
+      "id": "state_me",
+      "route": "/research/states/me/",
+      "title": "Maine",
+      "category": "regulation",
+      "priority": 2,
+      "dependentNarrativeIds": [
+        "pathways"
+      ],
+      "incomingEdges": 1,
+      "status": "pending_primary_source_verification",
+      "reviewGate": "Official operative text, effective date, scope, jurisdiction, exact citation"
+    },
+    {
+      "id": "state_mn",
+      "route": "/research/states/mn/",
+      "title": "Minnesota",
+      "category": "regulation",
+      "priority": 2,
+      "dependentNarrativeIds": [
+        "pathways"
+      ],
+      "incomingEdges": 1,
+      "status": "pending_primary_source_verification",
+      "reviewGate": "Official operative text, effective date, scope, jurisdiction, exact citation"
+    },
+    {
+      "id": "state_mo",
+      "route": "/research/states/mo/",
+      "title": "Missouri",
+      "category": "regulation",
+      "priority": 2,
+      "dependentNarrativeIds": [
+        "pathways"
+      ],
+      "incomingEdges": 2,
+      "status": "pending_primary_source_verification",
+      "reviewGate": "Official operative text, effective date, scope, jurisdiction, exact citation"
+    },
+    {
+      "id": "state_ms",
+      "route": "/research/states/ms/",
+      "title": "Mississippi",
+      "category": "regulation",
+      "priority": 2,
+      "dependentNarrativeIds": [
+        "pathways"
+      ],
+      "incomingEdges": 1,
+      "status": "pending_primary_source_verification",
+      "reviewGate": "Official operative text, effective date, scope, jurisdiction, exact citation"
+    },
+    {
+      "id": "state_mt",
+      "route": "/research/states/mt/",
+      "title": "Montana",
+      "category": "regulation",
+      "priority": 2,
+      "dependentNarrativeIds": [
+        "pathways"
+      ],
+      "incomingEdges": 1,
+      "status": "pending_primary_source_verification",
+      "reviewGate": "Official operative text, effective date, scope, jurisdiction, exact citation"
+    },
+    {
+      "id": "state_nc",
+      "route": "/research/states/nc/",
+      "title": "North Carolina",
+      "category": "regulation",
+      "priority": 2,
+      "dependentNarrativeIds": [
+        "pathways"
+      ],
+      "incomingEdges": 1,
+      "status": "pending_primary_source_verification",
+      "reviewGate": "Official operative text, effective date, scope, jurisdiction, exact citation"
+    },
+    {
+      "id": "state_nd",
+      "route": "/research/states/nd/",
+      "title": "North Dakota",
+      "category": "regulation",
+      "priority": 2,
+      "dependentNarrativeIds": [
+        "pathways"
+      ],
+      "incomingEdges": 1,
+      "status": "pending_primary_source_verification",
+      "reviewGate": "Official operative text, effective date, scope, jurisdiction, exact citation"
+    },
+    {
+      "id": "state_ne",
+      "route": "/research/states/ne/",
+      "title": "Nebraska",
+      "category": "regulation",
+      "priority": 2,
+      "dependentNarrativeIds": [
+        "pathways"
+      ],
+      "incomingEdges": 1,
+      "status": "pending_primary_source_verification",
+      "reviewGate": "Official operative text, effective date, scope, jurisdiction, exact citation"
+    },
+    {
+      "id": "state_nh",
+      "route": "/research/states/nh/",
+      "title": "New Hampshire",
+      "category": "regulation",
+      "priority": 2,
+      "dependentNarrativeIds": [
+        "pathways"
+      ],
+      "incomingEdges": 1,
+      "status": "pending_primary_source_verification",
+      "reviewGate": "Official operative text, effective date, scope, jurisdiction, exact citation"
+    },
+    {
+      "id": "state_nj",
+      "route": "/research/states/nj/",
+      "title": "New Jersey",
+      "category": "regulation",
+      "priority": 2,
+      "dependentNarrativeIds": [
+        "pathways"
+      ],
+      "incomingEdges": 1,
+      "status": "pending_primary_source_verification",
+      "reviewGate": "Official operative text, effective date, scope, jurisdiction, exact citation"
+    },
+    {
+      "id": "state_nm",
+      "route": "/research/states/nm/",
+      "title": "New Mexico",
+      "category": "regulation",
+      "priority": 2,
+      "dependentNarrativeIds": [
+        "pathways"
+      ],
+      "incomingEdges": 1,
+      "status": "pending_primary_source_verification",
+      "reviewGate": "Official operative text, effective date, scope, jurisdiction, exact citation"
+    },
+    {
+      "id": "state_nv",
+      "route": "/research/states/nv/",
+      "title": "Nevada",
+      "category": "regulation",
+      "priority": 2,
+      "dependentNarrativeIds": [
+        "pathways"
+      ],
+      "incomingEdges": 1,
+      "status": "pending_primary_source_verification",
+      "reviewGate": "Official operative text, effective date, scope, jurisdiction, exact citation"
+    },
+    {
+      "id": "state_oh",
+      "route": "/research/states/oh/",
+      "title": "Ohio",
+      "category": "regulation",
+      "priority": 2,
+      "dependentNarrativeIds": [
+        "pathways"
+      ],
+      "incomingEdges": 1,
+      "status": "pending_primary_source_verification",
+      "reviewGate": "Official operative text, effective date, scope, jurisdiction, exact citation"
+    },
+    {
+      "id": "state_ok",
+      "route": "/research/states/ok/",
+      "title": "Oklahoma",
+      "category": "regulation",
+      "priority": 2,
+      "dependentNarrativeIds": [
+        "pathways"
+      ],
+      "incomingEdges": 1,
+      "status": "pending_primary_source_verification",
+      "reviewGate": "Official operative text, effective date, scope, jurisdiction, exact citation"
+    },
+    {
+      "id": "state_pa",
+      "route": "/research/states/pa/",
+      "title": "Pennsylvania",
+      "category": "regulation",
+      "priority": 2,
+      "dependentNarrativeIds": [
+        "pathways"
+      ],
+      "incomingEdges": 1,
+      "status": "pending_primary_source_verification",
+      "reviewGate": "Official operative text, effective date, scope, jurisdiction, exact citation"
+    },
+    {
+      "id": "state_ri",
+      "route": "/research/states/ri/",
+      "title": "Rhode Island",
+      "category": "regulation",
+      "priority": 2,
+      "dependentNarrativeIds": [
+        "pathways"
+      ],
+      "incomingEdges": 1,
+      "status": "pending_primary_source_verification",
+      "reviewGate": "Official operative text, effective date, scope, jurisdiction, exact citation"
+    },
+    {
+      "id": "state_sc",
+      "route": "/research/states/sc/",
+      "title": "South Carolina",
+      "category": "regulation",
+      "priority": 2,
+      "dependentNarrativeIds": [
+        "pathways"
+      ],
+      "incomingEdges": 1,
+      "status": "pending_primary_source_verification",
+      "reviewGate": "Official operative text, effective date, scope, jurisdiction, exact citation"
+    },
+    {
+      "id": "state_sd",
+      "route": "/research/states/sd/",
+      "title": "South Dakota",
+      "category": "regulation",
+      "priority": 2,
+      "dependentNarrativeIds": [
+        "pathways"
+      ],
+      "incomingEdges": 1,
+      "status": "pending_primary_source_verification",
+      "reviewGate": "Official operative text, effective date, scope, jurisdiction, exact citation"
+    },
+    {
+      "id": "state_tn",
+      "route": "/research/states/tn/",
+      "title": "Tennessee",
+      "category": "regulation",
+      "priority": 2,
+      "dependentNarrativeIds": [
+        "pathways"
+      ],
+      "incomingEdges": 1,
+      "status": "pending_primary_source_verification",
+      "reviewGate": "Official operative text, effective date, scope, jurisdiction, exact citation"
+    },
+    {
+      "id": "state_tx",
+      "route": "/research/states/tx/",
+      "title": "Texas",
+      "category": "regulation",
+      "priority": 2,
+      "dependentNarrativeIds": [
+        "pathways"
+      ],
+      "incomingEdges": 1,
+      "status": "pending_primary_source_verification",
+      "reviewGate": "Official operative text, effective date, scope, jurisdiction, exact citation"
+    },
+    {
+      "id": "state_va",
+      "route": "/research/states/va/",
+      "title": "Virginia",
+      "category": "regulation",
+      "priority": 2,
+      "dependentNarrativeIds": [
+        "pathways"
+      ],
+      "incomingEdges": 1,
+      "status": "pending_primary_source_verification",
+      "reviewGate": "Official operative text, effective date, scope, jurisdiction, exact citation"
+    },
+    {
+      "id": "state_vt",
+      "route": "/research/states/vt/",
+      "title": "Vermont",
+      "category": "regulation",
+      "priority": 2,
+      "dependentNarrativeIds": [
+        "pathways"
+      ],
+      "incomingEdges": 1,
+      "status": "pending_primary_source_verification",
+      "reviewGate": "Official operative text, effective date, scope, jurisdiction, exact citation"
+    },
+    {
+      "id": "state_wv",
+      "route": "/research/states/wv/",
+      "title": "West Virginia",
+      "category": "regulation",
+      "priority": 2,
+      "dependentNarrativeIds": [
+        "pathways"
+      ],
+      "incomingEdges": 1,
+      "status": "pending_primary_source_verification",
+      "reviewGate": "Official operative text, effective date, scope, jurisdiction, exact citation"
+    },
+    {
+      "id": "state_wy",
+      "route": "/research/states/wy/",
+      "title": "Wyoming",
+      "category": "regulation",
+      "priority": 2,
+      "dependentNarrativeIds": [
+        "pathways"
+      ],
+      "incomingEdges": 1,
+      "status": "pending_primary_source_verification",
+      "reviewGate": "Official operative text, effective date, scope, jurisdiction, exact citation"
+    },
+    {
+      "id": "county_method",
+      "route": "/arkansas/counties/method/",
+      "title": "County data methodology",
+      "category": "county",
+      "priority": 3,
+      "dependentNarrativeIds": [
+        "econ_threshold",
+        "econ_production",
+        "econ_measurement",
+        "atlas_distribution",
+        "atlas_history",
+        "county_arkansas",
+        "county_ashley",
+        "county_baxter",
+        "county_benton",
+        "county_boone",
+        "county_bradley",
+        "county_calhoun",
+        "county_carroll",
+        "county_chicot",
+        "county_clark",
+        "county_clay",
+        "county_cleburne",
+        "county_cleveland",
+        "county_columbia",
+        "county_conway",
+        "county_craighead",
+        "county_crawford",
+        "county_crittenden",
+        "county_cross",
+        "county_dallas",
+        "county_desha",
+        "county_drew",
+        "county_faulkner",
+        "county_franklin",
+        "county_fulton",
+        "county_garland",
+        "county_grant",
+        "county_greene",
+        "county_hempstead",
+        "county_hot-spring",
+        "county_howard",
+        "county_independence",
+        "county_izard",
+        "county_jackson",
+        "county_jefferson",
+        "county_johnson",
+        "county_lafayette",
+        "county_lawrence",
+        "county_lee",
+        "county_lincoln",
+        "county_little-river",
+        "county_logan",
+        "county_lonoke",
+        "county_madison",
+        "county_marion",
+        "county_miller",
+        "county_mississippi",
+        "county_monroe",
+        "county_montgomery",
+        "county_nevada",
+        "county_newton",
+        "county_ouachita",
+        "county_perry",
+        "county_phillips",
+        "county_pike",
+        "county_poinsett",
+        "county_polk",
+        "county_pope",
+        "county_prairie",
+        "county_pulaski",
+        "county_randolph",
+        "county_st-francis",
+        "county_saline",
+        "county_scott",
+        "county_searcy",
+        "county_sebastian",
+        "county_sevier",
+        "county_sharp",
+        "county_stone",
+        "county_union",
+        "county_van-buren",
+        "county_washington",
+        "county_white",
+        "county_woodruff",
+        "county_yell",
+        "discovery_gaps",
+        "source_review",
+        "discovery_topic_farms",
+        "paper_economics",
+        "review_group_data",
+        "learn_farms",
+        "learn_evidence",
+        "media_editorial",
+        "citizen_writing",
+        "media_farms"
+      ],
+      "incomingEdges": 92,
+      "status": "pending_primary_source_verification",
+      "reviewGate": "Original USDA cell, denominator, vintage, suppression, arithmetic"
+    },
+    {
+      "id": "county_benton_bands",
+      "route": "/arkansas/counties/benton/bands/",
+      "title": "Benton County — flock size bands",
+      "category": "county",
+      "priority": 3,
+      "dependentNarrativeIds": [
+        "county_benton",
+        "discovery_topic_farms",
+        "learn_farms",
+        "media_farms"
+      ],
+      "incomingEdges": 5,
+      "status": "pending_primary_source_verification",
+      "reviewGate": "Original USDA cell, denominator, vintage, suppression, arithmetic"
+    },
+    {
+      "id": "county_carroll_bands",
+      "route": "/arkansas/counties/carroll/bands/",
+      "title": "Carroll County — flock size bands",
+      "category": "county",
+      "priority": 3,
+      "dependentNarrativeIds": [
+        "county_carroll",
+        "discovery_topic_farms",
+        "learn_farms",
+        "media_farms"
+      ],
+      "incomingEdges": 5,
+      "status": "pending_primary_source_verification",
+      "reviewGate": "Original USDA cell, denominator, vintage, suppression, arithmetic"
+    },
+    {
+      "id": "county_lee_bands",
+      "route": "/arkansas/counties/lee/bands/",
+      "title": "Lee County — flock size bands",
+      "category": "county",
+      "priority": 3,
+      "dependentNarrativeIds": [
+        "county_lee",
+        "review_group_data",
+        "learn_farms",
+        "media_farms"
+      ],
+      "incomingEdges": 5,
+      "status": "pending_primary_source_verification",
+      "reviewGate": "Original USDA cell, denominator, vintage, suppression, arithmetic"
+    },
+    {
+      "id": "county_white_bands",
+      "route": "/arkansas/counties/white/bands/",
+      "title": "White County — flock size bands",
+      "category": "county",
+      "priority": 3,
+      "dependentNarrativeIds": [
+        "county_white",
+        "review_group_data",
+        "learn_farms",
+        "media_farms"
+      ],
+      "incomingEdges": 5,
+      "status": "pending_primary_source_verification",
+      "reviewGate": "Original USDA cell, denominator, vintage, suppression, arithmetic"
+    },
+    {
+      "id": "county_perry_bands",
+      "route": "/arkansas/counties/perry/bands/",
+      "title": "Perry County — flock size bands",
+      "category": "county",
+      "priority": 3,
+      "dependentNarrativeIds": [
+        "county_perry",
+        "review_group_data"
+      ],
+      "incomingEdges": 3,
+      "status": "pending_primary_source_verification",
+      "reviewGate": "Original USDA cell, denominator, vintage, suppression, arithmetic"
+    },
+    {
+      "id": "county_arkansas_bands",
+      "route": "/arkansas/counties/arkansas/bands/",
+      "title": "Arkansas County — flock size bands",
+      "category": "county",
+      "priority": 3,
+      "dependentNarrativeIds": [
+        "county_arkansas"
+      ],
+      "incomingEdges": 2,
+      "status": "pending_primary_source_verification",
+      "reviewGate": "Original USDA cell, denominator, vintage, suppression, arithmetic"
+    },
+    {
+      "id": "county_ashley_bands",
+      "route": "/arkansas/counties/ashley/bands/",
+      "title": "Ashley County — flock size bands",
+      "category": "county",
+      "priority": 3,
+      "dependentNarrativeIds": [
+        "county_ashley"
+      ],
+      "incomingEdges": 2,
+      "status": "pending_primary_source_verification",
+      "reviewGate": "Original USDA cell, denominator, vintage, suppression, arithmetic"
+    },
+    {
+      "id": "county_baxter_bands",
+      "route": "/arkansas/counties/baxter/bands/",
+      "title": "Baxter County — flock size bands",
+      "category": "county",
+      "priority": 3,
+      "dependentNarrativeIds": [
+        "county_baxter"
+      ],
+      "incomingEdges": 2,
+      "status": "pending_primary_source_verification",
+      "reviewGate": "Original USDA cell, denominator, vintage, suppression, arithmetic"
+    },
+    {
+      "id": "county_boone_bands",
+      "route": "/arkansas/counties/boone/bands/",
+      "title": "Boone County — flock size bands",
+      "category": "county",
+      "priority": 3,
+      "dependentNarrativeIds": [
+        "county_boone"
+      ],
+      "incomingEdges": 2,
+      "status": "pending_primary_source_verification",
+      "reviewGate": "Original USDA cell, denominator, vintage, suppression, arithmetic"
+    },
+    {
+      "id": "county_bradley_bands",
+      "route": "/arkansas/counties/bradley/bands/",
+      "title": "Bradley County — flock size bands",
+      "category": "county",
+      "priority": 3,
+      "dependentNarrativeIds": [
+        "county_bradley"
+      ],
+      "incomingEdges": 2,
+      "status": "pending_primary_source_verification",
+      "reviewGate": "Original USDA cell, denominator, vintage, suppression, arithmetic"
+    },
+    {
+      "id": "county_calhoun_bands",
+      "route": "/arkansas/counties/calhoun/bands/",
+      "title": "Calhoun County — flock size bands",
+      "category": "county",
+      "priority": 3,
+      "dependentNarrativeIds": [
+        "county_calhoun"
+      ],
+      "incomingEdges": 2,
+      "status": "pending_primary_source_verification",
+      "reviewGate": "Original USDA cell, denominator, vintage, suppression, arithmetic"
+    },
+    {
+      "id": "county_chicot_bands",
+      "route": "/arkansas/counties/chicot/bands/",
+      "title": "Chicot County — flock size bands",
+      "category": "county",
+      "priority": 3,
+      "dependentNarrativeIds": [
+        "county_chicot"
+      ],
+      "incomingEdges": 2,
+      "status": "pending_primary_source_verification",
+      "reviewGate": "Original USDA cell, denominator, vintage, suppression, arithmetic"
+    },
+    {
+      "id": "county_clark_bands",
+      "route": "/arkansas/counties/clark/bands/",
+      "title": "Clark County — flock size bands",
+      "category": "county",
+      "priority": 3,
+      "dependentNarrativeIds": [
+        "county_clark"
+      ],
+      "incomingEdges": 2,
+      "status": "pending_primary_source_verification",
+      "reviewGate": "Original USDA cell, denominator, vintage, suppression, arithmetic"
+    },
+    {
+      "id": "county_clay_bands",
+      "route": "/arkansas/counties/clay/bands/",
+      "title": "Clay County — flock size bands",
+      "category": "county",
+      "priority": 3,
+      "dependentNarrativeIds": [
+        "county_clay"
+      ],
+      "incomingEdges": 2,
+      "status": "pending_primary_source_verification",
+      "reviewGate": "Original USDA cell, denominator, vintage, suppression, arithmetic"
+    },
+    {
+      "id": "county_cleburne_bands",
+      "route": "/arkansas/counties/cleburne/bands/",
+      "title": "Cleburne County — flock size bands",
+      "category": "county",
+      "priority": 3,
+      "dependentNarrativeIds": [
+        "county_cleburne"
+      ],
+      "incomingEdges": 2,
+      "status": "pending_primary_source_verification",
+      "reviewGate": "Original USDA cell, denominator, vintage, suppression, arithmetic"
+    },
+    {
+      "id": "county_cleveland_bands",
+      "route": "/arkansas/counties/cleveland/bands/",
+      "title": "Cleveland County — flock size bands",
+      "category": "county",
+      "priority": 3,
+      "dependentNarrativeIds": [
+        "county_cleveland"
+      ],
+      "incomingEdges": 2,
+      "status": "pending_primary_source_verification",
+      "reviewGate": "Original USDA cell, denominator, vintage, suppression, arithmetic"
+    },
+    {
+      "id": "county_columbia_bands",
+      "route": "/arkansas/counties/columbia/bands/",
+      "title": "Columbia County — flock size bands",
+      "category": "county",
+      "priority": 3,
+      "dependentNarrativeIds": [
+        "county_columbia"
+      ],
+      "incomingEdges": 2,
+      "status": "pending_primary_source_verification",
+      "reviewGate": "Original USDA cell, denominator, vintage, suppression, arithmetic"
+    },
+    {
+      "id": "county_conway_bands",
+      "route": "/arkansas/counties/conway/bands/",
+      "title": "Conway County — flock size bands",
+      "category": "county",
+      "priority": 3,
+      "dependentNarrativeIds": [
+        "county_conway"
+      ],
+      "incomingEdges": 2,
+      "status": "pending_primary_source_verification",
+      "reviewGate": "Original USDA cell, denominator, vintage, suppression, arithmetic"
+    },
+    {
+      "id": "county_craighead_bands",
+      "route": "/arkansas/counties/craighead/bands/",
+      "title": "Craighead County — flock size bands",
+      "category": "county",
+      "priority": 3,
+      "dependentNarrativeIds": [
+        "county_craighead"
+      ],
+      "incomingEdges": 2,
+      "status": "pending_primary_source_verification",
+      "reviewGate": "Original USDA cell, denominator, vintage, suppression, arithmetic"
+    },
+    {
+      "id": "county_crawford_bands",
+      "route": "/arkansas/counties/crawford/bands/",
+      "title": "Crawford County — flock size bands",
+      "category": "county",
+      "priority": 3,
+      "dependentNarrativeIds": [
+        "county_crawford"
+      ],
+      "incomingEdges": 2,
+      "status": "pending_primary_source_verification",
+      "reviewGate": "Original USDA cell, denominator, vintage, suppression, arithmetic"
+    },
+    {
+      "id": "county_crittenden_bands",
+      "route": "/arkansas/counties/crittenden/bands/",
+      "title": "Crittenden County — flock size bands",
+      "category": "county",
+      "priority": 3,
+      "dependentNarrativeIds": [
+        "county_crittenden"
+      ],
+      "incomingEdges": 2,
+      "status": "pending_primary_source_verification",
+      "reviewGate": "Original USDA cell, denominator, vintage, suppression, arithmetic"
+    },
+    {
+      "id": "county_cross_bands",
+      "route": "/arkansas/counties/cross/bands/",
+      "title": "Cross County — flock size bands",
+      "category": "county",
+      "priority": 3,
+      "dependentNarrativeIds": [
+        "county_cross"
+      ],
+      "incomingEdges": 2,
+      "status": "pending_primary_source_verification",
+      "reviewGate": "Original USDA cell, denominator, vintage, suppression, arithmetic"
+    },
+    {
+      "id": "county_dallas_bands",
+      "route": "/arkansas/counties/dallas/bands/",
+      "title": "Dallas County — flock size bands",
+      "category": "county",
+      "priority": 3,
+      "dependentNarrativeIds": [
+        "county_dallas"
+      ],
+      "incomingEdges": 2,
+      "status": "pending_primary_source_verification",
+      "reviewGate": "Original USDA cell, denominator, vintage, suppression, arithmetic"
+    },
+    {
+      "id": "county_desha_bands",
+      "route": "/arkansas/counties/desha/bands/",
+      "title": "Desha County — flock size bands",
+      "category": "county",
+      "priority": 3,
+      "dependentNarrativeIds": [
+        "county_desha"
+      ],
+      "incomingEdges": 2,
+      "status": "pending_primary_source_verification",
+      "reviewGate": "Original USDA cell, denominator, vintage, suppression, arithmetic"
+    },
+    {
+      "id": "county_drew_bands",
+      "route": "/arkansas/counties/drew/bands/",
+      "title": "Drew County — flock size bands",
+      "category": "county",
+      "priority": 3,
+      "dependentNarrativeIds": [
+        "county_drew"
+      ],
+      "incomingEdges": 2,
+      "status": "pending_primary_source_verification",
+      "reviewGate": "Original USDA cell, denominator, vintage, suppression, arithmetic"
+    },
+    {
+      "id": "county_faulkner_bands",
+      "route": "/arkansas/counties/faulkner/bands/",
+      "title": "Faulkner County — flock size bands",
+      "category": "county",
+      "priority": 3,
+      "dependentNarrativeIds": [
+        "county_faulkner"
+      ],
+      "incomingEdges": 2,
+      "status": "pending_primary_source_verification",
+      "reviewGate": "Original USDA cell, denominator, vintage, suppression, arithmetic"
+    },
+    {
+      "id": "county_franklin_bands",
+      "route": "/arkansas/counties/franklin/bands/",
+      "title": "Franklin County — flock size bands",
+      "category": "county",
+      "priority": 3,
+      "dependentNarrativeIds": [
+        "county_franklin"
+      ],
+      "incomingEdges": 2,
+      "status": "pending_primary_source_verification",
+      "reviewGate": "Original USDA cell, denominator, vintage, suppression, arithmetic"
+    },
+    {
+      "id": "county_fulton_bands",
+      "route": "/arkansas/counties/fulton/bands/",
+      "title": "Fulton County — flock size bands",
+      "category": "county",
+      "priority": 3,
+      "dependentNarrativeIds": [
+        "county_fulton"
+      ],
+      "incomingEdges": 2,
+      "status": "pending_primary_source_verification",
+      "reviewGate": "Original USDA cell, denominator, vintage, suppression, arithmetic"
+    },
+    {
+      "id": "county_garland_bands",
+      "route": "/arkansas/counties/garland/bands/",
+      "title": "Garland County — flock size bands",
+      "category": "county",
+      "priority": 3,
+      "dependentNarrativeIds": [
+        "county_garland"
+      ],
+      "incomingEdges": 2,
+      "status": "pending_primary_source_verification",
+      "reviewGate": "Original USDA cell, denominator, vintage, suppression, arithmetic"
+    },
+    {
+      "id": "county_grant_bands",
+      "route": "/arkansas/counties/grant/bands/",
+      "title": "Grant County — flock size bands",
+      "category": "county",
+      "priority": 3,
+      "dependentNarrativeIds": [
+        "county_grant"
+      ],
+      "incomingEdges": 2,
+      "status": "pending_primary_source_verification",
+      "reviewGate": "Original USDA cell, denominator, vintage, suppression, arithmetic"
+    },
+    {
+      "id": "county_greene_bands",
+      "route": "/arkansas/counties/greene/bands/",
+      "title": "Greene County — flock size bands",
+      "category": "county",
+      "priority": 3,
+      "dependentNarrativeIds": [
+        "county_greene"
+      ],
+      "incomingEdges": 2,
+      "status": "pending_primary_source_verification",
+      "reviewGate": "Original USDA cell, denominator, vintage, suppression, arithmetic"
+    },
+    {
+      "id": "county_hempstead_bands",
+      "route": "/arkansas/counties/hempstead/bands/",
+      "title": "Hempstead County — flock size bands",
+      "category": "county",
+      "priority": 3,
+      "dependentNarrativeIds": [
+        "county_hempstead"
+      ],
+      "incomingEdges": 2,
+      "status": "pending_primary_source_verification",
+      "reviewGate": "Original USDA cell, denominator, vintage, suppression, arithmetic"
+    },
+    {
+      "id": "county_hot-spring_bands",
+      "route": "/arkansas/counties/hot-spring/bands/",
+      "title": "Hot Spring County — flock size bands",
+      "category": "county",
+      "priority": 3,
+      "dependentNarrativeIds": [
+        "county_hot-spring"
+      ],
+      "incomingEdges": 2,
+      "status": "pending_primary_source_verification",
+      "reviewGate": "Original USDA cell, denominator, vintage, suppression, arithmetic"
+    },
+    {
+      "id": "county_howard_bands",
+      "route": "/arkansas/counties/howard/bands/",
+      "title": "Howard County — flock size bands",
+      "category": "county",
+      "priority": 3,
+      "dependentNarrativeIds": [
+        "county_howard"
+      ],
+      "incomingEdges": 2,
+      "status": "pending_primary_source_verification",
+      "reviewGate": "Original USDA cell, denominator, vintage, suppression, arithmetic"
+    },
+    {
+      "id": "county_independence_bands",
+      "route": "/arkansas/counties/independence/bands/",
+      "title": "Independence County — flock size bands",
+      "category": "county",
+      "priority": 3,
+      "dependentNarrativeIds": [
+        "county_independence"
+      ],
+      "incomingEdges": 2,
+      "status": "pending_primary_source_verification",
+      "reviewGate": "Original USDA cell, denominator, vintage, suppression, arithmetic"
+    },
+    {
+      "id": "county_izard_bands",
+      "route": "/arkansas/counties/izard/bands/",
+      "title": "Izard County — flock size bands",
+      "category": "county",
+      "priority": 3,
+      "dependentNarrativeIds": [
+        "county_izard"
+      ],
+      "incomingEdges": 2,
+      "status": "pending_primary_source_verification",
+      "reviewGate": "Original USDA cell, denominator, vintage, suppression, arithmetic"
+    },
+    {
+      "id": "county_jackson_bands",
+      "route": "/arkansas/counties/jackson/bands/",
+      "title": "Jackson County — flock size bands",
+      "category": "county",
+      "priority": 3,
+      "dependentNarrativeIds": [
+        "county_jackson"
+      ],
+      "incomingEdges": 2,
+      "status": "pending_primary_source_verification",
+      "reviewGate": "Original USDA cell, denominator, vintage, suppression, arithmetic"
+    },
+    {
+      "id": "county_jefferson_bands",
+      "route": "/arkansas/counties/jefferson/bands/",
+      "title": "Jefferson County — flock size bands",
+      "category": "county",
+      "priority": 3,
+      "dependentNarrativeIds": [
+        "county_jefferson"
+      ],
+      "incomingEdges": 2,
+      "status": "pending_primary_source_verification",
+      "reviewGate": "Original USDA cell, denominator, vintage, suppression, arithmetic"
+    },
+    {
+      "id": "county_johnson_bands",
+      "route": "/arkansas/counties/johnson/bands/",
+      "title": "Johnson County — flock size bands",
+      "category": "county",
+      "priority": 3,
+      "dependentNarrativeIds": [
+        "county_johnson"
+      ],
+      "incomingEdges": 2,
+      "status": "pending_primary_source_verification",
+      "reviewGate": "Original USDA cell, denominator, vintage, suppression, arithmetic"
+    },
+    {
+      "id": "county_lafayette_bands",
+      "route": "/arkansas/counties/lafayette/bands/",
+      "title": "Lafayette County — flock size bands",
+      "category": "county",
+      "priority": 3,
+      "dependentNarrativeIds": [
+        "county_lafayette"
+      ],
+      "incomingEdges": 2,
+      "status": "pending_primary_source_verification",
+      "reviewGate": "Original USDA cell, denominator, vintage, suppression, arithmetic"
+    },
+    {
+      "id": "county_lawrence_bands",
+      "route": "/arkansas/counties/lawrence/bands/",
+      "title": "Lawrence County — flock size bands",
+      "category": "county",
+      "priority": 3,
+      "dependentNarrativeIds": [
+        "county_lawrence"
+      ],
+      "incomingEdges": 2,
+      "status": "pending_primary_source_verification",
+      "reviewGate": "Original USDA cell, denominator, vintage, suppression, arithmetic"
+    },
+    {
+      "id": "county_lincoln_bands",
+      "route": "/arkansas/counties/lincoln/bands/",
+      "title": "Lincoln County — flock size bands",
+      "category": "county",
+      "priority": 3,
+      "dependentNarrativeIds": [
+        "county_lincoln"
+      ],
+      "incomingEdges": 2,
+      "status": "pending_primary_source_verification",
+      "reviewGate": "Original USDA cell, denominator, vintage, suppression, arithmetic"
+    },
+    {
+      "id": "county_little-river_bands",
+      "route": "/arkansas/counties/little-river/bands/",
+      "title": "Little River County — flock size bands",
+      "category": "county",
+      "priority": 3,
+      "dependentNarrativeIds": [
+        "county_little-river"
+      ],
+      "incomingEdges": 2,
+      "status": "pending_primary_source_verification",
+      "reviewGate": "Original USDA cell, denominator, vintage, suppression, arithmetic"
+    },
+    {
+      "id": "county_logan_bands",
+      "route": "/arkansas/counties/logan/bands/",
+      "title": "Logan County — flock size bands",
+      "category": "county",
+      "priority": 3,
+      "dependentNarrativeIds": [
+        "county_logan"
+      ],
+      "incomingEdges": 2,
+      "status": "pending_primary_source_verification",
+      "reviewGate": "Original USDA cell, denominator, vintage, suppression, arithmetic"
+    },
+    {
+      "id": "county_lonoke_bands",
+      "route": "/arkansas/counties/lonoke/bands/",
+      "title": "Lonoke County — flock size bands",
+      "category": "county",
+      "priority": 3,
+      "dependentNarrativeIds": [
+        "county_lonoke"
+      ],
+      "incomingEdges": 2,
+      "status": "pending_primary_source_verification",
+      "reviewGate": "Original USDA cell, denominator, vintage, suppression, arithmetic"
+    },
+    {
+      "id": "county_madison_bands",
+      "route": "/arkansas/counties/madison/bands/",
+      "title": "Madison County — flock size bands",
+      "category": "county",
+      "priority": 3,
+      "dependentNarrativeIds": [
+        "county_madison"
+      ],
+      "incomingEdges": 2,
+      "status": "pending_primary_source_verification",
+      "reviewGate": "Original USDA cell, denominator, vintage, suppression, arithmetic"
+    },
+    {
+      "id": "county_marion_bands",
+      "route": "/arkansas/counties/marion/bands/",
+      "title": "Marion County — flock size bands",
+      "category": "county",
+      "priority": 3,
+      "dependentNarrativeIds": [
+        "county_marion"
+      ],
+      "incomingEdges": 2,
+      "status": "pending_primary_source_verification",
+      "reviewGate": "Original USDA cell, denominator, vintage, suppression, arithmetic"
+    },
+    {
+      "id": "county_miller_bands",
+      "route": "/arkansas/counties/miller/bands/",
+      "title": "Miller County — flock size bands",
+      "category": "county",
+      "priority": 3,
+      "dependentNarrativeIds": [
+        "county_miller"
+      ],
+      "incomingEdges": 2,
+      "status": "pending_primary_source_verification",
+      "reviewGate": "Original USDA cell, denominator, vintage, suppression, arithmetic"
+    },
+    {
+      "id": "county_mississippi_bands",
+      "route": "/arkansas/counties/mississippi/bands/",
+      "title": "Mississippi County — flock size bands",
+      "category": "county",
+      "priority": 3,
+      "dependentNarrativeIds": [
+        "county_mississippi"
+      ],
+      "incomingEdges": 2,
+      "status": "pending_primary_source_verification",
+      "reviewGate": "Original USDA cell, denominator, vintage, suppression, arithmetic"
+    },
+    {
+      "id": "county_monroe_bands",
+      "route": "/arkansas/counties/monroe/bands/",
+      "title": "Monroe County — flock size bands",
+      "category": "county",
+      "priority": 3,
+      "dependentNarrativeIds": [
+        "county_monroe"
+      ],
+      "incomingEdges": 2,
+      "status": "pending_primary_source_verification",
+      "reviewGate": "Original USDA cell, denominator, vintage, suppression, arithmetic"
+    },
+    {
+      "id": "county_montgomery_bands",
+      "route": "/arkansas/counties/montgomery/bands/",
+      "title": "Montgomery County — flock size bands",
+      "category": "county",
+      "priority": 3,
+      "dependentNarrativeIds": [
+        "county_montgomery"
+      ],
+      "incomingEdges": 2,
+      "status": "pending_primary_source_verification",
+      "reviewGate": "Original USDA cell, denominator, vintage, suppression, arithmetic"
+    },
+    {
+      "id": "county_nevada_bands",
+      "route": "/arkansas/counties/nevada/bands/",
+      "title": "Nevada County — flock size bands",
+      "category": "county",
+      "priority": 3,
+      "dependentNarrativeIds": [
+        "county_nevada"
+      ],
+      "incomingEdges": 2,
+      "status": "pending_primary_source_verification",
+      "reviewGate": "Original USDA cell, denominator, vintage, suppression, arithmetic"
+    },
+    {
+      "id": "county_newton_bands",
+      "route": "/arkansas/counties/newton/bands/",
+      "title": "Newton County — flock size bands",
+      "category": "county",
+      "priority": 3,
+      "dependentNarrativeIds": [
+        "county_newton"
+      ],
+      "incomingEdges": 2,
+      "status": "pending_primary_source_verification",
+      "reviewGate": "Original USDA cell, denominator, vintage, suppression, arithmetic"
+    },
+    {
+      "id": "county_ouachita_bands",
+      "route": "/arkansas/counties/ouachita/bands/",
+      "title": "Ouachita County — flock size bands",
+      "category": "county",
+      "priority": 3,
+      "dependentNarrativeIds": [
+        "county_ouachita"
+      ],
+      "incomingEdges": 2,
+      "status": "pending_primary_source_verification",
+      "reviewGate": "Original USDA cell, denominator, vintage, suppression, arithmetic"
+    },
+    {
+      "id": "county_phillips_bands",
+      "route": "/arkansas/counties/phillips/bands/",
+      "title": "Phillips County — flock size bands",
+      "category": "county",
+      "priority": 3,
+      "dependentNarrativeIds": [
+        "county_phillips"
+      ],
+      "incomingEdges": 2,
+      "status": "pending_primary_source_verification",
+      "reviewGate": "Original USDA cell, denominator, vintage, suppression, arithmetic"
+    },
+    {
+      "id": "county_pike_bands",
+      "route": "/arkansas/counties/pike/bands/",
+      "title": "Pike County — flock size bands",
+      "category": "county",
+      "priority": 3,
+      "dependentNarrativeIds": [
+        "county_pike"
+      ],
+      "incomingEdges": 2,
+      "status": "pending_primary_source_verification",
+      "reviewGate": "Original USDA cell, denominator, vintage, suppression, arithmetic"
+    },
+    {
+      "id": "county_poinsett_bands",
+      "route": "/arkansas/counties/poinsett/bands/",
+      "title": "Poinsett County — flock size bands",
+      "category": "county",
+      "priority": 3,
+      "dependentNarrativeIds": [
+        "county_poinsett"
+      ],
+      "incomingEdges": 2,
+      "status": "pending_primary_source_verification",
+      "reviewGate": "Original USDA cell, denominator, vintage, suppression, arithmetic"
+    },
+    {
+      "id": "county_polk_bands",
+      "route": "/arkansas/counties/polk/bands/",
+      "title": "Polk County — flock size bands",
+      "category": "county",
+      "priority": 3,
+      "dependentNarrativeIds": [
+        "county_polk"
+      ],
+      "incomingEdges": 2,
+      "status": "pending_primary_source_verification",
+      "reviewGate": "Original USDA cell, denominator, vintage, suppression, arithmetic"
+    },
+    {
+      "id": "county_pope_bands",
+      "route": "/arkansas/counties/pope/bands/",
+      "title": "Pope County — flock size bands",
+      "category": "county",
+      "priority": 3,
+      "dependentNarrativeIds": [
+        "county_pope"
+      ],
+      "incomingEdges": 2,
+      "status": "pending_primary_source_verification",
+      "reviewGate": "Original USDA cell, denominator, vintage, suppression, arithmetic"
+    },
+    {
+      "id": "county_prairie_bands",
+      "route": "/arkansas/counties/prairie/bands/",
+      "title": "Prairie County — flock size bands",
+      "category": "county",
+      "priority": 3,
+      "dependentNarrativeIds": [
+        "county_prairie"
+      ],
+      "incomingEdges": 2,
+      "status": "pending_primary_source_verification",
+      "reviewGate": "Original USDA cell, denominator, vintage, suppression, arithmetic"
+    },
+    {
+      "id": "county_pulaski_bands",
+      "route": "/arkansas/counties/pulaski/bands/",
+      "title": "Pulaski County — flock size bands",
+      "category": "county",
+      "priority": 3,
+      "dependentNarrativeIds": [
+        "county_pulaski"
+      ],
+      "incomingEdges": 2,
+      "status": "pending_primary_source_verification",
+      "reviewGate": "Original USDA cell, denominator, vintage, suppression, arithmetic"
+    },
+    {
+      "id": "county_randolph_bands",
+      "route": "/arkansas/counties/randolph/bands/",
+      "title": "Randolph County — flock size bands",
+      "category": "county",
+      "priority": 3,
+      "dependentNarrativeIds": [
+        "county_randolph"
+      ],
+      "incomingEdges": 2,
+      "status": "pending_primary_source_verification",
+      "reviewGate": "Original USDA cell, denominator, vintage, suppression, arithmetic"
+    },
+    {
+      "id": "county_saline_bands",
+      "route": "/arkansas/counties/saline/bands/",
+      "title": "Saline County — flock size bands",
+      "category": "county",
+      "priority": 3,
+      "dependentNarrativeIds": [
+        "county_saline"
+      ],
+      "incomingEdges": 2,
+      "status": "pending_primary_source_verification",
+      "reviewGate": "Original USDA cell, denominator, vintage, suppression, arithmetic"
+    },
+    {
+      "id": "county_scott_bands",
+      "route": "/arkansas/counties/scott/bands/",
+      "title": "Scott County — flock size bands",
+      "category": "county",
+      "priority": 3,
+      "dependentNarrativeIds": [
+        "county_scott"
+      ],
+      "incomingEdges": 2,
+      "status": "pending_primary_source_verification",
+      "reviewGate": "Original USDA cell, denominator, vintage, suppression, arithmetic"
+    },
+    {
+      "id": "county_searcy_bands",
+      "route": "/arkansas/counties/searcy/bands/",
+      "title": "Searcy County — flock size bands",
+      "category": "county",
+      "priority": 3,
+      "dependentNarrativeIds": [
+        "county_searcy"
+      ],
+      "incomingEdges": 2,
+      "status": "pending_primary_source_verification",
+      "reviewGate": "Original USDA cell, denominator, vintage, suppression, arithmetic"
+    },
+    {
+      "id": "county_sebastian_bands",
+      "route": "/arkansas/counties/sebastian/bands/",
+      "title": "Sebastian County — flock size bands",
+      "category": "county",
+      "priority": 3,
+      "dependentNarrativeIds": [
+        "county_sebastian"
+      ],
+      "incomingEdges": 2,
+      "status": "pending_primary_source_verification",
+      "reviewGate": "Original USDA cell, denominator, vintage, suppression, arithmetic"
+    },
+    {
+      "id": "county_sevier_bands",
+      "route": "/arkansas/counties/sevier/bands/",
+      "title": "Sevier County — flock size bands",
+      "category": "county",
+      "priority": 3,
+      "dependentNarrativeIds": [
+        "county_sevier"
+      ],
+      "incomingEdges": 2,
+      "status": "pending_primary_source_verification",
+      "reviewGate": "Original USDA cell, denominator, vintage, suppression, arithmetic"
+    },
+    {
+      "id": "county_sharp_bands",
+      "route": "/arkansas/counties/sharp/bands/",
+      "title": "Sharp County — flock size bands",
+      "category": "county",
+      "priority": 3,
+      "dependentNarrativeIds": [
+        "county_sharp"
+      ],
+      "incomingEdges": 2,
+      "status": "pending_primary_source_verification",
+      "reviewGate": "Original USDA cell, denominator, vintage, suppression, arithmetic"
+    },
+    {
+      "id": "county_st-francis_bands",
+      "route": "/arkansas/counties/st-francis/bands/",
+      "title": "St. Francis County — flock size bands",
+      "category": "county",
+      "priority": 3,
+      "dependentNarrativeIds": [
+        "county_st-francis"
+      ],
+      "incomingEdges": 2,
+      "status": "pending_primary_source_verification",
+      "reviewGate": "Original USDA cell, denominator, vintage, suppression, arithmetic"
+    },
+    {
+      "id": "county_stone_bands",
+      "route": "/arkansas/counties/stone/bands/",
+      "title": "Stone County — flock size bands",
+      "category": "county",
+      "priority": 3,
+      "dependentNarrativeIds": [
+        "county_stone"
+      ],
+      "incomingEdges": 2,
+      "status": "pending_primary_source_verification",
+      "reviewGate": "Original USDA cell, denominator, vintage, suppression, arithmetic"
+    },
+    {
+      "id": "county_union_bands",
+      "route": "/arkansas/counties/union/bands/",
+      "title": "Union County — flock size bands",
+      "category": "county",
+      "priority": 3,
+      "dependentNarrativeIds": [
+        "county_union"
+      ],
+      "incomingEdges": 2,
+      "status": "pending_primary_source_verification",
+      "reviewGate": "Original USDA cell, denominator, vintage, suppression, arithmetic"
+    },
+    {
+      "id": "county_van-buren_bands",
+      "route": "/arkansas/counties/van-buren/bands/",
+      "title": "Van Buren County — flock size bands",
+      "category": "county",
+      "priority": 3,
+      "dependentNarrativeIds": [
+        "county_van-buren"
+      ],
+      "incomingEdges": 2,
+      "status": "pending_primary_source_verification",
+      "reviewGate": "Original USDA cell, denominator, vintage, suppression, arithmetic"
+    },
+    {
+      "id": "county_washington_bands",
+      "route": "/arkansas/counties/washington/bands/",
+      "title": "Washington County — flock size bands",
+      "category": "county",
+      "priority": 3,
+      "dependentNarrativeIds": [
+        "county_washington"
+      ],
+      "incomingEdges": 2,
+      "status": "pending_primary_source_verification",
+      "reviewGate": "Original USDA cell, denominator, vintage, suppression, arithmetic"
+    },
+    {
+      "id": "county_woodruff_bands",
+      "route": "/arkansas/counties/woodruff/bands/",
+      "title": "Woodruff County — flock size bands",
+      "category": "county",
+      "priority": 3,
+      "dependentNarrativeIds": [
+        "county_woodruff"
+      ],
+      "incomingEdges": 2,
+      "status": "pending_primary_source_verification",
+      "reviewGate": "Original USDA cell, denominator, vintage, suppression, arithmetic"
+    },
+    {
+      "id": "county_yell_bands",
+      "route": "/arkansas/counties/yell/bands/",
+      "title": "Yell County — flock size bands",
+      "category": "county",
+      "priority": 3,
+      "dependentNarrativeIds": [
+        "county_yell"
+      ],
+      "incomingEdges": 2,
+      "status": "pending_primary_source_verification",
+      "reviewGate": "Original USDA cell, denominator, vintage, suppression, arithmetic"
+    },
+    {
+      "id": "paper_economics_sources",
+      "route": "/legislators/papers/economics/sources/",
+      "title": "Small-farm economics and measurement framework — sources",
+      "category": "papers",
+      "priority": 4,
+      "dependentNarrativeIds": [
+        "paper_economics",
+        "econ_threshold",
+        "econ_markets",
+        "econ_budget",
+        "econ_production",
+        "econ_measurement",
+        "econ_fiscal",
+        "atlas_history",
+        "discovery_topic_farms",
+        "review_group_economics",
+        "review_group_data",
+        "review_group_publication",
+        "learn_farms",
+        "learn_economics",
+        "learn_evidence",
+        "media_editorial"
+      ],
+      "incomingEdges": 17,
+      "status": "pending_primary_source_verification",
+      "reviewGate": "Canonical section and cited claim evidence"
+    },
+    {
+      "id": "paper_science_sources",
+      "route": "/legislators/papers/science/sources/",
+      "title": "Cuticle integrity, shelf life and microbiological risk — sources",
+      "category": "papers",
+      "priority": 4,
+      "dependentNarrativeIds": [
+        "paper_science",
+        "review_group_science",
+        "review_group_publication",
+        "learn_science",
+        "media_editorial",
+        "citizen_writing"
+      ],
+      "incomingEdges": 7,
+      "status": "pending_primary_source_verification",
+      "reviewGate": "Canonical section and cited claim evidence"
+    },
+    {
+      "id": "paper_economics_s4",
+      "route": "/legislators/papers/economics/section-4/",
+      "title": "Scenario analysis and sensitivities",
+      "category": "papers",
+      "priority": 4,
+      "dependentNarrativeIds": [
+        "paper_economics",
+        "review_group_economics",
+        "learn_economics",
+        "learn_evidence",
+        "citizen_writing"
+      ],
+      "incomingEdges": 6,
+      "status": "pending_primary_source_verification",
+      "reviewGate": "Canonical section and cited claim evidence"
+    },
+    {
+      "id": "paper_legal_sources",
+      "route": "/legislators/papers/legal/sources/",
+      "title": "Statutory design and regulatory compatibility — sources",
+      "category": "papers",
+      "priority": 4,
+      "dependentNarrativeIds": [
+        "paper_legal",
+        "review_group_legal",
+        "review_group_publication",
+        "learn_law",
+        "media_law"
+      ],
+      "incomingEdges": 6,
+      "status": "pending_primary_source_verification",
+      "reviewGate": "Canonical section and cited claim evidence"
+    },
+    {
+      "id": "paper_precedents_sources",
+      "route": "/legislators/papers/precedents/sources/",
+      "title": "Comparative state regulatory models — sources",
+      "category": "papers",
+      "priority": 4,
+      "dependentNarrativeIds": [
+        "paper_precedents",
+        "discovery_topic_precedents",
+        "review_group_states",
+        "review_group_publication",
+        "media_states"
+      ],
+      "incomingEdges": 6,
+      "status": "pending_primary_source_verification",
+      "reviewGate": "Canonical section and cited claim evidence"
+    },
+    {
+      "id": "paper_economics_s3",
+      "route": "/legislators/papers/economics/section-3/",
+      "title": "Incremental cost structure",
+      "category": "papers",
+      "priority": 4,
+      "dependentNarrativeIds": [
+        "paper_economics",
+        "review_group_economics",
+        "learn_economics"
+      ],
+      "incomingEdges": 4,
+      "status": "pending_primary_source_verification",
+      "reviewGate": "Canonical section and cited claim evidence"
+    },
+    {
+      "id": "paper_implementation_sources",
+      "route": "/legislators/papers/implementation/sources/",
+      "title": "Implementation, oversight and outstanding decisions — sources",
+      "category": "papers",
+      "priority": 4,
+      "dependentNarrativeIds": [
+        "paper_implementation",
+        "review_group_publication",
+        "citizen_writing"
+      ],
+      "incomingEdges": 4,
+      "status": "pending_primary_source_verification",
+      "reviewGate": "Canonical section and cited claim evidence"
+    },
+    {
+      "id": "paper_economics_s5",
+      "route": "/legislators/papers/economics/section-5/",
+      "title": "Public fiscal analysis",
+      "category": "papers",
+      "priority": 4,
+      "dependentNarrativeIds": [
+        "review_group_economics",
+        "learn_economics"
+      ],
+      "incomingEdges": 3,
+      "status": "pending_primary_source_verification",
+      "reviewGate": "Canonical section and cited claim evidence"
+    },
+    {
+      "id": "paper_implementation_s5",
+      "route": "/legislators/papers/implementation/section-5/",
+      "title": "Implementation questions and fiscal planning",
+      "category": "papers",
+      "priority": 4,
+      "dependentNarrativeIds": [
+        "paper_implementation",
+        "review_group_implementation"
+      ],
+      "incomingEdges": 3,
+      "status": "pending_primary_source_verification",
+      "reviewGate": "Canonical section and cited claim evidence"
+    },
+    {
+      "id": "paper_implementation_s8",
+      "route": "/legislators/papers/implementation/section-8/",
+      "title": "Batch traceability and incident-response questions",
+      "category": "papers",
+      "priority": 4,
+      "dependentNarrativeIds": [
+        "paper_implementation",
+        "review_group_implementation"
+      ],
+      "incomingEdges": 3,
+      "status": "pending_primary_source_verification",
+      "reviewGate": "Canonical section and cited claim evidence"
+    },
+    {
+      "id": "paper_science_full",
+      "route": "/legislators/papers/science/read/",
+      "title": "Cuticle integrity, shelf life and microbiological risk — full reference",
+      "category": "papers",
+      "priority": 4,
+      "dependentNarrativeIds": [
+        "paper_science",
+        "review_group_publication"
+      ],
+      "incomingEdges": 4,
+      "status": "pending_primary_source_verification",
+      "reviewGate": "Canonical section and cited claim evidence"
+    },
+    {
+      "id": "paper_economics_full",
+      "route": "/legislators/papers/economics/read/",
+      "title": "Small-farm economics and measurement framework — full reference",
+      "category": "papers",
+      "priority": 4,
+      "dependentNarrativeIds": [
+        "paper_economics"
+      ],
+      "incomingEdges": 3,
+      "status": "pending_primary_source_verification",
+      "reviewGate": "Canonical section and cited claim evidence"
+    },
+    {
+      "id": "paper_economics_s1",
+      "route": "/legislators/papers/economics/section-1/",
+      "title": "Population baseline",
+      "category": "papers",
+      "priority": 4,
+      "dependentNarrativeIds": [
+        "paper_economics"
+      ],
+      "incomingEdges": 2,
+      "status": "pending_primary_source_verification",
+      "reviewGate": "Canonical section and cited claim evidence"
+    },
+    {
+      "id": "paper_economics_s2",
+      "route": "/legislators/papers/economics/section-2/",
+      "title": "Market context and scale",
+      "category": "papers",
+      "priority": 4,
+      "dependentNarrativeIds": [
+        "paper_economics"
+      ],
+      "incomingEdges": 2,
+      "status": "pending_primary_source_verification",
+      "reviewGate": "Canonical section and cited claim evidence"
+    },
+    {
+      "id": "paper_economics_s6",
+      "route": "/legislators/papers/economics/section-6/",
+      "title": "Producer and consumer measurement",
+      "category": "papers",
+      "priority": 4,
+      "dependentNarrativeIds": [
+        "review_group_economics"
+      ],
+      "incomingEdges": 2,
+      "status": "pending_primary_source_verification",
+      "reviewGate": "Canonical section and cited claim evidence"
+    },
+    {
+      "id": "paper_economics_s7",
+      "route": "/legislators/papers/economics/section-7/",
+      "title": "Inventory denominators and historical comparison",
+      "category": "papers",
+      "priority": 4,
+      "dependentNarrativeIds": [
+        "review_group_data"
+      ],
+      "incomingEdges": 2,
+      "status": "pending_primary_source_verification",
+      "reviewGate": "Canonical section and cited claim evidence"
+    },
+    {
+      "id": "paper_implementation_full",
+      "route": "/legislators/papers/implementation/read/",
+      "title": "Implementation, oversight and outstanding decisions — full reference",
+      "category": "papers",
+      "priority": 4,
+      "dependentNarrativeIds": [
+        "paper_implementation"
+      ],
+      "incomingEdges": 3,
+      "status": "pending_primary_source_verification",
+      "reviewGate": "Canonical section and cited claim evidence"
+    },
+    {
+      "id": "paper_implementation_s1",
+      "route": "/legislators/papers/implementation/section-1/",
+      "title": "Proposed process",
+      "category": "papers",
+      "priority": 4,
+      "dependentNarrativeIds": [
+        "paper_implementation"
+      ],
+      "incomingEdges": 2,
+      "status": "pending_primary_source_verification",
+      "reviewGate": "Canonical section and cited claim evidence"
+    },
+    {
+      "id": "paper_implementation_s2",
+      "route": "/legislators/papers/implementation/section-2/",
+      "title": "Producer safeguards",
+      "category": "papers",
+      "priority": 4,
+      "dependentNarrativeIds": [
+        "paper_implementation"
+      ],
+      "incomingEdges": 2,
+      "status": "pending_primary_source_verification",
+      "reviewGate": "Canonical section and cited claim evidence"
+    },
+    {
+      "id": "paper_implementation_s3",
+      "route": "/legislators/papers/implementation/section-3/",
+      "title": "Agency coordination and oversight",
+      "category": "papers",
+      "priority": 4,
+      "dependentNarrativeIds": [
+        "paper_implementation"
+      ],
+      "incomingEdges": 2,
+      "status": "pending_primary_source_verification",
+      "reviewGate": "Canonical section and cited claim evidence"
+    },
+    {
+      "id": "paper_legal_full",
+      "route": "/legislators/papers/legal/read/",
+      "title": "Statutory design and regulatory compatibility — full reference",
+      "category": "papers",
+      "priority": 4,
+      "dependentNarrativeIds": [
+        "paper_legal"
+      ],
+      "incomingEdges": 3,
+      "status": "pending_primary_source_verification",
+      "reviewGate": "Canonical section and cited claim evidence"
+    },
+    {
+      "id": "paper_legal_s1",
+      "route": "/legislators/papers/legal/section-1/",
+      "title": "Executive finding",
+      "category": "papers",
+      "priority": 4,
+      "dependentNarrativeIds": [
+        "paper_legal"
+      ],
+      "incomingEdges": 2,
+      "status": "pending_primary_source_verification",
+      "reviewGate": "Canonical section and cited claim evidence"
+    },
+    {
+      "id": "paper_legal_s3",
+      "route": "/legislators/papers/legal/section-3/",
+      "title": "Statutory crosswalk",
+      "category": "papers",
+      "priority": 4,
+      "dependentNarrativeIds": [
+        "paper_legal"
+      ],
+      "incomingEdges": 2,
+      "status": "pending_primary_source_verification",
+      "reviewGate": "Canonical section and cited claim evidence"
+    },
+    {
+      "id": "paper_legal_s7",
+      "route": "/legislators/papers/legal/section-7/",
+      "title": "Provision-by-provision analysis: eligible producer and product",
+      "category": "papers",
+      "priority": 4,
+      "dependentNarrativeIds": [
+        "paper_legal"
+      ],
+      "incomingEdges": 2,
+      "status": "pending_primary_source_verification",
+      "reviewGate": "Canonical section and cited claim evidence"
+    },
+    {
+      "id": "paper_legal_s9",
+      "route": "/legislators/papers/legal/section-9/",
+      "title": "Rulemaking, federal overlay and unresolved legal dependencies",
+      "category": "papers",
+      "priority": 4,
+      "dependentNarrativeIds": [
+        "paper_legal"
+      ],
+      "incomingEdges": 2,
+      "status": "pending_primary_source_verification",
+      "reviewGate": "Canonical section and cited claim evidence"
+    },
+    {
+      "id": "paper_precedents_full",
+      "route": "/legislators/papers/precedents/read/",
+      "title": "Comparative state regulatory models — full reference",
+      "category": "papers",
+      "priority": 4,
+      "dependentNarrativeIds": [
+        "paper_precedents"
+      ],
+      "incomingEdges": 3,
+      "status": "pending_primary_source_verification",
+      "reviewGate": "Canonical section and cited claim evidence"
+    },
+    {
+      "id": "paper_precedents_s1",
+      "route": "/legislators/papers/precedents/section-1/",
+      "title": "Scope and method",
+      "category": "papers",
+      "priority": 4,
+      "dependentNarrativeIds": [
+        "paper_precedents"
+      ],
+      "incomingEdges": 2,
+      "status": "pending_primary_source_verification",
+      "reviewGate": "Canonical section and cited claim evidence"
+    },
+    {
+      "id": "paper_precedents_s2",
+      "route": "/legislators/papers/precedents/section-2/",
+      "title": "Arizona: explicit product category",
+      "category": "papers",
+      "priority": 4,
+      "dependentNarrativeIds": [
+        "paper_precedents"
+      ],
+      "incomingEdges": 2,
+      "status": "pending_primary_source_verification",
+      "reviewGate": "Canonical section and cited claim evidence"
+    },
+    {
+      "id": "paper_precedents_s3",
+      "route": "/legislators/papers/precedents/section-3/",
+      "title": "Cleanliness-based approaches",
+      "category": "papers",
+      "priority": 4,
+      "dependentNarrativeIds": [
+        "paper_precedents"
+      ],
+      "incomingEdges": 2,
+      "status": "pending_primary_source_verification",
+      "reviewGate": "Canonical section and cited claim evidence"
+    },
+    {
+      "id": "paper_precedents_s8",
+      "route": "/legislators/papers/precedents/section-8/",
+      "title": "Interpreting the border-state record",
+      "category": "papers",
+      "priority": 4,
+      "dependentNarrativeIds": [
+        "paper_precedents"
+      ],
+      "incomingEdges": 2,
+      "status": "pending_primary_source_verification",
+      "reviewGate": "Canonical section and cited claim evidence"
+    },
+    {
+      "id": "paper_science_s1",
+      "route": "/legislators/papers/science/section-1/",
+      "title": "Executive finding",
+      "category": "papers",
+      "priority": 4,
+      "dependentNarrativeIds": [
+        "paper_science"
+      ],
+      "incomingEdges": 2,
+      "status": "pending_primary_source_verification",
+      "reviewGate": "Canonical section and cited claim evidence"
+    },
+    {
+      "id": "paper_science_s2",
+      "route": "/legislators/papers/science/section-2/",
+      "title": "Quality endpoints and storage",
+      "category": "papers",
+      "priority": 4,
+      "dependentNarrativeIds": [
+        "paper_science"
+      ],
+      "incomingEdges": 2,
+      "status": "pending_primary_source_verification",
+      "reviewGate": "Canonical section and cited claim evidence"
+    },
+    {
+      "id": "paper_science_s3",
+      "route": "/legislators/papers/science/section-3/",
+      "title": "Washing evidence and counterevidence",
+      "category": "papers",
+      "priority": 4,
+      "dependentNarrativeIds": [
+        "paper_science"
+      ],
+      "incomingEdges": 2,
+      "status": "pending_primary_source_verification",
+      "reviewGate": "Canonical section and cited claim evidence"
+    },
+    {
+      "id": "paper_science_s8",
+      "route": "/legislators/papers/science/section-8/",
+      "title": "Biological variability and transferability to small flocks",
+      "category": "papers",
+      "priority": 4,
+      "dependentNarrativeIds": [
+        "paper_science"
+      ],
+      "incomingEdges": 2,
+      "status": "pending_primary_source_verification",
+      "reviewGate": "Canonical section and cited claim evidence"
+    },
+    {
+      "id": "paper_economics_s8",
+      "route": "/legislators/papers/economics/section-8/",
+      "title": "Illustrative marginal economics and break-even",
+      "category": "papers",
+      "priority": 4,
+      "dependentNarrativeIds": [],
+      "incomingEdges": 1,
+      "status": "pending_primary_source_verification",
+      "reviewGate": "Canonical section and cited claim evidence"
+    },
+    {
+      "id": "paper_economics_s9",
+      "route": "/legislators/papers/economics/section-9/",
+      "title": "Measurement design and fiscal uncertainty",
+      "category": "papers",
+      "priority": 4,
+      "dependentNarrativeIds": [],
+      "incomingEdges": 1,
+      "status": "pending_primary_source_verification",
+      "reviewGate": "Canonical section and cited claim evidence"
+    },
+    {
+      "id": "paper_implementation_s4",
+      "route": "/legislators/papers/implementation/section-4/",
+      "title": "Traceability and proportionality",
+      "category": "papers",
+      "priority": 4,
+      "dependentNarrativeIds": [],
+      "incomingEdges": 1,
+      "status": "pending_primary_source_verification",
+      "reviewGate": "Canonical section and cited claim evidence"
+    },
+    {
+      "id": "paper_implementation_s6",
+      "route": "/legislators/papers/implementation/section-6/",
+      "title": "Readiness and decision gates",
+      "category": "papers",
+      "priority": 4,
+      "dependentNarrativeIds": [],
+      "incomingEdges": 1,
+      "status": "pending_primary_source_verification",
+      "reviewGate": "Canonical section and cited claim evidence"
+    },
+    {
+      "id": "paper_implementation_s7",
+      "route": "/legislators/papers/implementation/section-7/",
+      "title": "Pre-operative dependencies and accountable roles",
+      "category": "papers",
+      "priority": 4,
+      "dependentNarrativeIds": [],
+      "incomingEdges": 1,
+      "status": "pending_primary_source_verification",
+      "reviewGate": "Canonical section and cited claim evidence"
+    },
+    {
+      "id": "paper_implementation_s9",
+      "route": "/legislators/papers/implementation/section-9/",
+      "title": "Acceptance criteria, measurement and review disposition",
+      "category": "papers",
+      "priority": 4,
+      "dependentNarrativeIds": [],
+      "incomingEdges": 1,
+      "status": "pending_primary_source_verification",
+      "reviewGate": "Canonical section and cited claim evidence"
+    },
+    {
+      "id": "paper_legal_s2",
+      "route": "/legislators/papers/legal/section-2/",
+      "title": "Scope and competing approaches",
+      "category": "papers",
+      "priority": 4,
+      "dependentNarrativeIds": [],
+      "incomingEdges": 1,
+      "status": "pending_primary_source_verification",
+      "reviewGate": "Canonical section and cited claim evidence"
+    },
+    {
+      "id": "paper_legal_s4",
+      "route": "/legislators/papers/legal/section-4/",
+      "title": "Federal and state rule compatibility",
+      "category": "papers",
+      "priority": 4,
+      "dependentNarrativeIds": [],
+      "incomingEdges": 1,
+      "status": "pending_primary_source_verification",
+      "reviewGate": "Canonical section and cited claim evidence"
+    },
+    {
+      "id": "paper_legal_s5",
+      "route": "/legislators/papers/legal/section-5/",
+      "title": "Questions for legislative counsel",
+      "category": "papers",
+      "priority": 4,
+      "dependentNarrativeIds": [],
+      "incomingEdges": 1,
+      "status": "pending_primary_source_verification",
+      "reviewGate": "Canonical section and cited claim evidence"
+    },
+    {
+      "id": "paper_legal_s6",
+      "route": "/legislators/papers/legal/section-6/",
+      "title": "Decision framework",
+      "category": "papers",
+      "priority": 4,
+      "dependentNarrativeIds": [],
+      "incomingEdges": 1,
+      "status": "pending_primary_source_verification",
+      "reviewGate": "Canonical section and cited claim evidence"
+    },
+    {
+      "id": "paper_legal_s8",
+      "route": "/legislators/papers/legal/section-8/",
+      "title": "Provision-by-provision analysis: safeguards and exceptions",
+      "category": "papers",
+      "priority": 4,
+      "dependentNarrativeIds": [],
+      "incomingEdges": 1,
+      "status": "pending_primary_source_verification",
+      "reviewGate": "Canonical section and cited claim evidence"
+    },
+    {
+      "id": "paper_precedents_s4",
+      "route": "/legislators/papers/precedents/section-4/",
+      "title": "Tennessee and the border region",
+      "category": "papers",
+      "priority": 4,
+      "dependentNarrativeIds": [],
+      "incomingEdges": 1,
+      "status": "pending_primary_source_verification",
+      "reviewGate": "Canonical section and cited claim evidence"
+    },
+    {
+      "id": "paper_precedents_s5",
+      "route": "/legislators/papers/precedents/section-5/",
+      "title": "Comparison variables for Arkansas",
+      "category": "papers",
+      "priority": 4,
+      "dependentNarrativeIds": [],
+      "incomingEdges": 1,
+      "status": "pending_primary_source_verification",
+      "reviewGate": "Canonical section and cited claim evidence"
+    },
+    {
+      "id": "paper_precedents_s6",
+      "route": "/legislators/papers/precedents/section-6/",
+      "title": "Policy transfer limits",
+      "category": "papers",
+      "priority": 4,
+      "dependentNarrativeIds": [],
+      "incomingEdges": 1,
+      "status": "pending_primary_source_verification",
+      "reviewGate": "Canonical section and cited claim evidence"
+    },
+    {
+      "id": "paper_precedents_s7",
+      "route": "/legislators/papers/precedents/section-7/",
+      "title": "Comparative pathways and non-equivalent thresholds",
+      "category": "papers",
+      "priority": 4,
+      "dependentNarrativeIds": [],
+      "incomingEdges": 1,
+      "status": "pending_primary_source_verification",
+      "reviewGate": "Canonical section and cited claim evidence"
+    },
+    {
+      "id": "paper_precedents_s9",
+      "route": "/legislators/papers/precedents/section-9/",
+      "title": "Regulatory design questions rather than safety equivalence",
+      "category": "papers",
+      "priority": 4,
+      "dependentNarrativeIds": [],
+      "incomingEdges": 1,
+      "status": "pending_primary_source_verification",
+      "reviewGate": "Canonical section and cited claim evidence"
+    },
+    {
+      "id": "paper_science_s4",
+      "route": "/legislators/papers/science/section-4/",
+      "title": "Refrigeration and consumer guidance",
+      "category": "papers",
+      "priority": 4,
+      "dependentNarrativeIds": [],
+      "incomingEdges": 1,
+      "status": "pending_primary_source_verification",
+      "reviewGate": "Canonical section and cited claim evidence"
+    },
+    {
+      "id": "paper_science_s5",
+      "route": "/legislators/papers/science/section-5/",
+      "title": "Risk management across the supply chain",
+      "category": "papers",
+      "priority": 4,
+      "dependentNarrativeIds": [],
+      "incomingEdges": 1,
+      "status": "pending_primary_source_verification",
+      "reviewGate": "Canonical section and cited claim evidence"
+    },
+    {
+      "id": "paper_science_s6",
+      "route": "/legislators/papers/science/section-6/",
+      "title": "Evidence limitations and research needs",
+      "category": "papers",
+      "priority": 4,
+      "dependentNarrativeIds": [],
+      "incomingEdges": 1,
+      "status": "pending_primary_source_verification",
+      "reviewGate": "Canonical section and cited claim evidence"
+    },
+    {
+      "id": "paper_science_s7",
+      "route": "/legislators/papers/science/section-7/",
+      "title": "Interpreting experimental evidence and uncertainty",
+      "category": "papers",
+      "priority": 4,
+      "dependentNarrativeIds": [],
+      "incomingEdges": 1,
+      "status": "pending_primary_source_verification",
+      "reviewGate": "Canonical section and cited claim evidence"
+    },
+    {
+      "id": "paper_science_s9",
+      "route": "/legislators/papers/science/section-9/",
+      "title": "Food-safety assessment questions and limits of inference",
+      "category": "papers",
+      "priority": 4,
+      "dependentNarrativeIds": [],
+      "incomingEdges": 1,
+      "status": "pending_primary_source_verification",
+      "reviewGate": "Canonical section and cited claim evidence"
+    },
+    {
+      "id": "econ_measure_producer",
+      "route": "/economics/intelligence/measurement/producer/",
+      "title": "Producer observation worksheet",
+      "category": "method",
+      "priority": 5,
+      "dependentNarrativeIds": [
+        "p_records_compare",
+        "econ_threshold",
+        "econ_budget",
+        "econ_production",
+        "econ_measurement",
+        "econ_fiscal",
+        "atlas_distribution",
+        "county_arkansas",
+        "county_ashley",
+        "county_baxter",
+        "county_benton",
+        "county_boone",
+        "county_bradley",
+        "county_calhoun",
+        "county_carroll",
+        "county_chicot",
+        "county_clark",
+        "county_clay",
+        "county_cleburne",
+        "county_cleveland",
+        "county_columbia",
+        "county_conway",
+        "county_craighead",
+        "county_crawford",
+        "county_crittenden",
+        "county_cross",
+        "county_dallas",
+        "county_desha",
+        "county_drew",
+        "county_faulkner",
+        "county_franklin",
+        "county_fulton",
+        "county_garland",
+        "county_grant",
+        "county_greene",
+        "county_hempstead",
+        "county_hot-spring",
+        "county_howard",
+        "county_independence",
+        "county_izard",
+        "county_jackson",
+        "county_jefferson",
+        "county_johnson",
+        "county_lafayette",
+        "county_lawrence",
+        "county_lee",
+        "county_lincoln",
+        "county_little-river",
+        "county_logan",
+        "county_lonoke",
+        "county_madison",
+        "county_marion",
+        "county_miller",
+        "county_mississippi",
+        "county_monroe",
+        "county_montgomery",
+        "county_nevada",
+        "county_newton",
+        "county_ouachita",
+        "county_perry",
+        "county_phillips",
+        "county_pike",
+        "county_poinsett",
+        "county_polk",
+        "county_pope",
+        "county_prairie",
+        "county_pulaski",
+        "county_randolph",
+        "county_st-francis",
+        "county_saline",
+        "county_scott",
+        "county_searcy",
+        "county_sebastian",
+        "county_sevier",
+        "county_sharp",
+        "county_stone",
+        "county_union",
+        "county_van-buren",
+        "county_washington",
+        "county_white",
+        "county_woodruff",
+        "county_yell",
+        "discovery_gaps",
+        "discovery_topic_farms",
+        "paper_economics",
+        "review_group_economics",
+        "learn_farms",
+        "learn_economics",
+        "media_farms"
+      ],
+      "incomingEdges": 91,
+      "status": "pending_primary_source_verification",
+      "reviewGate": "Original record, provenance, date, scope"
+    },
+    {
+      "id": "review_method",
+      "route": "/legislators/review/method/",
+      "title": "Independent review protocol",
+      "category": "method",
+      "priority": 5,
+      "dependentNarrativeIds": [
+        "discovery_gaps",
+        "discovery_topic_oversight",
+        "review_group_legal",
+        "review_group_science",
+        "review_group_states",
+        "review_group_economics",
+        "review_group_data",
+        "review_group_implementation",
+        "review_group_publication",
+        "learn_evidence",
+        "media_editorial",
+        "citizen_writing",
+        "media_states"
+      ],
+      "incomingEdges": 16,
+      "status": "pending_primary_source_verification",
+      "reviewGate": "Original record, provenance, date, scope"
+    },
+    {
+      "id": "discovery_method",
+      "route": "/research/discovery/method/",
+      "title": "Research graph methodology",
+      "category": "method",
+      "priority": 5,
+      "dependentNarrativeIds": [
+        "discovery_gaps",
+        "source_review",
+        "discovery_topic_law",
+        "discovery_topic_science",
+        "review_group_publication",
+        "learn_evidence"
+      ],
+      "incomingEdges": 7,
+      "status": "pending_primary_source_verification",
+      "reviewGate": "Original record, provenance, date, scope"
+    },
+    {
+      "id": "econ_measure_consumer",
+      "route": "/economics/intelligence/measurement/consumer/",
+      "title": "Neutral consumer research instrument",
+      "category": "method",
+      "priority": 5,
+      "dependentNarrativeIds": [
+        "econ_markets",
+        "econ_production",
+        "econ_measurement",
+        "paper_economics",
+        "review_group_economics",
+        "learn_economics"
+      ],
+      "incomingEdges": 8,
+      "status": "pending_primary_source_verification",
+      "reviewGate": "Original record, provenance, date, scope"
+    },
+    {
+      "id": "media_farms_sources",
+      "route": "/citizens/media/farms/sources/",
+      "title": "farms graphic source record",
+      "category": "public",
+      "priority": 5,
+      "dependentNarrativeIds": [
+        "media_farms"
+      ],
+      "incomingEdges": 1,
+      "status": "pending_primary_source_verification",
+      "reviewGate": "Original record, provenance, date, scope"
+    },
+    {
+      "id": "media_law_sources",
+      "route": "/citizens/media/law/sources/",
+      "title": "law graphic source record",
+      "category": "public",
+      "priority": 5,
+      "dependentNarrativeIds": [
+        "media_law"
+      ],
+      "incomingEdges": 1,
+      "status": "pending_primary_source_verification",
+      "reviewGate": "Original record, provenance, date, scope"
+    },
+    {
+      "id": "media_safety_sources",
+      "route": "/citizens/media/safety/sources/",
+      "title": "safety graphic source record",
+      "category": "public",
+      "priority": 5,
+      "dependentNarrativeIds": [
+        "media_safety"
+      ],
+      "incomingEdges": 1,
+      "status": "pending_primary_source_verification",
+      "reviewGate": "Original record, provenance, date, scope"
+    },
+    {
+      "id": "media_states_sources",
+      "route": "/citizens/media/states/sources/",
+      "title": "states graphic source record",
+      "category": "public",
+      "priority": 5,
+      "dependentNarrativeIds": [
+        "media_states"
+      ],
+      "incomingEdges": 1,
+      "status": "pending_primary_source_verification",
+      "reviewGate": "Original record, provenance, date, scope"
+    },
+    {
+      "id": "review_assignment_cl06",
+      "route": "/legislators/review/assignment/cl-06/",
+      "title": "Comparative illness-risk review assignment",
+      "category": "method",
+      "priority": 5,
+      "dependentNarrativeIds": [
+        "review_group_science"
+      ],
+      "incomingEdges": 2,
+      "status": "pending_primary_source_verification",
+      "reviewGate": "Original record, provenance, date, scope"
+    },
+    {
+      "id": "media_fact_sheet",
+      "route": "/citizens/media/fact-sheet/",
+      "title": "Printable factual reference",
+      "category": "public",
+      "priority": 5,
+      "dependentNarrativeIds": [],
+      "incomingEdges": 1,
+      "status": "pending_primary_source_verification",
+      "reviewGate": "Original record, provenance, date, scope"
+    }
+  ],
+  "disciplinaryFiles": [
+    {
+      "pass": "UE-078.01",
+      "path": "website/architecture/acceptance/UE-078.01.json",
+      "expectedCount": 6
+    },
+    {
+      "pass": "UE-078.02",
+      "path": "website/architecture/acceptance/UE-078.02.json",
+      "expectedCount": 10
+    },
+    {
+      "pass": "UE-078.03",
+      "path": "website/architecture/acceptance/UE-078.03.json",
+      "expectedCount": 8
+    },
+    {
+      "pass": "UE-078.04",
+      "path": "website/architecture/acceptance/UE-078.04.json",
+      "expectedCount": 9
+    },
+    {
+      "pass": "UE-078.05",
+      "path": "website/architecture/acceptance/UE-078.05.json",
+      "expectedCount": 5
+    },
+    {
+      "pass": "UE-078.06",
+      "path": "website/architecture/acceptance/UE-078.06.json",
+      "expectedCount": 8
+    },
+    {
+      "pass": "UE-078.07",
+      "path": "website/architecture/acceptance/UE-078.07.json",
+      "expectedCount": 8
+    },
+    {
+      "pass": "UE-078.08",
+      "path": "website/architecture/acceptance/UE-078.08.json",
+      "expectedCount": 15
+    },
+    {
+      "pass": "UE-078.09",
+      "path": "website/architecture/acceptance/UE-078.09.json",
+      "expectedCount": 15
+    },
+    {
+      "pass": "UE-078.10",
+      "path": "website/architecture/acceptance/UE-078.10.json",
+      "expectedCount": 15
+    },
+    {
+      "pass": "UE-078.11",
+      "path": "website/architecture/acceptance/UE-078.11.json",
+      "expectedCount": 15
+    },
+    {
+      "pass": "UE-078.12",
+      "path": "website/architecture/acceptance/UE-078.12.json",
+      "expectedCount": 15
+    },
+    {
+      "pass": "UE-078.13",
+      "path": "website/architecture/acceptance/UE-078.13.json",
+      "expectedCount": 9
+    },
+    {
+      "pass": "UE-078.14",
+      "path": "website/architecture/acceptance/UE-078.14.json",
+      "expectedCount": 12
+    },
+    {
+      "pass": "UE-078.15",
+      "path": "website/architecture/acceptance/UE-078.15.json",
+      "expectedCount": 12
+    }
+  ]
+}
