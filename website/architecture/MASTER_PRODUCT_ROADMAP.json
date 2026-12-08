@@ -446,6 +446,83 @@
       "acceptance": "pending",
       "preview": "not deployed",
       "productionAuthorized": false
+    },
+    "ue0804h": {
+      "revision": "7f19b2d3cae126ea3a907efa8a33036de7ce960e",
+      "run": 47971723107,
+      "artifacts": {
+        "static": 16127768394,
+        "focused": 16127313912,
+        "build": 16127244440,
+        "geometry": 16129200636,
+        "interactionB": 16128945662
+      },
+      "archive": {
+        "bytes": 29091840,
+        "sha256": "6c1befadb5cd334011374de724c70a0ef0ad98f7c427ce099a39568dd4e636a3",
+        "htmlPages": 707,
+        "verified": true
+      },
+      "manifest": {
+        "tasks": 1392,
+        "shards": 67,
+        "sha256": "0765cade20127c867abb908ee69055d8f24b611b5731a8156807fb86df0add28"
+      },
+      "static": {
+        "routes": 707,
+        "reachable": 707,
+        "searchRecords": 706,
+        "cssBytes": 98829,
+        "searchBytes": 1717886,
+        "errors": 0,
+        "frozenPassed": true
+      },
+      "focused": {
+        "checks": 35,
+        "passed": 35,
+        "screenshots": 32,
+        "parseNormalizeMs": 21.814892,
+        "meanQueryMs": 0.8544644
+      },
+      "geometry": {
+        "complete": true,
+        "tasks": 24,
+        "critical": 0,
+        "buildHashMatches": true
+      },
+      "interactionB": {
+        "complete": true,
+        "checks": 154,
+        "passed": 151,
+        "critical": 0,
+        "buildHashMatches": true,
+        "diagnostics": [
+          {
+            "id": "rules",
+            "words": 669,
+            "exactLength": 444
+          },
+          {
+            "id": "implementation",
+            "words": 627,
+            "exactLength": 273
+          },
+          {
+            "id": "effective-date",
+            "words": 646,
+            "exactLength": 333
+          }
+        ],
+        "rootCause": "visible comparison link absent in narrative, existing destination in collapsed evidence panel; exact text navigation passes"
+      },
+      "corrections": [
+        "459e9216e7b47fddde8420206bb5c4a0cd759c9f",
+        "17687cd0f557f64766e3bc21923137dfa25446ab"
+      ],
+      "interactionA": "pending at retrieval",
+      "acceptance": "pending",
+      "preview": "not deployed",
+      "productionAuthorized": false
     }
   },
   "researchPriority": "Completion-first: prioritize consequential source verification and integrated product acceptance; remaining nonessential 5-ft expansion may be post-release, subject to owner approval."
