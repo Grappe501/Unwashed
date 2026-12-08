@@ -470,7 +470,7 @@
       "route": "/arkansas/counties/washington/",
       "title": "Washington County",
       "baselineWords": 340,
-      "words": 456,
+      "words": 430,
       "minimum": 250,
       "wordGate": true,
       "sections": [

@@ -19,7 +19,7 @@ export const countyAnalyses02={
     ],
     [
       "County-specific comparative research design",
-      "Craighead has 28 farms in the three smaller bands, compared with 28 in Columbia, a county selected for similarity in that count rather than geography or market conditions. Within Craighead, 4 of those farms report 50–399 layers (14.29 percent of the smaller-band subtotal), and 0 reporting farms are outside the three bands. The published bands exhaust the reporting farm count, but do not identify ownership or sales activity. The disclosed aggregate of 702 layers yields an arithmetic mean of 25.07 per reporting farm; it does not reveal an individual flock size. A follow-up using the [county flock-size evidence](/arkansas/counties/craighead/bands/) should distinguish inventory composition from actual lawful transactions, rather than assume similar farm counts imply similar demand or costs."
+      "Craighead has 28 farms in the three smaller bands, compared with 28 in Columbia (matched by count, not market or geography). Within Craighead, 4 of those farms report 50–399 layers (14.29 percent of the smaller-band subtotal), and 0 reporting farms are outside the three bands. These bands exhaust the inventory farm count, not seller counts. The disclosed aggregate of 702 layers yields an arithmetic mean of 25.07 per reporting farm; not individual flock sizes. Use the [county flock-size evidence](/arkansas/counties/craighead/bands/) to distinguish inventory from actual transactions; comparable counts imply neither demand nor costs."
     ]
   ],
   "/arkansas/counties/crawford/": [
@@ -41,7 +41,7 @@ export const countyAnalyses02={
     ],
     [
       "County-specific comparative research design",
-      "Crawford has 116 farms in the three smaller bands, compared with 113 in Sebastian, a county selected for similarity in that count rather than geography or market conditions. Within Crawford, 3 of those farms report 50–399 layers (2.59 percent of the smaller-band subtotal), and 0 reporting farms are outside the three bands. The published bands exhaust the reporting farm count, but do not identify ownership or sales activity. The disclosed aggregate of 2,102 layers yields an arithmetic mean of 18.12 per reporting farm; it does not reveal an individual flock size. A follow-up using the [county flock-size evidence](/arkansas/counties/crawford/bands/) should distinguish inventory composition from actual lawful transactions, rather than assume similar farm counts imply similar demand or costs."
+      "Crawford has 116 farms in the three smaller bands, compared with 113 in Sebastian (matched by count, not market or geography). Within Crawford, 3 of those farms report 50–399 layers (2.59 percent of the smaller-band subtotal), and 0 reporting farms are outside the three bands. These bands exhaust the inventory farm count, not seller counts. The disclosed aggregate of 2,102 layers yields an arithmetic mean of 18.12 per reporting farm; not individual flock sizes. Use the [county flock-size evidence](/arkansas/counties/crawford/bands/) to distinguish inventory from actual transactions; comparable counts imply neither demand nor costs."
     ]
   ],
   "/arkansas/counties/crittenden/": [
@@ -85,7 +85,7 @@ export const countyAnalyses02={
     ],
     [
       "County-specific comparative research design",
-      "Cross has 17 farms in the three smaller bands, compared with 15 in Clay, a county selected for similarity in that count rather than geography or market conditions. Within Cross, 0 of those farms report 50–399 layers (0.00 percent of the smaller-band subtotal), and 0 reporting farms are outside the three bands. The published bands exhaust the reporting farm count, but do not identify ownership or sales activity. The disclosed aggregate of 338 layers yields an arithmetic mean of 19.88 per reporting farm; it does not reveal an individual flock size. A follow-up using the [county flock-size evidence](/arkansas/counties/cross/bands/) should distinguish inventory composition from actual lawful transactions, rather than assume similar farm counts imply similar demand or costs."
+      "Cross has 17 farms in the three smaller bands, compared with 15 in Clay (matched by count, not market or geography). Within Cross, 0 of those farms report 50–399 layers (0.00 percent of the smaller-band subtotal), and 0 reporting farms are outside the three bands. These bands exhaust the inventory farm count, not seller counts. The disclosed aggregate of 338 layers yields an arithmetic mean of 19.88 per reporting farm; not individual flock sizes. Use the [county flock-size evidence](/arkansas/counties/cross/bands/) to distinguish inventory from actual transactions; comparable counts imply neither demand nor costs."
     ]
   ],
   "/arkansas/counties/dallas/": [
@@ -107,7 +107,7 @@ export const countyAnalyses02={
     ],
     [
       "County-specific comparative research design",
-      "Dallas has 15 farms in the three smaller bands, compared with 15 in Clay, a county selected for similarity in that count rather than geography or market conditions. Within Dallas, 0 of those farms report 50–399 layers (0.00 percent of the smaller-band subtotal), and 0 reporting farms are outside the three bands. The published bands exhaust the reporting farm count, but do not identify ownership or sales activity. The disclosed aggregate of 272 layers yields an arithmetic mean of 18.13 per reporting farm; it does not reveal an individual flock size. A follow-up using the [county flock-size evidence](/arkansas/counties/dallas/bands/) should distinguish inventory composition from actual lawful transactions, rather than assume similar farm counts imply similar demand or costs."
+      "Dallas has 15 farms in the three smaller bands, compared with 15 in Clay (matched by count, not market or geography). Within Dallas, 0 of those farms report 50–399 layers (0.00 percent of the smaller-band subtotal), and 0 reporting farms are outside the three bands. These bands exhaust the inventory farm count, not seller counts. The disclosed aggregate of 272 layers yields an arithmetic mean of 18.13 per reporting farm; not individual flock sizes. Use the [county flock-size evidence](/arkansas/counties/dallas/bands/) to distinguish inventory from actual transactions; comparable counts imply neither demand nor costs."
     ]
   ],
   "/arkansas/counties/desha/": [
@@ -129,7 +129,7 @@ export const countyAnalyses02={
     ],
     [
       "County-specific comparative research design",
-      "Desha has 8 farms in the three smaller bands, compared with 8 in Chicot, a county selected for similarity in that count rather than geography or market conditions. Within Desha, 0 of those farms report 50–399 layers (0.00 percent of the smaller-band subtotal), and 0 reporting farms are outside the three bands. The published bands exhaust the reporting farm count, but do not identify ownership or sales activity. The disclosed aggregate of 95 layers yields an arithmetic mean of 11.88 per reporting farm; it does not reveal an individual flock size. A follow-up using the [county flock-size evidence](/arkansas/counties/desha/bands/) should distinguish inventory composition from actual lawful transactions, rather than assume similar farm counts imply similar demand or costs."
+      "Desha has 8 farms in the three smaller bands, compared with 8 in Chicot (matched by count, not market or geography). Within Desha, 0 of those farms report 50–399 layers (0.00 percent of the smaller-band subtotal), and 0 reporting farms are outside the three bands. These bands exhaust the inventory farm count, not seller counts. The disclosed aggregate of 95 layers yields an arithmetic mean of 11.88 per reporting farm; not individual flock sizes. Use the [county flock-size evidence](/arkansas/counties/desha/bands/) to distinguish inventory from actual transactions; comparable counts imply neither demand nor costs."
     ]
   ],
   "/arkansas/counties/drew/": [

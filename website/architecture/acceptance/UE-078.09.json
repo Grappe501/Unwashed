@@ -8,7 +8,7 @@
       "route": "/arkansas/counties/craighead/",
       "title": "Craighead County",
       "baselineWords": 326,
-      "words": 452,
+      "words": 427,
       "minimum": 250,
       "wordGate": true,
       "sections": [
@@ -50,7 +50,7 @@
       "route": "/arkansas/counties/crawford/",
       "title": "Crawford County",
       "baselineWords": 335,
-      "words": 452,
+      "words": 427,
       "minimum": 250,
       "wordGate": true,
       "sections": [
@@ -134,7 +134,7 @@
       "route": "/arkansas/counties/cross/",
       "title": "Cross County",
       "baselineWords": 334,
-      "words": 460,
+      "words": 435,
       "minimum": 250,
       "wordGate": true,
       "sections": [
@@ -176,7 +176,7 @@
       "route": "/arkansas/counties/dallas/",
       "title": "Dallas County",
       "baselineWords": 331,
-      "words": 457,
+      "words": 432,
       "minimum": 250,
       "wordGate": true,
       "sections": [
@@ -218,7 +218,7 @@
       "route": "/arkansas/counties/desha/",
       "title": "Desha County",
       "baselineWords": 328,
-      "words": 454,
+      "words": 429,
       "minimum": 250,
       "wordGate": true,
       "sections": [

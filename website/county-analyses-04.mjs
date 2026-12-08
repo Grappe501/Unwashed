@@ -173,7 +173,7 @@ export const countyAnalyses04={
     ],
     [
       "County-specific comparative research design",
-      "Perry has 38 farms in the three smaller bands, compared with 38 in Montgomery, a county selected for similarity in that count rather than geography or market conditions. Within Perry, 0 of those farms report 50–399 layers (0.00 percent of the smaller-band subtotal), and 3 reporting farms are outside the three bands. The remaining farms cannot be classified against the proposed 700-hen threshold from these bands alone. The disclosed aggregate of 1,795 layers yields an arithmetic mean of 43.78 per reporting farm; it does not reveal an individual flock size. A follow-up using the [county flock-size evidence](/arkansas/counties/perry/bands/) should distinguish inventory composition from actual lawful transactions, rather than assume similar farm counts imply similar demand or costs."
+      "Perry and Montgomery each report 38 smaller-band farms. Perry has none in the 50–399 bands; three farms lie outside the smaller bands. Its aggregate mean is 43.78 layers per reporting farm, not an individual flock estimate. The [county flock-size evidence](/arkansas/counties/perry/bands/) supports inventory comparisons, not market estimates."
     ]
   ],
   "/arkansas/counties/phillips/": [

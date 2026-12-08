@@ -261,7 +261,7 @@ export const countyAnalyses05={
     ],
     [
       "County-specific comparative research design",
-      "Washington has 270 farms in the three smaller bands, compared with 258 in Benton, a county selected for similarity in that count rather than geography or market conditions. Within Washington, 18 of those farms report 50–399 layers (6.67 percent of the smaller-band subtotal), and 38 reporting farms are outside the three bands. The remaining farms cannot be classified against the proposed 700-hen threshold from these bands alone. The disclosed aggregate of 987,503 layers yields an arithmetic mean of 3206.18 per reporting farm; it does not reveal an individual flock size. A follow-up using the [county flock-size evidence](/arkansas/counties/washington/bands/) should distinguish inventory composition from actual lawful transactions, rather than assume similar farm counts imply similar demand or costs."
+      "Washington has 270 farms in the three smaller bands, compared with 258 in Benton (matched by count, not market or geography). Within Washington, 18 of those farms report 50–399 layers (6.67 percent of the smaller-band subtotal), and 38 reporting farms are outside the three bands. The remaining band alone cannot resolve the threshold. The disclosed aggregate of 987,503 layers yields an arithmetic mean of 3206.18 per reporting farm; not individual flock sizes. Use the [county flock-size evidence](/arkansas/counties/washington/bands/) to distinguish inventory from actual transactions; comparable counts imply neither demand nor costs."
     ]
   ],
   "/arkansas/counties/white/": [
